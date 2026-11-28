@@ -1,6 +1,6 @@
 # Bangalore Event Radar status
 
-Latest poll on **28 Nov 2026, 23:11 IST**. Last usable poll on **28 Nov 2026, 23:11 IST**.
+Latest poll on **29 Nov 2026, 04:27 IST**. Last usable poll on **29 Nov 2026, 04:27 IST**.
 
 Coverage and freshness below are measured at the latest poll. Open the downloaded dashboard to see current freshness, including while workflows are idle.
 
@@ -8,16 +8,16 @@ Coverage and freshness below are measured at the latest poll. Open the downloade
 
 ## Hourly coverage
 
-17% coverage across 13 of 76 completed hours in the seven-day window. Longest gap observed was 8h 33m.
+17% coverage across 14 of 81 completed hours in the seven-day window. Longest gap observed was 8h 33m.
 
 | Source | Latest attempt | Listings | Last usable check (IST) | Freshness at poll |
 | --- | --- | ---: | --- | --- |
-| devfolio | complete | 24 | 28 Nov 2026, 23:11 | Fresh |
-| gdg | complete | 1 | 28 Nov 2026, 23:11 | Fresh |
-| hackbriven | complete | 1 | 28 Nov 2026, 23:11 | Fresh |
-| hasgeek | complete | 9 | 28 Nov 2026, 23:11 | Fresh |
-| luma | complete | 13 | 28 Nov 2026, 23:11 | Fresh |
-| meetup | complete | 19 | 28 Nov 2026, 23:11 | Fresh |
-| unstop | complete | 183 | 28 Nov 2026, 23:11 | Fresh |
+| devfolio | complete | 24 | 29 Nov 2026, 04:27 | Fresh |
+| gdg | complete | 1 | 29 Nov 2026, 04:27 | Fresh |
+| hackbriven | complete | 1 | 29 Nov 2026, 04:27 | Fresh |
+| hasgeek | complete | 9 | 29 Nov 2026, 04:27 | Fresh |
+| luma | complete | 13 | 29 Nov 2026, 04:27 | Fresh |
+| meetup | complete | 21 | 29 Nov 2026, 04:27 | Fresh |
+| unstop | complete | 180 | 29 Nov 2026, 04:27 | Fresh |
 
 A feed is stale after 60 minutes. A partial result includes the listings from the pages that loaded.

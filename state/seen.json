@@ -421,7 +421,7 @@
    "1768100": {
     "rounds": "",
     "screen": null,
-    "u": "2026-11-28T21:09:19+05:30",
+    "u": "2026-11-29T00:13:49+05:30",
     "version": 1
    },
    "1770707": {
@@ -676,12 +676,6 @@
     "u": "2026-11-14T16:29:06+05:30",
     "version": 1
    },
-   "1811240": {
-    "rounds": "",
-    "screen": null,
-    "u": "2026-11-17T06:03:56+05:30",
-    "version": 1
-   },
    "1811526": {
     "rounds": "Phase 1 - PPT Submission (online) → The Finale Round (in person)",
     "screen": true,
@@ -793,7 +787,7 @@
    "1826211": {
     "rounds": "Round 1 (Online round-Free Participation) (online)",
     "screen": true,
-    "u": "2026-11-27T21:35:47+05:30",
+    "u": "2026-11-28T23:34:16+05:30",
     "version": 1
    },
    "1826269": {
@@ -853,7 +847,7 @@
    "end": "2026-12-13T06:30:00+00:00",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "devfolio:hackodisha-6a"
    ],
@@ -869,7 +863,7 @@
    "end": "2027-01-30T04:30:00+00:00",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "devfolio:innerve-11"
    ],
@@ -901,7 +895,7 @@
    "end": "2026-12-04T14:15:00+00:00",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "devfolio:udaya-2-o"
    ],
@@ -924,7 +918,7 @@
    "end": null,
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "gdg:google-gdg-bangalore-presents-devfest-bengaluru-2026"
    ],
@@ -1046,7 +1040,7 @@
    "end": "2027-01-24T00:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "hasgeek:fifthelephant/winter-2027"
    ],
@@ -1062,7 +1056,7 @@
    "end": "2026-12-13T00:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "hasgeek:rootconf/2026"
    ],
@@ -1078,7 +1072,7 @@
    "end": "2026-11-30T00:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "hasgeek:rootconf/chaos-engineering-workshop"
    ],
@@ -1089,25 +1083,12 @@
    "title": "Chaos Engineering for stateful applications on kubernetes: A hands-on workshop on testing failover, recovery, and data durability in PostgreSQL on Kubernetes",
    "url": "https://hasgeek.com/rootconf/chaos-engineering-workshop/"
   },
-  "hasgeek:rootconf/quantization-workshop": {
-   "alerted": false,
-   "end": null,
-   "filling_alerted": false,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-11-22",
-   "queued": true,
-   "reg_deadline": null,
-   "source": "hasgeek",
-   "start": "2026-11-22T00:00:00+05:30",
-   "title": "Break a model, then fix it: A hands-on workshop on shrinking open models to fit the hardware you have, and proving they still work",
-   "url": "https://hasgeek.com/rootconf/quantization-workshop/"
-  },
   "hasgeek:rustbangalore/december-2026-rustacean-meetup": {
    "alerted": false,
    "end": "2026-12-13T00:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "hasgeek:rustbangalore/december-2026-rustacean-meetup"
    ],
@@ -1152,7 +1133,7 @@
    "end": "2026-12-02T15:00:00+00:00",
    "filling_alerted": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "luma:evt-9zW743D6VNcSYrQ"
    ],
@@ -1191,7 +1172,7 @@
    "end": "2026-12-05T16:30:00+00:00",
    "filling_alerted": true,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "luma:evt-JFKup8B2EEU84iK"
    ],
@@ -1207,7 +1188,7 @@
    "end": "2026-12-01T15:30:00+00:00",
    "filling_alerted": false,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "luma:evt-LEn4OscJAeYr6I0"
    ],
@@ -1295,7 +1276,7 @@
    "end": "2026-12-04T14:30:00+00:00",
    "filling_alerted": true,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "luma:evt-V5DoxRCtUT5R1cN"
    ],
@@ -1311,7 +1292,7 @@
    "end": "2026-12-12T12:30:00+00:00",
    "filling_alerted": false,
    "first_seen": "2026-11-16",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "luma:evt-XozJ4jFTE0z8QzX"
    ],
@@ -1327,7 +1308,7 @@
    "end": "2026-12-16T10:30:00+00:00",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "luma:evt-bOXDkZ9HkdFeGFB"
    ],
@@ -1343,7 +1324,7 @@
    "end": "2026-11-30T11:30:00+00:00",
    "filling_alerted": false,
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "luma:evt-jgJ83EMIpIm5L2j"
    ],
@@ -1372,7 +1353,7 @@
    "end": "2026-12-01T11:00:00+00:00",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "luma:evt-k8TvzmESezXiJbO"
    ],
@@ -1408,7 +1389,7 @@
    "end": "2026-12-05T11:30:00+00:00",
    "filling_alerted": true,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "luma:evt-xY3je64znkOZxzS"
    ],
@@ -1424,7 +1405,7 @@
    "end": null,
    "filling_alerted": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "meetup:312819341"
    ],
@@ -1440,7 +1421,7 @@
    "end": null,
    "filling_alerted": false,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "meetup:313629005"
    ],
@@ -1469,7 +1450,7 @@
    "end": null,
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "meetup:316892990"
    ],
@@ -1508,7 +1489,7 @@
    "end": null,
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "meetup:317101247"
    ],
@@ -1571,7 +1552,7 @@
    "end": null,
    "filling_alerted": false,
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "meetup:317407265"
    ],
@@ -1587,7 +1568,7 @@
    "end": null,
    "filling_alerted": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "meetup:317407525"
    ],
@@ -1610,7 +1591,7 @@
    "end": null,
    "filling_alerted": true,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "meetup:317408161"
    ],
@@ -1626,7 +1607,7 @@
    "end": null,
    "filling_alerted": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "meetup:317450486"
    ],
@@ -1642,7 +1623,7 @@
    "end": null,
    "filling_alerted": false,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "meetup:317478246"
    ],
@@ -1658,7 +1639,7 @@
    "end": null,
    "filling_alerted": false,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "meetup:317510480"
    ],
@@ -1674,7 +1655,7 @@
    "end": null,
    "filling_alerted": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "meetup:317510607"
    ],
@@ -1690,7 +1671,7 @@
    "end": null,
    "filling_alerted": false,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "meetup:317553352"
    ],
@@ -1713,7 +1694,7 @@
    "end": "2026-12-27T09:31:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1745778"
    ],
@@ -1729,7 +1710,7 @@
    "end": "2027-01-31T00:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1759619"
    ],
@@ -1757,7 +1738,7 @@
    "end": "2026-12-02T00:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1760462"
    ],
@@ -1786,7 +1767,7 @@
    "end": "2026-11-30T10:29:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1762519"
    ],
@@ -1840,7 +1821,7 @@
    "end": "2026-12-17T00:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1768100"
    ],
@@ -1869,7 +1850,7 @@
    "end": "2027-02-23T20:30:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1770707"
    ],
@@ -1885,7 +1866,7 @@
    "end": "2027-01-29T17:00:21+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1771511"
    ],
@@ -1912,7 +1893,7 @@
    "end": "2027-02-20T18:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1771992"
    ],
@@ -1928,7 +1909,7 @@
    "end": "2027-01-16T14:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1772164"
    ],
@@ -1944,7 +1925,7 @@
    "end": "2027-02-07T18:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1772235"
    ],
@@ -1960,7 +1941,7 @@
    "end": "2027-01-24T23:59:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1772406"
    ],
@@ -1992,7 +1973,7 @@
    "end": "2026-12-20T09:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1773120"
    ],
@@ -2025,7 +2006,7 @@
    "end": "2027-01-30T12:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1776729"
    ],
@@ -2067,15 +2048,15 @@
   },
   "unstop:1786652": {
    "alerted": false,
-   "end": "2026-11-29T00:00:00+05:30",
+   "end": "2026-11-30T00:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1786652"
    ],
    "queued": true,
-   "reg_deadline": "2026-11-29T00:00:00+05:30",
+   "reg_deadline": "2026-11-30T00:00:00+05:30",
    "source": "unstop",
    "start": null,
    "title": "VYTRON'26 Hackathon",
@@ -2097,7 +2078,7 @@
    "end": "2027-01-12T08:39:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1787722"
    ],
@@ -2126,7 +2107,7 @@
    "end": "2027-01-17T16:25:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1789849"
    ],
@@ -2149,7 +2130,7 @@
    "end": "2026-12-14T10:00:20+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1791313"
    ],
@@ -2165,7 +2146,7 @@
    "end": "2026-12-06T23:59:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1792025"
    ],
@@ -2175,19 +2156,6 @@
    "start": null,
    "title": "INNOVATE INDIA - Hackathon 2026",
    "url": "https://unstop.com/hackathons/innovate-hackathon-2026-devharbour-1792025"
-  },
-  "unstop:1792269": {
-   "alerted": false,
-   "end": "2026-11-21T23:59:00+05:30",
-   "filling_alerted": false,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-11-21",
-   "queued": true,
-   "reg_deadline": "2026-11-21T11:00:00+05:30",
-   "source": "unstop",
-   "start": null,
-   "title": "Agentic AI Hackathon",
-   "url": "https://unstop.com/hackathons/agentic-ai-hackathon-product-space-1792269"
   },
   "unstop:1792758": {
    "alerted": true,
@@ -2214,7 +2182,7 @@
    "end": "2026-12-14T22:08:33+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1792826"
    ],
@@ -2230,7 +2198,7 @@
    "end": "2026-12-06T23:59:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1793341"
    ],
@@ -2274,7 +2242,7 @@
    "end": "2027-02-20T20:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1794479"
    ],
@@ -2297,7 +2265,7 @@
    "end": "2026-12-17T00:00:27+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1794522"
    ],
@@ -2339,7 +2307,7 @@
    "end": "2027-03-13T00:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1798676"
    ],
@@ -2366,7 +2334,7 @@
    "end": "2027-02-07T19:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1799091"
    ],
@@ -2382,7 +2350,7 @@
    "end": "2026-12-30T16:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1799179"
    ],
@@ -2392,45 +2360,6 @@
    "start": null,
    "title": "Hackrush 2026",
    "url": "https://unstop.com/hackathons/hackrush-2026-igdtuw-delhi-1799179"
-  },
-  "unstop:1799475": {
-   "alerted": false,
-   "end": "2026-11-21T23:59:00+05:30",
-   "filling_alerted": false,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-11-21",
-   "queued": true,
-   "reg_deadline": "2026-11-21T23:59:00+05:30",
-   "source": "unstop",
-   "start": null,
-   "title": "AI Product Buildathon",
-   "url": "https://unstop.com/hackathons/ai-product-buildathon-product-space-1799475"
-  },
-  "unstop:1799509": {
-   "alerted": false,
-   "end": "2026-11-21T23:59:00+05:30",
-   "filling_alerted": false,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-11-21",
-   "queued": true,
-   "reg_deadline": "2026-11-21T23:59:00+05:30",
-   "source": "unstop",
-   "start": null,
-   "title": "AI Builder Hackathon",
-   "url": "https://unstop.com/hackathons/ai-builder-hackathon-product-space-1799509"
-  },
-  "unstop:1799510": {
-   "alerted": false,
-   "end": "2026-11-21T23:59:00+05:30",
-   "filling_alerted": false,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-11-21",
-   "queued": true,
-   "reg_deadline": "2026-11-21T23:59:00+05:30",
-   "source": "unstop",
-   "start": null,
-   "title": "Gen-AI Product Hackathon",
-   "url": "https://unstop.com/hackathons/gen-ai-product-hackathon-product-space-1799510"
   },
   "unstop:1800324": {
    "alerted": false,
@@ -2453,7 +2382,7 @@
    "end": "2027-07-31T00:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1800395"
    ],
@@ -2480,19 +2409,6 @@
    "title": "HackKumbh 2026 : Tech For Humanity",
    "url": "https://unstop.com/hackathons/hackkumbh-2026-tech-for-humanity-yeshwantrao-chavan-college-of-engineering-ycce-nagpur-1800629"
   },
-  "unstop:1800891": {
-   "alerted": false,
-   "end": "2026-11-21T23:59:00+05:30",
-   "filling_alerted": false,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-11-21",
-   "queued": true,
-   "reg_deadline": "2026-11-21T11:00:00+05:30",
-   "source": "unstop",
-   "start": null,
-   "title": "NextGen AI Hackathon",
-   "url": "https://unstop.com/hackathons/nextgen-ai-hackathon-product-space-1800891"
-  },
   "unstop:1802169": {
    "alerted": false,
    "end": "2026-11-23T00:00:00+05:30",
@@ -2511,7 +2427,7 @@
    "end": "2026-12-19T17:15:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1803074"
    ],
@@ -2540,7 +2456,7 @@
    "end": "2027-01-31T09:00:04+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1806016"
    ],
@@ -2557,7 +2473,7 @@
    "end": "2026-12-15T23:59:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1806122"
    ],
@@ -2580,7 +2496,7 @@
    "end": "2027-01-10T22:26:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-14",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1809486"
    ],
@@ -2608,7 +2524,7 @@
    "end": "2026-11-30T23:59:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1810268"
    ],
@@ -2624,7 +2540,7 @@
    "end": "2027-01-17T23:59:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-17",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1810370"
    ],
@@ -2647,7 +2563,7 @@
    "end": "2027-01-09T11:01:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1811016"
    ],
@@ -2679,7 +2595,7 @@
    "end": "2026-12-20T09:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1811526"
    ],
@@ -2734,7 +2650,7 @@
    "end": "2026-12-04T12:30:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1817389"
    ],
@@ -2761,7 +2677,7 @@
    "end": "2027-01-17T19:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1817499"
    ],
@@ -2816,7 +2732,7 @@
    "end": "2026-12-27T10:01:15+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1817737"
    ],
@@ -2839,7 +2755,7 @@
    "end": "2026-12-27T10:01:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1817749"
    ],
@@ -2871,7 +2787,7 @@
    "end": "2026-12-01T23:59:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1818820"
    ],
@@ -2887,7 +2803,7 @@
    "end": "2026-11-30T00:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1818968"
    ],
@@ -2929,7 +2845,7 @@
    "end": "2026-12-12T00:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1820028"
    ],
@@ -2952,7 +2868,7 @@
    "end": "2026-12-26T23:59:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1820502"
    ],
@@ -2975,7 +2891,7 @@
    "end": "2027-03-09T12:06:52+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1820715"
    ],
@@ -2991,7 +2907,7 @@
    "end": "2026-12-20T11:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1820851"
    ],
@@ -3007,7 +2923,7 @@
    "end": "2026-12-20T11:00:04+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1820854"
    ],
@@ -3062,7 +2978,7 @@
    "end": "2026-12-09T22:00:31+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1823739"
    ],
@@ -3085,7 +3001,7 @@
    "end": "2026-12-15T23:59:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1825938"
    ],
@@ -3112,7 +3028,7 @@
    "end": "2026-12-13T13:30:42+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1826211"
    ],
@@ -3135,7 +3051,7 @@
    "end": "2027-01-03T21:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1826250"
    ],
@@ -3158,7 +3074,7 @@
    "end": "2026-12-28T08:59:56+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1826567"
    ],
@@ -3174,7 +3090,7 @@
    "end": "2026-12-04T23:59:24+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1827287"
    ],
@@ -3197,7 +3113,7 @@
    "end": "2026-12-29T10:00:51+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1827866"
    ],
@@ -3220,7 +3136,7 @@
    "end": "2026-12-31T00:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1828645"
    ],
@@ -3236,7 +3152,7 @@
    "end": "2026-12-11T21:28:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1829467"
    ],
@@ -3259,7 +3175,7 @@
    "end": "2027-01-07T10:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1830705"
    ],
@@ -3282,7 +3198,7 @@
    "end": "2026-12-20T23:59:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-29",
    "listing_ids": [
     "unstop:1830923"
    ],
@@ -3297,13 +3213,10 @@
  "fps": {
   "404 hackathon|2026-11-30": "unstop:1793392",
   "acttrident ai hackathon 2026|2026-12-20": "unstop:1830923",
-  "agentic ai hackathon|2026-11-21": "unstop:1792269",
   "agentic room|2026-11-22": "luma:evt-QXK2t1wlF8tDZEl",
   "agentware 72 hour hackathon|2026-11-27": "unstop:1800324",
-  "ai builder hackathon|2026-11-21": "unstop:1799509",
   "ai kaushal hackathon 2026|2026-12-09": "unstop:1817798",
   "ai model upgrades agentic commerce|2026-11-28": "meetup:317186060",
-  "ai product buildathon|2026-11-21": "unstop:1799475",
   "ai security strategy implementation|2026-12-05": "meetup:317408161",
   "ai tools that earn hackathon by apify|2026-11-22": "luma:evt-SpJuN6WqTPl4P2P",
   "ai vibeathon 2026 24 hour ai hackathon|2026-12-20": "unstop:1789431",
@@ -3319,7 +3232,6 @@
   "bioforge 2026 interdisciplinary healthcare innovation hackathon|2026-12-30": "unstop:1819682",
   "bits2wave|2026-11-22": "unstop:1761893",
   "black box protocol stage 03 system convergence|2026-12-27": "unstop:1745778",
-  "break model then fix it hands on workshop on shrinking open models to fit hardware you have proving they still work|2026-11-22": "hasgeek:rootconf/quantization-workshop",
   "build 2 0|2026-11-21": "hackbriven:build-bengaluru-20",
   "building ai agents on production ready data|2026-12-05": "meetup:317450486",
   "campus to cloud hackathon|2026-11-30": "unstop:1818968",
@@ -3366,7 +3278,6 @@
   "future data|2026-11-28": "luma:evt-OCsAVoe0aQO5ShE",
   "galuxium nexus v3 global ai autonomous systems venture saas championship|2027-07-31": "unstop:1800395",
   "gemini 4 sprints by google deepmind google cloud|2026-11-27": "gdg:google-gdg-cloud-bengaluru-presents-gemini-4-sprints-by-google-deepmind-and-google-cloud",
-  "gen ai product hackathon|2026-11-21": "unstop:1799510",
   "goa buildathon 27|2027-01-17": "unstop:1789849",
   "gtm rewind 2026 what worked what flopped what s next|2026-11-28": "luma:evt-U7GTbfJZwAdOiQO",
   "hack hardware|2026-12-20": "unstop:1820851",
@@ -3405,7 +3316,6 @@
   "merry shipmas christmas ai hackathon|2026-12-12": "unstop:1820028",
   "myonne national bug bounty challenge 2026|2026-11-28": "unstop:1817686",
   "next decade discovery ai materials future compute|2026-12-01": "luma:evt-LEn4OscJAeYr6I0",
-  "nextgen ai hackathon|2026-11-21": "unstop:1800891",
   "ooty hacks|2026-12-17": "unstop:1768100",
   "open lakehouse ai|2026-11-28": "meetup:317087004",
   "operation blackout|2026-12-01": "unstop:1818820",
@@ -3442,6 +3352,7 @@
   "vytron 26 hackathon|2026-11-27": "unstop:1786652",
   "vytron 26 hackathon|2026-11-28": "unstop:1786652",
   "vytron 26 hackathon|2026-11-29": "unstop:1786652",
+  "vytron 26 hackathon|2026-11-30": "unstop:1786652",
   "wearedevelopers conference india preday meetup|2026-11-24": "meetup:317356886",
   "welcome to gemini 4 sprints|2026-11-27": "gdg:google-gdg-bangalore-presents-welcome-to-the-gemini-4-sprints",
   "whackiest 2026 coderit aws sbg rit|2026-12-01": "meetup:317553352",
@@ -3451,8 +3362,8 @@
   "zero trust enclave securing clusters workloads citizen data|2026-12-05": "meetup:317101247"
  },
  "health": {
-  "last_attempt": "2026-11-28T17:41:44+00:00",
-  "last_usable": "2026-11-28T17:41:44+00:00",
+  "last_attempt": "2026-11-28T22:57:18+00:00",
+  "last_usable": "2026-11-28T22:57:18+00:00",
   "polls": [
    "2026-11-25T12:52:05+00:00",
    "2026-11-25T13:02:14+00:00",
@@ -3469,42 +3380,43 @@
    "2026-11-28T01:27:49+00:00",
    "2026-11-28T09:23:08+00:00",
    "2026-11-28T12:12:04+00:00",
-   "2026-11-28T17:41:44+00:00"
+   "2026-11-28T17:41:44+00:00",
+   "2026-11-28T22:57:18+00:00"
   ],
   "sources": {
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-11-28T17:41:44+00:00",
+    "last_usable": "2026-11-28T22:57:18+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 1,
-    "last_usable": "2026-11-28T17:41:44+00:00",
+    "last_usable": "2026-11-28T22:57:18+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-11-28T17:41:44+00:00",
+    "last_usable": "2026-11-28T22:57:18+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-11-28T17:41:44+00:00",
+    "last_usable": "2026-11-28T22:57:18+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 13,
-    "last_usable": "2026-11-28T17:41:44+00:00",
+    "last_usable": "2026-11-28T22:57:18+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 19,
-    "last_usable": "2026-11-28T17:41:44+00:00",
+    "events": 21,
+    "last_usable": "2026-11-28T22:57:18+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 183,
-    "last_usable": "2026-11-28T17:41:44+00:00",
+    "events": 180,
+    "last_usable": "2026-11-28T22:57:18+00:00",
     "outcome": "complete"
    }
   },
