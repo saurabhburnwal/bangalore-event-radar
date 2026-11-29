@@ -1,6 +1,6 @@
 # Bangalore Event Radar status
 
-Latest poll on **29 Nov 2026, 17:55 IST**. Last usable poll on **29 Nov 2026, 17:55 IST**.
+Latest poll on **29 Nov 2026, 18:07 IST**. Last usable poll on **29 Nov 2026, 18:07 IST**.
 
 Coverage and freshness below are measured at the latest poll. Open the downloaded dashboard to see current freshness, including while workflows are idle.
 
@@ -12,12 +12,12 @@ Coverage and freshness below are measured at the latest poll. Open the downloade
 
 | Source | Latest attempt | Listings | Last usable check (IST) | Freshness at poll |
 | --- | --- | ---: | --- | --- |
-| devfolio | complete | 24 | 29 Nov 2026, 17:55 | Fresh |
-| gdg | complete | 1 | 29 Nov 2026, 17:55 | Fresh |
-| hackbriven | complete | 1 | 29 Nov 2026, 17:55 | Fresh |
-| hasgeek | complete | 9 | 29 Nov 2026, 17:55 | Fresh |
-| luma | complete | 19 | 29 Nov 2026, 17:55 | Fresh |
-| meetup | complete | 20 | 29 Nov 2026, 17:55 | Fresh |
-| unstop | complete | 183 | 29 Nov 2026, 17:55 | Fresh |
+| devfolio | complete | 24 | 29 Nov 2026, 18:07 | Fresh |
+| gdg | complete | 1 | 29 Nov 2026, 18:07 | Fresh |
+| hackbriven | complete | 1 | 29 Nov 2026, 18:07 | Fresh |
+| hasgeek | complete | 8 | 29 Nov 2026, 18:07 | Fresh |
+| luma | complete | 19 | 29 Nov 2026, 18:07 | Fresh |
+| meetup | complete | 21 | 29 Nov 2026, 18:07 | Fresh |
+| unstop | complete | 183 | 29 Nov 2026, 18:07 | Fresh |
 
 A feed is stale after 60 minutes. A partial result includes the listings from the pages that loaded.

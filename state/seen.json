@@ -1228,19 +1228,6 @@
    "title": "Sarvam Guild : Voice Agents",
    "url": "https://luma.com/rh89ac3s"
   },
-  "luma:evt-SpJuN6WqTPl4P2P": {
-   "alerted": false,
-   "end": "2026-11-22T12:30:00+00:00",
-   "filling_alerted": false,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-11-22",
-   "queued": true,
-   "reg_deadline": null,
-   "source": "luma",
-   "start": "2026-11-22T02:30:00+00:00",
-   "title": "AI Tools that Earn: a hackathon by Apify",
-   "url": "https://luma.com/apify-yc12"
-  },
   "luma:evt-U7GTbfJZwAdOiQO": {
    "alerted": true,
    "correction_baseline": {
@@ -3266,7 +3253,6 @@
   "ai kaushal hackathon 2026|2026-12-09": "unstop:1817798",
   "ai model upgrades agentic commerce|2026-11-28": "meetup:317186060",
   "ai security strategy implementation|2026-12-05": "meetup:317408161",
-  "ai tools that earn hackathon by apify|2026-11-22": "luma:evt-SpJuN6WqTPl4P2P",
   "ai vibeathon 2026 24 hour ai hackathon|2026-12-20": "unstop:1789431",
   "algonex 1 0|2026-11-28": "unstop:1781078",
   "algosstrike|2026-11-28": "unstop:1765493",
@@ -3415,8 +3401,8 @@
   "zero trust enclave securing clusters workloads citizen data|2026-12-05": "meetup:317101247"
  },
  "health": {
-  "last_attempt": "2026-11-29T12:25:33+00:00",
-  "last_usable": "2026-11-29T12:25:33+00:00",
+  "last_attempt": "2026-11-29T12:37:25+00:00",
+  "last_usable": "2026-11-29T12:37:25+00:00",
   "polls": [
    "2026-11-25T12:52:05+00:00",
    "2026-11-25T13:02:14+00:00",
@@ -3436,42 +3422,43 @@
    "2026-11-28T17:41:44+00:00",
    "2026-11-28T22:57:18+00:00",
    "2026-11-29T03:39:15+00:00",
-   "2026-11-29T12:25:33+00:00"
+   "2026-11-29T12:25:33+00:00",
+   "2026-11-29T12:37:25+00:00"
   ],
   "sources": {
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-11-29T12:25:33+00:00",
+    "last_usable": "2026-11-29T12:37:25+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 1,
-    "last_usable": "2026-11-29T12:25:33+00:00",
+    "last_usable": "2026-11-29T12:37:25+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-11-29T12:25:33+00:00",
+    "last_usable": "2026-11-29T12:37:25+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
-    "events": 9,
-    "last_usable": "2026-11-29T12:25:33+00:00",
+    "events": 8,
+    "last_usable": "2026-11-29T12:37:25+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 19,
-    "last_usable": "2026-11-29T12:25:33+00:00",
+    "last_usable": "2026-11-29T12:37:25+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 20,
-    "last_usable": "2026-11-29T12:25:33+00:00",
+    "events": 21,
+    "last_usable": "2026-11-29T12:37:25+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 183,
-    "last_usable": "2026-11-29T12:25:33+00:00",
+    "last_usable": "2026-11-29T12:37:25+00:00",
     "outcome": "complete"
    }
   },
