@@ -37,7 +37,7 @@
    "doubleslash5": {
     "city": "Bidhannagar",
     "desc": "Code. Commit. Push. IEEE Jadavpur University Student Branch Presents the 5th edition of our flagship hackathon - doubleSlash 5.0. Whether you are just a beginner, or a seasoned developer, // 5.0 provides you with one of the best hackathon environments, in one of the most premier institutes of the country. Register Now!",
-    "expires": 1796045550,
+    "expires": 1796069707,
     "location": "School of Mobile Computing & Communication, LB Block, Sector 3, Bidhannagar, Kolkata, West Bengal, India",
     "prize_inr": 48400,
     "rounds": "",
@@ -301,7 +301,7 @@
    "1760462": {
     "rounds": "",
     "screen": null,
-    "u": "2026-11-28T19:35:18+05:30",
+    "u": "2026-11-30T18:13:33+05:30",
     "version": 1
    },
    "1763620": {
@@ -571,7 +571,7 @@
    "1793796": {
     "rounds": "Submission through Unstop Upload With… (online)",
     "screen": true,
-    "u": "2026-11-25T23:26:20+05:30",
+    "u": "2026-11-30T19:17:10+05:30",
     "version": 1
    },
    "1794479": {
@@ -626,12 +626,6 @@
     "rounds": "Online Code Contest (online) → Offline Round (in person)",
     "screen": true,
     "u": "2026-11-10T14:04:40+05:30",
-    "version": 1
-   },
-   "1801378": {
-    "rounds": "",
-    "screen": null,
-    "u": "2026-11-29T18:32:09+05:30",
     "version": 1
    },
    "1802089": {
@@ -836,12 +830,6 @@
     "rounds": "",
     "screen": false,
     "u": "2026-11-30T16:09:49+05:30",
-    "version": 1
-   },
-   "1834785": {
-    "rounds": "Day-1 Noc 0 Workshop (in person) → DAY 2 NETWORKVERSE NOC Simulation Hackathon (online)",
-    "screen": false,
-    "u": "2026-11-29T23:42:46+05:30",
     "version": 1
    }
   }
@@ -5511,11 +5499,11 @@
    "correction_baseline": {
     "deadline": {
      "listing": "unstop:1826567",
-     "value": "2026-12-24T07:30:00+00:00"
+     "value": "2026-12-07T07:30:00+00:00"
     },
     "listing": "unstop:1826567"
    },
-   "end": "2026-12-24T13:00:00+05:30",
+   "end": "2026-12-19T10:01:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
    "last_seen": "2026-11-30",
@@ -5528,7 +5516,7 @@
     "venue": ""
    },
    "queued": false,
-   "reg_deadline": "2026-12-24T13:00:00+05:30",
+   "reg_deadline": "2026-12-07T13:00:00+05:30",
    "source": "unstop",
    "start": null,
    "title": "TryHackingMe Hackathon",
@@ -6320,6 +6308,7 @@
   "trivora|2026-11-23": "unstop:1760462",
   "trivora|2026-12-02": "unstop:1760462",
   "truefoundry forge thon techfest iit bombay 2026 27|2026-12-18": "unstop:1819296",
+  "tryhackingme hackathon|2026-12-19": "unstop:1826567",
   "tryhackingme hackathon|2026-12-24": "unstop:1826567",
   "tryhackingme hackathon|2026-12-28": "unstop:1826567",
   "turing india ai frontier|2026-12-02": "luma:evt-9zW743D6VNcSYrQ",
@@ -6343,8 +6332,8 @@
   "zero trust enclave securing clusters workloads citizen data|2026-12-05": "meetup:317101247"
  },
  "health": {
-  "last_attempt": "2026-11-30T12:20:47+00:00",
-  "last_usable": "2026-11-30T12:20:47+00:00",
+  "last_attempt": "2026-11-30T14:15:16+00:00",
+  "last_usable": "2026-11-30T14:15:16+00:00",
   "polls": [
    "2026-11-25T12:52:05+00:00",
    "2026-11-25T13:02:14+00:00",
@@ -6371,42 +6360,43 @@
    "2026-11-30T03:24:50+00:00",
    "2026-11-30T04:13:58+00:00",
    "2026-11-30T07:32:52+00:00",
-   "2026-11-30T12:20:47+00:00"
+   "2026-11-30T12:20:47+00:00",
+   "2026-11-30T14:15:16+00:00"
   ],
   "sources": {
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-11-30T12:20:47+00:00",
+    "last_usable": "2026-11-30T14:15:16+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 1,
-    "last_usable": "2026-11-30T12:20:47+00:00",
+    "last_usable": "2026-11-30T14:15:16+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-11-30T12:20:47+00:00",
+    "last_usable": "2026-11-30T14:15:16+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-11-30T12:20:47+00:00",
+    "last_usable": "2026-11-30T14:15:16+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 66,
-    "last_usable": "2026-11-30T12:20:47+00:00",
+    "events": 65,
+    "last_usable": "2026-11-30T14:15:16+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 21,
-    "last_usable": "2026-11-30T12:20:47+00:00",
+    "events": 19,
+    "last_usable": "2026-11-30T14:15:16+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 179,
-    "last_usable": "2026-11-30T12:20:47+00:00",
+    "events": 176,
+    "last_usable": "2026-11-30T14:15:16+00:00",
     "outcome": "complete"
    }
   },
