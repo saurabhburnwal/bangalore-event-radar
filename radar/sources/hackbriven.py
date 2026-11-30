@@ -9,7 +9,7 @@ from ..models import Event
 from .batch import ListingBatch, listing_rows
 from ..util import html_to_text, parse_dt, parse_int
 
-API = "https://hackbriven.com/api/events?status=Approved&limit=50&phase={phase}"
+API = "https://hackbriven.com/api/events?status=Approved&limit=50&phase={phase}&page={page}"
 MODES = {"online": "online", "virtual": "online", "hybrid": "hybrid", "in-person": "offline", "offline": "offline"}
 
 
@@ -84,8 +84,15 @@ def parse(data: dict) -> list[Event]:
 
 def fetch(http, cfg: dict, cache: dict) -> list[Event]:
     batch = ListingBatch()
+    limit = max(1, cfg.get("max_pages", 5))
     for phase in ("upcoming", "ongoing"):
-        with batch.page(phase):
-            batch.extend(parse(http.json(API.format(phase=phase))))
+        for page in range(1, limit + 1):
+            has_more = False
+            with batch.page(f"{phase} page {page}"):
+                payload = http.json(API.format(phase=phase, page=page))
+                batch.extend(parse(payload))
+                has_more = payload.get("hasMore") is True
+            if not has_more:
+                break
     batch.deduplicate()
     return batch

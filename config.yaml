@@ -251,7 +251,9 @@ scoring:
 sources:
   luma:
     enabled: true
+    max_pages: 5       # per discovery feed or community calendar
     place_id: discplace-G0tGUVYwl7T17Sb   # Luma's Bengaluru city page
+    bengaluru_categories: [ai, tech]
     # Extra Luma community calendars to follow (their IDs start with "cal-").
     calendars: []
   meetup:
@@ -261,7 +263,7 @@ sources:
       - https://www.meetup.com/find/?keywords=hackathon&location=in--Bengaluru&source=EVENTS
   unstop:
     enabled: true
-    max_pages: 10
+    max_pages: 20      # 30 open hackathons per page
   devfolio:
     enabled: true
   gdg:
@@ -273,6 +275,7 @@ sources:
     enabled: true
   hackbriven:
     enabled: true
+    max_pages: 5       # per phase, 50 events per page
 
 alerts:
   max_instant_per_run: 8   # more than this in one run are bundled into a single message

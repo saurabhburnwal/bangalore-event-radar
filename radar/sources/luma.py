@@ -1,12 +1,16 @@
 """Luma: the Bengaluru discover feed plus any community calendars listed in config."""
 from __future__ import annotations
 
+from urllib.parse import quote, urlencode
+
 from ..corrections import confirmed_cancellation
+from ..http import SourceError
 from ..models import Event
+from ..util import next_data, parse_dt
 from .batch import ListingBatch, listing_rows
-from ..util import parse_dt
 
 DISCOVER = "https://api.lu.ma/discover/get-paginated-events?discover_place_api_id={place}&pagination_limit=50"
+CATEGORY = "https://luma.com/discover/bengaluru/"
 CALENDAR = "https://api.lu.ma/calendar/get-items?calendar_api_id={cal}&period=future&pagination_limit=50"
 
 
@@ -46,12 +50,37 @@ def parse(data: dict) -> list[Event]:
     return out
 
 
+def _read_pages(http, batch: ListingBatch, label: str, url: str, max_pages: int) -> None:
+    cursor = ""
+    seen = set()
+    for page in range(1, max_pages + 1):
+        page_url = url + "&" + urlencode({"pagination_cursor": cursor}) if cursor else url
+        next_cursor = ""
+        with batch.page(f"{label} page {page}"):
+            payload = http.json(page_url)
+            batch.extend(parse(payload))
+            if payload.get("has_more") is True and page < max_pages:
+                value = payload.get("next_cursor")
+                if not isinstance(value, str) or not value or len(value) > 1024 or value in seen:
+                    raise SourceError("missing or repeated pagination cursor")
+                next_cursor = value
+        if not next_cursor:
+            break
+        seen.add(next_cursor)
+        cursor = next_cursor
+
+
 def fetch(http, cfg: dict, cache: dict) -> list[Event]:
     batch = ListingBatch()
-    with batch.page("discover"):
-        batch.extend(parse(http.json(DISCOVER.format(place=cfg.get("place_id", "discplace-G0tGUVYwl7T17Sb")))))
+    limit = max(1, cfg.get("max_pages", 5))
+    place = cfg.get("place_id", "discplace-G0tGUVYwl7T17Sb")
+    _read_pages(http, batch, "discover", DISCOVER.format(place=place), limit)
+    for index, category in enumerate(cfg.get("bengaluru_categories") or [], 1):
+        with batch.page(f"category {index}"):
+            html = http.text(CATEGORY + quote(category, safe=""))
+            page = next_data(html)["props"]["pageProps"]
+            batch.extend(parse({"entries": page["initialEvents"]}))
     for index, calendar in enumerate(cfg.get("calendars") or [], 1):
-        with batch.page(f"calendar {index}"):
-            batch.extend(parse(http.json(CALENDAR.format(cal=calendar))))
+        _read_pages(http, batch, f"calendar {index}", CALENDAR.format(cal=calendar), limit)
     batch.deduplicate()
     return batch

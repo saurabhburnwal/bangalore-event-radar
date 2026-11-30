@@ -288,3 +288,64 @@ def test_hybrid_lists_with_online_word_keep_the_physical_component():
     chapter, events = gdg.parse_chapter(text("gdg.html"))
     event = dict(events[0], event_type_title="Hybrid (in-person and online)")
     assert gdg.build(chapter, event, {}).mode == "hybrid"
+
+
+def test_luma_follows_encoded_cursor_and_keeps_unique_category_events():
+    import json
+    from urllib.parse import urlencode
+
+    first, second, category = data("luma.json")["entries"][:3]
+    place = luma.DISCOVER.format(place="city")
+    cursor = "next cursor+"
+    page_two = place + "&" + urlencode({"pagination_cursor": cursor})
+
+    class Feed(FakeHttp):
+        def text(self, url):
+            assert url == luma.CATEGORY + "ai"
+            props = {"props": {"pageProps": {"initialEvents": [second, category]}}}
+            return '<script id="__NEXT_DATA__">' + json.dumps(props) + '</script>'
+
+    http = Feed({
+        place: {"entries": [first], "has_more": True, "next_cursor": cursor},
+        page_two: {"entries": [second], "has_more": True, "next_cursor": "another"},
+    })
+    options = {"place_id": "city", "max_pages": 2, "bengaluru_categories": ["ai"]}
+    batch = luma.fetch(http, options, {})
+    assert len(batch) == 3 and not batch.failures
+    assert http.calls == [place, page_two]
+
+
+@pytest.mark.parametrize("next_page", [RuntimeError(), {"entries": [], "has_more": True, "next_cursor": "next"}])
+def test_luma_keeps_readable_events_when_pagination_stalls(next_page):
+    from radar.health import source_status
+
+    place = luma.DISCOVER.format(place="city")
+    http = FakeHttp({
+        place: {"entries": data("luma.json")["entries"][:1], "has_more": True, "next_cursor": "next"},
+        place + "&pagination_cursor=next": next_page,
+    })
+    batch = luma.fetch(http, {"place_id": "city"}, {})
+    assert len(batch) == 1 and len(http.calls) == 2
+    assert source_status("luma", batch)[0] == "partial"
+
+
+def test_hackbriven_follows_later_pages_in_both_phases():
+    pages = {}
+    for phase in ("upcoming", "ongoing"):
+        for index in (1, 2):
+            url = hackbriven.API.format(phase=phase, page=index)
+            pages[url] = {"events": [{"slug": f"{phase}-{index}"}], "hasMore": index == 1}
+    http = FakeHttp(pages)
+    batch = hackbriven.fetch(http, {}, {})
+    assert {ev.native_id for ev in batch} == {"upcoming-1", "upcoming-2", "ongoing-1", "ongoing-2"}
+    assert http.calls == list(pages) and not batch.failures
+
+
+def test_unstop_reads_open_listings_beyond_the_old_page_limit(cfg):
+    pages = {
+        unstop.API.format(page=index): {"data": {"last_page": 12, "data": [{"id": index, "region": "online"}]}}
+        for index in range(1, 13)
+    }
+    http = FakeHttp(pages)
+    batch = unstop.fetch(http, cfg["sources"]["unstop"], {})
+    assert len(batch) == 12 and http.calls == list(pages)
