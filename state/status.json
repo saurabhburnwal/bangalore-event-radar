@@ -1,6 +1,6 @@
 {
- "last_attempt": "2026-11-29T20:55:36+00:00",
- "last_usable": "2026-11-29T20:55:36+00:00",
+ "last_attempt": "2026-11-30T02:37:07+00:00",
+ "last_usable": "2026-11-30T02:37:07+00:00",
  "polls": [
   "2026-11-25T12:52:05+00:00",
   "2026-11-25T13:02:14+00:00",
@@ -22,42 +22,43 @@
   "2026-11-29T03:39:15+00:00",
   "2026-11-29T12:25:33+00:00",
   "2026-11-29T12:37:25+00:00",
-  "2026-11-29T20:55:36+00:00"
+  "2026-11-29T20:55:36+00:00",
+  "2026-11-30T02:37:07+00:00"
  ],
  "sources": {
   "devfolio": {
    "events": 24,
-   "last_usable": "2026-11-29T20:55:36+00:00",
+   "last_usable": "2026-11-30T02:37:07+00:00",
    "outcome": "complete"
   },
   "gdg": {
    "events": 1,
-   "last_usable": "2026-11-29T20:55:36+00:00",
+   "last_usable": "2026-11-30T02:37:07+00:00",
    "outcome": "complete"
   },
   "hackbriven": {
    "events": 1,
-   "last_usable": "2026-11-29T20:55:36+00:00",
+   "last_usable": "2026-11-30T02:37:07+00:00",
    "outcome": "complete"
   },
   "hasgeek": {
    "events": 8,
-   "last_usable": "2026-11-29T20:55:36+00:00",
+   "last_usable": "2026-11-30T02:37:07+00:00",
    "outcome": "complete"
   },
   "luma": {
-   "events": 22,
-   "last_usable": "2026-11-29T20:55:36+00:00",
+   "events": 26,
+   "last_usable": "2026-11-30T02:37:07+00:00",
    "outcome": "complete"
   },
   "meetup": {
-   "events": 20,
-   "last_usable": "2026-11-29T20:55:36+00:00",
+   "events": 21,
+   "last_usable": "2026-11-30T02:37:07+00:00",
    "outcome": "complete"
   },
   "unstop": {
-   "events": 176,
-   "last_usable": "2026-11-29T20:55:36+00:00",
+   "events": 177,
+   "last_usable": "2026-11-30T02:37:07+00:00",
    "outcome": "complete"
   }
  },

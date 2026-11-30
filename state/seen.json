@@ -59,7 +59,7 @@
    "goa-buildathon": {
     "city": "",
     "desc": "36 hours. Goa, India. # All That You Need to Know About GOA BUILDATHON ’27 Welcome to **GOA BUILDATHON ’27!** > Where ambition meets execution. Every great innovation starts with an idea. What makes it great is the courage to build it, the curiosity to experiment, and the determination to bring it to life. **GOA BUILDATHON ’27** is a **36-hour, student-run hackathon** where aspiring technologists, creative thinkers, and problem-solvers come together to turn bold ideas into tangible products. It’s a space to push boundaries, collaborate with like-minded innovators, experiment with emerging technologies, and build something that goes beyond the ordinary. Set against the backdrop of **Goa, India**, expect an immersive build sprint filled with late-night coding, spontaneous collaborations, fresh ideas, and connections that last long after the final commit. And, of course, a little coastal magic along the way. 🌴 ## What Awaits You? - **₹10,00,000+ Prize Pool** — Compete, innovate, and get rewarded for what you build. - **Exciting Challenges** — Tackle real-world problems and explore new possibilities. - **36 Hours of Building** — Turn your ideas into working prototypes. - **A Community ",
-    "expires": 1795976722,
+    "expires": 1796027817,
     "location": "Goa, India",
     "prize_inr": 1000000,
     "rounds": "Set against the backdrop of Goa, India , expect an immersive build sprint filled with late-night coding, spontaneous collaborations, fresh ideas, and connections that last long after the final commit.",
@@ -706,6 +706,12 @@
     "u": "2026-11-28T15:44:28+05:30",
     "version": 1
    },
+   "1817736": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-11-30T04:56:38+05:30",
+    "version": 1
+   },
    "1818820": {
     "rounds": "",
     "screen": null,
@@ -763,7 +769,7 @@
    "1823379": {
     "rounds": "",
     "screen": null,
-    "u": "2026-11-29T19:29:05+05:30",
+    "u": "2026-11-30T06:38:53+05:30",
     "version": 1
    },
    "1823779": {
@@ -1791,6 +1797,22 @@
    "title": "🚀wHACKiest 2026 × CodeRIT × AWS SBG RIT",
    "url": "https://www.meetup.com/aws-sbg-at-ramaiah-institute-of-technology/events/317553352/"
   },
+  "meetup:317603085": {
+   "alerted": false,
+   "end": null,
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "meetup:317603085"
+   ],
+   "queued": true,
+   "reg_deadline": null,
+   "source": "meetup",
+   "start": "2026-12-12T11:00:00+05:30",
+   "title": "IN PERSON! Apache Kafka® Meetup Bangalore- Dec 2026",
+   "url": "https://www.meetup.com/bangalore-kafka-data-ai/events/317603085/"
+  },
   "unstop:1745778": {
    "alerted": true,
    "correction_baseline": {
@@ -2776,15 +2798,15 @@
   },
   "unstop:1817736": {
    "alerted": false,
-   "end": "2026-11-29T23:01:00+05:30",
+   "end": "2026-11-30T23:01:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-11-30",
    "listing_ids": [
     "unstop:1817736"
    ],
    "queued": true,
-   "reg_deadline": "2026-11-29T23:01:00+05:30",
+   "reg_deadline": "2026-11-30T23:01:00+05:30",
    "source": "unstop",
    "start": null,
    "title": "Code Fort 2027",
@@ -3336,6 +3358,7 @@
   "code fort 2027|2026-11-26": "unstop:1817736",
   "code fort 2027|2026-11-28": "unstop:1817736",
   "code fort 2027|2026-11-29": "unstop:1817736",
+  "code fort 2027|2026-11-30": "unstop:1817736",
   "code relay 5 0|2027-01-17": "unstop:1810370",
   "code to cart ai e commerce hackathon kartai codexcelerate|2026-11-29": "unstop:1803912",
   "codeastra india 2026 national hackathon|2026-12-14": "unstop:1791313",
@@ -3416,6 +3439,7 @@
   "open lakehouse ai|2026-11-28": "meetup:317087004",
   "operation blackout|2026-12-01": "unstop:1818820",
   "operation blackout|2026-12-02": "unstop:1818820",
+  "person apache kafka meetup dec 2026|2026-12-12": "meetup:317603085",
   "product mixer 4 product reactor|2026-12-05": "luma:evt-1J5sVzP9ZLKuQ0C",
   "product mixer 4 product reactor|2027-02-06": "luma:evt-1J5sVzP9ZLKuQ0C",
   "promptwars quad|2026-12-04": "unstop:1817389",
@@ -3462,8 +3486,8 @@
   "zero trust enclave securing clusters workloads citizen data|2026-12-05": "meetup:317101247"
  },
  "health": {
-  "last_attempt": "2026-11-29T20:55:36+00:00",
-  "last_usable": "2026-11-29T20:55:36+00:00",
+  "last_attempt": "2026-11-30T02:37:07+00:00",
+  "last_usable": "2026-11-30T02:37:07+00:00",
   "polls": [
    "2026-11-25T12:52:05+00:00",
    "2026-11-25T13:02:14+00:00",
@@ -3485,42 +3509,43 @@
    "2026-11-29T03:39:15+00:00",
    "2026-11-29T12:25:33+00:00",
    "2026-11-29T12:37:25+00:00",
-   "2026-11-29T20:55:36+00:00"
+   "2026-11-29T20:55:36+00:00",
+   "2026-11-30T02:37:07+00:00"
   ],
   "sources": {
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-11-29T20:55:36+00:00",
+    "last_usable": "2026-11-30T02:37:07+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 1,
-    "last_usable": "2026-11-29T20:55:36+00:00",
+    "last_usable": "2026-11-30T02:37:07+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-11-29T20:55:36+00:00",
+    "last_usable": "2026-11-30T02:37:07+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-11-29T20:55:36+00:00",
+    "last_usable": "2026-11-30T02:37:07+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 22,
-    "last_usable": "2026-11-29T20:55:36+00:00",
+    "events": 26,
+    "last_usable": "2026-11-30T02:37:07+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 20,
-    "last_usable": "2026-11-29T20:55:36+00:00",
+    "events": 21,
+    "last_usable": "2026-11-30T02:37:07+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 176,
-    "last_usable": "2026-11-29T20:55:36+00:00",
+    "events": 177,
+    "last_usable": "2026-11-30T02:37:07+00:00",
     "outcome": "complete"
    }
   },
@@ -3559,6 +3584,21 @@
    "when": "2026-12-12T09:30:00+00:00",
    "when_label": "Sat 12 Dec · 15:00 IST",
    "where": "HSR Layout, Bengaluru"
+  },
+  {
+   "category": "Big-tech & networking",
+   "id": "meetup:317603085",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "IN PERSON! Apache Kafka® Meetup Bangalore- Dec 2026",
+   "url": "https://www.meetup.com/bangalore-kafka-data-ai/events/317603085/",
+   "when": "2026-12-12T11:00:00+05:30",
+   "when_label": "Sat 12 Dec · 11:00 IST",
+   "where": "Zeliot, Bengaluru"
   }
  ],
  "reminders": {},
