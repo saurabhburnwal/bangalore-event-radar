@@ -841,22 +841,60 @@
   }
  },
  "digest_delivery": {
-  "day": "2026-11-29",
+  "day": "2026-11-30",
   "keys": [
+   "closing:devfolio:udaya-2-o",
    "closing:unstop:1762519",
+   "closing:unstop:1763561",
+   "closing:unstop:1771785",
+   "closing:unstop:1781358",
+   "closing:unstop:1782683",
+   "closing:unstop:1782685",
    "closing:unstop:1786652",
+   "closing:unstop:1790680",
+   "closing:unstop:1791313",
+   "closing:unstop:1792826",
+   "closing:unstop:1807297",
    "closing:unstop:1811526",
-   "closing:unstop:1817736",
+   "closing:unstop:1812323",
    "closing:unstop:1818820",
-   "closing:unstop:1818968",
-   "closing:unstop:1827287",
+   "closing:unstop:1829639",
    "office:gdg:google-gdg-bangalore-presents-devfest-bengaluru-2026",
+   "office:meetup:312771185",
    "office:meetup:317101247"
   ]
  },
  "events": {
-  "devfolio:hackodisha-6a": {
+  "devfolio:hackfinity27": {
    "alerted": false,
+   "end": "2026-12-18T19:30:00+00:00",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "devfolio:hackfinity27"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-14T18:30:00+00:00",
+   "source": "devfolio",
+   "start": "2026-12-15T19:15:00+00:00",
+   "title": "Hackfinity27",
+   "url": "https://hackfinity27.devfolio.co/"
+  },
+  "devfolio:hackodisha-6a": {
+   "alerted": true,
+   "correction_baseline": {
+    "deadline": {
+     "listing": "devfolio:hackodisha-6a",
+     "value": "2026-12-10T18:29:00+00:00"
+    },
+    "listing": "devfolio:hackodisha-6a"
+   },
    "end": "2026-12-13T06:30:00+00:00",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
@@ -912,6 +950,27 @@
    "start": "2027-01-30T05:30:00+00:00",
    "title": "Makeathon 9.0",
    "url": "https://makeathon-9.devfolio.co/"
+  },
+  "devfolio:promptwaves": {
+   "alerted": false,
+   "end": "2026-12-10T14:30:00+00:00",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "devfolio:promptwaves"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-08T18:29:00+00:00",
+   "source": "devfolio",
+   "start": "2026-12-09T12:30:00+00:00",
+   "title": "promptwaves",
+   "url": "https://promptwaves.devfolio.co/"
   },
   "devfolio:udaya-2-o": {
    "alerted": false,
@@ -1013,6 +1072,27 @@
    "start": "2026-11-27T03:30:00+00:00",
    "title": "Gemini 4 Sprints by Google DeepMind and Google Cloud",
    "url": "https://gdg.community.dev/events/details/google-gdg-cloud-bengaluru-presents-gemini-4-sprints-by-google-deepmind-and-google-cloud/"
+  },
+  "hackbriven:contextos": {
+   "alerted": false,
+   "end": "2026-12-06T09:30:00+00:00",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "hackbriven:contextos"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": "Google Meet"
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-05T18:29:00+00:00",
+   "source": "hackbriven",
+   "start": "2026-12-06T06:30:00+00:00",
+   "title": "ContextOS",
+   "url": "https://hackbriven.com/events/contextos"
   },
   "hasgeek:bengalurusystemsmeetup/women-in-systems2": {
    "alerted": true,
@@ -1699,6 +1779,48 @@
    "title": "Open Lakehouse & AI",
    "url": "https://www.meetup.com/futureofdata-bangalore/events/317087004/"
   },
+  "meetup:317095167": {
+   "alerted": false,
+   "end": null,
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "meetup:317095167"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": null,
+   "source": "meetup",
+   "start": "2026-12-02T21:30:00+05:30",
+   "title": "Stop Reporting the Plan. Start Planning in Fabric",
+   "url": "https://www.meetup.com/microsoft-reactor-bengaluru/events/317095167/"
+  },
+  "meetup:317095204": {
+   "alerted": false,
+   "end": null,
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "meetup:317095204"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": null,
+   "source": "meetup",
+   "start": "2026-12-09T21:30:00+05:30",
+   "title": "Fabric Apps in Action: What the Community Built",
+   "url": "https://www.meetup.com/microsoft-reactor-bengaluru/events/317095204/"
+  },
   "meetup:317101247": {
    "alerted": true,
    "correction_baseline": {
@@ -1731,6 +1853,48 @@
    "start": "2026-12-05T09:00:00+05:30",
    "title": "The Zero-Trust Enclave: Securing Clusters, Workloads, and Citizen Data",
    "url": "https://www.meetup.com/confidential-computing-bangalore-community/events/317101247/"
+  },
+  "meetup:317122826": {
+   "alerted": false,
+   "end": null,
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "meetup:317122826"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": null,
+   "source": "meetup",
+   "start": "2026-12-06T19:00:00+05:30",
+   "title": "🚀 How to Crack MAANG Interviews & Target a 50 LPA Job in 4 Months",
+   "url": "https://www.meetup.com/leetcode-mastery-meetup-maang-ready/events/317122826/"
+  },
+  "meetup:317164807": {
+   "alerted": false,
+   "end": null,
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "meetup:317164807"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": null,
+   "source": "meetup",
+   "start": "2026-12-09T16:30:00+05:30",
+   "title": "PyData Global 2026",
+   "url": "https://www.meetup.com/pydata-bangalore/events/317164807/"
   },
   "meetup:317186060": {
    "alerted": false,
@@ -1839,6 +2003,48 @@
    "title": "AI Security: Strategy and Implementation",
    "url": "https://www.meetup.com/deeptechstars/events/317408161/"
   },
+  "meetup:317436066": {
+   "alerted": false,
+   "end": null,
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "meetup:317436066"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": null,
+   "source": "meetup",
+   "start": "2026-11-30T18:00:00+05:30",
+   "title": "Hands-on Workshop: Agentic Development — Build with AI Agents",
+   "url": "https://www.meetup.com/lead-with-tech-meetup-group/events/317436066/"
+  },
+  "meetup:317437137": {
+   "alerted": false,
+   "end": null,
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "meetup:317437137"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": null,
+   "source": "meetup",
+   "start": "2026-12-05T12:00:00+05:30",
+   "title": "Learn Ethical Hacking",
+   "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317437137/"
+  },
   "meetup:317449429": {
    "alerted": true,
    "correction_baseline": {
@@ -1946,6 +2152,27 @@
    "title": "Azure SQL Bangalore User Group Meeting - Dec 2026",
    "url": "https://www.meetup.com/azure-sql-bangalore-user-group-meetup/events/317510607/"
   },
+  "meetup:317512145": {
+   "alerted": false,
+   "end": null,
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "meetup:317512145"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": null,
+   "source": "meetup",
+   "start": "2026-12-04T11:00:00+05:30",
+   "title": "AnalyticsCLUB JobExpo Virtual Business, Data & Technology Job Expo",
+   "url": "https://www.meetup.com/ai-blr/events/317512145/"
+  },
   "meetup:317553352": {
    "alerted": false,
    "end": null,
@@ -1988,6 +2215,48 @@
    "title": "IN PERSON! Apache Kafka® Meetup Bangalore- Dec 2026",
    "url": "https://www.meetup.com/bangalore-kafka-data-ai/events/317603085/"
   },
+  "unstop:1730263": {
+   "alerted": false,
+   "end": "2027-02-04T17:01:58+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1730263"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2027-01-08T00:00:03+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "AETHOS - Day Zero",
+   "url": "https://unstop.com/hackathons/aethos-day-zero-together-we-solve-1730263"
+  },
+  "unstop:1735451": {
+   "alerted": false,
+   "end": "2027-02-06T16:01:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1735451"
+   ],
+   "location": {
+    "city": "Bhilai",
+    "mode": "online",
+    "venue": "SSTC Bhilai"
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-05T02:10:51+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Craft N Code (Chattisgarh)",
+   "url": "https://unstop.com/hackathons/craft-n-code-chattisgarh-international-institute-of-information-technology-iiit-bhubaneswar-1735451"
+  },
   "unstop:1745778": {
    "alerted": true,
    "correction_baseline": {
@@ -2016,8 +2285,36 @@
    "title": "The Black-Box Protocol: Stage 03 - System Convergence",
    "url": "https://unstop.com/hackathons/the-black-box-protocol-stage-03-system-convergence-techhelp4u-1745778"
   },
-  "unstop:1759619": {
+  "unstop:1746846": {
    "alerted": false,
+   "end": "2026-12-31T00:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1746846"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-31T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Hacknexus",
+   "url": "https://unstop.com/hackathons/hacknexus-mastermind-research-technologies-1746846"
+  },
+  "unstop:1759619": {
+   "alerted": true,
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1759619",
+     "value": "2027-01-30T18:30:00+00:00"
+    },
+    "listing": "unstop:1759619"
+   },
    "end": "2027-01-31T00:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
@@ -2070,8 +2367,36 @@
    "title": "Trivora",
    "url": "https://unstop.com/hackathons/trivora-hackhere-1760462"
   },
-  "unstop:1762519": {
+  "unstop:1761846": {
    "alerted": false,
+   "end": "2027-02-05T00:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1761846"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-31T23:59:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Rabinjathon: Prime 1",
+   "url": "https://unstop.com/hackathons/rabinjathon-prime-1-rabinja-squad-1761846"
+  },
+  "unstop:1762519": {
+   "alerted": true,
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1762519",
+     "value": "2026-11-30T04:59:00+00:00"
+    },
+    "listing": "unstop:1762519"
+   },
    "end": "2026-11-30T10:29:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
@@ -2090,6 +2415,27 @@
    "start": null,
    "title": "Anna AI OS Founding Builder Challenge 2026",
    "url": "https://unstop.com/hackathons/anna-ai-os-founding-builder-challenge-2026-talentsec-technology-hong-kong-limited-1762519"
+  },
+  "unstop:1763561": {
+   "alerted": false,
+   "end": "2026-12-31T12:01:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1763561"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-01T00:01:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "NewYear X Thon 2K27",
+   "url": "https://unstop.com/hackathons/newyear-x-thon-2k27-brainwaves-1763561"
   },
   "unstop:1765465": {
    "alerted": false,
@@ -2184,6 +2530,27 @@
    "title": "Skill Hackathon 2027",
    "url": "https://unstop.com/hackathons/skill-hackathon-2027-symbiosis-skill-hackathon-20-ssh-2027-symbiosis-university-of-applied-sciences-suas-indo-1770707"
   },
+  "unstop:1770730": {
+   "alerted": false,
+   "end": "2026-12-06T23:59:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1770730"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-05T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Oblivion - The Ultimate Capture The Flag (CTF) Competition",
+   "url": "https://unstop.com/hackathons/oblivion-the-ultimate-capture-the-flag-ctf-competition-indian-institute-of-technology-iit-ropar-1770730"
+  },
   "unstop:1771511": {
    "alerted": false,
    "end": "2027-01-29T17:00:21+05:30",
@@ -2204,6 +2571,27 @@
    "start": null,
    "title": "Tech Expo 2027",
    "url": "https://unstop.com/hackathons/tech-expo-2027-parul-university-pu-vadodara-1771511"
+  },
+  "unstop:1771785": {
+   "alerted": false,
+   "end": "2026-12-10T23:59:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1771785"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-01T00:01:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Hack Era 2.0",
+   "url": "https://unstop.com/hackathons/hack-era-20-erazone-1771785"
   },
   "unstop:1771992": {
    "alerted": true,
@@ -2317,7 +2705,14 @@
    "url": "https://unstop.com/hackathons/k-hacks-40-anna-university-au-chennai-1772496"
   },
   "unstop:1773120": {
-   "alerted": false,
+   "alerted": true,
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1773120",
+     "value": "2026-12-11T18:30:00+00:00"
+    },
+    "listing": "unstop:1773120"
+   },
    "end": "2026-12-20T09:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
@@ -2354,8 +2749,36 @@
    "title": "StarForge : 24-Hour National Level Hackathon",
    "url": "https://unstop.com/hackathons/starforge-24-hour-hackathon-bms-institute-of-technology-and-management-bmsitm-bangalore-1773675"
   },
-  "unstop:1776729": {
+  "unstop:1775207": {
    "alerted": false,
+   "end": "2026-12-06T22:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1775207"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-04T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "CodeClash: The November Nexus 2026",
+   "url": "https://unstop.com/hackathons/codeclash-the-november-nexus-2026-lets-code-community-1775207"
+  },
+  "unstop:1776729": {
+   "alerted": true,
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1776729",
+     "value": "2026-12-15T04:30:00+00:00"
+    },
+    "listing": "unstop:1776729"
+   },
    "end": "2027-01-30T12:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-14",
@@ -2375,6 +2798,27 @@
    "title": "HackZ'26",
    "url": "https://unstop.com/hackathons/hackz26-computer-science-and-engineering-association-csea-ceg-anna-university-1776729"
   },
+  "unstop:1777639": {
+   "alerted": false,
+   "end": "2026-12-20T21:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1777639"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-08T19:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Rack It Up 2026: 48-Hour Online Hackathon by Rack'Em",
+   "url": "https://unstop.com/hackathons/rack-it-up-2026-48-hour-online-hackathon-by-rackem-karma-enterprises-1777639"
+  },
   "unstop:1781078": {
    "alerted": false,
    "end": "2026-11-28T18:00:00+05:30",
@@ -2391,8 +2835,78 @@
    "title": "Algonex 1.0",
    "url": "https://unstop.com/hackathons/algonex-10-maya-devi-university-1781078"
   },
-  "unstop:1786652": {
+  "unstop:1781358": {
    "alerted": false,
+   "end": "2027-01-04T18:01:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1781358"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-03T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Pixels To Prognosis",
+   "url": "https://unstop.com/hackathons/pixels-to-prognosis-iit-madras-1781358"
+  },
+  "unstop:1782683": {
+   "alerted": false,
+   "end": "2027-01-06T17:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1782683"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-01T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "CTF - Capture The Flag",
+   "url": "https://unstop.com/hackathons/ctf-capture-the-flag-iit-madras-1782683"
+  },
+  "unstop:1782685": {
+   "alerted": false,
+   "end": "2027-01-04T12:01:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1782685"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-02T20:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Shaastra Programming Contest 2027",
+   "url": "https://unstop.com/hackathons/shaastra-programming-contest-2027-iit-madras-1782685"
+  },
+  "unstop:1786652": {
+   "alerted": true,
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1786652",
+     "value": "2026-11-30T18:30:00+00:00"
+    },
+    "listing": "unstop:1786652"
+   },
    "end": "2026-12-01T00:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
@@ -2478,6 +2992,27 @@
    "title": "Goa Buildathon 27",
    "url": "https://unstop.com/hackathons/goa-buildathon-27-goa-buildathon-1789849"
   },
+  "unstop:1790680": {
+   "alerted": false,
+   "end": "2026-12-01T08:32:22+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1790680"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-01T08:32:22+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "National Online Hackathon 2026",
+   "url": "https://unstop.com/hackathons/national-online-hackathon-2026-edxcellence-llp-1790680"
+  },
   "unstop:1791313": {
    "alerted": true,
    "correction_baseline": {
@@ -2507,7 +3042,14 @@
    "url": "https://unstop.com/hackathons/codeastra-india-2026-national-hackathon-wecodecoders-1791313"
   },
   "unstop:1792025": {
-   "alerted": false,
+   "alerted": true,
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1792025",
+     "value": "2026-12-06T18:29:00+00:00"
+    },
+    "listing": "unstop:1792025"
+   },
    "end": "2026-12-06T23:59:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
@@ -2679,6 +3221,48 @@
    "title": "DecodeX '26 - Enter the Mission. Decode the Unknown",
    "url": "https://unstop.com/hackathons/decodex-26-enter-the-mission-decode-the-unknown-bms-institute-of-technology-and-management-bmsitm-bangalore-1794529"
   },
+  "unstop:1794889": {
+   "alerted": false,
+   "end": "2027-01-16T13:42:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1794889"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2027-01-10T00:01:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "The Code Vibes Hackathon 2.0",
+   "url": "https://unstop.com/hackathons/the-code-vibes-hackathon-20-the-code-vibes-1794889"
+  },
+  "unstop:1795775": {
+   "alerted": false,
+   "end": "2026-12-18T21:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1795775"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-15T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Nexathon : Next Gen Hackathon",
+   "url": "https://unstop.com/hackathons/nexathon-school-of-computers-ips-academy-indore-1795775"
+  },
   "unstop:1798287": {
    "alerted": false,
    "end": "2026-12-22T23:59:40+05:30",
@@ -2746,7 +3330,14 @@
    "url": "https://unstop.com/hackathons/hacksmart-20-geek-room-1799091"
   },
   "unstop:1799179": {
-   "alerted": false,
+   "alerted": true,
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1799179",
+     "value": "2026-12-07T18:30:00+00:00"
+    },
+    "listing": "unstop:1799179"
+   },
    "end": "2026-12-30T16:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
@@ -2766,6 +3357,90 @@
    "title": "Hackrush 2026",
    "url": "https://unstop.com/hackathons/hackrush-2026-igdtuw-delhi-1799179"
   },
+  "unstop:1799281": {
+   "alerted": false,
+   "end": "2026-12-06T23:59:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1799281"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-06T23:59:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Adaption Dataset Challenge",
+   "url": "https://unstop.com/hackathons/adaption-dataset-challenge-hackyard-technologies-pvt-limited-1799281"
+  },
+  "unstop:1799762": {
+   "alerted": false,
+   "end": "2027-03-10T12:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1799762"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2027-03-01T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Project Jupyter",
+   "url": "https://unstop.com/hackathons/project-jupyter-solutions-2k27-army-institute-of-technology-pune-1799762"
+  },
+  "unstop:1799765": {
+   "alerted": false,
+   "end": "2027-03-05T17:15:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1799765"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2027-03-01T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Crackhunt",
+   "url": "https://unstop.com/hackathons/crackhunt-solutions-2k27-army-institute-of-technology-pune-1799765"
+  },
+  "unstop:1799800": {
+   "alerted": false,
+   "end": "2027-03-04T19:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1799800"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2027-03-01T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Solidworks",
+   "url": "https://unstop.com/hackathons/solidworks-solutions-2k27-army-institute-of-technology-pune-1799800"
+  },
   "unstop:1800324": {
    "alerted": false,
    "end": "2026-11-27T23:00:00+05:30",
@@ -2783,7 +3458,14 @@
    "url": "https://unstop.com/hackathons/agentware-72-hour-hackathon-hackathon-raptors-1800324"
   },
   "unstop:1800395": {
-   "alerted": false,
+   "alerted": true,
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1800395",
+     "value": "2027-07-30T18:30:00+00:00"
+    },
+    "listing": "unstop:1800395"
+   },
    "end": "2027-07-31T00:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
@@ -2819,8 +3501,36 @@
    "title": "HackKumbh 2026 : Tech For Humanity",
    "url": "https://unstop.com/hackathons/hackkumbh-2026-tech-for-humanity-yeshwantrao-chavan-college-of-engineering-ycce-nagpur-1800629"
   },
-  "unstop:1803074": {
+  "unstop:1802090": {
    "alerted": false,
+   "end": "2027-03-01T17:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1802090"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2027-03-01T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "CSS Battle",
+   "url": "https://unstop.com/hackathons/css-battle-solutions-2k27-army-institute-of-technology-ait-pune-1802090"
+  },
+  "unstop:1803074": {
+   "alerted": true,
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1803074",
+     "value": "2026-12-15T18:30:00+00:00"
+    },
+    "listing": "unstop:1803074"
+   },
    "end": "2026-12-19T17:15:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-11",
@@ -2852,6 +3562,48 @@
    "start": null,
    "title": "Code to Cart: AI x E-commerce Hackathon | KartAI X CodeXcelerate",
    "url": "https://unstop.com/hackathons/code-to-cart-ai-x-e-commerce-hackathon-kartai-x-codexcelerate-kartai-1803912"
+  },
+  "unstop:1805107": {
+   "alerted": false,
+   "end": "2026-12-20T23:59:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1805107"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-10T23:59:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Bad Ideas Only",
+   "url": "https://unstop.com/hackathons/bad-ideas-only-hoollow-1805107"
+  },
+  "unstop:1805946": {
+   "alerted": false,
+   "end": "2026-12-06T21:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1805946"
+   ],
+   "location": {
+    "city": "Greater Noida",
+    "mode": "online",
+    "venue": "gl bajaj"
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-06T15:54:27+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Android Ignition",
+   "url": "https://unstop.com/hackathons/android-ignition-ganeshi-lal-bajaj-institute-of-technology-and-management-glbitm-greater-noida-1805946"
   },
   "unstop:1806016": {
    "alerted": false,
@@ -2895,6 +3647,27 @@
    "start": null,
    "title": "Defy'27",
    "url": "https://unstop.com/hackathons/defy27-vellore-institute-of-technology-vit-chennai-1806122"
+  },
+  "unstop:1807297": {
+   "alerted": false,
+   "end": "2026-12-07T23:59:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1807297"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-11-30T18:29:12+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "HackKro CodeByte 2026",
+   "url": "https://unstop.com/hackathons/hackkro-codebyte-2026-hackkro-1807297"
   },
   "unstop:1809486": {
    "alerted": true,
@@ -3022,6 +3795,48 @@
    "title": "Configure 2026: A Mobility Hackathon",
    "url": "https://unstop.com/hackathons/configure-2026-a-mobility-hackathon-zeliot-pvt-ltd-1811085"
   },
+  "unstop:1811349": {
+   "alerted": false,
+   "end": "2026-12-13T23:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1811349"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-13T23:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "OpenCode 2026",
+   "url": "https://unstop.com/hackathons/opencode-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1811349"
+  },
+  "unstop:1811493": {
+   "alerted": false,
+   "end": "2026-12-25T23:59:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1811493"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-25T23:59:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "ELU Build",
+   "url": "https://unstop.com/hackathons/elubuild-edulinkup-1811493"
+  },
   "unstop:1811526": {
    "alerted": false,
    "end": "2026-12-20T09:00:00+05:30",
@@ -3042,6 +3857,48 @@
    "start": null,
    "title": "CircuitX",
    "url": "https://unstop.com/hackathons/circuitx-bms-institute-of-technology-and-management-bmsitm-bangalore-1811526"
+  },
+  "unstop:1812323": {
+   "alerted": false,
+   "end": "2026-12-31T14:47:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1812323"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-03T09:06:16+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Nexora AI – National AI & Innovation Hackathon 2026",
+   "url": "https://unstop.com/hackathons/nexora-ai-national-ai-innovation-hackathon-2026-psit-college-of-engineering-psitcoe-kanpur-uttar-pradesh-1812323"
+  },
+  "unstop:1814002": {
+   "alerted": false,
+   "end": "2026-12-10T12:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1814002"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-10T12:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "CTF Cicada 2026",
+   "url": "https://unstop.com/hackathons/ctf-cicada-2026-birla-institute-of-technology-mesra-ranchi-1814002"
   },
   "unstop:1814036": {
    "alerted": true,
@@ -3081,6 +3938,27 @@
    "start": null,
    "title": "Silicon Sprint 2026",
    "url": "https://unstop.com/hackathons/silicon-sprint-2026-nitk-surathkal-1814263"
+  },
+  "unstop:1814814": {
+   "alerted": false,
+   "end": "2026-12-28T21:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1814814"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-15T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "BUILDFEST 2026 – National Student Hackathon",
+   "url": "https://unstop.com/hackathons/buildfest-2026-learnix-labs-1814814"
   },
   "unstop:1817389": {
    "alerted": false,
@@ -3228,6 +4106,27 @@
    "title": "CodeUnited India - National Hackathon",
    "url": "https://unstop.com/hackathons/codeunited-india-national-hackathon-hackwithpune-1817749"
   },
+  "unstop:1817757": {
+   "alerted": false,
+   "end": "2027-01-10T15:44:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1817757"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-31T18:30:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Nurn 2026 – National Innovation & Technology Challenge",
+   "url": "https://unstop.com/hackathons/nurn-2026-national-innovation-technology-challenge-pranveer-singh-institute-of-technology-psit-kanpur-1817757"
+  },
   "unstop:1817798": {
    "alerted": false,
    "end": "2026-12-09T19:00:00+05:30",
@@ -3243,6 +4142,48 @@
    "start": null,
    "title": "AI Kaushal Hackathon 2026",
    "url": "https://unstop.com/hackathons/ai-kaushal-hackathon-2026-indian-institute-of-information-technology-iiit-lucknow-1817798"
+  },
+  "unstop:1817824": {
+   "alerted": false,
+   "end": "2026-12-12T23:59:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1817824"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-12T23:59:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "PromptWars x NEXORA",
+   "url": "https://unstop.com/hackathons/promptwars-x-nexora-promptwars-x-nexora-nexora-navyug-1817824"
+  },
+  "unstop:1818490": {
+   "alerted": false,
+   "end": "2026-12-09T13:30:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1818490"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-08T12:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Prompt War & Syntax Squad",
+   "url": "https://unstop.com/hackathons/prompt-war-syntax-squad-padmabhooshan-vasantdada-patil-institute-of-technology-pvpit-pune-1818490"
   },
   "unstop:1818820": {
    "alerted": false,
@@ -3406,7 +4347,14 @@
    "url": "https://unstop.com/hackathons/hack-the-hardware-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820851"
   },
   "unstop:1820854": {
-   "alerted": false,
+   "alerted": true,
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1820854",
+     "value": "2026-12-07T18:30:00+00:00"
+    },
+    "listing": "unstop:1820854"
+   },
    "end": "2026-12-20T11:00:04+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-23",
@@ -3425,6 +4373,69 @@
    "start": null,
    "title": "Apex CTF",
    "url": "https://unstop.com/hackathons/apex-ctf-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820854"
+  },
+  "unstop:1820870": {
+   "alerted": false,
+   "end": "2026-12-25T23:59:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1820870"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-20T23:59:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "AWS Winter League 2026",
+   "url": "https://unstop.com/hackathons/aws-winter-league-2026-rajiv-gandhi-university-of-knowledge-technologies-rgukt-nuzvid-1820870"
+  },
+  "unstop:1821473": {
+   "alerted": false,
+   "end": "2027-01-01T23:59:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1821473"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-24T23:59:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "OpenVerse '26",
+   "url": "https://unstop.com/hackathons/openverse-26-campus-code-1821473"
+  },
+  "unstop:1821912": {
+   "alerted": false,
+   "end": "2026-12-25T23:59:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1821912"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-25T23:59:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Claude Build Challenge 2026",
+   "url": "https://unstop.com/hackathons/claude-build-challenge-2026-sage-university-bhopal-1821912"
   },
   "unstop:1821962": {
    "alerted": false,
@@ -3458,6 +4469,48 @@
    "title": "IIT Bombay Physical AI Hackathon",
    "url": "https://unstop.com/hackathons/iit-bombay-physical-ai-hackathon-iit-bombay-1822209"
   },
+  "unstop:1822884": {
+   "alerted": false,
+   "end": "2026-12-06T21:00:31+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1822884"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-06T21:00:31+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "ELUCode - 9",
+   "url": "https://unstop.com/hackathons/elucode-9-edulinkup-1822884"
+  },
+  "unstop:1823604": {
+   "alerted": false,
+   "end": "2026-12-22T23:59:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1823604"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-20T17:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Adaptics - Open Innovation Hackathon",
+   "url": "https://unstop.com/hackathons/adaptics-open-innovation-hackathon-makers-need-more-mnm-1823604"
+  },
   "unstop:1823739": {
    "alerted": true,
    "correction_baseline": {
@@ -3486,6 +4539,69 @@
    "title": "CodeEncoders India 2026 — National Hackathon",
    "url": "https://unstop.com/hackathons/codeencoders-india-2026-national-hackathon-wecodecoders-1823739"
   },
+  "unstop:1824377": {
+   "alerted": false,
+   "end": "2026-12-06T22:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1824377"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-05T18:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "AgentX",
+   "url": "https://unstop.com/hackathons/agentx-ai-academia-1824377"
+  },
+  "unstop:1824394": {
+   "alerted": false,
+   "end": "2026-12-14T23:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1824394"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-14T23:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Starlight Arena - AI Red Teaming Competition",
+   "url": "https://unstop.com/hackathons/starlight-arena-ai-red-teaming-competition-starlight-arena-parsewave-ai-1824394"
+  },
+  "unstop:1825506": {
+   "alerted": false,
+   "end": "2026-12-08T00:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1825506"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-08T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "BlackPanda Labs CTF 2026 | Free International Cybersecurity Competition",
+   "url": "https://unstop.com/hackathons/blackpanda-labs-ctf-2026-free-international-cybersecurity-competition-blackpandalabs-1825506"
+  },
   "unstop:1825938": {
    "alerted": true,
    "correction_baseline": {
@@ -3513,6 +4629,27 @@
    "start": null,
    "title": "CoMemor Contributor Challenge",
    "url": "https://unstop.com/hackathons/comemor-contributor-challenge-comemor-1825938"
+  },
+  "unstop:1826157": {
+   "alerted": false,
+   "end": "2026-12-20T21:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1826157"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-08T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Parallax Hackathon 2026",
+   "url": "https://unstop.com/hackathons/parallax-hackathon-2026-invoqe-1826157"
   },
   "unstop:1826211": {
    "alerted": true,
@@ -3574,6 +4711,27 @@
    "title": "Bharat Academix Global Innovatex 2027",
    "url": "https://unstop.com/hackathons/bharat-academix-global-innovatex-2027-bharat-academix-1826250"
   },
+  "unstop:1826401": {
+   "alerted": false,
+   "end": "2027-01-31T00:01:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1826401"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-31T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "AI CodeStorm 2026",
+   "url": "https://unstop.com/hackathons/ai-codestorm-2026-proton-solutions-1826401"
+  },
   "unstop:1826567": {
    "alerted": true,
    "correction_baseline": {
@@ -3623,6 +4781,27 @@
    "title": "LogiTHON 2026",
    "url": "https://unstop.com/hackathons/logithon-2026-softlink-global-ltd-1827287"
   },
+  "unstop:1827472": {
+   "alerted": false,
+   "end": "2027-01-30T00:01:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1827472"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-31T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Finance Next Hackathon 2026",
+   "url": "https://unstop.com/hackathons/finance-next-hackathon-2026-proton-solutions-1827472"
+  },
   "unstop:1827866": {
    "alerted": true,
    "correction_baseline": {
@@ -3650,6 +4829,27 @@
    "start": null,
    "title": "CodePulse 48 - National Hackathon",
    "url": "https://unstop.com/hackathons/codepulse-48-national-hackathon-wecodecoders-1827866"
+  },
+  "unstop:1828497": {
+   "alerted": false,
+   "end": "2026-12-11T00:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1828497"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-11T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Snow Code",
+   "url": "https://unstop.com/hackathons/snow-code-stampers-1828497"
   },
   "unstop:1828645": {
    "alerted": true,
@@ -3679,8 +4879,57 @@
    "title": "InteractUp Nexus National Hackathon",
    "url": "https://unstop.com/hackathons/interactup-nexus-national-hackathon-interactup-1828645"
   },
-  "unstop:1829467": {
+  "unstop:1828678": {
    "alerted": false,
+   "end": "2026-12-12T21:00:47+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1828678"
+   ],
+   "location": {
+    "city": "Chennai",
+    "mode": "online",
+    "venue": "Vel Tech, Avadi, Chennai, Tamil Nadu"
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-11T23:59:27+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Hackday Dec",
+   "url": "https://unstop.com/hackathons/hackday-dec-trishulx-1828678"
+  },
+  "unstop:1828890": {
+   "alerted": false,
+   "end": "2026-12-10T00:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1828890"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-10T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Agentic AI Hackathon 2026",
+   "url": "https://unstop.com/hackathons/agentic-ai-hackathon-2026-proton-solutions-1828890"
+  },
+  "unstop:1829467": {
+   "alerted": true,
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1829467",
+     "value": "2026-12-04T18:30:00+00:00"
+    },
+    "listing": "unstop:1829467"
+   },
    "end": "2026-12-20T00:00:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-27",
@@ -3699,6 +4948,69 @@
    "start": null,
    "title": "Infriqa Design. Build. Operate. Challenge",
    "url": "https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467"
+  },
+  "unstop:1829639": {
+   "alerted": false,
+   "end": "2026-12-04T18:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1829639"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-03T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "NOVATRIX 2026 | Open Innovation Hackathon",
+   "url": "https://unstop.com/hackathons/novatrix-2026-altairx-tech-1829639"
+  },
+  "unstop:1829674": {
+   "alerted": false,
+   "end": "2026-12-14T00:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1829674"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-14T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "AI Agent Development & Enhancement Hackathon",
+   "url": "https://unstop.com/hackathons/ai-agent-development-enhancement-hackathon-proton-solutions-1829674"
+  },
+  "unstop:1829921": {
+   "alerted": false,
+   "end": "2026-12-12T22:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1829921"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-12T22:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Dry Run: DSA Challenge",
+   "url": "https://unstop.com/hackathons/dry-run-dsa-challenge-ibs-hyderabad-1829921"
   },
   "unstop:1830705": {
    "alerted": true,
@@ -3756,6 +5068,132 @@
    "title": "ActTrident AI Hackathon 2026",
    "url": "https://unstop.com/hackathons/acttrident-ai-hackathon-2026-trident-shield-2026-acttrident-1830923"
   },
+  "unstop:1831381": {
+   "alerted": false,
+   "end": "2027-02-06T16:00:53+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1831381"
+   ],
+   "location": {
+    "city": "Bhubaneswar",
+    "mode": "online",
+    "venue": "IIIT Bhubaneswar"
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-31T23:59:17+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Craft N Code (Andhra Pradesh)",
+   "url": "https://unstop.com/hackathons/craft-n-code-andhra-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831381"
+  },
+  "unstop:1831389": {
+   "alerted": false,
+   "end": "2027-02-06T16:00:45+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1831389"
+   ],
+   "location": {
+    "city": "Bhubaneswar",
+    "mode": "online",
+    "venue": "IIIT Bhubaneswar"
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-31T23:59:17+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Craft N Code (Madhya Pradesh)",
+   "url": "https://unstop.com/hackathons/craft-n-code-madhya-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831389"
+  },
+  "unstop:1831390": {
+   "alerted": false,
+   "end": "2027-02-06T16:00:24+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1831390"
+   ],
+   "location": {
+    "city": "Bhubaneswar",
+    "mode": "online",
+    "venue": "IIIT Bhubaneswar"
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-31T23:59:17+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Craft N Code (Jharkhand)",
+   "url": "https://unstop.com/hackathons/craft-n-code-jharkhand-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1831390"
+  },
+  "unstop:1831393": {
+   "alerted": false,
+   "end": "2027-02-06T16:00:17+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1831393"
+   ],
+   "location": {
+    "city": "Bhubaneswar",
+    "mode": "online",
+    "venue": "IIIT Bhubaneswar"
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-31T23:59:17+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Craft N Code (Bihar)",
+   "url": "https://unstop.com/hackathons/craft-n-code-bihar-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1831393"
+  },
+  "unstop:1831394": {
+   "alerted": false,
+   "end": "2027-02-06T16:00:13+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1831394"
+   ],
+   "location": {
+    "city": "Bhubaneswar",
+    "mode": "online",
+    "venue": "IIIT Bhubaneswar"
+   },
+   "queued": true,
+   "reg_deadline": "2026-12-31T23:59:17+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "Craft N Code (Punjab)",
+   "url": "https://unstop.com/hackathons/craft-n-code-punjab-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1831394"
+  },
+  "unstop:1831784": {
+   "alerted": false,
+   "end": "2027-01-10T00:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1831784"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2027-01-10T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "DSA WAR",
+   "url": "https://unstop.com/hackathons/dsa-war-gla-university-glau-uttar-pradesh-1831784"
+  },
   "unstop:1832178": {
    "alerted": true,
    "correction_baseline": {
@@ -3783,29 +5221,63 @@
    "start": null,
    "title": "BuildWithBold India 2026 - National Hackathon",
    "url": "https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178"
+  },
+  "unstop:1832268": {
+   "alerted": false,
+   "end": "2027-01-31T00:00:00+05:30",
+   "filling_alerted": false,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "unstop:1832268"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "queued": true,
+   "reg_deadline": "2027-01-31T00:00:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "NullOrigin: Beyond the Earth CTF | CyberHX International Space Cybersecurity Challenge 2027",
+   "url": "https://unstop.com/hackathons/nullorigin-beyond-the-earth-ctf-cyberhx-international-space-cybersecurity-challenge-2027-cyber-hx-1832268"
   }
  },
  "fps": {
   "404 hackathon|2026-11-30": "unstop:1793392",
   "acttrident ai hackathon 2026|2026-12-20": "unstop:1830923",
+  "adaptics open innovation hackathon|2026-12-22": "unstop:1823604",
+  "adaption dataset challenge|2026-12-06": "unstop:1799281",
+  "aethos day zero|2027-02-04": "unstop:1730263",
+  "agentic ai hackathon 2026|2026-12-10": "unstop:1828890",
   "agentware 72 hour hackathon|2026-11-27": "unstop:1800324",
+  "agentx|2026-12-06": "unstop:1824377",
+  "ai agent development enhancement hackathon|2026-12-14": "unstop:1829674",
+  "ai codestorm 2026|2027-01-31": "unstop:1826401",
   "ai kaushal hackathon 2026|2026-12-09": "unstop:1817798",
   "ai model upgrades agentic commerce|2026-11-28": "meetup:317186060",
   "ai security strategy implementation|2026-12-05": "meetup:317408161",
   "ai vibeathon 2026 24 hour ai hackathon|2026-12-20": "unstop:1789431",
   "algonex 1 0|2026-11-28": "unstop:1781078",
   "algosstrike|2026-11-28": "unstop:1765493",
+  "analyticsclub jobexpo virtual business data technology job expo|2026-12-04": "meetup:317512145",
+  "android ignition|2026-12-06": "unstop:1805946",
   "anna ai os founding builder challenge 2026|2026-11-30": "unstop:1762519",
   "apex ctf|2026-12-20": "unstop:1820854",
   "arcticathon|2027-01-31": "unstop:1759619",
+  "aws winter league 2026|2026-12-25": "unstop:1820870",
   "azure sql user group meeting dec 2026|2026-12-19": "meetup:317510607",
+  "bad ideas only|2026-12-20": "unstop:1805107",
   "bangpypers dataart meetup|2026-12-12": "meetup:312819341",
   "beyond vibe checks hands on workshop on evaluating llm apps rag agents|2026-12-12": "meetup:317510480",
   "bharat academix global innovatex 2027|2027-01-03": "unstop:1826250",
   "bioforge 2026 interdisciplinary healthcare innovation hackathon|2026-12-30": "unstop:1819682",
   "black box protocol stage 03 system convergence|2026-12-27": "unstop:1745778",
+  "blackpanda labs ctf 2026 free international cybersecurity competition|2026-12-08": "unstop:1825506",
   "build software factory that one shots crm hack hour by observal|2026-12-12": "luma:evt-PUSVEZyYzuyFtEA",
   "build your first ai agent hands on workshop beginners hsr layout|2026-12-05": "luma:evt-RF9wBjrH8SorKGe",
+  "buildfest 2026 national student hackathon|2026-12-28": "unstop:1814814",
   "building ai agents on production ready data|2026-12-05": "meetup:317450486",
   "buildwithbold india 2026 national hackathon|2027-01-07": "unstop:1832178",
   "campus to cloud hackathon|2026-11-30": "unstop:1818968",
@@ -3813,6 +5285,7 @@
   "circuitx|2026-12-20": "unstop:1811526",
   "civo navigate india conference free tickets|2026-11-24": "meetup:317343432",
   "civo navigate india|2026-11-24": "meetup:314690444",
+  "claude build challenge 2026|2026-12-25": "unstop:1821912",
   "club connect|2026-11-30": "meetup:317449429",
   "codathon 1 global coding contest|2027-01-09": "unstop:1811016",
   "code fort 2027|2026-11-26": "unstop:1817736",
@@ -3821,9 +5294,11 @@
   "code fort 2027|2026-11-30": "unstop:1817736",
   "code relay 5 0|2027-01-17": "unstop:1810370",
   "code to cart ai e commerce hackathon kartai codexcelerate|2026-11-29": "unstop:1803912",
+  "code vibes hackathon 2 0|2027-01-16": "unstop:1794889",
   "codeastra india 2026 national hackathon|2026-12-14": "unstop:1791313",
   "codeatscale national hackathon|2027-01-07": "unstop:1830705",
   "codebuild 2 0|2027-01-16": "unstop:1772164",
+  "codeclash november nexus 2026|2026-12-06": "unstop:1775207",
   "codecrafters india 2026 national hackathon|2026-12-14": "unstop:1792826",
   "codeelitepune hack pune|2026-12-17": "unstop:1794522",
   "codeencoders india 2026 national hackathon|2026-12-09": "unstop:1823739",
@@ -3837,6 +5312,17 @@
   "comemor contributor challenge|2026-12-15": "unstop:1825938",
   "computer conversations buildathon|2026-12-01": "luma:evt-k8TvzmESezXiJbO",
   "configure 2026 mobility hackathon|2026-11-26": "unstop:1811085",
+  "contextos|2026-12-06": "hackbriven:contextos",
+  "crackhunt|2027-03-05": "unstop:1799765",
+  "craft n code andhra pradesh|2027-02-06": "unstop:1831381",
+  "craft n code bihar|2027-02-06": "unstop:1831393",
+  "craft n code chattisgarh|2027-02-06": "unstop:1735451",
+  "craft n code jharkhand|2027-02-06": "unstop:1831390",
+  "craft n code madhya pradesh|2027-02-06": "unstop:1831389",
+  "craft n code punjab|2027-02-06": "unstop:1831394",
+  "css battle|2027-03-01": "unstop:1802090",
+  "ctf capture flag|2027-01-06": "unstop:1782683",
+  "ctf cicada 2026|2026-12-10": "unstop:1814002",
   "datanova 2026 global data thon 1 7 lakh prize money|2026-11-25": "unstop:1769646",
   "december 2026 rustacean meetup december 2026 rustacean meetup|2026-12-12": "hasgeek:rustbangalore/december-2026-rustacean-meetup",
   "decodex 26 enter mission decode unknown|2026-11-28": "unstop:1794529",
@@ -3845,11 +5331,17 @@
   "devforge hackathon|2026-11-27": "unstop:1765465",
   "divergent merch design challenge|2026-11-28": "unstop:1814036",
   "doomforge|2026-12-06": "unstop:1793341",
+  "dry run dsa challenge|2026-12-12": "unstop:1829921",
+  "dsa war|2027-01-10": "unstop:1831784",
+  "elu build|2026-12-25": "unstop:1811493",
+  "elucode 9|2026-12-06": "unstop:1822884",
   "engineering ai conversation speed|2026-11-22": "meetup:317407265",
   "engineering ai conversation speed|2026-11-29": "meetup:317407265",
+  "fabric apps action what community built|2026-12-09": "meetup:317095204",
   "festive hacks win trip to berlin|2026-11-25": "luma:evt-jsEZNTP7d8PrwUy",
   "fifth elephant winter edition 2026 discover new ideas networks|2026-12-04": "hasgeek:fifthelephant/winter-2026",
   "fifth elephant winter edition 2026 discover new ideas networks|2027-01-22": "hasgeek:fifthelephant/winter-2027",
+  "finance next hackathon 2026|2027-01-30": "unstop:1827472",
   "find zero day exploitable vulnerabilities hiding your tech stack hack hour by kira|2026-12-12": "luma:evt-eLzFgtld6CSftD9",
   "forge|2027-01-12": "unstop:1787722",
   "founders day|2026-12-19": "luma:evt-uNz78DPtI4jBBe8",
@@ -3858,17 +5350,24 @@
   "gemini 4 sprints by google deepmind google cloud|2026-11-27": "gdg:google-gdg-cloud-bengaluru-presents-gemini-4-sprints-by-google-deepmind-and-google-cloud",
   "goa buildathon 27|2027-01-17": "unstop:1789849",
   "gtm rewind 2026 what worked what flopped what s next|2026-11-28": "luma:evt-U7GTbfJZwAdOiQO",
+  "hack era 2 0|2026-12-10": "unstop:1771785",
   "hack hardware|2026-12-20": "unstop:1820851",
   "hack uttar pradesh 2026|2027-01-11": "unstop:1817499",
   "hack uttar pradesh 2026|2027-01-17": "unstop:1817499",
   "hackday 2 0|2026-12-20": "unstop:1773120",
+  "hackday dec|2026-12-12": "unstop:1828678",
+  "hackfinity27|2026-12-16": "devfolio:hackfinity27",
+  "hackkro codebyte 2026|2026-12-07": "unstop:1807297",
   "hackkumbh 2026 tech humanity|2026-12-19": "unstop:1800629",
+  "hacknexus|2026-12-31": "unstop:1746846",
   "hacknova 27 2 0|2027-02-07": "unstop:1772235",
   "hackodisha 6 0|2026-12-11": "devfolio:hackodisha-6a",
   "hackrush 2026|2026-11-25": "unstop:1799179",
   "hackrush 2026|2026-12-30": "unstop:1799179",
   "hacksmart 2 0 hackathon|2027-02-07": "unstop:1799091",
   "hackz 26|2027-01-30": "unstop:1776729",
+  "hands on workshop agentic development build ai agents|2026-11-30": "meetup:317436066",
+  "how to crack maang interviews target 50 lpa job 4 months|2026-12-06": "meetup:317122826",
   "htmd conference 2026|2026-12-05": "meetup:312771185",
   "ideathon futurex innovating global challenges|2026-12-19": "unstop:1803074",
   "iit bombay physical ai hackathon|2026-11-26": "unstop:1822209",
@@ -3887,6 +5386,7 @@
   "k hacks 4 0|2026-12-18": "unstop:1772496",
   "keyframe 01 gen ai media mixer|2026-12-05": "luma:evt-JFKup8B2EEU84iK",
   "lakehouse build workshop sat 5 dec|2026-12-05": "luma:evt-xY3je64znkOZxzS",
+  "learn ethical hacking|2026-12-05": "meetup:317437137",
   "lighthouse hackathon|2027-01-10": "unstop:1809486",
   "logithon 2026|2026-12-04": "unstop:1827287",
   "lovable builders|2026-12-12": "luma:evt-XozJ4jFTE0z8QzX",
@@ -3894,31 +5394,55 @@
   "manus fellow event build manus ai quad|2026-11-28": "luma:evt-6AgD8sIZmDs3MEa",
   "merry shipmas christmas ai hackathon|2026-12-12": "unstop:1820028",
   "myonne national bug bounty challenge 2026|2026-11-28": "unstop:1817686",
+  "national online hackathon 2026|2026-12-01": "unstop:1790680",
+  "newyear thon 2k27|2026-12-31": "unstop:1763561",
+  "nexathon next gen hackathon|2026-12-18": "unstop:1795775",
+  "nexora ai national ai innovation hackathon 2026|2026-12-31": "unstop:1812323",
   "next decade discovery ai materials future compute|2026-12-01": "luma:evt-LEn4OscJAeYr6I0",
+  "novatrix 2026 open innovation hackathon|2026-12-04": "unstop:1829639",
+  "nullorigin beyond earth ctf cyberhx international space cybersecurity challenge 2027|2027-01-31": "unstop:1832268",
+  "nurn 2026 national innovation technology challenge|2027-01-10": "unstop:1817757",
+  "oblivion ultimate capture flag ctf competition|2026-12-06": "unstop:1770730",
   "ooty hacks|2026-12-17": "unstop:1768100",
   "open lakehouse ai|2026-11-28": "meetup:317087004",
+  "opencode 2026|2026-12-13": "unstop:1811349",
+  "openverse 26|2027-01-01": "unstop:1821473",
   "operation blackout|2026-12-01": "unstop:1818820",
   "operation blackout|2026-12-02": "unstop:1818820",
+  "parallax hackathon 2026|2026-12-20": "unstop:1826157",
   "person apache kafka meetup dec 2026|2026-12-12": "meetup:317603085",
+  "pixels to prognosis|2027-01-04": "unstop:1781358",
   "product mixer 4 product reactor|2026-12-05": "luma:evt-1J5sVzP9ZLKuQ0C",
   "product mixer 4 product reactor|2027-02-06": "luma:evt-1J5sVzP9ZLKuQ0C",
+  "project jupyter|2027-03-10": "unstop:1799762",
+  "prompt war syntax squad|2026-12-09": "unstop:1818490",
+  "promptwars nexora|2026-12-12": "unstop:1817824",
   "promptwars quad|2026-12-04": "unstop:1817389",
+  "promptwaves|2026-12-09": "devfolio:promptwaves",
   "proof motion physical ai demo night venture catalysts openai|2026-12-04": "luma:evt-V5DoxRCtUT5R1cN",
   "protocol zero boot hack ctf|2027-03-13": "unstop:1798676",
+  "pydata global 2026|2026-12-09": "meetup:317164807",
   "python meetup|2026-12-19": "meetup:312819341",
   "quarterly large scale production engineering lspe meet up|2026-12-12": "meetup:313629005",
   "quasar 5 0 36 hour international hackathon|2027-01-24": "unstop:1772406",
+  "rabinjathon prime 1|2027-02-05": "unstop:1761846",
+  "rack it up 2026 48 hour online hackathon by rack em|2026-12-20": "unstop:1777639",
   "rootconf 2026 annual conference platforms ai ai platforms|2026-11-20": "hasgeek:rootconf/2026",
   "sarvam guild voice agents|2026-12-04": "luma:evt-QwEGDkFHFTjADIK",
   "seed hackathon 2026|2026-12-22": "unstop:1798287",
   "seed to scale physical ai applications|2026-12-16": "luma:evt-bOXDkZ9HkdFeGFB",
+  "shaastra programming contest 2027|2027-01-04": "unstop:1782685",
   "ship ai product 3 hours edition|2026-12-05": "luma:evt-mdjtsHyov1DM4PN",
   "silicon sprint 2026|2026-11-28": "unstop:1814263",
   "silicon sprint 2026|2026-12-28": "unstop:1814263",
   "skill hackathon 2027|2027-02-23": "unstop:1770707",
+  "snow code|2026-12-11": "unstop:1828497",
   "software architects meetup person on 19 december 2026|2026-12-19": "meetup:317478246",
+  "solidworks|2027-03-04": "unstop:1799800",
   "starforge 24 hour national level hackathon|2026-12-13": "unstop:1773675",
+  "starlight arena ai red teaming competition|2026-12-14": "unstop:1824394",
   "steam silicon what first machine age can teach ai age|2026-11-25": "luma:evt-DEB1FjGa1n82xig",
+  "stop reporting plan start planning fabric|2026-12-02": "meetup:317095167",
   "superr selector season 2 help shape rajasthan royals ipl 2027 auction strategy|2026-12-07": "unstop:1792758",
   "tauras by revat crypto trading hackathon prove your edge then trade it live|2027-03-09": "unstop:1820715",
   "tech expo 2027|2027-01-29": "unstop:1771511",
@@ -3946,8 +5470,8 @@
   "zero trust enclave securing clusters workloads citizen data|2026-12-05": "meetup:317101247"
  },
  "health": {
-  "last_attempt": "2026-11-30T03:24:50+00:00",
-  "last_usable": "2026-11-30T03:24:50+00:00",
+  "last_attempt": "2026-11-30T04:13:58+00:00",
+  "last_usable": "2026-11-30T04:13:58+00:00",
   "polls": [
    "2026-11-25T12:52:05+00:00",
    "2026-11-25T13:02:14+00:00",
@@ -3971,97 +5495,51 @@
    "2026-11-29T12:37:25+00:00",
    "2026-11-29T20:55:36+00:00",
    "2026-11-30T02:37:07+00:00",
-   "2026-11-30T03:24:50+00:00"
+   "2026-11-30T03:24:50+00:00",
+   "2026-11-30T04:13:58+00:00"
   ],
   "sources": {
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-11-30T03:24:50+00:00",
+    "last_usable": "2026-11-30T04:13:58+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 1,
-    "last_usable": "2026-11-30T03:24:50+00:00",
+    "last_usable": "2026-11-30T04:13:58+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-11-30T03:24:50+00:00",
+    "last_usable": "2026-11-30T04:13:58+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-11-30T03:24:50+00:00",
+    "last_usable": "2026-11-30T04:13:58+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 26,
-    "last_usable": "2026-11-30T03:24:50+00:00",
+    "last_usable": "2026-11-30T04:13:58+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 20,
-    "last_usable": "2026-11-30T03:24:50+00:00",
+    "events": 21,
+    "last_usable": "2026-11-30T04:13:58+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 177,
-    "last_usable": "2026-11-30T03:24:50+00:00",
+    "last_usable": "2026-11-30T04:13:58+00:00",
     "outcome": "complete"
    }
   },
   "started_at": "2026-11-25T12:52:05+00:00"
  },
  "initialized": true,
- "last_digest_day": "2026-11-29",
- "queue": [
-  {
-   "category": "Other events",
-   "id": "luma:evt-mdjtsHyov1DM4PN",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "Ship an AI Product in 3 Hours - Bengaluru Edition",
-   "url": "https://luma.com/r7cow064",
-   "when": "2026-12-05T05:30:00+00:00",
-   "when_label": "Sat 5 Dec · 11:00 IST",
-   "where": "Vanganahalli, Bengaluru"
-  },
-  {
-   "category": "Hackathons",
-   "id": "luma:evt-PUSVEZyYzuyFtEA",
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "score": 10.0,
-   "source": "luma",
-   "title": "Build a software factory that one-shots a CRM | Hack Hour by Observal",
-   "url": "https://luma.com/MBsummit-observal",
-   "when": "2026-12-12T09:30:00+00:00",
-   "when_label": "Sat 12 Dec · 15:00 IST",
-   "where": "HSR Layout, Bengaluru"
-  },
-  {
-   "category": "Big-tech & networking",
-   "id": "meetup:317603085",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "IN PERSON! Apache Kafka® Meetup Bangalore- Dec 2026",
-   "url": "https://www.meetup.com/bangalore-kafka-data-ai/events/317603085/",
-   "when": "2026-12-12T11:00:00+05:30",
-   "when_label": "Sat 12 Dec · 11:00 IST",
-   "where": "Zeliot, Bengaluru"
-  }
- ],
+ "last_digest_day": "2026-11-30",
+ "queue": [],
  "reminders": {},
  "sources": {
   "devfolio": {
