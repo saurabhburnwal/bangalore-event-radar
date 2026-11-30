@@ -4,7 +4,7 @@ import pytest
 from conftest import data, text
 
 from radar.models import Event
-from radar.score import CAT_AWAY, CAT_HACK, CAT_NET, CAT_OFFICE, CAT_ONLINE, DIGEST, HIGH, IGNORE, Scorer
+from radar.score import CAT_HACK, CAT_NET, CAT_OFFICE, DIGEST, HIGH, IGNORE, Scorer
 from radar.sources import hasgeek, luma, meetup, unstop
 
 T = datetime(2026, 11, 21, 4, 30, tzinfo=timezone.utc)
@@ -54,18 +54,17 @@ def test_online_hackathon_without_offer_is_ignored(score):
     assert v.tier == IGNORE
 
 
-def test_online_hackathon_with_structured_ppi_is_instant(score):
+def test_online_hackathon_with_structured_ppi_is_ignored(score):
     v = score(ev(source="unstop", title="Remote Hiring Hack", mode="online", kind="hackathon", ppi=True,
                  prize_data=True, tech_source=True, team_min=1, team_max=2))
-    assert v.tier == HIGH and v.category == CAT_ONLINE and "team 1–2" in v.reasons
+    assert v.tier == IGNORE
 
 
-def test_hybrid_hackathon_elsewhere_with_online_quiz_first_and_ppi_is_instant(score):
+def test_hybrid_hackathon_elsewhere_with_online_quiz_first_and_ppi_is_ignored(score):
     # BuildSprint (Hyderabad, hybrid, solo): "Round 1 – Online Technical Quiz", finale at the organiser's office.
     bs = next(e for e in unstop.parse(data("unstop.json"))[0] if e.title == "BuildSprint")
     v = score(bs)
-    assert v.tier == HIGH and v.category == CAT_AWAY
-    assert v.reasons[:2] == ["internship/PPO offer", "online round first"] and "solo only" in v.reasons
+    assert v.tier == IGNORE
 
 
 def test_unstop_description_mentioning_internship_season_is_not_an_offer(score):
@@ -83,13 +82,13 @@ def test_offline_hackathon_elsewhere_without_a_screening_round_is_ignored_even_w
     assert e.ppi and score(e).tier == IGNORE
 
 
-def test_offline_hackathon_elsewhere_with_online_round_first_is_kept(score):
+def test_offline_hackathon_elsewhere_with_online_round_first_is_ignored(score):
     # The Forge (Delhi): "Round 1: Online — …", then the shortlisted go to Delhi NCR. No round list here,
     # so the description decides.
     e = forge()
     assert e.screening is None
     v = score(e)
-    assert v.tier == HIGH and v.category == CAT_AWAY and "online round first" in v.reasons
+    assert v.tier == IGNORE
 
 
 def test_offline_hackathon_elsewhere_with_screening_but_nothing_on_offer_is_ignored(score):
@@ -98,11 +97,10 @@ def test_offline_hackathon_elsewhere_with_screening_but_nothing_on_offer_is_igno
     assert v.tier == IGNORE
 
 
-def test_offline_hackathon_elsewhere_with_screening_and_big_prize_goes_to_digest(score):
+def test_offline_hackathon_elsewhere_with_screening_and_big_prize_is_ignored(score):
     v = score(ev(source="unstop", title="Quasar 5.0", city="Mumbai", mode="offline", kind="hackathon",
                  prize_inr=300000, prize_data=True, tech_source=True, screening=True, team_min=2, team_max=4))
-    assert v.tier == DIGEST and v.category == CAT_AWAY
-    assert v.reasons == ["₹3,00,000 prize pool", "online round first", "team 2–4"]
+    assert v.tier == IGNORE
 
 
 def test_hackathon_needing_three_or_more_is_ignored(score):
@@ -139,24 +137,23 @@ def test_event_at_microsoft_office_is_an_office_visit(score):
     assert v.reasons[0] == "at Microsoft office"
 
 
-def test_hackathon_finale_at_a_tech_giant_office_elsewhere_is_an_office_visit(score):
+def test_hackathon_finale_at_a_tech_giant_office_elsewhere_is_ignored(score):
     v = score(ev(source="unstop", title="Build for Bharat", city="Hyderabad", mode="hybrid", kind="hackathon",
                  prize_data=True, tech_source=True, screening=True, team_min=1, team_max=3,
                  description="Round 1 is an online idea submission. The grand finale will be held at Google's Hyderabad office."))
-    assert v.tier == HIGH and v.office == "Google" and v.reasons[0] == "finale at Google office"
-    assert v.category == CAT_OFFICE and "online round first" in v.reasons
+    assert v.tier == IGNORE
 
 
-def test_finale_at_an_office_elsewhere_still_needs_a_screening_round(score):
+def test_finale_at_an_office_elsewhere_is_ignored(score):
     v = score(ev(source="unstop", title="Walk-in Hack", city="Hyderabad", mode="offline", kind="hackathon",
                  prize_data=True, tech_source=True, screening=False, venue="Google, Gachibowli"))
     assert v.tier == IGNORE
 
 
-def test_office_visit_prize_on_an_online_hackathon(score):
+def test_office_visit_prize_does_not_make_an_online_hackathon_local(score):
     v = score(ev(source="unstop", title="Remote Design Sprint", mode="online", kind="hackathon", prize_data=True,
                  tech_source=True, perks="Office visit to Atlassian HQ for the winners / Goodies"))
-    assert v.tier == HIGH and v.office == "Atlassian" and v.reasons[0] == "Atlassian office visit"
+    assert v.tier == IGNORE
 
 
 def test_in_person_event_organised_by_the_company_counts(score):
@@ -170,9 +167,9 @@ def test_student_club_with_a_brand_name_is_not_the_company(score):
     assert not v.office and v.category != CAT_OFFICE
 
 
-def test_online_event_run_by_the_company_is_not_an_office_visit(score):
+def test_online_event_with_bangalore_in_title_and_city_is_ignored(score):
     v = score(ev(title="Gemini API Office Hours Bengaluru", mode="online", org="Google for Developers"))
-    assert v.tier == HIGH and not v.office and "hosted by Google" in v.reasons and v.category == CAT_NET
+    assert v.tier == IGNORE
 
 
 def test_description_naming_a_company_without_its_office_is_not_a_visit(score):
@@ -247,33 +244,19 @@ def test_students_of_your_college_phrasing_is_kept(score):
     assert v.tier != IGNORE and "open to your college only" in v.reasons
 
 
-@pytest.mark.parametrize("plan, screened", [
-    ("Round 1: Online — Open Innovation in Cybersecurity. Round 2: Final Round — Delhi NCR.", True),
-    ("Round 1 – Online Technical Quiz. Grand Finale at our office.", True),
-    ("Round 1 - Ideation Round (Online Abstract). Round 2 is an in-person demo at IIT Bombay.", True),
-    ("Round 1 - Online Submission (Screening). Round 2 - On-Campus Hackathon.", True),
-    ("The Phase I (Idea submission round) is online and Phase II (Hackathon round) is offline.", True),
-    ("Submit your PPT by 5 Dec; shortlisted teams come to campus.", True),
-    ("Applications are reviewed and shortlisted teams will be notified.", False),  # profile review only
-    ("Round 1 starts at 10 AM at the venue, Round 2 after lunch.", False),
-    ("Round 1: On-campus qualifier. Round 2: Online pitch.", False),
-])
-def test_screening_round_phrasings_in_descriptions(score, plan, screened):
-    e = ev(source="devfolio", title="Campus Hack", city="Pune", mode="offline", kind="hackathon", tech_source=True,
-           prize_inr=200000, team_min=2, team_max=4, description=plan)
-    assert (score(e).tier != IGNORE) is screened
-
-
 def test_known_city_takes_precedence_over_the_title(score):
     e = ev(title="Bangalore Builders Meetup", source="meetup", city="Pune", tech_source=True)
     assert score(e).tier == IGNORE
 
 
-def test_unstop_round_plan_past_the_description_cut_still_counts(score):
-    listing = data("unstop.json")
-    o = next(o for o in listing["data"]["data"] if o["title"] == "The Forge")
-    o["details"] = "<p>" + "About the event. " * 120 + "</p><p>Round 1 - Online Submission (Screening): a concept note.</p>"
-    e = next(e for e in unstop.parse(listing)[0] if e.title == "The Forge")
-    assert "Online Submission" not in e.description and "Online Submission" in e.rounds
-    v = score(e)
-    assert v.tier == HIGH and "online round first" in v.reasons
+@pytest.mark.parametrize("city, venue, mode, eligible", [
+    ("", "Workshop Space, Whitefield", "offline", True),
+    ("Bengaluru", "Community Center", "hybrid", True),
+    ("", "", "offline", False),
+    ("", "MG Road", "offline", False),
+    ("Pune", "Workshop Space, Whitefield", "offline", False),
+    ("Bengaluru", "", "online", False),
+])
+def test_location_uses_city_or_venue_even_for_high_priority_events(score, city, venue, mode, eligible):
+    result = score(ev(title="DevFest Bengaluru", city=city, venue=venue, mode=mode, tech_source=True))
+    assert (result.tier == HIGH) is eligible

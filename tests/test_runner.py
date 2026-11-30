@@ -215,16 +215,22 @@ def test_empty_digest_sends_nothing(cfg, seeded):
 
 
 def test_annual_reminder_fires_once_per_threshold(cfg, seeded):
+    cfg = {**cfg, "annual_programs": [
+        {"opens": "09-15", "name": "Bangalore Hack Day", "url": "https://example.org/local", "city": "Bangalore"},
+        {"opens": "09-15", "name": "Remote Hack Day", "url": "https://example.org/remote", "mode": "online"},
+        {"opens": "09-15", "name": "Pune Hack Day", "url": "https://example.org/away", "city": "Pune"},
+    ]}
     hf = datetime(2027, 9, 1, 4, 0, tzinfo=timezone.utc)  # 14 days before Hacktoberfest's 09-15
     body = "\n".join(runner.digest(seeded, cfg, Spy(), hf))
-    assert "Hacktoberfest" in body and "in 14 days" in body
+    assert "Bangalore Hack Day" in body and "in 14 days" in body
+    assert "Remote Hack Day" not in body and "Pune Hack Day" not in body
     assert runner.digest(seeded, cfg, Spy(), hf + timedelta(days=1)) == []
     body = "\n".join(runner.digest(seeded, cfg, Spy(), datetime(2027, 9, 12, 4, 0, tzinfo=timezone.utc)))
-    assert "Hacktoberfest" in body and "in 3 days" in body
+    assert "Bangalore Hack Day" in body and "in 3 days" in body
 
 
 def test_leap_day_reminder_survives_non_leap_years(seeded):
-    cfg = {"annual_programs": [{"opens": "02-29", "name": "Leap Day", "url": "https://example.org/leap"}]}
+    cfg = {"annual_programs": [{"opens": "02-29", "name": "Leap Day", "city": "Bangalore", "url": "https://example.org/leap"}]}
     assert runner.digest(seeded, cfg, Spy(), datetime(2024, 3, 1, tzinfo=timezone.utc)) == []
     body = "\n".join(runner.digest(seeded, cfg, Spy(), datetime(2028, 2, 15, tzinfo=timezone.utc)))
     assert "Leap Day" in body and "in 14 days" in body
@@ -327,15 +333,15 @@ def test_office_visit_section_comes_before_the_new_events(cfg, seeded):
     assert body.index("Office visits") < body.index("Rust Systems Night")
 
 
-def test_out_of_town_hackathon_with_online_first_round_reaches_the_digest(cfg, seeded):
+def test_out_of_town_hackathon_with_online_first_round_is_skipped(cfg, seeded):
     away = Event(source="unstop", native_id="q", title="Quasar 5.0", url="https://unstop.com/q", end=SOON,
                  city="Mumbai", mode="offline", kind="hackathon", prize_inr=300000, prize_data=True,
                  tech_source=True, team_min=2, team_max=4, screening=True,
                  rounds="Round 0 : PPT Submission Round (online) → Final Offline Round : 36 Hour Hackathon (in person)")
-    runner.poll(results(unstop=[away]), seeded, cfg, Spy(), NOW)
-    body = "\n".join(runner.digest(seeded, cfg, Spy(), NOW + timedelta(hours=1)))
-    assert "🧳 <b>Outside Bangalore, online round first</b>" in body and "Quasar 5.0" in body
-    assert "online round first · team 2–4" in body
+    spy = Spy()
+    report = runner.poll(results(unstop=[away]), seeded, cfg, spy, NOW)
+    assert not report.queued and not spy.sent and not seeded["queue"]
+    assert not runner.digest(seeded, cfg, spy, NOW + timedelta(hours=1))
 
 
 def test_event_dropped_by_the_new_rules_leaves_every_digest_list(cfg, seeded):
@@ -353,11 +359,11 @@ def test_event_dropped_by_the_new_rules_leaves_every_digest_list(cfg, seeded):
 def test_long_messages_never_end_on_a_section_header():
     from radar import messages
     lines = ["☀️ <b>Event digest</b>", ""] + [f"• item {i} " + "x" * 300 for i in range(12)] + \
-            ["", "🧳 <b>Outside Bangalore, online round first</b>"] + [f"• away {i} " + "y" * 300 for i in range(6)]
+            ["", "🤝 <b>Big-tech & networking</b>"] + [f"• away {i} " + "y" * 300 for i in range(6)]
     parts = messages.split(lines)
     assert len(parts) >= 2 and all(len(p) <= messages.LIMIT for p in parts)
     assert not any(p.rstrip().splitlines()[-1].startswith("🧳") for p in parts)
-    assert any(p.startswith("🧳 <b>Outside Bangalore") for p in parts[1:])
+    assert any(p.startswith("🤝 <b>Big-tech") for p in parts[1:])
 
 
 def test_round_titles_are_cut_at_a_word():
@@ -403,3 +409,45 @@ def test_existing_alert_silently_establishes_baseline(cfg, seeded):
     rep = runner.poll(results(gdg=[google(venue="New building")]), seeded, cfg, Spy(), NOW)
     assert not rep.corrected
     assert runner.poll(results(gdg=[ev]), seeded, cfg, Spy(), NOW).corrected == [ev.title]
+
+
+def test_digest_requires_saved_bangalore_location_for_every_section(cfg, seeded):
+    local = meetup_ev(native_id="local", title="Local Rust Night", reg_deadline=NOW + timedelta(days=1))
+    legacy = meetup_ev(native_id="legacy", title="Unconfirmed Rust Night", reg_deadline=local.reg_deadline)
+    moved = google(native_id="moved", title="Moved Office Event", reg_deadline=local.reg_deadline)
+    runner.poll(results(meetup=[local, legacy], gdg=[moved]), seeded, cfg, Spy(), NOW)
+    seeded["events"][legacy.id].pop("location")
+    seeded["events"][moved.id]["location"]["city"] = "Hyderabad"
+
+    body = "\n".join(runner.digest(seeded, cfg, Spy(), NOW))
+    assert local.title in body and "Registration closing soon" in body
+    assert legacy.title not in body and moved.title not in body
+    assert not seeded["events"][legacy.id]["queued"]
+
+    runner.poll(results(meetup=[legacy]), seeded, cfg, Spy(), NOW)
+    assert legacy.title in "\n".join(runner.digest(seeded, cfg, Spy(), NOW))
+
+
+def test_event_moving_outside_bangalore_is_hidden_from_followups(cfg, seeded):
+    original = google(reg_deadline=NOW + timedelta(days=1))
+    runner.poll(results(gdg=[original]), seeded, cfg, Spy(), NOW)
+    updated = google(city="Hyderabad", venue="Google Hyderabad", spots_left=8,
+                     reg_deadline=NOW + timedelta(hours=6))
+    spy = Spy()
+    report = runner.poll(results(gdg=[updated]), seeded, cfg, spy, NOW)
+    assert not report.filling and not report.corrected and not spy.sent
+    assert not runner.digest(seeded, cfg, spy, NOW)
+
+
+def test_nonlocal_listing_cannot_supply_priority_or_replace_local_entry(cfg, seeded):
+    local = meetup_ev(title="Rust Systems Night", native_id="local")
+    remote = Event("luma", "away", local.title, "https://luma.com/away", start=local.start,
+                   city="Hyderabad", ppi=True, prize_inr=400000, near_capacity=True)
+    spy = Spy()
+    report = runner.poll(results(luma=[remote], meetup=[local]), seeded, cfg, spy, NOW)
+    assert report.queued == [local.title] and not report.alerted
+    assert list(seeded["events"]) == [local.id]
+
+    runner.poll(results(luma=[remote]), seeded, cfg, spy, NOW)
+    body = "\n".join(runner.digest(seeded, cfg, spy, NOW))
+    assert "Bengaluru" in body and "Hyderabad" not in body

@@ -5,6 +5,7 @@ import pytest
 from radar import __main__ as cli
 from radar import runner
 from radar import state as st
+from radar.models import Event
 from radar.notify import Console
 
 START = datetime(2026, 11, 25, 3, 29, tzinfo=timezone.utc)  # 08:59 IST
@@ -71,6 +72,9 @@ def test_outage_can_deliver_saved_queue(cycle):
     state = st.empty()
     state["queue"] = [{"id": "g", "title": "Rust", "url": "https://meetup.com/rust", "source": "meetup",
                        "category": "Other events"}]
+    state["events"]["g"] = st.new_record(
+        Event("meetup", "g", "Rust", "https://meetup.com/rust", city="Bangalore"), "2026-11-25"
+    )
     st.save(path, state)
     now[0] += timedelta(hours=1)
     outcomes["gdg"] = RuntimeError()

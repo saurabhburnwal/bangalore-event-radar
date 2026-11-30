@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field, replace
 from datetime import date, datetime, timedelta
+from itertools import chain
 
 from . import corrections, health, messages
 from . import state as st
@@ -105,18 +106,24 @@ def _different_listing_source(ev: Event, rid: str, aliases: list[str]) -> bool:
     return not any(key.startswith(prefix) for key in (rid, *aliases))
 
 
-def _known(state: dict, ev: Event, fp: str) -> str:
-    """The state id this event is stored under: exact fingerprint, then a fuzzy cross-site match, else its own id."""
+def _known(state: dict, ev: Event, fp: str, scorer: Scorer) -> str:
+    """Keep exact listing IDs and only match similar titles across local listings."""
     if ev.id in state["events"]:
         return ev.id
     ids = {ev.id, *ev.extra.get("listing_ids", [])}
     for rid, rec in state["events"].items():
         if rid in ids or ids.intersection(rec.get("listing_ids", [])):
             return rid
+    if not scorer.is_local(ev):
+        return ev.id
     rid = state["fps"].get(fp)
     if ev.when and rid in state["events"] and _different_listing_source(ev, rid, state["events"][rid].get("listing_ids", [])):
-        return rid
+        rec = state["events"][rid]
+        if "location" not in rec or scorer.matches_location(**rec["location"]):
+            return rid
     for rid, rec in state["events"].items():
+        if "location" in rec and not scorer.matches_location(**rec["location"]):
+            continue
         if (_different_listing_source(ev, rid, rec.get("listing_ids", []))
                 and st.same_event(ev, rec["title"], rec["source"], parse_dt(rec.get("start") or rec.get("end")))):
             return rid
@@ -155,17 +162,39 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
     def listings(ev):
         return [original[key] for key in (ev.id, *ev.extra.get("listing_ids", [])) if key in original]
 
-    for ev in _merge(results, state):
+    local = {}
+    outside = []
+    for ev in original.values():
+        if scorer.is_local(ev):
+            local.setdefault(ev.source, []).append(ev)
+        else:
+            outside.append(ev)
+
+    local_records = set()
+    for ev in chain(_merge(local, state), outside):
         fp = st.fingerprint(ev)
-        rid = _known(state, ev, fp)
+        rid = _known(state, ev, fp, scorer)
         rec = state["events"].get(rid)
+        v = scorer(ev)
+        if not scorer.is_local(ev):
+            report.scored.append((ev, v))
+            if rec is not None and rid not in local_records:
+                st.refresh(rec, ev, today)
+                rec.pop("office", None)
+                rec.pop("pending_correction", None)
+                if pending.pop(rid, None):
+                    rec["queued"] = False
+            continue
+
+        local_records.add(rid)
         for listing in (ev.id, *ev.extra.get("listing_ids", [])):
             if listing != rid and listing in pending:
                 pending.setdefault(rid, {**pending.pop(listing), "id": rid})
         expired = _expired(now, ev.end or ev.start, ev.reg_deadline)
-        v = scorer(ev)
         observed = listings(ev)
         if rec and rec["alerted"]:
+            if "location" not in rec:
+                rec.pop("pending_correction", None)
             corrections.observe(rec, observed)
         cancelled = bool(rec and rec.get("cancelled"))
         if not rec or not rec["alerted"]:
@@ -211,6 +240,12 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
         elif v.tier == DIGEST and rid in pending:
             pending[rid] = _entry(ev, v, rid)
 
+    for rid in list(pending):
+        rec = state["events"].get(rid, {})
+        if not scorer.matches_location(**rec.get("location", {})):
+            pending.pop(rid)
+            if rec:
+                rec["queued"] = False
     state["queue"] = list(pending.values())
     new_high.sort(key=lambda x: -x[1].score)
 
@@ -249,6 +284,8 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
                 save_deliveries()
 
     for rec in state["events"].values():
+        if not scorer.matches_location(**rec.get("location", {})):
+            rec.pop("pending_correction", None)
         if rec.get("pending_correction") and rec.get("alerted"):
             if _send(notifier, report, messages.correction(rec), https_url(rec["url"], rec["source"])):
                 corrections.delivered(rec)
@@ -280,9 +317,11 @@ def _next_open(month: int, day: int, today: date) -> date | None:
     return None
 
 
-def _due_reminders(cfg: dict, state: dict, today: date) -> tuple[list[tuple[str, dict, date, int]], dict[str, list[str]]]:
+def _due_reminders(cfg: dict, state: dict, today: date, scorer: Scorer) -> tuple[list[tuple[str, dict, date, int]], dict[str, list[str]]]:
     due, keys = [], {}
     for p in cfg.get("annual_programs") or []:
+        if not scorer.matches_location(city=p.get("city", ""), venue=p.get("venue", ""), mode=p.get("mode", "offline")):
+            continue
         try:
             mm, dd = (int(x) for x in str(p["opens"]).split("-"))
             name = p["name"]
@@ -301,10 +340,10 @@ def _due_reminders(cfg: dict, state: dict, today: date) -> tuple[list[tuple[str,
     return due, keys
 
 
-def _upcoming_offices(state: dict, now: datetime) -> list[dict]:
+def _upcoming_offices(events: dict, now: datetime) -> list[dict]:
     """Office-visit events already alerted that haven't started yet, soonest first, for the top of every digest."""
     out = []
-    for rid, rec in state["events"].items():
+    for rid, rec in events.items():
         when = parse_dt(rec.get("start") or rec.get("end"))
         if not rec.get("dropped") and rec.get("office") and rec.get("alerted") and (when is None or when > now):
             out.append({"id": rid, "title": rec["title"], "url": rec["url"], "source": rec["source"], "when": to_iso(when),
@@ -314,10 +353,17 @@ def _upcoming_offices(state: dict, now: datetime) -> list[dict]:
 
 def digest(state: dict, cfg: dict, notifier, now: datetime, checkpoint=None) -> list[str]:
     """Send the daily digest. Returns the messages sent (empty when there was nothing to say)."""
+    scorer = Scorer(cfg)
+    local_events = {rid: rec for rid, rec in state["events"].items()
+                    if scorer.matches_location(**rec.get("location", {}))}
     window = timedelta(hours=(cfg.get("scoring") or {}).get("closing_soon_hours", 72))
     queue = {}
     for q in state["queue"]:
         rec = state["events"].get(q["id"], {})
+        if q["id"] not in local_events:
+            if rec:
+                rec["queued"] = False
+            continue
         if rec.get("dropped") or rec.get("alerted"):
             continue
         when = parse_dt(rec.get("end") or rec.get("start") or q.get("when"))
@@ -333,13 +379,13 @@ def digest(state: dict, cfg: dict, notifier, now: datetime, checkpoint=None) -> 
     delivered = set(delivery.get("keys", [])) if delivery.get("day") == day else set()
     closing = [
         {"id": rid, "title": r["title"], "url": r["url"], "source": r["source"], "reg_deadline": r["reg_deadline"]}
-        for rid, r in state["events"].items()
+        for rid, r in local_events.items()
         if "closing:" + rid not in delivered and (r.get("alerted") or r.get("queued")) and not r.get("dropped")
         and not _expired(now, parse_dt(r.get("end") or r.get("start")))
         and (deadline := parse_dt(r.get("reg_deadline"))) is not None and now < deadline <= now + window
     ]
-    reminders, keys = _due_reminders(cfg, state, today)
-    offices = [o for o in _upcoming_offices(state, now) if "office:" + o["id"] not in delivered]
+    reminders, keys = _due_reminders(cfg, state, today, scorer)
+    offices = [o for o in _upcoming_offices(local_events, now) if "office:" + o["id"] not in delivered]
     if not (queue or closing or reminders or offices):
         return []
     sent = []

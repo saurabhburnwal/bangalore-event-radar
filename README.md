@@ -1,25 +1,22 @@
 # Bangalore Event Radar
 
 Schedules checks of Luma, Meetup, Unstop, Devfolio, Google Developer Groups, Hasgeek and Hackbriven every 10 minutes
-for Bangalore tech events, and tells you on Telegram:
+for tech events with an in-person location in Bangalore, including hybrid events. The radar sends these Telegram updates.
 
 - **🏢 Office visits, right away** — anything that gets you inside a tech giant's office (Google, Microsoft,
-  Atlassian, IBM…): held there, a hackathon finale there (even in another city), an office visit as the prize,
+  Atlassian, IBM…): held there, a hackathon finale there, an office visit as the prize,
   or an in-person event the company itself organises. These also stay listed at the top of every digest until
   they happen.
 - **Right away** — hackathons with an internship / PPI / PPO prize, DevFests, Bangalore hackathons with
   ₹1 lakh+ in prizes, and anything relevant that is **filling fast** (one follow-up when spots run low).
 - **In a 09:00 digest** — every other relevant tech event, grouped into Hackathons / Big-tech &
-  networking / Other / Outside Bangalore / Online, plus registrations closing within 72 hours and reminders
-  before yearly programs (Hacktoberfest, GSoC, Flipkart GRiD…).
+  networking / Other, plus registrations closing within 72 hours and optional reminders for local annual events.
 
 Hackathons are only kept if **you can enter solo or as a pair** (the minimum team size is 2 or less). Unstop,
 Devfolio and Hackbriven list team sizes; for other sites the description is checked ("teams of 3–4"), and if
 it says nothing the event is kept and tagged *team size not listed*.
 
-**Offline hackathons outside Bangalore** are kept only when an **online round comes first** (idea/PPT
-submission, online test…), so you travel only once shortlisted, and only with an internship/PPO, ₹1 lakh+
-in prizes, or an office visit. Plain application/profile review doesn't count as a screening round.
+The location filter uses the listing's city or venue. Online-only events, events outside Bangalore and listings without a confirmed local location are excluded.
 
 It runs free on GitHub Actions, so it keeps working while your laptop is off.
 
@@ -46,7 +43,7 @@ It runs free on GitHub Actions, so it keeps working while your laptop is off.
 ## Tuning
 
 Everything is in [`config.yaml`](config.yaml): the Bangalore area names, big-tech list, prize thresholds,
-keyword lists, which GDG chapters and Luma calendars to follow, and the yearly-program dates. Edit it,
+keyword lists, which GDG chapters and Luma calendars to follow, and optional local annual events. Edit it,
 push, and the next run uses it. The `tests` workflow checks your edit didn't break anything.
 
 Useful switches:
@@ -54,9 +51,7 @@ Useful switches:
 | Want | Change |
 |---|---|
 | A different team size | `my_team_size` (you enter solo or in a team of this many) |
-| Catch more ways of describing an online first round | add a phrase to `screening_keywords` |
 | More/fewer companies counted as tech giants | `big_tech` |
-| Fewer remote alerts | `online_ppi_instant: false` (remote and out-of-town internship hackathons go to the digest) |
 | More/fewer "filling fast" | `filling_spots` |
 | Follow a Luma community | add its `cal-…` id under `sources.luma.calendars` |
 | Silence a kind of event | add a word to `deny_keywords` |

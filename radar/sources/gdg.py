@@ -54,7 +54,7 @@ def build(chapter: dict, e: dict, detail: dict) -> Event:
         title=(e.get("title") or "").strip(),
         url=url,
         start=parse_dt(e.get("start_date")),
-        city=detail.get("city") or chapter.get("city") or "",
+        city=detail.get("city") or e.get("venue_city") or "",
         venue=detail.get("venue", ""),
         mode="online" if "virtual" in etype or "online" in etype else "offline",
         host=chapter.get("title") or "GDG",

@@ -5,7 +5,7 @@
 # So "hacks?" matches "hack" and "hacks", and "ai" does not match "said".
 
 location:
-  # Where an event counts as "in Bangalore". Checked against the city, venue and title.
+  # Where an event counts as "in Bangalore". Checked against the city or venue.
   aliases:
     - bangalore
     - bengaluru
@@ -19,7 +19,6 @@ location:
     - bellandur
     - jayanagar
     - jp nagar
-    - mg road
     - manyata
     - bagmane
     - hebbal
@@ -29,15 +28,12 @@ location:
     - domlur
     - embassy tech village
     - ecospace
-    - outer ring road
     - doopanahalli
     - binnamangala
 
 scoring:
   my_team_size: 2               # you enter solo or in a team of this many: hackathons needing a bigger team are skipped
   high_prize_inr: 100000        # a Bangalore hackathon with at least this much prize money → instant alert
-  min_online_prize_inr: 100000  # an online or out-of-town hackathon with no internship needs this much to reach the digest
-  online_ppi_instant: true      # online/out-of-town hackathons offering an internship/PPO → instant alert (false = digest only)
   filling_spots: 25             # this many spots left or fewer → "filling fast"
   closing_soon_hours: 72        # digest lists events whose registration closes within this window
   usd_inr: 88                   # for prizes listed in dollars
@@ -112,16 +108,6 @@ scoring:
     - user groups?
     - on campus
     - chapters?
-
-  # An offline hackathon outside Bangalore is only kept if an online round comes first, so you travel only
-  # once shortlisted. Unstop and Hackbriven list rounds; when a site lists none (Devfolio, some Unstop events),
-  # the description is checked for these phrases instead.
-  screening_keywords:
-    - online( \w+){0,2} (rounds?|submissions?|assessments?|tests?|quiz|pitch|presentations?|evaluations?|qualifiers?|screening|prelims?|challenge|abstracts?|ideas?|ppts?|proposals?)
-    - (round|stage|phase) ?(1|one|i|0)\W{0,4}online
-    - (idea|ppt|abstract|proposal|project|prototype|video) submissions?( round)?
-    - (screening|qualifier|qualifying|preliminary|elimination) rounds?
-    - submit (your|an?) (idea|ppt|abstract|proposal|presentation)
 
   office_visit_keywords:
     - office visit
@@ -292,30 +278,6 @@ alerts:
   max_instant_per_run: 8   # more than this in one run are bundled into a single message
   source_fail_runs: 6      # warn after this many failed polls in a row
 
-# Yearly programs that are easy to miss. Dates are approximate — the digest reminds you
-# 14 and 3 days before. Update "opens" (MM-DD) once the official dates are announced.
-annual_programs:
-  - name: Google Summer of Code
-    opens: "02-20"
-    url: https://summerofcode.withgoogle.com
-    note: Organisations are announced in late February; contributor applications open in March. Start talking to orgs early.
-  - name: Amazon ML Summer School
-    opens: "06-01"
-    url: https://www.amazon.science/academic-engagements
-    note: Applications usually open in early summer.
-  - name: Flipkart GRiD
-    opens: "07-01"
-    url: https://unstop.com/hackathons?search=flipkart%20grid
-    note: Registrations usually open in July; it carries PPI/PPO offers.
-  - name: Smart India Hackathon
-    opens: "08-15"
-    url: https://sih.gov.in
-    note: College-level internal rounds start around September.
-  - name: Hacktoberfest
-    opens: "09-15"
-    url: https://hacktoberfest.com
-    note: Registration opens in late September; the swag goes to the earliest finishers.
-  - name: Microsoft Imagine Cup
-    opens: "10-01"
-    url: https://imaginecup.microsoft.com
-    note: Registration usually opens in the autumn with a deadline early next year.
+# Optional annual Bangalore event reminders. Set name, opens (MM-DD), url and city or venue.
+# The digest reminds you 14 and 3 days before registration opens.
+annual_programs: []

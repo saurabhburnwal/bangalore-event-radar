@@ -143,5 +143,6 @@ def refresh(rec: dict, ev: Event, today: str) -> None:
         "start": to_iso(ev.start),
         "end": to_iso(ev.end),
         "reg_deadline": to_iso(ev.reg_deadline),
+        "location": {"city": ev.city, "venue": ev.venue, "mode": ev.mode},
         "last_seen": today,
     })

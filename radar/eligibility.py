@@ -64,24 +64,6 @@ def summary(rounds: list[Round], limit: int = 300) -> str:
 
 
 _ROUNDISH = re.compile(r"\b(?:rounds?|prelim\w*|screening|qualif\w*|submission|shortlist\w*|finale|finals?|stages?)\b", re.I)
-_ROUND_NUMBER = re.compile(r"\b(?:round|stage|phase)\s*[-:#]?\s*(\d+|[ivx]+|zero|one|two|three)\b", re.I)
-_IN_PERSON = re.compile(r"\b(?:offline|on[- ]?campus|on[- ]?ground|in[- ]?person|on[- ]?site|at (?:the )?venue)\b", re.I)
-
-
-def first_round_in_person(text: str) -> bool:
-    """Use explicit numbered round descriptions to veto a later online keyword match."""
-    rounds = list(_ROUND_NUMBER.finditer(text))
-    for index, match in enumerate(rounds):
-        number = match.group(1).lower()
-        if number not in ("0", "1", "i", "zero", "one"):
-            continue
-        end = rounds[index + 1].start() if index + 1 < len(rounds) else len(text)
-        description = re.split(r"[.!?;]\s|\n|→", text[match.end():end], maxsplit=1)[0]
-        in_person = _IN_PERSON.search(description)
-        online = _ONLINE.search(description)
-        if in_person and (not online or in_person.start() < online.start()):
-            return True
-    return False
 
 
 def round_sentences(text: str, limit: int = 500) -> str:
