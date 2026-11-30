@@ -1,22 +1,22 @@
 # Bangalore Event Radar
 
 Schedules checks of Luma, Meetup, Unstop, Devfolio, Google Developer Groups, Hasgeek and Hackbriven every 10 minutes
-for tech events with an in-person location in Bangalore, including hybrid events. The radar sends these Telegram updates.
+for online tech events and tech events with an in-person location in Bangalore, including hybrid events. The radar sends these Telegram updates.
 
 - **🏢 Office visits, right away** — anything that gets you inside a tech giant's office (Google, Microsoft,
   Atlassian, IBM…): held there, a hackathon finale there, an office visit as the prize,
   or an in-person event the company itself organises. These also stay listed at the top of every digest until
   they happen.
-- **Right away** — hackathons with an internship / PPI / PPO prize, DevFests, Bangalore hackathons with
+- **Right away** — hackathons with an internship / PPI / PPO prize, DevFests, hackathons with
   ₹1 lakh+ in prizes, and anything relevant that is **filling fast** (one follow-up when spots run low).
 - **In a 09:00 digest** — every other relevant tech event, grouped into Hackathons / Big-tech &
-  networking / Other, plus registrations closing within 72 hours and optional reminders for local annual events.
+  networking / Other / Online, plus registrations closing within 72 hours and optional annual reminders.
 
 Hackathons are only kept if **you can enter solo or as a pair** (the minimum team size is 2 or less). Unstop,
 Devfolio and Hackbriven list team sizes; for other sites the description is checked ("teams of 3–4"), and if
 it says nothing the event is kept and tagged *team size not listed*.
 
-The location filter uses the listing's city or venue. Online-only events, events outside Bangalore and listings without a confirmed local location are excluded.
+The radar accepts confirmed online-only events from any city. In-person and hybrid events need a Bangalore city or venue in the listing.
 
 It runs free on GitHub Actions, so it keeps working while your laptop is off.
 
@@ -43,7 +43,7 @@ It runs free on GitHub Actions, so it keeps working while your laptop is off.
 ## Tuning
 
 Everything is in [`config.yaml`](config.yaml): the Bangalore area names, big-tech list, prize thresholds,
-keyword lists, which GDG chapters and Luma calendars to follow, and optional local annual events. Edit it,
+keyword lists, which GDG chapters and Luma calendars to follow, and optional annual reminders. Edit it,
 push, and the next run uses it. The `tests` workflow checks your edit didn't break anything.
 
 Useful switches:

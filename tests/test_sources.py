@@ -272,3 +272,19 @@ def test_empty_feed_requires_a_valid_listing():
         hackbriven.parse({"message": "temporarily offline"})
     with pytest.raises(SourceError):
         gdg.parse_chapter(text("gdg_event_flutter.html"))
+
+
+@pytest.mark.parametrize("region, mode", [("remote", "online"), ("hybrid", "hybrid"), ("", "")])
+def test_unstop_requires_explicit_remote_format(region, mode):
+    listing = {"data": {"data": [{"id": 1, "title": "Test contest", "region": region}]}}
+    events, _ = unstop.parse(listing)
+    assert events[0].mode == mode
+
+
+def test_hybrid_lists_with_online_word_keep_the_physical_component():
+    listing = data("luma.json")
+    listing["entries"][0]["event"]["location_type"] = "hybrid"
+    assert luma.parse(listing)[0].mode == "hybrid"
+    chapter, events = gdg.parse_chapter(text("gdg.html"))
+    event = dict(events[0], event_type_title="Hybrid (in-person and online)")
+    assert gdg.build(chapter, event, {}).mode == "hybrid"

@@ -18,7 +18,7 @@ class Event:
     end: datetime | None = None
     city: str = ""            # structured city from the source, if it has one
     venue: str = ""
-    mode: str = "offline"     # offline | online | hybrid
+    mode: str = "offline"     # offline | online | hybrid | "" (unknown)
     host: str = ""            # display name: group, community or organiser
     org: str = ""             # organiser names used for big-tech matching (not community groups)
     description: str = ""     # plain text, truncated

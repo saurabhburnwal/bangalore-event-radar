@@ -25,7 +25,7 @@ def venue_key(value: str) -> str:
 def _facts(ev: Event) -> dict:
     facts = {}
     venue = venue_key(ev.venue)
-    if venue and venue not in {"tba", "tbd", "to be announced", "online", venue_key(ev.city)}:
+    if ev.mode != "online" and venue and venue not in {"tba", "tbd", "to be announced", "online", venue_key(ev.city)}:
         facts["venue"] = ev.venue
     if ev.reg_deadline:
         facts["deadline"] = ev.reg_deadline.astimezone(timezone.utc).isoformat()
@@ -36,6 +36,8 @@ def observe(rec: dict, listings: list[Event]) -> None:
     first_observation = "correction_baseline" not in rec
     baseline = rec.setdefault("correction_baseline", {"listing": listings[0].id})
     pending = rec.get("pending_correction", {})
+    if listings[0].mode == "online":
+        pending.pop("venue", None)
     for listing in listings:
         for field, value in _facts(listing).items():
             old = baseline.setdefault(field, {"listing": listing.id, "value": value})

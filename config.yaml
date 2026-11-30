@@ -33,7 +33,7 @@ location:
 
 scoring:
   my_team_size: 2               # you enter solo or in a team of this many: hackathons needing a bigger team are skipped
-  high_prize_inr: 100000        # a Bangalore hackathon with at least this much prize money → instant alert
+  high_prize_inr: 100000        # an eligible hackathon with at least this much prize money → instant alert
   filling_spots: 25             # this many spots left or fewer → "filling fast"
   closing_soon_hours: 72        # digest lists events whose registration closes within this window
   usd_inr: 88                   # for prizes listed in dollars
@@ -278,6 +278,6 @@ alerts:
   max_instant_per_run: 8   # more than this in one run are bundled into a single message
   source_fail_runs: 6      # warn after this many failed polls in a row
 
-# Optional annual Bangalore event reminders. Set name, opens (MM-DD), url and city or venue.
+# Optional annual reminders. Set name, opens (MM-DD), url and either mode: online or a Bangalore city or venue.
 # The digest reminds you 14 and 3 days before registration opens.
 annual_programs: []

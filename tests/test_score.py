@@ -4,7 +4,7 @@ import pytest
 from conftest import data, text
 
 from radar.models import Event
-from radar.score import CAT_HACK, CAT_NET, CAT_OFFICE, DIGEST, HIGH, IGNORE, Scorer
+from radar.score import CAT_HACK, CAT_NET, CAT_OFFICE, CAT_ONLINE, DIGEST, HIGH, IGNORE, Scorer
 from radar.sources import hasgeek, luma, meetup, unstop
 
 T = datetime(2026, 11, 21, 4, 30, tzinfo=timezone.utc)
@@ -48,16 +48,16 @@ def test_okta_developer_connect_goes_to_digest(score):
     assert v.tier == DIGEST
 
 
-def test_online_hackathon_without_offer_is_ignored(score):
+def test_online_hackathon_without_offer_goes_to_online_digest(score):
     v = score(ev(source="unstop", title="Tiny Online Hack", mode="online", kind="hackathon",
                  prize_inr=5000, prize_data=True, tech_source=True))
-    assert v.tier == IGNORE
+    assert v.tier == DIGEST and v.category == CAT_ONLINE
 
 
-def test_online_hackathon_with_structured_ppi_is_ignored(score):
+def test_online_hackathon_with_structured_ppi_alerts(score):
     v = score(ev(source="unstop", title="Remote Hiring Hack", mode="online", kind="hackathon", ppi=True,
                  prize_data=True, tech_source=True, team_min=1, team_max=2))
-    assert v.tier == IGNORE
+    assert v.tier == HIGH and v.category == CAT_ONLINE
 
 
 def test_hybrid_hackathon_elsewhere_with_online_quiz_first_and_ppi_is_ignored(score):
@@ -69,7 +69,8 @@ def test_hybrid_hackathon_elsewhere_with_online_quiz_first_and_ppi_is_ignored(sc
 
 def test_unstop_description_mentioning_internship_season_is_not_an_offer(score):
     eh = next(e for e in unstop.parse(data("unstop.json"))[0] if e.title.startswith("Expanding Horizons 8.0 Chemical"))
-    assert score(eh).tier == IGNORE
+    v = score(eh)
+    assert v.tier == DIGEST and all("internship" not in reason for reason in v.reasons)
 
 
 def forge():
@@ -150,10 +151,10 @@ def test_finale_at_an_office_elsewhere_is_ignored(score):
     assert v.tier == IGNORE
 
 
-def test_office_visit_prize_does_not_make_an_online_hackathon_local(score):
+def test_online_hackathon_stays_in_online_category(score):
     v = score(ev(source="unstop", title="Remote Design Sprint", mode="online", kind="hackathon", prize_data=True,
                  tech_source=True, perks="Office visit to Atlassian HQ for the winners / Goodies"))
-    assert v.tier == IGNORE
+    assert v.tier == DIGEST and v.category == CAT_ONLINE and not v.office
 
 
 def test_in_person_event_organised_by_the_company_counts(score):
@@ -167,9 +168,9 @@ def test_student_club_with_a_brand_name_is_not_the_company(score):
     assert not v.office and v.category != CAT_OFFICE
 
 
-def test_online_event_with_bangalore_in_title_and_city_is_ignored(score):
+def test_online_event_run_by_the_company_is_not_tagged_as_an_office_visit(score):
     v = score(ev(title="Gemini API Office Hours Bengaluru", mode="online", org="Google for Developers"))
-    assert v.tier == IGNORE
+    assert v.category == CAT_ONLINE and not v.office
 
 
 def test_description_naming_a_company_without_its_office_is_not_a_visit(score):
@@ -255,7 +256,10 @@ def test_known_city_takes_precedence_over_the_title(score):
     ("", "", "offline", False),
     ("", "MG Road", "offline", False),
     ("Pune", "Workshop Space, Whitefield", "offline", False),
-    ("Bengaluru", "", "online", False),
+    ("", "", "online", True),
+    ("Pune", "", "online", True),
+    ("Pune", "", "hybrid", False),
+    ("", "", "", False),
 ])
 def test_location_uses_city_or_venue_even_for_high_priority_events(score, city, venue, mode, eligible):
     result = score(ev(title="DevFest Bengaluru", city=city, venue=venue, mode=mode, tech_source=True))

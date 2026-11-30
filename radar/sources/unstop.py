@@ -39,7 +39,9 @@ def parse(data: dict, usd_inr: float = 88) -> tuple[list[Event], int]:
         addr = o.get("address_with_country_logo") or {}
         regn = o.get("regnRequirements") or {}
         prize, ppi, perks = _prize(o.get("prizes"), usd_inr)
-        region = (o.get("region") or "online").lower()
+        region = str(o.get("region") or "").strip().lower()
+        if region in ("remote", "virtual"):
+            region = "online"
         full = html_to_text(o.get("details"), 20000)
         out.append(Event(
             cancelled=confirmed_cancellation(o),
@@ -50,7 +52,7 @@ def parse(data: dict, usd_inr: float = 88) -> tuple[list[Event], int]:
             end=parse_dt(o.get("end_date")),
             city=addr.get("city") or "",
             venue=addr.get("address") or "",
-            mode=region if region in ("online", "offline", "hybrid") else "online",
+            mode=region if region in ("online", "offline", "hybrid") else "",
             host=(o.get("organisation") or {}).get("name") or "",
             org=(o.get("organisation") or {}).get("name") or "",
             description=full[:1500],
@@ -117,7 +119,7 @@ def fetch(http, cfg: dict, cache: dict) -> list[Event]:
             del cache[k]
     budget = cfg.get("details_per_run", 40)
     for e in events:
-        if e.mode == "online":
+        if e.mode not in ("offline", "hybrid"):
             continue
         updated = e.extra.get("updated")
         hit = cache.get(e.native_id)

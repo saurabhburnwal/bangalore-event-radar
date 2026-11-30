@@ -220,10 +220,10 @@ def test_annual_reminder_fires_once_per_threshold(cfg, seeded):
         {"opens": "09-15", "name": "Remote Hack Day", "url": "https://example.org/remote", "mode": "online"},
         {"opens": "09-15", "name": "Pune Hack Day", "url": "https://example.org/away", "city": "Pune"},
     ]}
-    hf = datetime(2027, 9, 1, 4, 0, tzinfo=timezone.utc)  # 14 days before Hacktoberfest's 09-15
+    hf = datetime(2027, 9, 1, 4, 0, tzinfo=timezone.utc)  # 14 days before September 15
     body = "\n".join(runner.digest(seeded, cfg, Spy(), hf))
     assert "Bangalore Hack Day" in body and "in 14 days" in body
-    assert "Remote Hack Day" not in body and "Pune Hack Day" not in body
+    assert "Remote Hack Day" in body and "Pune Hack Day" not in body
     assert runner.digest(seeded, cfg, Spy(), hf + timedelta(days=1)) == []
     body = "\n".join(runner.digest(seeded, cfg, Spy(), datetime(2027, 9, 12, 4, 0, tzinfo=timezone.utc)))
     assert "Bangalore Hack Day" in body and "in 3 days" in body
@@ -451,3 +451,19 @@ def test_nonlocal_listing_cannot_supply_priority_or_replace_local_entry(cfg, see
     runner.poll(results(luma=[remote]), seeded, cfg, spy, NOW)
     body = "\n".join(runner.digest(seeded, cfg, spy, NOW))
     assert "Bengaluru" in body and "Hyderabad" not in body
+
+
+def test_online_and_bangalore_editions_stay_separate_in_digest(cfg, seeded):
+    local = meetup_ev(native_id="local", title="Rust Systems Night")
+    online = Event("luma", "remote", local.title, "https://luma.com/remote", start=local.start,
+                   city="Hyderabad", venue="Hyderabad Office", mode="online", tech_source=True)
+    away = meetup_ev(native_id="away", title="Pune systems meetup", city="Pune", mode="hybrid")
+    feeds = results(luma=[online], meetup=[local, away])
+    report = runner.poll(feeds, seeded, cfg, Spy(), NOW)
+    assert report.queued == [local.title, online.title] and not report.alerted
+    assert len(seeded["queue"]) == 2
+    assert not runner.poll(feeds, seeded, cfg, Spy(), NOW).queued
+
+    sent = "\n".join(runner.digest(seeded, cfg, Spy(), NOW))
+    assert "Online events" in sent and "Bengaluru" in sent
+    assert "Pune" not in sent and "Hyderabad" not in sent

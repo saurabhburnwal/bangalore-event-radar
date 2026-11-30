@@ -47,6 +47,11 @@ def build(chapter: dict, e: dict, detail: dict) -> Event:
     if url.startswith("/"):
         url = BASE + url
     etype = (e.get("event_type_title") or "").lower()
+    mode = "offline"
+    if "hybrid" in etype:
+        mode = "hybrid"
+    elif "virtual" in etype or "online" in etype:
+        mode = "online"
     return Event(
         cancelled=confirmed_cancellation(e),
         source="gdg",
@@ -56,7 +61,7 @@ def build(chapter: dict, e: dict, detail: dict) -> Event:
         start=parse_dt(e.get("start_date")),
         city=detail.get("city") or e.get("venue_city") or "",
         venue=detail.get("venue", ""),
-        mode="online" if "virtual" in etype or "online" in etype else "offline",
+        mode=mode,
         host=chapter.get("title") or "GDG",
         description=detail.get("desc") or html_to_text(e.get("description_short")),
         tech_source=True,

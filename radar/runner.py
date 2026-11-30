@@ -70,8 +70,8 @@ def _merge(results: dict, state: dict) -> list[Event]:
     """Flatten results in source order, dropping repeats of the same event across sites."""
     out: list[Event] = []
     ids: set[str] = set()
-    by_fp: dict[str, Event] = {}
-    by_record: dict[str, Event] = {}
+    by_fp: dict[tuple[str, bool], Event] = {}
+    by_record: dict[tuple[str, bool], Event] = {}
     listings = {listing: rid for rid, rec in state["events"].items()
                 for listing in (rid, *rec.get("listing_ids", []))}
     for name in SOURCES:
@@ -83,16 +83,18 @@ def _merge(results: dict, state: dict) -> list[Event]:
                 continue
             ev = replace(listing, extra={**listing.extra, "listing_ids": list(listing.extra.get("listing_ids", []))})
             ids.add(ev.id)
-            fp = st.fingerprint(ev)
+            online = ev.mode == "online"
+            fp = (st.fingerprint(ev), online)
             rid = listings.get(ev.id)
-            twin = by_record.get(rid) if rid else None
+            twin = by_record.get((rid, online)) if rid else None
             exact = by_fp.get(fp) if ev.when else None
             if twin is None and exact and _different_listing_source(ev, exact.id, exact.extra.get("listing_ids", [])):
                 twin = exact
-            twin = twin or next((k for k in out if _different_listing_source(ev, k.id, k.extra.get("listing_ids", []))
+            twin = twin or next((k for k in out if _same_format(ev, k.mode)
+                                 and _different_listing_source(ev, k.id, k.extra.get("listing_ids", []))
                                  and st.same_event(ev, k.title, k.source, k.when)), None)
             if rid:
-                by_record[rid] = twin or ev
+                by_record[rid, online] = twin or ev
             if twin:
                 st.absorb(twin, ev)
                 continue
@@ -101,28 +103,37 @@ def _merge(results: dict, state: dict) -> list[Event]:
     return out
 
 
+def _same_format(ev: Event, mode: str) -> bool:
+    # Offline and hybrid listings can describe the same physical event.
+    return (ev.mode == "online") == (mode == "online")
+
+
 def _different_listing_source(ev: Event, rid: str, aliases: list[str]) -> bool:
     prefix = ev.source + ":"
     return not any(key.startswith(prefix) for key in (rid, *aliases))
 
 
 def _known(state: dict, ev: Event, fp: str, scorer: Scorer) -> str:
-    """Keep exact listing IDs and only match similar titles across local listings."""
+    """Keep exact listing IDs and only match similar titles across eligible listings of the same format."""
     if ev.id in state["events"]:
         return ev.id
     ids = {ev.id, *ev.extra.get("listing_ids", [])}
     for rid, rec in state["events"].items():
         if rid in ids or ids.intersection(rec.get("listing_ids", [])):
             return rid
-    if not scorer.is_local(ev):
+    if not scorer.location_allowed(ev):
         return ev.id
+
+    def compatible(rec: dict) -> bool:
+        loc = rec.get("location")
+        return not loc or (scorer.matches_location(**loc) and _same_format(ev, loc["mode"]))
+
     rid = state["fps"].get(fp)
-    if ev.when and rid in state["events"] and _different_listing_source(ev, rid, state["events"][rid].get("listing_ids", [])):
-        rec = state["events"][rid]
-        if "location" not in rec or scorer.matches_location(**rec["location"]):
-            return rid
+    if (ev.when and (rec := state["events"].get(rid)) and compatible(rec)
+            and _different_listing_source(ev, rid, rec.get("listing_ids", []))):
+        return rid
     for rid, rec in state["events"].items():
-        if "location" in rec and not scorer.matches_location(**rec["location"]):
+        if not compatible(rec):
             continue
         if (_different_listing_source(ev, rid, rec.get("listing_ids", []))
                 and st.same_event(ev, rec["title"], rec["source"], parse_dt(rec.get("start") or rec.get("end")))):
@@ -162,23 +173,23 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
     def listings(ev):
         return [original[key] for key in (ev.id, *ev.extra.get("listing_ids", [])) if key in original]
 
-    local = {}
-    outside = []
+    eligible = {}
+    excluded_locations = []
     for ev in original.values():
-        if scorer.is_local(ev):
-            local.setdefault(ev.source, []).append(ev)
+        if scorer.location_allowed(ev):
+            eligible.setdefault(ev.source, []).append(ev)
         else:
-            outside.append(ev)
+            excluded_locations.append(ev)
 
-    local_records = set()
-    for ev in chain(_merge(local, state), outside):
+    eligible_records = set()
+    for ev in chain(_merge(eligible, state), excluded_locations):
         fp = st.fingerprint(ev)
         rid = _known(state, ev, fp, scorer)
         rec = state["events"].get(rid)
         v = scorer(ev)
-        if not scorer.is_local(ev):
+        if not scorer.location_allowed(ev):
             report.scored.append((ev, v))
-            if rec is not None and rid not in local_records:
+            if rec is not None and rid not in eligible_records:
                 st.refresh(rec, ev, today)
                 rec.pop("office", None)
                 rec.pop("pending_correction", None)
@@ -186,7 +197,9 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
                     rec["queued"] = False
             continue
 
-        local_records.add(rid)
+        if rid in eligible_records:
+            continue
+        eligible_records.add(rid)
         for listing in (ev.id, *ev.extra.get("listing_ids", [])):
             if listing != rid and listing in pending:
                 pending.setdefault(rid, {**pending.pop(listing), "id": rid})
@@ -354,13 +367,13 @@ def _upcoming_offices(events: dict, now: datetime) -> list[dict]:
 def digest(state: dict, cfg: dict, notifier, now: datetime, checkpoint=None) -> list[str]:
     """Send the daily digest. Returns the messages sent (empty when there was nothing to say)."""
     scorer = Scorer(cfg)
-    local_events = {rid: rec for rid, rec in state["events"].items()
+    eligible_events = {rid: rec for rid, rec in state["events"].items()
                     if scorer.matches_location(**rec.get("location", {}))}
     window = timedelta(hours=(cfg.get("scoring") or {}).get("closing_soon_hours", 72))
     queue = {}
     for q in state["queue"]:
         rec = state["events"].get(q["id"], {})
-        if q["id"] not in local_events:
+        if q["id"] not in eligible_events:
             if rec:
                 rec["queued"] = False
             continue
@@ -379,13 +392,13 @@ def digest(state: dict, cfg: dict, notifier, now: datetime, checkpoint=None) -> 
     delivered = set(delivery.get("keys", [])) if delivery.get("day") == day else set()
     closing = [
         {"id": rid, "title": r["title"], "url": r["url"], "source": r["source"], "reg_deadline": r["reg_deadline"]}
-        for rid, r in local_events.items()
+        for rid, r in eligible_events.items()
         if "closing:" + rid not in delivered and (r.get("alerted") or r.get("queued")) and not r.get("dropped")
         and not _expired(now, parse_dt(r.get("end") or r.get("start")))
         and (deadline := parse_dt(r.get("reg_deadline"))) is not None and now < deadline <= now + window
     ]
     reminders, keys = _due_reminders(cfg, state, today, scorer)
-    offices = [o for o in _upcoming_offices(local_events, now) if "office:" + o["id"] not in delivered]
+    offices = [o for o in _upcoming_offices(eligible_events, now) if "office:" + o["id"] not in delivered]
     if not (queue or closing or reminders or offices):
         return []
     sent = []

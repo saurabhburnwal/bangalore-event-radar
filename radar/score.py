@@ -14,6 +14,7 @@ CAT_OFFICE = "Office visits"
 CAT_HACK = "Hackathons"
 CAT_NET = "Big-tech & networking"
 CAT_OTHER = "Other events"
+CAT_ONLINE = "Online events"
 
 
 @dataclass
@@ -83,9 +84,9 @@ class Scorer:
         self.college = _words(s.get("my_college"))
 
     def matches_location(self, *, city: str = "", venue: str = "", mode: str = "") -> bool:
-        return mode in ("offline", "hybrid") and bool(_find(self.blr, city or venue))
+        return mode == "online" or (mode in ("offline", "hybrid") and bool(_find(self.blr, city or venue)))
 
-    def is_local(self, ev: Event) -> bool:
+    def location_allowed(self, ev: Event) -> bool:
         return self.matches_location(city=ev.city, venue=ev.venue, mode=ev.mode)
 
     def is_filling(self, ev: Event) -> bool:
@@ -133,8 +134,8 @@ class Scorer:
         return None
 
     def __call__(self, ev: Event) -> Verdict:
-        if not self.is_local(ev):
-            return Verdict(IGNORE, ["no confirmed in-person Bangalore location"])
+        if not self.location_allowed(ev):
+            return Verdict(IGNORE, ["requires an online format or a confirmed Bangalore venue"])
 
         s = self.s
         title = ev.title
@@ -170,7 +171,8 @@ class Scorer:
         big = _find(self.big, ev.venue) or org_co or _find(self.at_big, title)
         filling = self.is_filling(ev)
         prize = ev.prize_inr or 0
-        office = self.office(ev)
+        online = ev.mode == "online"
+        office = None if online else self.office(ev)
 
         reasons: list[str] = [office[1]] if office else []
         tech = hack or ev.tech_source or bool(_find(self.tech, blob + " " + ev.host + " " + ev.org))
@@ -179,7 +181,7 @@ class Scorer:
         if hack and offer:
             reasons.append("internship/PPO offer")
         generic_visit = _find(self.office_kw, blob)
-        if generic_visit and not office:
+        if generic_visit and not office and not online:
             reasons.append(generic_visit.lower())
         ht = _find(self.high_title, title)
         if ht:
@@ -193,7 +195,7 @@ class Scorer:
             reasons.append(f"filling fast ({ev.spots_left} spots left)" if ev.spots_left else "filling fast")
             tier = HIGH
         if not reasons:
-            reasons.append("tech event in Bangalore")
+            reasons.append("online tech event" if online else "tech event in Bangalore")
 
         if hack:
             reasons.append(team_label(*team) if team else "team size not listed")
@@ -206,7 +208,9 @@ class Scorer:
         if ev.sold_out:
             reasons.append("full — waitlist only")
 
-        if office:
+        if online:
+            cat = CAT_ONLINE
+        elif office:
             cat = CAT_OFFICE
         elif hack:
             cat = CAT_HACK

@@ -22,7 +22,9 @@ def parse(data: dict) -> list[Event]:
         hosts = [h.get("name") for h in e.get("hosts") or [] if h.get("name")]
         cal_name = "" if cal.get("is_personal") else (cal.get("name") or "")
         org = ", ".join(([cal_name] if cal_name else []) + hosts)
-        loc_type = ev.get("location_type") or "offline"
+        mode = str(ev.get("location_type") or "").strip().lower()
+        if mode in ("virtual", "remote"):
+            mode = "online"
         out.append(Event(
             cancelled=confirmed_cancellation(ev),
             source="luma",
@@ -33,7 +35,7 @@ def parse(data: dict) -> list[Event]:
             end=parse_dt(ev.get("end_at")),
             city=geo.get("city") or "",
             venue=geo.get("address") or geo.get("sublocality") or "",
-            mode="online" if loc_type == "online" else "offline",
+            mode=mode if mode in ("online", "hybrid") else "offline",
             host=cal_name or (hosts[0] if hosts else ""),
             org=org,
             spots_left=ti.get("spots_remaining"),

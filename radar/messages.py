@@ -6,15 +6,15 @@ from datetime import date, datetime
 from html import escape
 
 from .models import Event
-from .score import CAT_HACK, CAT_NET, CAT_OFFICE, CAT_OTHER, Verdict
+from .score import CAT_HACK, CAT_NET, CAT_OFFICE, CAT_ONLINE, CAT_OTHER, Verdict
 from .util import fmt_dt, https_url, parse_dt
 
 LABEL = {
     "luma": "Luma", "meetup": "Meetup", "unstop": "Unstop", "devfolio": "Devfolio",
     "gdg": "GDG", "hasgeek": "Hasgeek", "hackbriven": "Hackbriven",
 }
-CAT_ICON = {CAT_OFFICE: "🏢", CAT_HACK: "🏆", CAT_NET: "🤝", CAT_OTHER: "📌"}
-CAT_ORDER = (CAT_HACK, CAT_NET, CAT_OTHER)  # office visits get their own section on top
+CAT_ICON = {CAT_OFFICE: "🏢", CAT_HACK: "🏆", CAT_NET: "🤝", CAT_OTHER: "📌", CAT_ONLINE: "🌐"}
+CAT_ORDER = (CAT_HACK, CAT_NET, CAT_OTHER, CAT_ONLINE)  # office visits get their own section on top
 LIMIT = 3900  # Telegram allows 4096 characters per message
 
 
