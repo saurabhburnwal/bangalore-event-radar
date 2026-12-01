@@ -248,6 +248,10 @@ scoring:
     - christ \(deemed university\)
 
 sources:
+  fossunited:
+    enabled: true
+  reliefweb:
+    enabled: true
   luma:
     enabled: true
     max_pages: 5       # per discovery feed or community calendar

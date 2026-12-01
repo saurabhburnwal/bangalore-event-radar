@@ -43,7 +43,8 @@ class Http:
         self.retries = retries
         self.deadline = time.monotonic() + budget
         self.s = _SourceSession()
-        self.s.headers.update({"User-Agent": UA, "Accept-Language": "en-IN,en;q=0.9"})
+        if source not in {"fossunited", "reliefweb"}:  # syndicated feeds use the standard HTTP client headers
+            self.s.headers.update({"User-Agent": UA, "Accept-Language": "en-IN,en;q=0.9"})
 
     def __enter__(self) -> Http:
         return self

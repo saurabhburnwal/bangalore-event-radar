@@ -1,6 +1,6 @@
 # Bangalore Event Radar
 
-Schedules checks of Luma, Meetup, Unstop, Devfolio, Google Developer Groups, Hasgeek and Hackbriven every 10 minutes
+Schedules checks of Luma, Meetup, Unstop, Devfolio, Google Developer Groups, Hasgeek, Hackbriven, FOSS United and ReliefWeb every 10 minutes
 for online tech events and tech events with an in-person location in Bangalore, including hybrid events. The radar sends these Telegram updates.
 
 - **🏢 Office visits, right away** — anything that gets you inside a tech giant's office (Google, Microsoft,
@@ -12,7 +12,7 @@ for online tech events and tech events with an in-person location in Bangalore, 
 - **In a 09:00 digest** — every other relevant tech event, grouped into Hackathons / Big-tech &
   networking / Other / Online, plus registrations closing within 72 hours and optional annual reminders.
   A separate **Paid volunteering** section includes local or online volunteer roles when a listing explicitly
-  offers payment, including non-tech events.
+  offers payment, including non-tech events. ReliefWeb adds a volunteer jobs RSS search, and FOSS United adds its upcoming-events feed.
 
 Hackathons are kept if **the minimum team size is four or less**, including events that require three or four people. Unstop,
 Devfolio and Hackbriven list team sizes; for other sites the description is checked ("teams of 3–4"), and if

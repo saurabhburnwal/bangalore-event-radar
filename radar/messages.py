@@ -11,6 +11,7 @@ from .util import fmt_dt, https_url, parse_dt
 
 LABEL = {
     "luma": "Luma", "meetup": "Meetup", "unstop": "Unstop", "devfolio": "Devfolio",
+    "fossunited": "FOSS United", "reliefweb": "ReliefWeb",
     "gdg": "GDG", "hasgeek": "Hasgeek", "hackbriven": "Hackbriven",
 }
 CAT_ICON = {CAT_OFFICE: "🏢", CAT_HACK: "🏆", CAT_VOLUNTEER: "💼", CAT_NET: "🤝", CAT_OTHER: "📌", CAT_ONLINE: "🌐"}
