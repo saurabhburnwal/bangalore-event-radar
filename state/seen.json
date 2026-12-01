@@ -2101,6 +2101,27 @@
    "title": "GRO8 Founder & Funder Mixer",
    "url": "https://luma.com/0zsz1v3c"
   },
+  "luma:evt-jSMIvP682AaW2mD": {
+   "alerted": false,
+   "end": "2026-12-06T14:30:00+00:00",
+   "filling_alerted": false,
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "listing_ids": [
+    "luma:evt-jSMIvP682AaW2mD"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Nirguna Mandir Layout"
+   },
+   "queued": true,
+   "reg_deadline": null,
+   "source": "luma",
+   "start": "2026-12-06T08:30:00+00:00",
+   "title": "Terac Studios: Design Hackathon",
+   "url": "https://luma.com/fd40bcep"
+  },
   "luma:evt-jgJ83EMIpIm5L2j": {
    "alerted": false,
    "end": "2026-11-30T11:30:00+00:00",
@@ -2777,7 +2798,7 @@
    "end": null,
    "filling_alerted": false,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "listing_ids": [
     "meetup:317122826"
    ],
@@ -6642,6 +6663,7 @@
   "systems 25th meetup fireside chat spencer kimball ceo co founder cockroach labs|2026-12-09": "hasgeek:bengalurusystemsmeetup/bengaluru-systems-25th-meetup",
   "tauras by revat crypto trading hackathon prove your edge then trade it live|2027-03-09": "unstop:1820715",
   "tech expo 2027|2027-01-29": "unstop:1771511",
+  "terac studios design hackathon|2026-12-06": "luma:evt-jSMIvP682AaW2mD",
   "thincovation 2026|2026-12-15": "unstop:1821962",
   "trivora|2026-11-23": "unstop:1760462",
   "trivora|2026-12-02": "unstop:1760462",
@@ -6672,8 +6694,8 @@
   "zero trust enclave securing clusters workloads citizen data|2026-12-05": "meetup:317101247"
  },
  "health": {
-  "last_attempt": "2026-12-01T20:02:29+00:00",
-  "last_usable": "2026-12-01T20:02:29+00:00",
+  "last_attempt": "2026-12-01T21:50:50+00:00",
+  "last_usable": "2026-12-01T21:50:50+00:00",
   "polls": [
    "2026-11-25T12:52:05+00:00",
    "2026-11-25T13:02:14+00:00",
@@ -6704,52 +6726,53 @@
    "2026-11-30T14:15:16+00:00",
    "2026-12-01T02:45:14+00:00",
    "2026-12-01T19:59:28+00:00",
-   "2026-12-01T20:02:29+00:00"
+   "2026-12-01T20:02:29+00:00",
+   "2026-12-01T21:50:50+00:00"
   ],
   "sources": {
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-01T20:02:29+00:00",
+    "last_usable": "2026-12-01T21:50:50+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-01T20:02:29+00:00",
+    "last_usable": "2026-12-01T21:50:50+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 1,
-    "last_usable": "2026-12-01T20:02:29+00:00",
+    "last_usable": "2026-12-01T21:50:50+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-01T20:02:29+00:00",
+    "last_usable": "2026-12-01T21:50:50+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-01T20:02:29+00:00",
+    "last_usable": "2026-12-01T21:50:50+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 62,
-    "last_usable": "2026-12-01T20:02:29+00:00",
+    "events": 64,
+    "last_usable": "2026-12-01T21:50:50+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-01T20:02:29+00:00",
+    "last_usable": "2026-12-01T21:50:50+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-01T20:02:29+00:00",
+    "last_usable": "2026-12-01T21:50:50+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 178,
-    "last_usable": "2026-12-01T20:02:29+00:00",
+    "last_usable": "2026-12-01T21:50:50+00:00",
     "outcome": "complete"
    }
   },
@@ -7245,6 +7268,22 @@
    "when": "2026-12-09T00:00:00+05:30",
    "when_label": "Wed 9 Dec",
    "where": "The Banyan Grand Ballroom, Banyan Grand Ballroom, Slohh by Roach Bengaluru"
+  },
+  {
+   "category": "Hackathons",
+   "id": "luma:evt-jSMIvP682AaW2mD",
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "score": 10.0,
+   "source": "luma",
+   "title": "Terac Studios: Design Hackathon",
+   "url": "https://luma.com/fd40bcep",
+   "when": "2026-12-06T08:30:00+00:00",
+   "when_label": "Sun 6 Dec · 14:00 IST",
+   "where": "Nirguna Mandir Layout, Bengaluru"
   }
  ],
  "reminders": {},
