@@ -4,7 +4,7 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass, field
 
-from .eligibility import team_from_text, team_label
+from .eligibility import team_from_text, team_label, volunteer_pay
 from .models import Event
 from .util import inr
 
@@ -12,6 +12,7 @@ HIGH, DIGEST, IGNORE = "HIGH", "DIGEST", "IGNORE"
 
 CAT_OFFICE = "Office visits"
 CAT_HACK = "Hackathons"
+CAT_VOLUNTEER = "Paid volunteering"
 CAT_NET = "Big-tech & networking"
 CAT_OTHER = "Other events"
 CAT_ONLINE = "Online events"
@@ -141,10 +142,6 @@ class Scorer:
         title = ev.title
         blob = " ".join([ev.title, ev.description, ev.perks])
 
-        denied = _find(self.deny, title)
-        if denied:
-            return Verdict(IGNORE, [f"ignored word: {denied}"])
-
         m = self.restricted.search(ev.description) if self.restricted and ev.description else None
         mine_only = False
         if m:
@@ -156,13 +153,22 @@ class Scorer:
             else:
                 return Verdict(IGNORE, [f"restricted: {m.group(0)}"])
 
+        pay = volunteer_pay(title, ev.description, ev.perks)
+        if pay:
+            return Verdict(DIGEST, [pay], CAT_VOLUNTEER)
+        if pay == "":
+            return Verdict(IGNORE, ["volunteer pay unconfirmed"])
+
+        denied = _find(self.deny, title)
+        if denied:
+            return Verdict(IGNORE, [f"ignored word: {denied}"])
+
         hack = ev.kind == "hackathon" or bool(_find(self.hack, title))
 
-        # Team size: you enter solo or as a pair, so skip hackathons that need a bigger team.
         team = None
         if hack:
-            team = (ev.team_min, ev.team_max) if ev.team_min else team_from_text(" ".join([ev.description, ev.rounds]))
-            if team and team[0] > s.get("my_team_size", 2):
+            team = (ev.team_min, ev.team_max) if ev.team_min else team_from_text(" ".join([title, ev.description, ev.rounds]))
+            if team and team[0] > s.get("my_team_size", 4):
                 return Verdict(IGNORE, [f"needs a team of {team[0]}+"])
 
         offer_text = " ".join([ev.title, ev.perks] + ([] if ev.prize_data else [ev.description]))

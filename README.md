@@ -11,8 +11,10 @@ for online tech events and tech events with an in-person location in Bangalore, 
   ₹1 lakh+ in prizes, and anything relevant that is **filling fast** (one follow-up when spots run low).
 - **In a 09:00 digest** — every other relevant tech event, grouped into Hackathons / Big-tech &
   networking / Other / Online, plus registrations closing within 72 hours and optional annual reminders.
+  A separate **Paid volunteering** section includes local or online volunteer roles when a listing explicitly
+  offers payment, including non-tech events.
 
-Hackathons are only kept if **you can enter solo or as a pair** (the minimum team size is 2 or less). Unstop,
+Hackathons are kept if **the minimum team size is four or less**, including events that require three or four people. Unstop,
 Devfolio and Hackbriven list team sizes; for other sites the description is checked ("teams of 3–4"), and if
 it says nothing the event is kept and tagged *team size not listed*.
 

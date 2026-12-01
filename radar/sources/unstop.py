@@ -1,6 +1,8 @@
 """Unstop: public opportunity search API, open hackathons only, plus each in-person event's round list (cached)."""
 from __future__ import annotations
 
+import re
+
 from ..eligibility import Round, has_screening, round_sentences, summary
 from ..corrections import confirmed_cancellation
 from ..models import Event
@@ -10,6 +12,10 @@ from ..util import html_to_text, parse_dt, parse_int
 API = "https://unstop.com/api/public/opportunity/search-result?opportunity=hackathons&oppstatus=open&per_page=30&page={page}"
 DETAIL = "https://unstop.com/api/public/competition/{id}"
 DETAIL_CACHE_VERSION = 1
+_PHYSICAL = r"(?:offline|in[- ]person|on[- ](?:campus|site|ground))"
+_REQUIRED_ATTENDANCE = re.compile(
+    rf"\b(?:must|are required to)\s+(?:attend|participate in)\s+(?:the |an? )?{_PHYSICAL}\s+(?:round|final|hackathon)\b"
+    rf"|\b(?:round \d+|the final round|the finale)\s+will (?:take place|be (?:held|conducted))\s+{_PHYSICAL}\b", re.I)
 
 
 def _prize(prizes: list, usd_inr: float) -> tuple[int, bool, str]:
@@ -43,6 +49,8 @@ def parse(data: dict, usd_inr: float = 88) -> tuple[list[Event], int]:
         if region in ("remote", "virtual"):
             region = "online"
         full = html_to_text(o.get("details"), 20000)
+        if region == "online" and _REQUIRED_ATTENDANCE.search(full):
+            region = "hybrid"
         out.append(Event(
             cancelled=confirmed_cancellation(o),
             source="unstop",

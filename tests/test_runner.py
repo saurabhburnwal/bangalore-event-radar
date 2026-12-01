@@ -169,7 +169,7 @@ def test_queue_refreshes_and_withdraws_under_a_second_source_id(cfg, seeded):
     runner.poll(results(unstop=[second]), seeded, cfg, Spy(), NOW)
     queued, = seeded["queue"]
     assert queued["id"] == first.id and queued["url"] == second.url
-    second.team_min = 4
+    second.team_min = 5
     runner.poll(results(unstop=[second]), seeded, cfg, Spy(), NOW)
     assert seeded["queue"] == [] and seeded["events"][first.id]["dropped"]
 
@@ -350,7 +350,7 @@ def test_event_dropped_by_the_new_rules_leaves_every_digest_list(cfg, seeded):
                  reg_deadline=NOW + timedelta(hours=30))
     runner.poll(results(unstop=[hack]), seeded, cfg, Spy(), NOW)
     assert seeded["queue"]
-    hack.team_min, hack.team_max = 3, 4  # now we know it needs three people
+    hack.team_min, hack.team_max = 5, 6  # larger than the configured team
     runner.poll(results(unstop=[hack]), seeded, cfg, Spy(), NOW)
     assert seeded["queue"] == [] and seeded["events"]["unstop:sf"]["dropped"]
     assert runner.digest(seeded, cfg, Spy(), NOW + timedelta(hours=1)) == []

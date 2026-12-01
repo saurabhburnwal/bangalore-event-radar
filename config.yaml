@@ -32,7 +32,7 @@ location:
     - binnamangala
 
 scoring:
-  my_team_size: 2               # you enter solo or in a team of this many: hackathons needing a bigger team are skipped
+  my_team_size: 4               # largest team you can form
   high_prize_inr: 100000        # an eligible hackathon with at least this much prize money → instant alert
   filling_spots: 25             # this many spots left or fewer → "filling fast"
   closing_soon_hours: 72        # digest lists events whose registration closes within this window
@@ -211,7 +211,7 @@ scoring:
     - cxo
     - panel
 
-  # Titles with any of these are always ignored.
+  # Ignore these event titles. Explicitly paid volunteer work is handled separately.
   deny_keywords:
     - quiz\w*
     - walking
@@ -232,7 +232,6 @@ scoring:
     - call for (proposals|submissions|talks|papers|data problems)
     - cfp
     - sponsor
-    - volunteer
     - webinar
 
   # Descriptions with any of these are ignored: events closed to outsiders.

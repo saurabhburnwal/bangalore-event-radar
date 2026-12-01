@@ -127,3 +127,39 @@ def team_label(lo: int, hi: int | None) -> str:
     if lo == hi:
         return f"team of {lo}"
     return f"team {lo}–{hi}"
+
+
+_VOLUNTEER = r"\bvolunteer(?:s|ing)?\b"
+_VOLUNTEER_TITLE = re.compile(_VOLUNTEER, re.I)
+_AMOUNT = r"(?:₹|\$|INR\s*|Rs\.?\s*)\s*[1-9][\d,]*(?:\.\d+)?"
+_STIPEND = r"(?:stipend|honorarium)"
+_PAID_ROLE = re.compile(
+    rf"\bpaid[ -](?:event\s+)?{_VOLUNTEER}|{_VOLUNTEER}\s*\(paid\)"
+    rf"|{_VOLUNTEER}\s+(?:will be|are)\s+paid\b(?:\s+{_AMOUNT})?"
+    rf"|{_VOLUNTEER}\s+(?:(?:will\s+)?(?:receive|get|earn)|are offered)\s+(?:an?\s+)?"
+    rf"(?:{_STIPEND}\b(?:\s+of\s+{_AMOUNT})?|{_AMOUNT})"
+    rf"|{_VOLUNTEER}\s*[:,—–-]\s*{_AMOUNT}", re.I)
+_ROLE_PAY_FIELD = re.compile(
+    rf"(?:^|[.\n|;•]\s*)(?:an?\s+)?(?:{_STIPEND}|pay(?: rate)?)\s*(?:[:–-]|\bof\b)\s*{_AMOUNT}"
+    r"(?:\s*(?:/|per)\s*(?:day|shift|hour))?", re.I)
+_NO_PAY = re.compile(
+    r"\bunpaid\b|\b(?:no|without|not)\s+(?:a\s+)?(?:pay(?:ment)?|stipend|honorarium|compensation|paid)\b"
+    r"|\b(?:paid|stipend(?: of)?)\s*[:–-]?\s*(?:₹|INR|Rs\.?|\$)\s*0\b"
+    r"|\b(?:stipend|honorarium|payment)\s+(?:is\s+)?not\b"
+    r"|\bpaid (?:in|with) (?:kind|swag|food|meals?|vouchers?|tickets?|merchandise)\b"
+    r"|\bpaid (?:only )?(?:for )?(?:travel|expenses?|reimbursements?)\b"
+    r"|\b(?:travel|expenses?) (?:reimbursement|allowance) only\b", re.I)
+
+
+def volunteer_pay(title: str, description: str, perks: str) -> str | None:
+    """Return payment evidence, an empty string for an unconfirmed role, or None for other events."""
+    role_title = bool(_VOLUNTEER_TITLE.search(title))
+    text = "\n".join((title, description, perks))
+    offer = _PAID_ROLE.search(text)
+    if not role_title and not offer:
+        return None
+    if _NO_PAY.search(text):
+        return ""
+    field = _ROLE_PAY_FIELD.search(text) if role_title else None
+    evidence = field or offer
+    return " ".join(evidence.group().lstrip(".\n|;• ").split()) if evidence else ""

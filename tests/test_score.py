@@ -4,7 +4,7 @@ import pytest
 from conftest import data, text
 
 from radar.models import Event
-from radar.score import CAT_HACK, CAT_NET, CAT_OFFICE, CAT_ONLINE, DIGEST, HIGH, IGNORE, Scorer
+from radar.score import CAT_HACK, CAT_NET, CAT_OFFICE, CAT_ONLINE, CAT_VOLUNTEER, DIGEST, HIGH, IGNORE, Scorer
 from radar.sources import hasgeek, luma, meetup, unstop
 
 T = datetime(2026, 11, 21, 4, 30, tzinfo=timezone.utc)
@@ -43,6 +43,30 @@ def test_walking_club_is_ignored(score):
     assert score(walking).tier == IGNORE
 
 
+@pytest.mark.parametrize("title, description, evidence", [
+    ("Paid event volunteers for a music festival", "", "Paid event volunteers"),
+    ("Volunteer at the festival", "Stipend: ₹1,000 per shift", "₹1,000 per shift"),
+    ("Volunteer opportunity", "A stipend of ₹900 per day will be provided.", "₹900 per day"),
+    ("Join the event crew", "Volunteers will receive a stipend of ₹800.", "₹800"),
+])
+def test_paid_volunteering_in_digest(score, title, description, evidence):
+    for location in ({"mode": "online"}, {"city": "Bengaluru"}):
+        v = score(ev(title=title, description=description, **location))
+        assert (v.tier, v.category) == (DIGEST, CAT_VOLUNTEER)
+        assert evidence in v.reasons[0]
+    assert score(ev(title=title, description=description, city="Mumbai")).tier == IGNORE
+
+
+@pytest.mark.parametrize("details", [
+    "Unpaid position. Paid tickets available.", "Pay a ₹500 registration fee.",
+    "Travel reimbursement only, plus meals.", "Winners receive a ₹10,000 prize.",
+    "Speaker stipend: ₹1000.", "Volunteers will be paid in swag.",
+    "Volunteers will be paid travel expenses.", "Volunteers will receive a stipend of ₹0.",
+])
+def test_volunteering_requires_compensation_for_role(score, details):
+    assert score(ev(title="Event volunteers", mode="online", description=details, tech_source=True)).tier == IGNORE
+
+
 def test_okta_developer_connect_goes_to_digest(score):
     v = score(ev(title="Okta Developer Connect Bengaluru", city="Bengaluru", org="Okta for Developers"))
     assert v.tier == DIGEST
@@ -65,6 +89,19 @@ def test_hybrid_hackathon_elsewhere_with_online_quiz_first_and_ppi_is_ignored(sc
     bs = next(e for e in unstop.parse(data("unstop.json"))[0] if e.title == "BuildSprint")
     v = score(bs)
     assert v.tier == IGNORE
+
+
+@pytest.mark.parametrize("city,description,eligible", [
+    ("Nagpur", "Round 2 will be conducted offline at SVPCET, Nagpur.", False),
+    ("", "Participants must attend the on-campus round.", False),
+    ("Bengaluru", "The finale will be held in person.", True),
+    ("Nagpur", "Participants may attend an optional on-campus meetup.", True),
+])
+def test_unstop_online_label_with_physical_round(score, city, description, eligible):
+    listing = {"id": 1, "title": "Hackathon", "region": "online", "details": description,
+               "address_with_country_logo": {"city": city}}
+    events, _ = unstop.parse({"data": {"data": [listing]}})
+    assert (score(events[0]).tier != IGNORE) == eligible
 
 
 def test_unstop_description_mentioning_internship_season_is_not_an_offer(score):
@@ -104,14 +141,15 @@ def test_offline_hackathon_elsewhere_with_screening_and_big_prize_is_ignored(sco
     assert v.tier == IGNORE
 
 
-def test_hackathon_needing_three_or_more_is_ignored(score):
+def test_hackathon_needing_five_is_ignored(score):
     v = score(ev(source="unstop", title="StarForge", city="Bangalore", mode="offline", kind="hackathon",
-                 prize_inr=65000, prize_data=True, tech_source=True, team_min=3, team_max=4))
-    assert v.tier == IGNORE and v.reasons == ["needs a team of 3+"]
+                 prize_inr=65000, prize_data=True, tech_source=True, team_min=5, team_max=6))
+    assert v.tier == IGNORE and v.reasons == ["needs a team of 5+"]
 
 
-def test_solo_and_pairs_only_hackathons_are_kept(score):
-    for lo, hi, label in ((1, 1, "solo only"), (2, 2, "team of 2"), (1, 4, "team 1–4"), (2, 5, "team 2–5")):
+def test_hackathons_with_an_achievable_team_size_are_kept(score):
+    for lo, hi, label in ((1, 1, "solo only"), (2, 2, "team of 2"), (1, 4, "team 1–4"),
+                          (2, 5, "team 2–5"), (3, 4, "team 3–4"), (4, 4, "team of 4")):
         v = score(ev(source="unstop", title="Some Hack", city="Bangalore", kind="hackathon", tech_source=True,
                      prize_data=True, team_min=lo, team_max=hi))
         assert v.tier != IGNORE and label in v.reasons
@@ -120,7 +158,7 @@ def test_solo_and_pairs_only_hackathons_are_kept(score):
 def test_team_size_from_the_description_when_the_site_has_none(score):
     big_team = score(ev(source="meetup", title="Weekend Hackathon", city="Bengaluru",
                         description="Form teams of 3-4 members and build for 24 hours."))
-    assert big_team.tier == IGNORE and big_team.reasons == ["needs a team of 3+"]
+    assert big_team.tier == DIGEST and "team 3–4" in big_team.reasons
     unknown = score(ev(title="AI Tools that Earn: a hackathon by Apify", city="Bengaluru"))
     assert unknown.tier != IGNORE and "team size not listed" in unknown.reasons
 
