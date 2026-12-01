@@ -329,23 +329,26 @@ def test_luma_keeps_readable_events_when_pagination_stalls(next_page):
     assert source_status("luma", batch)[0] == "partial"
 
 
-def test_hackbriven_follows_later_pages_in_both_phases():
+@pytest.mark.parametrize("limit", [1, 2])
+def test_hackbriven_respects_page_limit_in_both_phases(cfg, limit):
     pages = {}
     for phase in ("upcoming", "ongoing"):
-        for index in (1, 2):
+        for index in range(1, limit + 1):
             url = hackbriven.API.format(phase=phase, page=index)
             pages[url] = {"events": [{"slug": f"{phase}-{index}"}], "hasMore": index == 1}
     http = FakeHttp(pages)
-    batch = hackbriven.fetch(http, {}, {})
-    assert {ev.native_id for ev in batch} == {"upcoming-1", "upcoming-2", "ongoing-1", "ongoing-2"}
+    options = cfg["sources"]["hackbriven"] if limit == 1 else {"max_pages": limit}
+    batch = hackbriven.fetch(http, options, {})
+    assert len(batch) == 2 * limit
     assert http.calls == list(pages) and not batch.failures
 
 
-def test_unstop_reads_open_listings_beyond_the_old_page_limit(cfg):
+def test_unstop_caps_open_listings_at_ten_pages(cfg):
     pages = {
         unstop.API.format(page=index): {"data": {"last_page": 12, "data": [{"id": index, "region": "online"}]}}
         for index in range(1, 13)
     }
     http = FakeHttp(pages)
     batch = unstop.fetch(http, cfg["sources"]["unstop"], {})
-    assert len(batch) == 12 and http.calls == list(pages)
+    assert len(batch) == 10 and http.calls == list(pages)[:10]
+    assert not batch.failures

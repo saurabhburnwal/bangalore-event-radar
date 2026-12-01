@@ -84,7 +84,7 @@ def parse(data: dict) -> list[Event]:
 
 def fetch(http, cfg: dict, cache: dict) -> list[Event]:
     batch = ListingBatch()
-    limit = max(1, cfg.get("max_pages", 5))
+    limit = max(1, cfg.get("max_pages", 1))
     for phase in ("upcoming", "ongoing"):
         for page in range(1, limit + 1):
             has_more = False

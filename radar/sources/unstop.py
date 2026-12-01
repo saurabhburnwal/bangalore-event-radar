@@ -101,7 +101,7 @@ def parse_detail(data: dict) -> dict:
 def fetch(http, cfg: dict, cache: dict) -> list[Event]:
     usd = cfg.get("usd_inr", 88)
     events = ListingBatch()
-    last = max(1, cfg.get("max_pages", 20))
+    last = max(1, cfg.get("max_pages", 10))
     for page in range(1, last + 1):
         if page > last:
             break

@@ -83,7 +83,7 @@ python -m pytest -q
 
 - Events announced only on LinkedIn, X, Instagram or WhatsApp groups aren't covered.
 - Discovery has no fixed date cutoff. It depends on which future listings the feeds expose.
-- Luma reads up to five pages of the city feed and of each configured community calendar, plus the Bengaluru AI and Tech category listings. Unstop reads up to 20 pages of 30 open hackathons. Hackbriven reads up to five pages of 50 for each of its upcoming and ongoing feeds. A feed can return fewer listings.
+- Luma reads up to five pages of the city feed and of each configured community calendar, plus the Bengaluru AI and Tech category listings. Unstop reads up to 10 pages of 30 open hackathons. Hackbriven reads one page of up to 50 listings per phase across its upcoming and ongoing feeds. A feed can return fewer listings.
 - GitHub can delay or drop scheduled runs. Manually run the `poll` workflow on the default branch for an on-demand check.
 - Yearly-program dates are approximate; update them in config once the official dates are out.
 
