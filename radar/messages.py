@@ -13,6 +13,7 @@ LABEL = {
     "luma": "Luma", "meetup": "Meetup", "unstop": "Unstop", "devfolio": "Devfolio",
     "fossunited": "FOSS United", "reliefweb": "ReliefWeb",
     "gdg": "GDG", "hasgeek": "Hasgeek", "hackbriven": "Hackbriven",
+    "googlealerts": "Google Alerts",
 }
 CAT_ICON = {CAT_OFFICE: "🏢", CAT_HACK: "🏆", CAT_VOLUNTEER: "💼", CAT_NET: "🤝", CAT_OTHER: "📌", CAT_ONLINE: "🌐"}
 CAT_ORDER = (CAT_HACK, CAT_VOLUNTEER, CAT_NET, CAT_OTHER, CAT_ONLINE)  # office visits get their own section on top
@@ -123,6 +124,15 @@ def source_down(name: str, runs: int, err: str) -> str:
 
 def source_up(name: str) -> str:
     return f"✅ <b>Radar:</b> {LABEL.get(name, name)} is working again."
+
+
+def alert_leads(leads: list[tuple[Event, list[str]]]) -> list[Page]:
+    lines = [("🔎 <b>New Google Alerts matches</b>\nCheck availability and details on the listing.", "")]
+    for event, reasons in leads:
+        site = "My Event Mitra" if event.kind == "volunteer" else "Devpost"
+        detail = " · ".join([site, *reasons])
+        lines.append((_line(event.title, event.url, "", detail), event.native_id))
+    return _pages(lines)
 
 
 def digest(queue: list[dict], closing: list[dict], reminders: list[tuple[str, dict, date, int]], today: datetime,

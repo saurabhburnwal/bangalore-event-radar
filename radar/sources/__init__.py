@@ -1,10 +1,12 @@
 """Source registry. Each module has fetch(http, cfg, cache) -> list[Event]."""
 from __future__ import annotations
 
+import os
+
 from concurrent.futures import ThreadPoolExecutor
 
 from ..http import Http
-from . import devfolio, fossunited, gdg, hackbriven, hasgeek, luma, meetup, reliefweb, unstop
+from . import devfolio, fossunited, gdg, googlealerts, hackbriven, hasgeek, luma, meetup, reliefweb, unstop
 
 # Order matters for de-duplication: when two sources list the same event, the earlier one wins.
 SOURCES = {
@@ -17,16 +19,19 @@ SOURCES = {
     "hasgeek": hasgeek,
     "fossunited": fossunited,
     "reliefweb": reliefweb,
+    "googlealerts": googlealerts,
 }
 
 # Sources that can legitimately list zero events; an empty result there is not a breakage.
-MAY_BE_EMPTY = {"gdg", "hackbriven", "fossunited", "reliefweb"}
+MAY_BE_EMPTY = {"gdg", "hackbriven", "fossunited", "reliefweb", "googlealerts"}
 
 
 def collect(cfg: dict, cache: dict) -> dict[str, list | Exception]:
     """Fetch every enabled source in parallel. A failing source returns its exception instead of raising."""
     scfg = cfg.get("sources") or {}
     names = [n for n in SOURCES if (scfg.get(n) or {}).get("enabled", True)]
+    if "googlealerts" in names and not os.environ.get(googlealerts.ENV, "").strip():
+        names.remove("googlealerts")
     for n in names:
         cache.setdefault(n, {})
 

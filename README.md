@@ -58,6 +58,18 @@ Useful switches:
 | Follow a Luma community | add its `cal-…` id under `sources.luma.calendars` |
 | Silence a kind of event | add a word to `deny_keywords` |
 
+## Google Alerts for Devpost and My Event Mitra
+
+1. Edit each alert at [Google Alerts](https://www.google.com/alerts). Under **Deliver to**, select **RSS feed** and save.
+2. Copy the addresses from the RSS icons next to the alerts. Run `gh secret set GOOGLE_ALERT_FEEDS` in this repository
+   and paste both addresses, separated by a space, at the prompt.
+3. Run `gh workflow run poll.yml --ref main` for the first check. Subsequent polls check the feeds on the regular schedule.
+
+The radar sends new matches as Telegram leads to verify. Search snippets must mention Bengaluru or an online hackathon,
+and Bengaluru volunteer listings must show an explicit pay offer. Hackathons with a stated minimum above your configured
+team size are skipped. Lead messages ask you to check availability and the remaining details on the event page.
+The feed URLs stay in the GitHub secret. The public state stores delivery hashes and dates for these leads.
+
 ## Commands
 
 ```sh

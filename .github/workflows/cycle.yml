@@ -10,6 +10,8 @@ on:
         required: true
       TELEGRAM_CHAT_ID:
         required: true
+      GOOGLE_ALERT_FEEDS:
+        required: false
 
 jobs:
   cycle:
@@ -38,6 +40,7 @@ jobs:
           TRIGGER: ${{ inputs.trigger }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GOOGLE_ALERT_FEEDS: ${{ secrets.GOOGLE_ALERT_FEEDS }}
         run: python -m radar cycle "$TRIGGER"
       - name: Render the public status snapshot
         if: ${{ always() && hashFiles('state/status.json') != '' }}

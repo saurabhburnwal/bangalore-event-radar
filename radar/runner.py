@@ -9,7 +9,7 @@ from . import corrections, health, messages
 from . import state as st
 from .models import Event
 from .score import DIGEST, HIGH, IGNORE, Scorer, Verdict
-from .sources import SOURCES
+from .sources import SOURCES, googlealerts
 from .util import IST, https_url, parse_dt, to_iso
 
 
@@ -156,6 +156,27 @@ def _expired(now: datetime, *dates: datetime | None) -> bool:
     return any(dt is not None and dt <= now for dt in dates)
 
 
+def _send_alert_leads(leads: list[Event], state: dict, cfg: dict, notifier, report: PollReport,
+                      now: datetime, checkpoint) -> None:
+    cache = state["cache"].setdefault("googlealerts", {})
+    cutoff = (now.date() - timedelta(days=90)).isoformat()
+    delivered = {key: seen for key, seen in cache.items() if seen >= cutoff}
+    state["cache"]["googlealerts"] = delivered
+    max_team = (cfg.get("scoring") or {}).get("my_team_size", 4)
+    pending = [(lead, reasons) for lead in leads if lead.native_id not in delivered
+               and (reasons := googlealerts.evidence(lead, max_team))]
+    if not pending:
+        return
+    titles = {lead.native_id: lead.title for lead, _ in pending}
+    for page in messages.alert_leads(pending):
+        if not _send(notifier, report, page.text):
+            break
+        delivered.update(dict.fromkeys(page.keys, now.date().isoformat()))
+        report.alerted.extend(titles[key] for key in page.keys)
+        if checkpoint:
+            checkpoint()
+
+
 def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpoint=None) -> PollReport:
     report = PollReport(first_run=not state.get("initialized"))
     scorer = Scorer(cfg)
@@ -168,7 +189,8 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
 
     new_high: list[tuple[Event, Verdict, str]] = []
     newly_filling: list[tuple[Event, str]] = []
-    original = {e.id: e for batch in results.values() if isinstance(batch, list) for e in batch}
+    original = {e.id: e for name, batch in results.items() if name != "googlealerts" and isinstance(batch, list)
+                for e in batch}
 
     def listings(ev):
         return [original[key] for key in (ev.id, *ev.extra.get("listing_ids", [])) if key in original]
@@ -314,6 +336,9 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
     state["queue"] = [q for rid, q in pending.items()
                       if not state["events"].get(rid, {}).get("alerted") and not state["events"].get(rid, {}).get("dropped")]
     _prune(state, now)
+    leads = results.get("googlealerts")
+    if isinstance(leads, list):
+        _send_alert_leads(leads, state, cfg, notifier, report, now, checkpoint)
     return report
 
 

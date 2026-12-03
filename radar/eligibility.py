@@ -140,7 +140,7 @@ _PAID_ROLE = re.compile(
     rf"(?:{_STIPEND}\b(?:\s+of\s+{_AMOUNT})?|{_AMOUNT})"
     rf"|{_VOLUNTEER}\s*[:,—–-]\s*{_AMOUNT}", re.I)
 _ROLE_PAY_FIELD = re.compile(
-    rf"(?:^|[.\n|;•]\s*)(?:an?\s+)?(?:{_STIPEND}|pay(?: rate)?)\s*(?:[:–-]|\bof\b)\s*{_AMOUNT}"
+    rf"(?:^|[.\n|;•]\s*)(?:an?\s+)?(?:{_STIPEND}|pay(?: rate)?)\s*(?:[:–-]|\b(?:of|is)\b)\s*{_AMOUNT}"
     r"(?:\s*(?:/|per)\s*(?:day|shift|hour))?", re.I)
 _NO_PAY = re.compile(
     r"\bunpaid\b|\b(?:no|without|not)\s+(?:a\s+)?(?:pay(?:ment)?|stipend|honorarium|compensation|paid)\b"

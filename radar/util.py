@@ -12,6 +12,7 @@ _NEXT_DATA = re.compile(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', re.S)
 _TAGS = re.compile(r"<[^>]+>")
 _WS = re.compile(r"\s+")
 _DOMAINS = {
+    "googlealerts": {"www.google.com", "google.com"},
     "fossunited": {"fossunited.org", "www.fossunited.org"},
     "reliefweb": {"reliefweb.int"},
     "luma": {"api.lu.ma", "lu.ma", "luma.com", "www.luma.com"},
