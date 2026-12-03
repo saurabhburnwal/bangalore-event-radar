@@ -1,6 +1,6 @@
 # Bangalore Event Radar status
 
-Latest poll on **2 Dec 2026, 21:32 IST**. Last usable poll on **2 Dec 2026, 21:32 IST**.
+Latest poll on **3 Dec 2026, 08:28 IST**. Last usable poll on **3 Dec 2026, 08:28 IST**.
 
 Coverage and freshness below are measured at the latest poll. Open the downloaded dashboard to see current freshness, including while workflows are idle.
 
@@ -12,15 +12,15 @@ Coverage and freshness below are measured at the latest poll. Open the downloade
 
 | Source | Latest attempt | Listings | Last usable check (IST) | Freshness at poll |
 | --- | --- | ---: | --- | --- |
-| devfolio | complete | 24 | 2 Dec 2026, 21:32 | Fresh |
-| fossunited | complete | 12 | 2 Dec 2026, 21:32 | Fresh |
-| gdg | complete | 1 | 2 Dec 2026, 21:32 | Fresh |
-| hackbriven | complete | 1 | 2 Dec 2026, 21:32 | Fresh |
-| hasgeek | complete | 9 | 2 Dec 2026, 21:32 | Fresh |
-| luma | complete | 63 | 2 Dec 2026, 21:32 | Fresh |
-| meetup | complete | 18 | 2 Dec 2026, 21:32 | Fresh |
-| reliefweb | complete | 0 | 2 Dec 2026, 21:32 | Fresh |
-| unstop | complete | 184 | 2 Dec 2026, 21:32 | Fresh |
+| devfolio | complete | 24 | 3 Dec 2026, 08:28 | Fresh |
+| fossunited | complete | 11 | 3 Dec 2026, 08:28 | Fresh |
+| gdg | complete | 1 | 3 Dec 2026, 08:28 | Fresh |
+| hackbriven | complete | 1 | 3 Dec 2026, 08:28 | Fresh |
+| hasgeek | complete | 9 | 3 Dec 2026, 08:28 | Fresh |
+| luma | complete | 65 | 3 Dec 2026, 08:28 | Fresh |
+| meetup | complete | 18 | 3 Dec 2026, 08:28 | Fresh |
+| reliefweb | complete | 0 | 3 Dec 2026, 08:28 | Fresh |
+| unstop | complete | 183 | 3 Dec 2026, 08:28 | Fresh |
 
 A feed is stale after 60 minutes. A partial result includes the listings from the pages that loaded.
 
