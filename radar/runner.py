@@ -156,7 +156,7 @@ def _prune(state: dict, now: datetime, past_days: int = 90) -> None:
                         "title", "url", "source", "listing_ids", "start", "end", "reg_deadline",
                         "location", "host", "org", "kind", "category", "tier", "score",
                         "reasons", "topics", "prize_inr", "ppi", "perks", "team_min", "team_max",
-                        "rounds", "office", "first_seen", "last_seen",
+                        "rounds", "summary", "office", "first_seen", "last_seen",
                     ) if k in rec
                 }
             del state["events"][eid]

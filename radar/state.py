@@ -129,6 +129,13 @@ def absorb(primary: Event, dup: Event) -> None:
         listings.append(dup.id)
 
 
+def _clip_summary(text: str, limit: int = 280) -> str:
+    clean = " ".join((text or "").split())
+    if len(clean) <= limit:
+        return clean
+    return clean[:limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:-–") + "…"
+
+
 def new_record(ev: Event, today: str, verdict=None) -> dict:
     rec = {"first_seen": today, "alerted": False, "filling_alerted": False, "queued": False}
     refresh(rec, ev, today, verdict)
@@ -154,6 +161,7 @@ def refresh(rec: dict, ev: Event, today: str, verdict=None) -> None:
         "team_min": ev.team_min,
         "team_max": ev.team_max,
         "rounds": ev.rounds,
+        "summary": _clip_summary(ev.description) or rec.get("summary", ""),
         "sold_out": ev.sold_out,
         "last_seen": today,
     })

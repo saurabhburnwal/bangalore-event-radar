@@ -1,6 +1,7 @@
 """Tests for topic tagging, past-event retention, static catalog export, and web bundle build."""
 import json
 from datetime import datetime, timedelta, timezone
+from xml.etree import ElementTree as ET
 
 from radar import __main__ as cli
 from radar import runner, state as st, web
@@ -130,8 +131,54 @@ def test_cli_web_builds_static_bundle(tmp_path):
     st.save(state_path, state)
     rc = cli.main(["--state", str(state_path), "web", "--out", str(out_dir)])
     assert rc == 0
-    for name in ("index.html", "styles.css", "app.js", "metrics.mjs", "data/catalog.json", "data/status.json"):
+    for name in ("index.html", "feed.xml", "data/catalog.json", "data/status.json"):
         assert (out_dir / name).exists()
+    assets = list((out_dir / "assets").glob("*"))
+    assert any(p.suffix == ".js" for p in assets) and any(p.suffix == ".css" for p in assets)
     catalog = json.loads((out_dir / "data/catalog.json").read_text(encoding="utf-8"))
     assert len(catalog["events"]) == 1
+    assert catalog["events"][0]["area"] == "HSR Layout"
     assert (tmp_path / "catalog.json").exists()
+    rss = ET.fromstring((out_dir / "feed.xml").read_text(encoding="utf-8"))
+    assert rss.tag == "rss" and rss.find("./channel/item/title").text == "Bengaluru AI Agents Hack"
+
+
+def test_build_catalog_strips_college_tags_and_backfills_cache(cfg):
+    state = st.empty()
+    state["cache"] = {
+        "devfolio": {
+            "legacy": {"prize_inr": 250000, "team_min": 2, "team_max": 4, "desc": "Build AI tools at Indiranagar."}
+        },
+        "unstop": {
+            "99": {"rounds": "Online Quiz → Offline Finale"}
+        },
+    }
+    state["events"] = {
+        "devfolio:legacy": {
+            "title": "Open Campus Hack",
+            "url": "https://legacy.devfolio.co/",
+            "source": "devfolio",
+            "start": (NOW + timedelta(days=2)).isoformat(),
+            "location": {"city": "Bengaluru", "venue": "Indiranagar", "mode": "offline"},
+            "listing_ids": ["devfolio:legacy", "unstop:99"],
+            "reasons": ["tech event in Bangalore", "at your college"],
+        },
+        "meetup:private": {
+            "title": "Private College Only Hack",
+            "url": "https://meetup.com/private",
+            "source": "meetup",
+            "start": (NOW + timedelta(days=3)).isoformat(),
+            "location": {"city": "Bengaluru", "venue": "Campus", "mode": "offline"},
+            "reasons": ["open to your college only"],
+        },
+    }
+    catalog = web.build_catalog(state, cfg, NOW)
+    assert [e["id"] for e in catalog["events"]] == ["devfolio:legacy"]
+    ev = catalog["events"][0]
+    assert ev["reasons"] == ["tech event in Bangalore"]
+    assert ev["prize_inr"] == 250000
+    assert ev["team_min"] == 2 and ev["team_max"] == 4
+    assert ev["rounds"] == "Online Quiz → Offline Finale"
+    assert "Build AI tools" in ev["summary"]
+    assert ev["area"] == "Indiranagar"
+    assert "Indiranagar" in catalog["areas"]

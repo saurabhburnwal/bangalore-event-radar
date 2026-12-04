@@ -1,9 +1,25 @@
 {
  "annual_programs": [],
+ "areas": [
+  "BTM Layout",
+  "Bagmane",
+  "Bellandur",
+  "Binnamangala",
+  "Doopanahalli",
+  "Embassy Tech Village",
+  "HSR Layout",
+  "Indiranagar",
+  "Koramangala",
+  "Manyata",
+  "Marathahalli",
+  "Whitefield",
+  "Yelahanka"
+ ],
  "closing_soon_hours": 72,
  "events": [
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-06-26T23:59:00+05:30",
@@ -31,6 +47,7 @@
     "devpost"
    ],
    "start": "2026-11-04T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -44,6 +61,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-24T23:59:00+05:30",
@@ -71,6 +89,7 @@
     "devpost"
    ],
    "start": "2026-11-05T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -84,6 +103,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-17T17:30:00+00:00",
@@ -111,6 +131,7 @@
     "hackerearth"
    ],
    "start": "2026-11-07T13:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -124,6 +145,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-15T23:59:00+05:30",
@@ -151,6 +173,7 @@
     "devpost"
    ],
    "start": "2026-11-08T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -162,6 +185,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-07T23:59:00+05:30",
@@ -189,6 +213,7 @@
     "devpost"
    ],
    "start": "2026-11-10T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -203,6 +228,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-07T23:59:00+05:30",
@@ -230,6 +256,7 @@
     "devpost"
    ],
    "start": "2026-11-10T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -244,44 +271,7 @@
   },
   {
    "archived": false,
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-13T23:59:00+05:30",
-   "filling": false,
-   "first_seen": "2026-12-04",
-   "host": "Girls Who Code",
-   "id": "devpost:32072",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Girls Who Code",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-13T23:59:00+05:30",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devpost",
-   "sources": [
-    "devpost"
-   ],
-   "start": "2026-11-10T00:00:00+05:30",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "InnovateHER Hackathon: Girls Who Code",
-   "topics": [],
-   "url": "https://hackathon-girls-who-code.devpost.com/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-10T23:59:00+05:30",
@@ -309,6 +299,7 @@
     "devpost"
    ],
    "start": "2026-11-10T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -320,6 +311,47 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-13T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-04",
+   "host": "Girls Who Code",
+   "id": "devpost:32072",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Girls Who Code",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-13T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-11-10T00:00:00+05:30",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "InnovateHER Hackathon: Girls Who Code",
+   "topics": [],
+   "url": "https://hackathon-girls-who-code.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-08T23:59:00+05:30",
@@ -347,6 +379,7 @@
     "devpost"
    ],
    "start": "2026-11-11T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -358,6 +391,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-11T23:59:00+05:30",
@@ -385,6 +419,7 @@
     "devpost"
    ],
    "start": "2026-11-11T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -399,6 +434,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-11T23:59:00+05:30",
@@ -426,6 +462,7 @@
     "devpost"
    ],
    "start": "2026-11-11T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -439,44 +476,7 @@
   },
   {
    "archived": false,
-   "category": "Online events",
-   "city": "",
-   "end": "2027-01-25T23:59:00+05:30",
-   "filling": false,
-   "first_seen": "2026-12-04",
-   "host": "VidOpt LLC",
-   "id": "devpost:32141",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "VidOpt LLC",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2027-01-25T23:59:00+05:30",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devpost",
-   "sources": [
-    "devpost"
-   ],
-   "start": "2026-11-15T00:00:00+05:30",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "unihacks",
-   "topics": [],
-   "url": "https://unihacks-youth.devpost.com/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-02-15T23:59:00+05:30",
@@ -504,6 +504,7 @@
     "devpost"
    ],
    "start": "2026-11-15T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -518,6 +519,47 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-25T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-04",
+   "host": "VidOpt LLC",
+   "id": "devpost:32141",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "VidOpt LLC",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2027-01-25T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-11-15T00:00:00+05:30",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "unihacks",
+   "topics": [],
+   "url": "https://unihacks-youth.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-12T23:59:00+05:30",
@@ -545,6 +587,7 @@
     "devpost"
    ],
    "start": "2026-11-17T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -558,6 +601,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-02-01T23:59:00+05:30",
@@ -585,6 +629,7 @@
     "devpost"
    ],
    "start": "2026-11-18T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -599,6 +644,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-04T23:59:00+05:30",
@@ -626,6 +672,7 @@
     "devpost"
    ],
    "start": "2026-11-19T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -640,6 +687,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "TERI, Bangalore and online",
    "end": "2026-12-13T00:00:00+05:30",
@@ -666,6 +714,7 @@
     "hasgeek"
    ],
    "start": "2026-11-20T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -679,6 +728,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-20T23:59:00+05:30",
@@ -706,6 +756,7 @@
     "devpost"
    ],
    "start": "2026-11-23T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -719,84 +770,7 @@
   },
   {
    "archived": false,
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-31T23:59:00+05:30",
-   "filling": false,
-   "first_seen": "2026-12-04",
-   "host": "elite coders",
-   "id": "devpost:32267",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "elite coders",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-31T23:59:00+05:30",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devpost",
-   "sources": [
-    "devpost"
-   ],
-   "start": "2026-11-29T00:00:00+05:30",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Global Open source competition (Elite Coders Winter of Code)",
-   "topics": [
-    "Open Source"
-   ],
-   "url": "https://ecwoc.devpost.com/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-18T23:59:00+05:30",
-   "filling": false,
-   "first_seen": "2026-12-04",
-   "host": "GlobalInnovationLeague",
-   "id": "devpost:32265",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "GlobalInnovationLeague",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-18T23:59:00+05:30",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devpost",
-   "sources": [
-    "devpost"
-   ],
-   "start": "2026-11-29T00:00:00+05:30",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Innovate for Impact",
-   "topics": [],
-   "url": "https://innovate-for-impact-32265.devpost.com/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-05T23:59:00+05:30",
@@ -824,6 +798,7 @@
     "devpost"
    ],
    "start": "2026-11-29T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -837,6 +812,89 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-18T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-04",
+   "host": "GlobalInnovationLeague",
+   "id": "devpost:32265",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "GlobalInnovationLeague",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-18T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-11-29T00:00:00+05:30",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Innovate for Impact",
+   "topics": [],
+   "url": "https://innovate-for-impact-32265.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-31T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-04",
+   "host": "elite coders",
+   "id": "devpost:32267",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "elite coders",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-31T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-11-29T00:00:00+05:30",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Global Open source competition (Elite Coders Winter of Code)",
+   "topics": [
+    "Open Source"
+   ],
+   "url": "https://ecwoc.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-19T23:59:00+05:30",
@@ -864,6 +922,7 @@
     "devpost"
    ],
    "start": "2026-11-30T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -875,6 +934,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-11-30T11:30:00+00:00",
@@ -899,6 +959,7 @@
     "luma"
    ],
    "start": "2026-11-30T04:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -912,6 +973,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-11-30T10:29:00+05:30",
@@ -936,6 +998,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -949,6 +1012,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-11-30T12:30:00+00:00",
@@ -973,6 +1037,7 @@
     "luma"
    ],
    "start": "2026-11-30T09:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -986,6 +1051,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": null,
@@ -1010,6 +1076,7 @@
     "meetup"
    ],
    "start": "2026-11-30T18:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1023,6 +1090,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-07T23:59:00+05:30",
@@ -1047,6 +1115,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1058,6 +1127,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": null,
@@ -1082,6 +1152,7 @@
     "meetup"
    ],
    "start": "2026-11-30T19:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1095,6 +1166,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-25T23:59:00+05:30",
@@ -1122,6 +1194,7 @@
     "devpost"
    ],
    "start": "2026-12-01T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -1135,6 +1208,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-07T23:59:00+05:30",
@@ -1162,6 +1236,7 @@
     "devpost"
    ],
    "start": "2026-12-01T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -1176,6 +1251,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-28T23:59:00+05:30",
@@ -1203,6 +1279,7 @@
     "devpost"
    ],
    "start": "2026-12-01T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1216,6 +1293,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-31T12:01:00+05:30",
@@ -1240,6 +1318,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1251,6 +1330,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-10T23:59:00+05:30",
@@ -1275,6 +1355,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1286,6 +1367,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-01T08:32:22+05:30",
@@ -1310,6 +1392,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1321,6 +1404,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": null,
@@ -1345,6 +1429,7 @@
     "meetup"
    ],
    "start": "2026-12-01T09:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1358,6 +1443,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-01T09:00:00+00:00",
@@ -1382,6 +1468,7 @@
     "luma"
    ],
    "start": "2026-12-01T04:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1395,6 +1482,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
    "end": "2026-12-01T11:00:00+00:00",
@@ -1419,6 +1507,7 @@
     "luma"
    ],
    "start": "2026-12-01T07:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1430,6 +1519,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": null,
@@ -1454,6 +1544,7 @@
     "meetup"
    ],
    "start": "2026-12-01T12:30:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1467,6 +1558,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-01T16:20:00+05:30",
@@ -1491,6 +1583,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1502,6 +1595,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-01T14:30:00+00:00",
@@ -1526,6 +1620,7 @@
     "luma"
    ],
    "start": "2026-12-01T12:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1539,6 +1634,7 @@
   },
   {
    "archived": false,
+   "area": "Doopanahalli",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-01T15:30:00+00:00",
@@ -1563,6 +1659,7 @@
     "luma"
    ],
    "start": "2026-12-01T12:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1576,6 +1673,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-04T23:59:00+05:30",
@@ -1603,6 +1701,7 @@
     "devpost"
    ],
    "start": "2026-12-02T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1616,6 +1715,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-15T09:06:16+05:30",
@@ -1640,6 +1740,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1653,6 +1754,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-14T10:00:20+05:30",
@@ -1677,6 +1779,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1688,6 +1791,7 @@
   },
   {
    "archived": false,
+   "area": "Bellandur",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-02T16:30:00+00:00",
@@ -1712,6 +1816,7 @@
     "luma"
    ],
    "start": "2026-12-02T11:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1725,6 +1830,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-02T15:00:00+00:00",
@@ -1749,6 +1855,7 @@
     "luma"
    ],
    "start": "2026-12-02T12:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1762,6 +1869,7 @@
   },
   {
    "archived": false,
+   "area": "Koramangala",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-02T15:30:00+00:00",
@@ -1786,6 +1894,7 @@
     "luma"
    ],
    "start": "2026-12-02T12:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1797,6 +1906,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bangalore Urban",
    "end": "2026-12-02T18:29:00+05:30",
@@ -1821,6 +1931,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1832,6 +1943,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-14T22:08:33+05:30",
@@ -1856,6 +1968,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1867,6 +1980,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-04T12:01:00+05:30",
@@ -1891,6 +2005,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1902,6 +2017,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": null,
@@ -1926,6 +2042,7 @@
     "meetup"
    ],
    "start": "2026-12-02T21:30:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1937,6 +2054,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-04T18:01:00+05:30",
@@ -1961,6 +2079,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -1972,6 +2091,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-03T12:00:00+00:00",
@@ -1996,6 +2116,7 @@
     "luma"
    ],
    "start": "2026-12-03T05:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2009,6 +2130,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-04T18:00:00+05:30",
@@ -2033,6 +2155,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2044,6 +2167,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-03T14:00:00+00:00",
@@ -2068,6 +2192,7 @@
     "luma"
    ],
    "start": "2026-12-03T12:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2082,6 +2207,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-07T23:59:00+05:30",
@@ -2109,6 +2235,7 @@
     "devpost"
    ],
    "start": "2026-12-04T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2122,6 +2249,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-02-12T23:59:00+05:30",
@@ -2149,6 +2277,7 @@
     "devpost"
    ],
    "start": "2026-12-04T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2162,6 +2291,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-24T23:59:00+05:30",
@@ -2189,6 +2319,7 @@
     "devpost"
    ],
    "start": "2026-12-04T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2202,6 +2333,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-13T22:00:00+05:30",
@@ -2226,6 +2358,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2237,6 +2370,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-04T14:15:00+00:00",
@@ -2261,6 +2395,7 @@
     "devfolio"
    ],
    "start": "2026-12-04T02:15:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2272,6 +2407,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": null,
@@ -2296,6 +2432,7 @@
     "meetup"
    ],
    "start": "2026-12-04T11:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2309,6 +2446,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": null,
@@ -2333,6 +2471,7 @@
     "meetup"
    ],
    "start": "2026-12-04T11:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2346,6 +2485,7 @@
   },
   {
    "archived": false,
+   "area": "HSR Layout",
    "category": "Other events",
    "city": "Bangalore",
    "end": "2026-12-04T12:30:00+05:30",
@@ -2370,6 +2510,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2381,6 +2522,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-17T00:00:27+05:30",
@@ -2405,6 +2547,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2416,6 +2559,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-04T14:00:00+00:00",
@@ -2440,6 +2584,7 @@
     "luma"
    ],
    "start": "2026-12-04T12:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2454,6 +2599,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-04T15:30:00+00:00",
@@ -2478,6 +2624,7 @@
     "luma"
    ],
    "start": "2026-12-04T12:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2491,6 +2638,7 @@
   },
   {
    "archived": false,
+   "area": "Doopanahalli",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-04T14:30:00+00:00",
@@ -2515,6 +2663,7 @@
     "luma"
    ],
    "start": "2026-12-04T12:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2528,6 +2677,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-04T14:30:00+00:00",
@@ -2552,6 +2702,7 @@
     "luma"
    ],
    "start": "2026-12-04T12:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2565,6 +2716,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-04T15:30:00+00:00",
@@ -2589,6 +2741,7 @@
     "luma"
    ],
    "start": "2026-12-04T12:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2603,6 +2756,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-04T13:30:00+00:00",
@@ -2627,6 +2781,7 @@
     "luma"
    ],
    "start": "2026-12-04T12:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2640,6 +2795,7 @@
   },
   {
    "archived": false,
+   "area": "Koramangala",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-04T15:00:00+00:00",
@@ -2664,6 +2820,7 @@
     "luma"
    ],
    "start": "2026-12-04T13:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2677,6 +2834,7 @@
   },
   {
    "archived": false,
+   "area": "Indiranagar",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-04T14:00:00+00:00",
@@ -2701,6 +2859,7 @@
     "luma"
    ],
    "start": "2026-12-04T13:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2712,6 +2871,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": null,
@@ -2736,6 +2896,7 @@
     "meetup"
    ],
    "start": "2026-12-04T19:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2749,6 +2910,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-04T15:15:00+00:00",
@@ -2773,6 +2935,7 @@
     "luma"
    ],
    "start": "2026-12-04T13:45:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -2787,6 +2950,7 @@
   },
   {
    "archived": false,
+   "area": "Yelahanka",
    "category": "Hackathons",
    "city": "Yelahanka",
    "end": "2026-12-04T23:59:00+05:30",
@@ -2814,6 +2978,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 3,
    "tier": "HIGH",
@@ -2830,6 +2995,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-20T00:00:00+05:30",
@@ -2858,6 +3024,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 5,
    "team_min": 1,
    "tier": "HIGH",
@@ -2873,6 +3040,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-06T23:59:00+05:30",
@@ -2900,6 +3068,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -2914,6 +3083,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-11T15:08:05+05:30",
@@ -2942,6 +3112,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 2,
    "tier": "HIGH",
@@ -2958,6 +3129,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "Bhilai",
    "end": "2027-02-06T16:01:00+05:30",
@@ -2985,6 +3157,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 2,
    "tier": "DIGEST",
@@ -2996,6 +3169,7 @@
   },
   {
    "archived": false,
+   "area": "Bellandur",
    "category": "Office visits",
    "city": "Bengaluru",
    "end": null,
@@ -3022,6 +3196,7 @@
     "meetup"
    ],
    "start": "2026-12-05T08:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -3033,6 +3208,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Office visits",
    "city": "Bengaluru",
    "end": "2026-12-05T07:30:00+00:00",
@@ -3059,6 +3235,7 @@
     "luma"
    ],
    "start": "2026-12-05T03:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -3072,6 +3249,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Office visits",
    "city": "Bengaluru",
    "end": null,
@@ -3099,6 +3277,7 @@
     "gdg"
    ],
    "start": "2026-12-05T03:30:00+00:00",
+   "summary": "Welcome to DevFest Bengaluru 2026 Organised by GDG Bengaluru , where code meets creativity, architectures evolve into possibilities, AI moves from experimentation to implementation, and developers come together to solve problems that matter. DevFest brings together developers…",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -3113,6 +3292,7 @@
   },
   {
    "archived": false,
+   "area": "Bagmane",
    "category": "Office visits",
    "city": "Bangalore",
    "end": null,
@@ -3140,6 +3320,7 @@
     "meetup"
    ],
    "start": "2026-12-05T09:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -3156,6 +3337,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": null,
@@ -3180,6 +3362,7 @@
     "meetup"
    ],
    "start": "2026-12-05T09:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -3191,6 +3374,7 @@
   },
   {
    "archived": false,
+   "area": "Marathahalli",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-05T07:00:00+00:00",
@@ -3217,6 +3401,7 @@
     "luma"
    ],
    "start": "2026-12-05T04:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -3231,6 +3416,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-05T08:30:00+00:00",
@@ -3257,6 +3443,7 @@
     "luma"
    ],
    "start": "2026-12-05T04:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -3270,6 +3457,7 @@
   },
   {
    "archived": false,
+   "area": "Manyata",
    "category": "Other events",
    "city": "Bengaluru",
    "end": null,
@@ -3294,6 +3482,7 @@
     "meetup"
    ],
    "start": "2026-12-05T10:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -3308,6 +3497,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-05T08:30:00+00:00",
@@ -3336,6 +3526,7 @@
     "meetup"
    ],
    "start": "2026-12-05T05:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -3350,6 +3541,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-05T09:30:00+00:00",
@@ -3377,6 +3569,7 @@
     "luma"
    ],
    "start": "2026-12-05T05:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -3391,6 +3584,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": null,
@@ -3418,6 +3612,7 @@
     "meetup"
    ],
    "start": "2026-12-05T11:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -3433,6 +3628,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-05T07:30:00+00:00",
@@ -3460,6 +3656,7 @@
     "luma"
    ],
    "start": "2026-12-05T06:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -3473,6 +3670,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": null,
@@ -3499,6 +3697,7 @@
     "meetup"
    ],
    "start": "2026-12-05T12:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -3514,6 +3713,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Office visits",
    "city": "Bengaluru",
    "end": "2026-12-05T11:30:00+00:00",
@@ -3540,6 +3740,7 @@
     "luma"
    ],
    "start": "2026-12-05T08:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -3553,6 +3754,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-05T10:30:00+00:00",
@@ -3568,8 +3770,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (5 spots left)",
-    "at your college"
+    "filling fast (5 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -3580,6 +3781,7 @@
     "luma"
    ],
    "start": "2026-12-05T08:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -3591,6 +3793,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-05T10:30:00+00:00",
@@ -3615,6 +3818,7 @@
     "luma"
    ],
    "start": "2026-12-05T08:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -3628,6 +3832,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-05T12:30:00+00:00",
@@ -3655,6 +3860,7 @@
     "luma"
    ],
    "start": "2026-12-05T09:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -3668,6 +3874,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-05T11:30:00+00:00",
@@ -3694,6 +3901,7 @@
     "luma"
    ],
    "start": "2026-12-05T09:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -3705,6 +3913,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-05T12:30:00+00:00",
@@ -3732,6 +3941,7 @@
     "luma"
    ],
    "start": "2026-12-05T10:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -3745,6 +3955,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-05T12:30:00+00:00",
@@ -3771,6 +3982,7 @@
     "luma"
    ],
    "start": "2026-12-05T10:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -3784,6 +3996,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-05T14:30:00+00:00",
@@ -3811,6 +4024,7 @@
     "luma"
    ],
    "start": "2026-12-05T11:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -3824,6 +4038,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-05T14:30:00+00:00",
@@ -3850,6 +4065,7 @@
     "luma"
    ],
    "start": "2026-12-05T12:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -3863,6 +4079,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-05T16:30:00+00:00",
@@ -3889,6 +4106,7 @@
     "luma"
    ],
    "start": "2026-12-05T12:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -3902,6 +4120,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-06T22:00:00+05:30",
@@ -3929,6 +4148,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -3944,6 +4164,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-05T14:30:00+00:00",
@@ -3970,6 +4191,7 @@
     "luma"
    ],
    "start": "2026-12-05T12:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -3984,6 +4206,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-05T14:30:00+00:00",
@@ -4010,6 +4233,7 @@
     "luma"
    ],
    "start": "2026-12-05T12:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -4023,6 +4247,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-20T23:59:00+05:30",
@@ -4050,6 +4275,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 3,
    "team_min": 1,
    "tier": "HIGH",
@@ -4064,6 +4290,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Hackathons",
    "city": "Bangalore Urban",
    "end": "2026-12-20T09:00:00+05:30",
@@ -4091,6 +4318,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 2,
    "tier": "DIGEST",
@@ -4105,6 +4333,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-13T23:59:00+05:30",
@@ -4132,6 +4361,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -4146,6 +4376,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-06T03:30:00+00:00",
@@ -4170,6 +4401,7 @@
     "luma"
    ],
    "start": "2026-12-06T01:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -4183,6 +4415,7 @@
   },
   {
    "archived": false,
+   "area": "BTM Layout",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-06T07:30:00+00:00",
@@ -4209,6 +4442,7 @@
     "luma"
    ],
    "start": "2026-12-06T05:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -4223,6 +4457,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-06T07:30:00+00:00",
@@ -4249,6 +4484,7 @@
     "luma"
    ],
    "start": "2026-12-06T05:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -4262,6 +4498,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-06T09:30:00+00:00",
@@ -4289,6 +4526,7 @@
     "hackbriven"
    ],
    "start": "2026-12-06T06:30:00+00:00",
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -4302,6 +4540,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
    "end": "2026-12-06T14:30:00+00:00",
@@ -4329,6 +4568,7 @@
     "luma"
    ],
    "start": "2026-12-06T08:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -4342,6 +4582,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "Greater Noida",
    "end": "2026-12-06T21:00:00+05:30",
@@ -4369,6 +4610,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
@@ -4383,6 +4625,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-06T20:00:00+05:30",
@@ -4409,6 +4652,7 @@
     "fossunited"
    ],
    "start": "2026-12-06T18:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -4423,6 +4667,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": null,
@@ -4449,6 +4694,7 @@
     "meetup"
    ],
    "start": "2026-12-06T19:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -4462,6 +4708,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-06T21:00:31+05:30",
@@ -4489,6 +4736,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -4502,6 +4750,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-06T23:59:00+05:30",
@@ -4530,6 +4779,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "HIGH",
@@ -4545,6 +4795,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-06T23:59:00+05:30",
@@ -4573,6 +4824,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
@@ -4587,6 +4839,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-03-09T12:06:52+05:30",
@@ -4615,6 +4868,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 3,
    "team_min": 1,
    "tier": "HIGH",
@@ -4629,6 +4883,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-19T10:01:00+05:30",
@@ -4656,6 +4911,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
@@ -4672,6 +4928,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-18T10:01:00+05:30",
@@ -4699,6 +4956,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 6,
    "team_min": 1,
    "tier": "HIGH",
@@ -4715,6 +4973,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-20T11:00:04+05:30",
@@ -4743,6 +5002,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 2,
    "tier": "HIGH",
@@ -4756,6 +5016,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-03T21:00:00+05:30",
@@ -4783,6 +5044,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 6,
    "team_min": 1,
    "tier": "HIGH",
@@ -4799,6 +5061,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-08T00:00:00+05:30",
@@ -4826,6 +5089,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 2,
    "team_min": 1,
    "tier": "DIGEST",
@@ -4840,6 +5104,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-20T21:00:00+05:30",
@@ -4867,6 +5132,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
@@ -4883,6 +5149,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-08T09:00:00+00:00",
@@ -4910,6 +5177,7 @@
     "luma"
    ],
    "start": "2026-12-08T04:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -4923,6 +5191,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-09T13:30:00+05:30",
@@ -4950,6 +5219,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -4961,6 +5231,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-20T23:59:00+05:30",
@@ -4988,6 +5259,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 3,
    "team_min": 1,
    "tier": "DIGEST",
@@ -5004,6 +5276,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-08T15:30:00+00:00",
@@ -5030,6 +5303,7 @@
     "luma"
    ],
    "start": "2026-12-08T12:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -5043,6 +5317,7 @@
   },
   {
    "archived": false,
+   "area": "Binnamangala",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-08T14:00:00+00:00",
@@ -5069,6 +5344,7 @@
     "luma"
    ],
    "start": "2026-12-08T13:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -5082,6 +5358,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-20T21:00:00+05:30",
@@ -5110,6 +5387,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
@@ -5125,6 +5403,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-08T18:00:00+00:00",
@@ -5151,6 +5430,7 @@
     "luma"
    ],
    "start": "2026-12-08T16:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -5164,6 +5444,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Banyan Grand Ballroom, Slohh by Roach Bengaluru",
    "end": "2026-12-10T00:00:00+05:30",
@@ -5190,6 +5471,7 @@
     "hasgeek"
    ],
    "start": "2026-12-09T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -5203,6 +5485,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Office visits",
    "city": "Bengaluru",
    "end": "2026-12-09T10:00:00+00:00",
@@ -5229,6 +5512,7 @@
     "luma"
    ],
    "start": "2026-12-09T07:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -5243,6 +5527,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": null,
@@ -5269,6 +5554,7 @@
     "meetup"
    ],
    "start": "2026-12-09T16:30:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -5282,6 +5568,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-10T14:30:00+00:00",
@@ -5310,6 +5597,7 @@
     "devfolio"
    ],
    "start": "2026-12-09T12:30:00+00:00",
+   "summary": "24 hours. one challenge! # **promptwaves** **an online 24-hour hackathon sprint.** No pre-released problem statements. No days spent preparing for a challenge you already know. Just one announcement, 24 hours on the clock, and a whole lot of building. Welcome to…",
    "team_max": 5,
    "team_min": 1,
    "tier": "DIGEST",
@@ -5323,6 +5611,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": null,
@@ -5349,6 +5638,7 @@
     "meetup"
    ],
    "start": "2026-12-09T21:30:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -5362,6 +5652,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-10T00:00:00+05:30",
@@ -5389,6 +5680,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 2,
    "team_min": 1,
    "tier": "HIGH",
@@ -5403,6 +5695,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-31T07:49:00+05:30",
@@ -5430,6 +5723,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "HIGH",
@@ -5443,6 +5737,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
    "end": "2026-12-10T14:30:00+00:00",
@@ -5470,6 +5765,7 @@
     "luma"
    ],
    "start": "2026-12-10T04:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -5483,6 +5779,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-10T12:00:00+05:30",
@@ -5511,6 +5808,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "Crack the Code. Unravel the Mystery. Conquer the Challenge. **CTF CICADA 2026** – **Capture The Flag** Organised by IEEE Student Branch & IET On Campus, BIT Mesra Get ready to enter the world of cryptic clues, hidden messages, ciphers, and challenging puzzles! **CTF CICADA…",
    "team_max": 3,
    "team_min": 1,
    "tier": "DIGEST",
@@ -5524,6 +5822,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-10T14:30:00+00:00",
@@ -5550,6 +5849,7 @@
     "luma"
    ],
    "start": "2026-12-10T11:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -5563,6 +5863,7 @@
   },
   {
    "archived": false,
+   "area": "Bellandur",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-10T13:00:00+00:00",
@@ -5589,6 +5890,7 @@
     "luma"
    ],
    "start": "2026-12-10T12:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -5603,6 +5905,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-10T16:15:00+00:00",
@@ -5629,6 +5932,7 @@
     "luma"
    ],
    "start": "2026-12-10T13:15:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -5642,6 +5946,7 @@
   },
   {
    "archived": false,
+   "area": "Bellandur",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-10T16:30:00+00:00",
@@ -5668,6 +5973,7 @@
     "luma"
    ],
    "start": "2026-12-10T13:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -5681,6 +5987,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-20T23:59:00+05:30",
@@ -5708,6 +6015,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
@@ -5723,6 +6031,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-11T00:00:00+05:30",
@@ -5751,6 +6060,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
@@ -5762,6 +6072,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-11T17:30:00+00:00",
@@ -5788,6 +6099,7 @@
     "luma"
    ],
    "start": "2026-12-11T13:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -5801,6 +6113,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-13T06:30:00+00:00",
@@ -5828,6 +6141,7 @@
     "devfolio"
    ],
    "start": "2026-12-11T16:30:00+00:00",
+   "summary": "Eastern India's one of the largest hackathon organized by Webwiz, NIT Rourkela. Welcome to HackOdisha 6.0 A 36-hour online hackathon organized by Webwiz, the official tech club of NIT Rourkela After five successful seasons, HackOdisha returns bigger and better uniting…",
    "team_max": 5,
    "team_min": 1,
    "tier": "HIGH",
@@ -5839,6 +6153,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-26T23:59:00+05:30",
@@ -5867,6 +6182,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "HIGH",
@@ -5882,6 +6198,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "Chennai",
    "end": "2026-12-12T21:00:47+05:30",
@@ -5909,6 +6226,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
@@ -5922,6 +6240,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "Erode",
    "end": "2026-12-20T09:00:00+05:30",
@@ -5949,6 +6268,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 2,
    "team_min": 1,
    "tier": "HIGH",
@@ -5962,6 +6282,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Hackathons",
    "city": "Bangalore",
    "end": "2026-12-12T00:00:00+05:30",
@@ -5989,6 +6310,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
@@ -6003,6 +6325,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-13T00:00:00+05:30",
@@ -6029,6 +6352,7 @@
     "hasgeek"
    ],
    "start": "2026-12-12T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -6040,6 +6364,7 @@
   },
   {
    "archived": false,
+   "area": "Koramangala",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": null,
@@ -6066,6 +6391,7 @@
     "meetup"
    ],
    "start": "2026-12-12T09:30:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -6080,6 +6406,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-12T09:00:00+00:00",
@@ -6107,6 +6434,7 @@
     "meetup"
    ],
    "start": "2026-12-12T05:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -6118,6 +6446,7 @@
   },
   {
    "archived": false,
+   "area": "Koramangala",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": null,
@@ -6144,6 +6473,7 @@
     "meetup"
    ],
    "start": "2026-12-12T10:30:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -6160,6 +6490,7 @@
   },
   {
    "archived": false,
+   "area": "Koramangala",
    "category": "Other events",
    "city": "Bangalore",
    "end": null,
@@ -6184,6 +6515,7 @@
     "meetup"
    ],
    "start": "2026-12-12T10:45:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -6195,6 +6527,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": null,
@@ -6221,6 +6554,7 @@
     "meetup"
    ],
    "start": "2026-12-12T11:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -6235,6 +6569,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-12T12:30:00+00:00",
@@ -6259,6 +6594,7 @@
     "luma"
    ],
    "start": "2026-12-12T05:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -6270,6 +6606,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
    "end": "2026-12-12T10:30:00+00:00",
@@ -6297,6 +6634,7 @@
     "luma"
    ],
    "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -6308,6 +6646,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
    "end": "2026-12-12T10:30:00+00:00",
@@ -6335,6 +6674,7 @@
     "luma"
    ],
    "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -6346,6 +6686,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bangalore",
    "end": null,
@@ -6373,6 +6714,7 @@
     "meetup"
    ],
    "start": "2026-12-12T15:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -6386,6 +6728,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-12T15:30:00+00:00",
@@ -6412,6 +6755,7 @@
     "luma"
    ],
    "start": "2026-12-12T11:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -6425,6 +6769,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-12T23:59:00+05:30",
@@ -6452,6 +6797,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -6465,6 +6811,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-19T18:01:00+05:30",
@@ -6492,6 +6839,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
@@ -6503,6 +6851,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-13T23:00:00+05:30",
@@ -6530,6 +6879,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -6546,6 +6896,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-28T15:01:00+05:30",
@@ -6573,6 +6924,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 2,
    "team_min": 1,
    "tier": "DIGEST",
@@ -6588,6 +6940,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-15T23:59:00+05:30",
@@ -6615,6 +6968,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "HIGH",
@@ -6631,6 +6985,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-14T23:00:00+05:30",
@@ -6658,6 +7013,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -6672,6 +7028,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-02-21T00:54:00+05:30",
@@ -6699,6 +7056,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 6,
    "team_min": 1,
    "tier": "HIGH",
@@ -6712,6 +7070,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-18T21:00:00+05:30",
@@ -6739,6 +7098,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
@@ -6754,6 +7114,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-28T21:00:00+05:30",
@@ -6781,6 +7142,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -6797,6 +7159,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-15T00:00:00+05:30",
@@ -6824,6 +7187,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 3,
    "team_min": 1,
    "tier": "DIGEST",
@@ -6837,6 +7201,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-30T12:00:00+05:30",
@@ -6864,6 +7229,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 2,
    "tier": "HIGH",
@@ -6880,6 +7246,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-15T14:30:00+00:00",
@@ -6904,6 +7271,7 @@
     "luma"
    ],
    "start": "2026-12-15T12:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -6917,6 +7285,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-06T17:00:00+05:30",
@@ -6944,6 +7313,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 2,
    "team_min": 1,
    "tier": "DIGEST",
@@ -6958,6 +7328,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-15T23:59:00+05:30",
@@ -6985,6 +7356,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 5,
    "team_min": 1,
    "tier": "DIGEST",
@@ -7000,6 +7372,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-19T17:15:00+05:30",
@@ -7027,6 +7400,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 2,
    "tier": "HIGH",
@@ -7042,6 +7416,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-23T18:37:00+05:30",
@@ -7069,6 +7444,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
@@ -7084,6 +7460,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-18T19:30:00+00:00",
@@ -7111,6 +7488,7 @@
     "devfolio"
    ],
    "start": "2026-12-15T19:15:00+00:00",
+   "summary": "Limitless mind and endless ideas To be done",
    "team_max": 3,
    "team_min": 1,
    "tier": "DIGEST",
@@ -7122,6 +7500,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-27T10:01:00+05:30",
@@ -7149,6 +7528,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 6,
    "team_min": 1,
    "tier": "HIGH",
@@ -7164,6 +7544,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-16T10:30:00+00:00",
@@ -7190,6 +7571,7 @@
     "luma"
    ],
    "start": "2026-12-16T09:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -7203,6 +7585,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-19T17:00:00+05:30",
@@ -7230,6 +7613,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "HIGH",
@@ -7243,6 +7627,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-27T10:01:15+05:30",
@@ -7270,6 +7655,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 6,
    "team_min": 1,
    "tier": "HIGH",
@@ -7285,6 +7671,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-19T00:00:00+05:30",
@@ -7312,6 +7699,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 2,
    "team_min": 1,
    "tier": "HIGH",
@@ -7325,6 +7713,7 @@
   },
   {
    "archived": false,
+   "area": "Whitefield",
    "category": "Office visits",
    "city": "Bengaluru",
    "end": null,
@@ -7351,6 +7740,7 @@
     "meetup"
    ],
    "start": "2026-12-19T09:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -7365,6 +7755,7 @@
   },
   {
    "archived": false,
+   "area": "Bellandur",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": null,
@@ -7391,6 +7782,7 @@
     "meetup"
    ],
    "start": "2026-12-19T09:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -7404,6 +7796,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-19T12:30:00+00:00",
@@ -7428,6 +7821,7 @@
     "luma"
    ],
    "start": "2026-12-19T04:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -7441,6 +7835,7 @@
   },
   {
    "archived": false,
+   "area": "Embassy Tech Village",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": null,
@@ -7467,6 +7862,7 @@
     "meetup"
    ],
    "start": "2026-12-19T10:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -7478,6 +7874,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-19T07:30:00+00:00",
@@ -7502,6 +7899,7 @@
     "luma"
    ],
    "start": "2026-12-19T05:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -7513,6 +7911,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-22T23:59:00+05:30",
@@ -7540,6 +7939,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -7553,6 +7953,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-25T23:59:00+05:30",
@@ -7580,6 +7981,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -7594,6 +7996,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-04T10:01:20+05:30",
@@ -7621,6 +8024,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
@@ -7636,6 +8040,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Hackathons",
    "city": "Bangalore",
    "end": "2027-02-20T20:00:00+05:30",
@@ -7663,6 +8068,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 5,
    "team_min": 4,
    "tier": "HIGH",
@@ -7676,6 +8082,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-01T23:59:00+05:30",
@@ -7704,6 +8111,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
@@ -7718,6 +8126,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-08T10:30:00+05:30",
@@ -7745,6 +8154,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
@@ -7761,6 +8171,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-29T10:00:51+05:30",
@@ -7788,6 +8199,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
@@ -7803,6 +8215,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-25T23:59:00+05:30",
@@ -7830,6 +8243,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -7845,6 +8259,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-25T23:59:00+05:30",
@@ -7872,6 +8287,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -7885,6 +8301,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-07T10:00:00+05:30",
@@ -7912,6 +8329,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
@@ -7925,6 +8343,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-07T10:00:42+05:30",
@@ -7952,6 +8371,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
@@ -7967,6 +8387,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-06T17:17:00+05:30",
@@ -7994,6 +8415,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 3,
    "team_min": 1,
    "tier": "HIGH",
@@ -8010,6 +8432,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-31T00:00:00+05:30",
@@ -8037,6 +8460,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 3,
    "team_min": 1,
    "tier": "HIGH",
@@ -8051,6 +8475,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-31T00:01:00+05:30",
@@ -8078,6 +8503,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 2,
    "team_min": 1,
    "tier": "HIGH",
@@ -8094,6 +8520,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-30T00:01:00+05:30",
@@ -8121,6 +8548,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 2,
    "team_min": 1,
    "tier": "HIGH",
@@ -8137,6 +8565,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-31T00:00:00+05:30",
@@ -8164,6 +8593,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 2,
    "team_min": 1,
    "tier": "DIGEST",
@@ -8180,6 +8610,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-10T15:44:00+05:30",
@@ -8207,6 +8638,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -8223,6 +8655,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-02-05T00:00:00+05:30",
@@ -8250,6 +8683,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
@@ -8265,6 +8699,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "Bhubaneswar",
    "end": "2027-02-06T16:00:53+05:30",
@@ -8292,6 +8727,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 2,
    "tier": "DIGEST",
@@ -8305,6 +8741,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "Bhubaneswar",
    "end": "2027-02-06T16:00:45+05:30",
@@ -8332,6 +8769,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 2,
    "tier": "DIGEST",
@@ -8345,6 +8783,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "Bhubaneswar",
    "end": "2027-02-06T16:00:24+05:30",
@@ -8372,6 +8811,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 2,
    "tier": "DIGEST",
@@ -8385,6 +8825,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "Bhubaneswar",
    "end": "2027-02-06T16:00:17+05:30",
@@ -8412,6 +8853,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 2,
    "tier": "DIGEST",
@@ -8425,6 +8867,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "Bhubaneswar",
    "end": "2027-02-06T16:00:13+05:30",
@@ -8452,6 +8895,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 2,
    "tier": "DIGEST",
@@ -8465,6 +8909,7 @@
   },
   {
    "archived": false,
+   "area": "HSR Layout",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2027-01-02T08:00:00+00:00",
@@ -8489,6 +8934,7 @@
     "luma"
    ],
    "start": "2027-01-02T05:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -8502,6 +8948,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-02T23:59:00+05:30",
@@ -8529,6 +8976,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -8542,6 +8990,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-23T11:01:00+05:30",
@@ -8569,6 +9018,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "HIGH",
@@ -8584,6 +9034,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-03T23:59:00+05:30",
@@ -8611,6 +9062,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 2,
    "team_min": 1,
    "tier": "HIGH",
@@ -8624,6 +9076,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-02-04T17:01:58+05:30",
@@ -8651,6 +9104,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
@@ -8667,6 +9121,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2027-01-08T14:30:00+00:00",
@@ -8691,6 +9146,7 @@
     "luma"
    ],
    "start": "2027-01-08T13:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -8704,6 +9160,7 @@
   },
   {
    "archived": false,
+   "area": "HSR Layout",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2027-01-09T08:00:00+00:00",
@@ -8728,6 +9185,7 @@
     "luma"
    ],
    "start": "2027-01-09T05:00:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -8741,6 +9199,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-10T00:00:00+05:30",
@@ -8768,6 +9227,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -8779,6 +9239,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-16T13:42:00+05:30",
@@ -8807,6 +9268,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 3,
    "team_min": 1,
    "tier": "DIGEST",
@@ -8822,6 +9284,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bangalore & hybrid",
    "end": "2027-01-24T00:00:00+05:30",
@@ -8848,6 +9311,7 @@
     "hasgeek"
    ],
    "start": "2027-01-22T00:00:00+05:30",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -8859,6 +9323,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2027-01-31T13:30:00+00:00",
@@ -8883,6 +9348,7 @@
     "luma"
    ],
    "start": "2027-01-30T03:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -8894,6 +9360,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-31T00:00:00+05:30",
@@ -8921,6 +9388,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "HIGH",
@@ -8937,6 +9405,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-31T00:00:00+05:30",
@@ -8964,6 +9433,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
@@ -8978,6 +9448,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-02-01T00:00:00+05:30",
@@ -9005,6 +9476,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -9018,6 +9490,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2027-02-06T14:30:00+00:00",
@@ -9044,6 +9517,7 @@
     "luma"
    ],
    "start": "2027-02-06T12:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -9057,6 +9531,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-03-10T12:00:00+05:30",
@@ -9084,6 +9559,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -9098,6 +9574,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-03-01T17:00:00+05:30",
@@ -9125,6 +9602,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -9139,6 +9617,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-03-05T17:15:00+05:30",
@@ -9166,6 +9645,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -9180,6 +9660,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-03-04T19:00:00+05:30",
@@ -9207,6 +9688,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -9220,6 +9702,7 @@
   },
   {
    "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-07-31T00:00:00+05:30",
@@ -9247,6 +9730,7 @@
     "unstop"
    ],
    "start": null,
+   "summary": "",
    "team_max": 3,
    "team_min": 1,
    "tier": "HIGH",
@@ -9264,13 +9748,13 @@
  ],
  "last_usable": "2026-12-04T18:24:15+00:00",
  "stats": {
-  "active_events": 200,
-  "avg_prize_inr": 518556,
-  "hackathons": 128,
+  "active_events": 197,
+  "avg_prize_inr": 523447,
+  "hackathons": 125,
   "office_visits": 7,
-  "organizers": 149,
+  "organizers": 146,
   "total_events": 235,
-  "total_prize_inr": 31113403
+  "total_prize_inr": 30883403
  },
  "usd_inr": 88,
  "version": 1
