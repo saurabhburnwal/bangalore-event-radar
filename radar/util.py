@@ -18,6 +18,8 @@ _DOMAINS = {
     "luma": {"api.lu.ma", "lu.ma", "luma.com", "www.luma.com"},
     "unstop": {"unstop.com", "www.unstop.com"},
     "devfolio": {"devfolio.co", "www.devfolio.co"},
+    "devpost": {"devpost.com", "www.devpost.com"},
+    "hackerearth": {"hackerearth.com", "www.hackerearth.com"},
     "meetup": {"meetup.com", "www.meetup.com"},
     "gdg": {"gdg.community.dev"},
     "hackbriven": {"hackbriven.com", "www.hackbriven.com"},
@@ -37,8 +39,11 @@ def https_url(url: str, source: str | None = None) -> str:
     except ValueError:
         return ""
     if source is not None and host not in _DOMAINS.get(source, ()):
-        if source != "devfolio" or not re.fullmatch(r"[a-z0-9-]+\.devfolio\.co", host):
-            return ""
+        if source == "devfolio" and re.fullmatch(r"[a-z0-9-]+\.devfolio\.co", host):
+            return url
+        if source == "devpost" and re.fullmatch(r"[a-z0-9-]+\.devpost\.com", host):
+            return url
+        return ""
     return url
 
 

@@ -21,6 +21,7 @@ def empty() -> dict:
         "version": 1,
         "initialized": False,
         "events": {},     # id -> record
+        "past": {},       # id -> archived record for recently ended events
         "fps": {},        # fingerprint -> id, to spot the same event listed on two sites
         "queue": [],      # digest entries waiting for the next digest
         "sources": {},    # name -> {"fails": n, "warned": bool, "last_error": str}
@@ -128,13 +129,13 @@ def absorb(primary: Event, dup: Event) -> None:
         listings.append(dup.id)
 
 
-def new_record(ev: Event, today: str) -> dict:
+def new_record(ev: Event, today: str, verdict=None) -> dict:
     rec = {"first_seen": today, "alerted": False, "filling_alerted": False, "queued": False}
-    refresh(rec, ev, today)
+    refresh(rec, ev, today, verdict)
     return rec
 
 
-def refresh(rec: dict, ev: Event, today: str) -> None:
+def refresh(rec: dict, ev: Event, today: str, verdict=None) -> None:
     rec["listing_ids"] = sorted({*rec.get("listing_ids", []), ev.id, *ev.extra.get("listing_ids", [])})
     rec.update({
         "title": ev.title,
@@ -144,5 +145,24 @@ def refresh(rec: dict, ev: Event, today: str) -> None:
         "end": to_iso(ev.end),
         "reg_deadline": to_iso(ev.reg_deadline),
         "location": {"city": ev.city, "venue": ev.venue, "mode": ev.mode},
+        "host": ev.host,
+        "org": ev.org,
+        "kind": ev.kind,
+        "prize_inr": ev.prize_inr,
+        "ppi": ev.ppi,
+        "perks": ev.perks,
+        "team_min": ev.team_min,
+        "team_max": ev.team_max,
+        "rounds": ev.rounds,
+        "sold_out": ev.sold_out,
         "last_seen": today,
     })
+    if verdict is not None:
+        rec.update({
+            "category": verdict.category,
+            "tier": verdict.tier,
+            "score": round(verdict.score, 1),
+            "reasons": list(verdict.reasons),
+            "topics": list(verdict.topics),
+            "filling": verdict.filling,
+        })

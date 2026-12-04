@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bangalore Event Radar · Hackathons &amp; Tech Events</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#discover">
+        <span class="brand-flag" aria-hidden="true">🇮🇳</span>
+        <span>Bangalore Event Radar</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-btn active" data-view="discover" type="button">Discover</button>
+        <button class="nav-btn" data-view="database" type="button">Browse Database</button>
+        <button class="nav-btn" data-view="saved" type="button">Saved <span id="saved-count" class="pill-count">0</span></button>
+        <button class="nav-btn" data-view="status" type="button">Feed Status</button>
+      </nav>
+      <button id="freshness-pill" class="freshness-pill" data-view="status" type="button" title="View feed status">Checking…</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="view-discover" class="view">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">Bengaluru Tech &amp; Hackathon Radar</div>
+          <h1>Hackathons &amp; Tech Events in Bangalore</h1>
+          <p id="hero-summary" class="hero-sub">Loading tracked events across Devfolio, Unstop, Devpost, HackerEarth, Luma, Meetup, GDG, Hasgeek, Hackbriven and FOSS United…</p>
+        </div>
+        <aside class="watch-card">
+          <div class="watch-badge">Free · Real-time Telegram Alerts</div>
+          <h2>Never miss a Bangalore drop</h2>
+          <p>Instant Telegram alerts for big-tech office visits, ₹1L+ hackathons, internship offers, and filling-fast events — plus a 09:00 IST daily digest.</p>
+          <div class="watch-actions">
+            <a id="repo-link" class="btn btn-primary" href="https://github.com/saurabhburnwal/bangalore-event-radar" target="_blank" rel="noopener noreferrer">Setup Telegram Bot →</a>
+            <button id="open-database-btn" class="btn btn-ghost" type="button">Open Database</button>
+          </div>
+        </aside>
+      </div>
+
+      <section class="stats-grid" aria-label="Bangalore event metrics">
+        <div class="stat-card">
+          <span class="stat-label">Active &amp; Upcoming</span>
+          <strong id="stat-active">—</strong>
+          <small id="stat-hackathons">loading…</small>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Combined Prize Pool</span>
+          <strong id="stat-prize">—</strong>
+          <small id="stat-avg-prize">across active listings</small>
+        </div>
+        <div class="stat-card accent">
+          <span class="stat-label">Office Visits</span>
+          <strong id="stat-offices">—</strong>
+          <small>Big-tech venues &amp; tours</small>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Organizers Tracked</span>
+          <strong id="stat-orgs">—</strong>
+          <small id="stat-sources">across 12 platforms</small>
+        </div>
+      </section>
+
+      <section class="filters-panel" aria-label="Filter events">
+        <div class="search-row">
+          <label class="search-box">
+            <span class="sr-only">Search events</span>
+            <input id="search-input" type="search" placeholder="Search title, organizer, venue, topic, source…">
+          </label>
+          <select id="source-filter" aria-label="Filter by source">
+            <option value="">All sources</option>
+          </select>
+          <select id="team-filter" aria-label="Filter by team size">
+            <option value="">Any team size</option>
+            <option value="1">Solo allowed (1)</option>
+            <option value="2">Team ≤ 2</option>
+            <option value="4">Team ≤ 4</option>
+          </select>
+          <button id="clear-filters" class="btn btn-ghost btn-sm" type="button">Reset</button>
+        </div>
+        <div class="chip-rows">
+          <div class="chip-group" id="mode-chips" role="group" aria-label="Event format">
+            <button class="chip active" data-mode="" type="button">All formats</button>
+            <button class="chip" data-mode="offline" type="button">In Person</button>
+            <button class="chip" data-mode="hybrid" type="button">Hybrid</button>
+            <button class="chip" data-mode="online" type="button">Online</button>
+          </div>
+          <div class="chip-group" id="type-chips" role="group" aria-label="Event type">
+            <button class="chip active" data-type="" type="button">All types</button>
+            <button class="chip" data-type="hackathon" type="button">🏆 Hackathons</button>
+            <button class="chip" data-type="office" type="button">🏢 Office Visits</button>
+            <button class="chip" data-type="meetup" type="button">🤝 Meetups &amp; Talks</button>
+            <button class="chip" data-type="volunteer" type="button">💼 Paid Volunteering</button>
+          </div>
+        </div>
+        <div class="chip-group topic-chips" id="topic-chips" role="group" aria-label="Topics"></div>
+      </section>
+
+      <div id="discover-results"></div>
+    </section>
+
+    <section id="view-database" class="view hidden">
+      <div class="db-toolbar">
+        <div class="db-controls-left">
+          <select id="db-timeframe" aria-label="Timeframe">
+            <option value="active">Active &amp; Upcoming</option>
+            <option value="week">Upcoming (Next 7 days)</option>
+            <option value="ongoing">Ongoing Now</option>
+            <option value="past">Past (Last 90 days)</option>
+            <option value="all">All Tracked</option>
+          </select>
+          <div class="segmented" role="group" aria-label="Browse view">
+            <button class="seg-btn active" data-dbmode="table" type="button">Table View</button>
+            <button class="seg-btn" data-dbmode="calendar" type="button">Calendar View</button>
+          </div>
+        </div>
+        <div class="db-controls-right">
+          <label class="inline-search">
+            <input id="db-search" type="search" placeholder="Filter table…">
+          </label>
+          <select id="db-sort" aria-label="Sort by">
+            <option value="date">Start Date</option>
+            <option value="deadline">Reg Deadline</option>
+            <option value="prize">Prize Pool</option>
+            <option value="score">Radar Score</option>
+            <option value="title">Title</option>
+          </select>
+          <button id="db-sort-dir" class="btn btn-ghost btn-sm" type="button" title="Toggle sort direction">Asc ↑</button>
+          <details class="cols-menu">
+            <summary class="btn btn-ghost btn-sm">Columns</summary>
+            <div id="cols-list" class="cols-popover"></div>
+          </details>
+          <button id="export-csv" class="btn btn-primary btn-sm" type="button">Export CSV</button>
+        </div>
+      </div>
+
+      <div id="db-table-wrap" class="table-wrap">
+        <table class="db-table">
+          <thead id="db-thead"></thead>
+          <tbody id="db-tbody"></tbody>
+        </table>
+      </div>
+
+      <div id="db-calendar-wrap" class="calendar-wrap hidden">
+        <div class="cal-header">
+          <button id="cal-prev" class="btn btn-ghost btn-sm" type="button">← Prev</button>
+          <h2 id="cal-title">Month</h2>
+          <button id="cal-next" class="btn btn-ghost btn-sm" type="button">Next →</button>
+        </div>
+        <div id="cal-grid" class="cal-grid"></div>
+      </div>
+    </section>
+
+    <section id="view-saved" class="view hidden">
+      <div class="section-head">
+        <div>
+          <h2>Saved Events</h2>
+          <p class="muted">Bookmarked locally in your browser so you can track deadlines and revisit listings.</p>
+        </div>
+        <button id="clear-saved" class="btn btn-ghost btn-sm" type="button">Clear all saved</button>
+      </div>
+      <div id="saved-results"></div>
+    </section>
+
+    <section id="view-status" class="view hidden">
+      <div class="section-head">
+        <div>
+          <h2>Feed Health &amp; Coverage</h2>
+          <p id="status-last" class="muted">Loading feed telemetry…</p>
+        </div>
+        <a id="workflow-link" class="btn btn-ghost btn-sm" href="https://github.com/saurabhburnwal/bangalore-event-radar/actions/workflows/poll.yml" target="_blank" rel="noopener noreferrer">Open Poll Workflow ↗</a>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-label">Hourly Coverage (7d)</span>
+          <strong id="status-coverage">—</strong>
+          <small id="status-windows">Completed hours</small>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Longest Gap</span>
+          <strong id="status-gap">—</strong>
+          <small>Between usable polls</small>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="db-table">
+          <thead>
+            <tr>
+              <th>Source</th>
+              <th>Latest Attempt</th>
+              <th>Events Read</th>
+              <th>Last Usable Check (IST)</th>
+              <th>Freshness</th>
+            </tr>
+          </thead>
+          <tbody id="status-feeds"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="event-modal" class="modal" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div id="modal-badges" class="badges"></div>
+        <button id="modal-close" class="icon-btn" type="button" aria-label="Close">✕</button>
+      </div>
+      <h2 id="modal-title"></h2>
+      <p id="modal-subtitle" class="muted"></p>
+      <dl id="modal-meta" class="modal-meta"></dl>
+      <div id="modal-topics" class="topics"></div>
+      <div id="modal-reasons" class="reasons-box"></div>
+      <div class="modal-actions">
+        <button id="modal-save" class="btn btn-ghost" type="button">☆ Save</button>
+        <button id="modal-ics" class="btn btn-ghost" type="button">📅 Add to Calendar (.ics)</button>
+        <a id="modal-register" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">Register / View Listing →</a>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

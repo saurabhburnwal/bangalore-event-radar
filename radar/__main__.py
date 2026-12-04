@@ -14,7 +14,7 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import config, health, messages, runner, sources
+from . import config, health, messages, runner, sources, web
 from . import state as st
 from .models import Event
 from .notify import Console, Telegram
@@ -98,6 +98,8 @@ def cmd_run(args) -> int:
     print(f"errors={len(errors)}")
     if not args.dry_run and trigger:
         st.save(args.state.with_name("status.json"), telemetry)
+    if not args.dry_run:
+        web.write_catalog(args.state.with_name("catalog.json"), state, cfg)
     for error in errors:
         print("error:", error, file=sys.stderr)
     return int(bool(errors))
@@ -202,6 +204,17 @@ def cmd_setup(args) -> int:
     return 0
 
 
+def cmd_web(args) -> int:
+    cfg = config.load(args.config)
+    state = st.load(args.state)
+    web.write_catalog(args.state.with_name("catalog.json"), state, cfg)
+    out = web.build_site(args.out, state, cfg)
+    print(f"Built web bundle in {out}")
+    if args.serve:
+        web.serve_site(out, args.port)
+    return 0
+
+
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(prog="radar", description="Bangalore tech-event radar")
     p.add_argument("--config", default=config.DEFAULT_CONFIG)
@@ -220,9 +233,13 @@ def main(argv=None) -> int:
     t = sub.add_parser("test-notify", help="send a sample alert to Telegram")
     t.add_argument("--dry-run", action="store_true")
     sub.add_parser("telegram-chat-id", help="print the chat id of whoever messaged your bot")
+    w = sub.add_parser("web", help="build the discovery website from state (and optionally serve locally)")
+    w.add_argument("--out", default=config.ROOT / "_site", type=Path, help="output directory for static site")
+    w.add_argument("--serve", action="store_true", help="start a local preview HTTP server")
+    w.add_argument("--port", default=8080, type=int, help="port for --serve")
     args = p.parse_args(argv)
     return {"setup": cmd_setup, "run": cmd_run, "cycle": cmd_run, "digest": cmd_digest, "test-notify": cmd_test_notify,
-            "telegram-chat-id": cmd_chat_id}[args.cmd](args)
+            "telegram-chat-id": cmd_chat_id, "web": cmd_web}[args.cmd](args)
 
 
 if __name__ == "__main__":

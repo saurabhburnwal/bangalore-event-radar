@@ -1,7 +1,7 @@
 # Bangalore Event Radar
 
-Schedules checks of Luma, Meetup, Unstop, Devfolio, Google Developer Groups, Hasgeek, Hackbriven, FOSS United and ReliefWeb every 10 minutes
-for online tech events and tech events with an in-person location in Bangalore, including hybrid events. The radar sends these Telegram updates.
+Schedules checks of Luma, Meetup, Unstop, Devfolio, Devpost, HackerEarth, Google Developer Groups, Hasgeek, Hackbriven, FOSS United and ReliefWeb every 10 minutes
+for online tech events and tech events with an in-person location in Bangalore, including hybrid events. The radar sends these Telegram updates and publishes a GitHub Pages discovery & database web UI.
 
 - **🏢 Office visits, right away** — anything that gets you inside a tech giant's office (Google, Microsoft,
   Atlassian, IBM…): held there, a hackathon finale there, an office visit as the prize,
@@ -76,6 +76,7 @@ The feed URLs stay in the GitHub secret. The public state stores delivery hashes
 python -m radar run --dry-run      # fetch everything, print what would be sent, change nothing
 python -m radar run --dry-run -v   # …including what was ignored and why
 python -m radar digest --dry-run   # preview tomorrow's digest
+python -m radar web --serve        # build and preview the discovery & database web UI locally
 python -m radar test-notify        # send a sample alert to your phone
 python -m pytest -q
 ```

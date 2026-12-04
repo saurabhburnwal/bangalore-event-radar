@@ -71,7 +71,7 @@ def build(h: dict, detail: dict) -> Event:
         team_min=detail.get("team_min"),
         team_max=detail.get("team_max"),
         rounds=detail.get("rounds", ""),
-        extra={"participants": h.get("participants_count")},
+        extra={"participants": h.get("participants_count"), "themes": themes},
     )
 
 

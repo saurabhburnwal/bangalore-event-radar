@@ -11,6 +11,7 @@ from .util import fmt_dt, https_url, parse_dt
 
 LABEL = {
     "luma": "Luma", "meetup": "Meetup", "unstop": "Unstop", "devfolio": "Devfolio",
+    "devpost": "Devpost", "hackerearth": "HackerEarth",
     "fossunited": "FOSS United", "reliefweb": "ReliefWeb",
     "gdg": "GDG", "hasgeek": "Hasgeek", "hackbriven": "Hackbriven",
     "googlealerts": "Google Alerts",

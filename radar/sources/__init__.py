@@ -6,13 +6,15 @@ import os
 from concurrent.futures import ThreadPoolExecutor
 
 from ..http import Http
-from . import devfolio, fossunited, gdg, googlealerts, hackbriven, hasgeek, luma, meetup, reliefweb, unstop
+from . import devfolio, devpost, fossunited, gdg, googlealerts, hackbriven, hackerearth, hasgeek, luma, meetup, reliefweb, unstop
 
 # Order matters for de-duplication: when two sources list the same event, the earlier one wins.
 SOURCES = {
     "luma": luma,
     "unstop": unstop,
     "devfolio": devfolio,
+    "devpost": devpost,
+    "hackerearth": hackerearth,
     "meetup": meetup,
     "gdg": gdg,
     "hackbriven": hackbriven,
@@ -23,7 +25,7 @@ SOURCES = {
 }
 
 # Sources that can legitimately list zero events; an empty result there is not a breakage.
-MAY_BE_EMPTY = {"gdg", "hackbriven", "fossunited", "reliefweb", "googlealerts"}
+MAY_BE_EMPTY = {"gdg", "hackbriven", "hackerearth", "fossunited", "reliefweb", "googlealerts"}
 
 
 def collect(cfg: dict, cache: dict) -> dict[str, list | Exception]:

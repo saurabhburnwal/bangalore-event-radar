@@ -26,6 +26,42 @@ class Verdict:
     filling: bool = False
     score: float = 0.0
     office: str = ""  # the tech giant whose office the event takes you into
+    topics: list[str] = field(default_factory=list)
+
+
+_DEFAULT_TOPICS: tuple[tuple[str, tuple[str, ...]], ...] = (
+    ("AI & Agents", (r"ai", r"ml", r"machine learning", r"genai", r"llms?", r"agents?", r"agentic",
+                     r"gpt", r"claude", r"gemini", r"mcp", r"rag", r"nlp", r"computer vision", r"voice ai")),
+    ("Cloud & DevOps", (r"cloud", r"aws", r"kubernetes", r"docker", r"devops", r"sre", r"serverless")),
+    ("Web3 & Blockchain", (r"web3", r"blockchain", r"crypto", r"defi", r"solana", r"ethereum", r"smart contracts?")),
+    ("Cybersecurity", (r"security", r"cyber\w*", r"infosec", r"ctf", r"privacy")),
+    ("Fintech", (r"fintech", r"payments?", r"banking")),
+    ("Robotics & IoT", (r"robotics?", r"iot", r"hardware", r"embedded", r"space tech")),
+    ("Climate & Health", (r"climate", r"sustainability", r"clean ?tech", r"health\w*", r"medtech", r"bio\w*", r"social impact")),
+    ("Data & Analytics", (r"data", r"analytics", r"datathons?", r"sql")),
+    ("Web & Mobile", (r"web", r"react", r"flutter", r"android", r"ios", r"frontend", r"full[- ]?stack",
+                      r"typescript", r"javascript", r"mobile")),
+    ("Open Source", (r"open[- ]?source", r"foss", r"linux", r"gsoc")),
+    ("Design & Product", (r"design", r"ui/ux", r"ux", r"figma", r"product")),
+    ("Startups & Founders", (r"startups?", r"founders?", r"saas", r"pitch\w*")),
+)
+_THEME_ALIASES = {
+    "machine learning/ai": "AI & Agents",
+    "artificial intelligence": "AI & Agents",
+    "blockchain": "Web3 & Blockchain",
+    "cybersecurity": "Cybersecurity",
+    "fintech": "Fintech",
+    "iot": "Robotics & IoT",
+    "climate tech": "Climate & Health",
+    "health": "Climate & Health",
+    "social impact": "Climate & Health",
+    "design": "Design & Product",
+    "web": "Web & Mobile",
+    "web development": "Web & Mobile",
+    "mobile": "Web & Mobile",
+    "open ended": "",
+    "beginner friendly": "",
+}
 
 
 _OFFICE_WORDS = r"(?:offices?|campus|headquarters|hq|reactor)"
@@ -83,6 +119,30 @@ class Scorer:
         self.deny = _words(s.get("deny_keywords"))
         self.restricted = _words(s.get("restricted_keywords"))
         self.college = _words(s.get("my_college"))
+        topic_cfg = s.get("topic_keywords")
+        if isinstance(topic_cfg, dict) and topic_cfg:
+            self.topic_patterns = [(label, pat) for label, kws in topic_cfg.items() if (pat := _words(kws))]
+        else:
+            self.topic_patterns = [(label, pat) for label, kws in _DEFAULT_TOPICS if (pat := _words(kws))]
+
+    def extract_topics(self, text: str, themes: list[str] | None = None, limit: int = 4) -> list[str]:
+        found: list[str] = []
+        for theme in themes or []:
+            t = str(theme).strip()
+            mapped = _THEME_ALIASES.get(t.casefold())
+            if mapped is None:
+                for label, pat in self.topic_patterns:
+                    if pat.search(t):
+                        mapped = label
+                        break
+            if mapped and mapped not in found:
+                found.append(mapped)
+        for label, pat in self.topic_patterns:
+            if len(found) >= limit:
+                break
+            if label not in found and pat.search(text):
+                found.append(label)
+        return found[:limit]
 
     def matches_location(self, *, city: str = "", venue: str = "", mode: str = "") -> bool:
         return mode == "online" or (mode in ("offline", "hybrid") and bool(_find(self.blr, city or venue)))
@@ -226,4 +286,5 @@ class Scorer:
             cat = CAT_OTHER
 
         score = (100 if tier == HIGH else 0) + (20 if office else 0) + len(reasons) * 5 + min(prize / 20000, 25)
-        return Verdict(tier, reasons, cat, filling, score, office[0] if office else "")
+        topics = self.extract_topics(f"{ev.title} {ev.description} {ev.perks}", ev.extra.get("themes"))
+        return Verdict(tier, reasons, cat, filling, score, office[0] if office else "", topics)

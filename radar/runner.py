@@ -141,14 +141,30 @@ def _known(state: dict, ev: Event, fp: str, scorer: Scorer) -> str:
     return ev.id
 
 
-def _prune(state: dict, now: datetime) -> None:
+def _prune(state: dict, now: datetime, past_days: int = 90) -> None:
     cutoff = now - timedelta(days=7)
+    past_cutoff = now - timedelta(days=max(7, past_days))
     stale_day = (now.astimezone(IST).date() - timedelta(days=30)).isoformat()
+    past = state.setdefault("past", {})
     for eid in list(state["events"]):
         rec = state["events"][eid]
         when = parse_dt(rec.get("end") or rec.get("start"))
         if (when and when < cutoff) or (not when and rec.get("last_seen", "") < stale_day):
+            if when and when >= past_cutoff and not rec.get("dropped") and not rec.get("cancelled"):
+                past[eid] = {
+                    k: rec[k] for k in (
+                        "title", "url", "source", "listing_ids", "start", "end", "reg_deadline",
+                        "location", "host", "org", "kind", "category", "tier", "score",
+                        "reasons", "topics", "prize_inr", "ppi", "perks", "team_min", "team_max",
+                        "rounds", "office", "first_seen", "last_seen",
+                    ) if k in rec
+                }
             del state["events"][eid]
+    for eid in list(past):
+        rec = past[eid]
+        when = parse_dt(rec.get("end") or rec.get("start"))
+        if (when and when < past_cutoff) or (not when and rec.get("last_seen", "") < stale_day):
+            del past[eid]
     state["fps"] = {fp: eid for fp, eid in state["fps"].items() if eid in state["events"]}
 
 
@@ -253,12 +269,13 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
                     rec.pop("office", None)
             continue
         if rec is None:
-            rec = state["events"][rid] = st.new_record(ev, today)
+            rec = state["events"][rid] = st.new_record(ev, today, v)
             state["fps"][fp] = rid
         else:
-            st.refresh(rec, ev, today)
+            st.refresh(rec, ev, today, v)
             state["fps"].setdefault(fp, rid)
             rec.pop("dropped", None)
+        state.get("past", {}).pop(rid, None)
         if v.office:
             rec["office"] = {"why": v.reasons[0], "where": messages.where(ev), "when_label": messages.when_label(ev)}
         else:
@@ -335,7 +352,8 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
 
     state["queue"] = [q for rid, q in pending.items()
                       if not state["events"].get(rid, {}).get("alerted") and not state["events"].get(rid, {}).get("dropped")]
-    _prune(state, now)
+    past_days = (cfg.get("web") or {}).get("past_retention_days", 90)
+    _prune(state, now, past_days=past_days)
     leads = results.get("googlealerts")
     if isinstance(leads, list):
         _send_alert_leads(leads, state, cfg, notifier, report, now, checkpoint)
