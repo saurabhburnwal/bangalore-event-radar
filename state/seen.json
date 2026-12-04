@@ -742,7 +742,7 @@
    "1822546": {
     "rounds": "Prelims (online) → Finale (in person)",
     "screen": true,
-    "u": "2026-11-29T23:18:21+05:30",
+    "u": "2026-12-04T09:49:32+05:30",
     "version": 1
    },
    "1822587": {
@@ -910,18 +910,20 @@
   }
  },
  "digest_delivery": {
-  "day": "2026-12-03",
+  "day": "2026-12-04",
   "keys": [
    "closing:hackbriven:contextos",
    "closing:unstop:1735451",
    "closing:unstop:1770730",
-   "closing:unstop:1775207",
    "closing:unstop:1786652",
+   "closing:unstop:1792025",
    "closing:unstop:1794522",
+   "closing:unstop:1799281",
    "closing:unstop:1805946",
    "closing:unstop:1810268",
    "closing:unstop:1811526",
    "closing:unstop:1817389",
+   "closing:unstop:1820715",
    "closing:unstop:1822884",
    "closing:unstop:1824377",
    "closing:unstop:1829467",
@@ -1122,53 +1124,6 @@
    "start": "2026-12-05T03:30:00+00:00",
    "title": "DevFest Bengaluru 2026",
    "url": "https://gdg.community.dev/events/details/google-gdg-bangalore-presents-devfest-bengaluru-2026/"
-  },
-  "gdg:google-gdg-bangalore-presents-welcome-to-the-gemini-4-sprints": {
-   "alerted": true,
-   "correction_baseline": {
-    "listing": "gdg:google-gdg-bangalore-presents-welcome-to-the-gemini-4-sprints",
-    "venue": {
-     "listing": "gdg:google-gdg-bangalore-presents-welcome-to-the-gemini-4-sprints",
-     "value": "Google Bangalore - Kyoto Campus, Circle"
-    }
-   },
-   "end": null,
-   "filling_alerted": false,
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-11-27",
-   "listing_ids": [
-    "gdg:google-gdg-bangalore-presents-welcome-to-the-gemini-4-sprints"
-   ],
-   "office": {
-    "when_label": "Fri 27 Nov · 09:00 IST",
-    "where": "Google Bangalore - Kyoto Campus, Bengaluru",
-    "why": "at Google office"
-   },
-   "queued": false,
-   "reg_deadline": null,
-   "source": "gdg",
-   "start": "2026-11-27T03:30:00+00:00",
-   "title": "Welcome to the Gemini 4 Sprints!",
-   "url": "https://gdg.community.dev/events/details/google-gdg-bangalore-presents-welcome-to-the-gemini-4-sprints/"
-  },
-  "gdg:google-gdg-cloud-bengaluru-presents-gemini-4-sprints-by-google-deepmind-and-google-cloud": {
-   "alerted": true,
-   "correction_baseline": {
-    "listing": "gdg:google-gdg-cloud-bengaluru-presents-gemini-4-sprints-by-google-deepmind-and-google-cloud"
-   },
-   "end": null,
-   "filling_alerted": false,
-   "first_seen": "2026-11-23",
-   "last_seen": "2026-11-27",
-   "listing_ids": [
-    "gdg:google-gdg-cloud-bengaluru-presents-gemini-4-sprints-by-google-deepmind-and-google-cloud"
-   ],
-   "queued": false,
-   "reg_deadline": null,
-   "source": "gdg",
-   "start": "2026-11-27T03:30:00+00:00",
-   "title": "Gemini 4 Sprints by Google DeepMind and Google Cloud",
-   "url": "https://gdg.community.dev/events/details/google-gdg-cloud-bengaluru-presents-gemini-4-sprints-by-google-deepmind-and-google-cloud/"
   },
   "hackbriven:contextos": {
    "alerted": false,
@@ -3008,7 +2963,7 @@
     }
    },
    "end": null,
-   "filling_alerted": false,
+   "filling_alerted": true,
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-04",
    "listing_ids": [
@@ -3094,7 +3049,7 @@
    "end": null,
    "filling_alerted": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
    "listing_ids": [
     "meetup:317186641"
    ],
@@ -7011,7 +6966,6 @@
   "frontier|2026-12-19": "unstop:1842146",
   "future data|2026-11-28": "luma:evt-OCsAVoe0aQO5ShE",
   "galuxium nexus v3 global ai autonomous systems venture saas championship|2027-07-31": "unstop:1800395",
-  "gemini 4 sprints by google deepmind google cloud|2026-11-27": "gdg:google-gdg-cloud-bengaluru-presents-gemini-4-sprints-by-google-deepmind-and-google-cloud",
   "gemini ai hackathon 2026|2027-01-31": "unstop:1841214",
   "genisys|2026-12-10": "unstop:1833609",
   "ghanex end year buildathon 2026|2026-12-28": "unstop:1836017",
@@ -7163,7 +7117,6 @@
   "vytron 26 hackathon|2026-12-04": "unstop:1786652",
   "vytron 26 hackathon|2026-12-05": "unstop:1786652",
   "web discovery workshop|2026-12-01": "luma:evt-B8e1CFAzcfqKMq6",
-  "welcome to gemini 4 sprints|2026-11-27": "gdg:google-gdg-bangalore-presents-welcome-to-the-gemini-4-sprints",
   "whackiest 2026 coderit aws sbg rit|2026-12-01": "meetup:317553352",
   "when should we pause ai|2026-12-08": "luma:evt-mgYp1aRvyj0rfoo",
   "who speaks next inside decision layer voice ai|2026-12-04": "luma:evt-zMVcJRqpkYDLwqG",
@@ -7176,8 +7129,8 @@
   "zero trust enclave securing clusters workloads citizen data|2026-12-05": "meetup:317101247"
  },
  "health": {
-  "last_attempt": "2026-12-04T02:34:29+00:00",
-  "last_usable": "2026-12-04T02:34:29+00:00",
+  "last_attempt": "2026-12-04T04:43:00+00:00",
+  "last_usable": "2026-12-04T04:43:00+00:00",
   "polls": [
    "2026-11-26T05:22:52+00:00",
    "2026-11-26T13:02:21+00:00",
@@ -7208,81 +7161,66 @@
    "2026-12-02T16:02:29+00:00",
    "2026-12-03T02:58:11+00:00",
    "2026-12-03T18:03:08+00:00",
-   "2026-12-04T02:34:29+00:00"
+   "2026-12-04T02:34:29+00:00",
+   "2026-12-04T04:43:00+00:00"
   ],
   "sources": {
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-04T02:34:29+00:00",
+    "last_usable": "2026-12-04T04:43:00+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 12,
-    "last_usable": "2026-12-04T02:34:29+00:00",
+    "last_usable": "2026-12-04T04:43:00+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 1,
-    "last_usable": "2026-12-04T02:34:29+00:00",
+    "last_usable": "2026-12-04T04:43:00+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-04T02:34:29+00:00",
+    "last_usable": "2026-12-04T04:43:00+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-04T02:34:29+00:00",
+    "last_usable": "2026-12-04T04:43:00+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-04T02:34:29+00:00",
+    "last_usable": "2026-12-04T04:43:00+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 65,
-    "last_usable": "2026-12-04T02:34:29+00:00",
+    "events": 64,
+    "last_usable": "2026-12-04T04:43:00+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 18,
-    "last_usable": "2026-12-04T02:34:29+00:00",
+    "events": 19,
+    "last_usable": "2026-12-04T04:43:00+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-04T02:34:29+00:00",
+    "last_usable": "2026-12-04T04:43:00+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 188,
-    "last_usable": "2026-12-04T02:34:29+00:00",
+    "last_usable": "2026-12-04T04:43:00+00:00",
     "outcome": "complete"
    }
   },
   "started_at": "2026-11-25T12:52:05+00:00"
  },
  "initialized": true,
- "last_digest_day": "2026-12-03",
- "queue": [
-  {
-   "category": "Big-tech & networking",
-   "id": "luma:evt-q7KNPysgHLiDiv2",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "Bengaluru Startup Meetup",
-   "url": "https://luma.com/n675lgbi",
-   "when": "2026-12-05T12:30:00+00:00",
-   "when_label": "Sat 5 Dec · 18:00 IST",
-   "where": "Founder Startup House Bangalore, Bengaluru"
-  }
- ],
+ "last_digest_day": "2026-12-04",
+ "queue": [],
  "reminders": {},
  "sources": {
   "devfolio": {
