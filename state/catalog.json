@@ -648,7 +648,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-05T23:59:00+05:30",
+   "end": "2026-12-06T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-04",
    "host": "Creators AI",
@@ -664,7 +664,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-05T23:59:00+05:30",
+   "reg_deadline": "2026-12-06T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -3291,6 +3291,90 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-06T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-05",
+   "host": "ACM",
+   "id": "devpost:31307",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "ACM",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-06T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-05T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Cybersecurity",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Hack Cats 2026",
+   "topics": [
+    "Cybersecurity"
+   ],
+   "url": "https://hack-cats-2026.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-07T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-05",
+   "host": "GlushkovCompany",
+   "id": "devpost:32326",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "GlushkovCompany",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-07T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-05T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Gaming, Mobile",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Minimalist Hack",
+   "topics": [
+    "Web & Mobile"
+   ],
+   "url": "https://minimum-hack.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
    "area": "Bellandur",
    "category": "Office visits",
    "city": "Bengaluru",
@@ -4459,49 +4543,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-13T23:59:00+05:30",
-   "filling": false,
-   "first_seen": "2026-11-30",
-   "host": "ICFAI Business School (IBS), Hyderabad",
-   "id": "unstop:1829921",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "ICFAI Business School (IBS), Hyderabad",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "solo only"
-   ],
-   "reg_deadline": "2026-12-05T23:59:00+05:30",
-   "rounds": "Ties are broken by more correct answers on the hardest questions, then less time taken, then earlier submission. The organisers' decision is final.",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Can you predict what a recursive function returns without running it? Spot why one loop is O(n log n)? Pick the right data structure in a second? Dry Run is a fast, focused test of the fundamentals every coding interview leans on. It's no-IDE and no-compiler: just you, the…",
-   "team_max": 1,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Dry Run: DSA Challenge",
-   "topics": [
-    "AI & Agents",
-    "Data & Analytics"
-   ],
-   "url": "https://unstop.com/hackathons/dry-run-dsa-challenge-ibs-hyderabad-1829921",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-06T00:00:05+05:30",
    "filling": false,
    "first_seen": "2026-11-11",
@@ -4840,48 +4881,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-06T20:30:00+05:30",
-   "filling": false,
-   "first_seen": "2026-12-02",
-   "host": "Delhi Technical Campus, Greater Noida",
-   "id": "fossunited:https://fossunited.org/c/delhi-technical-campus-greater-noida/cyberverse",
-   "kind": "event",
-   "mode": "online",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "fossunited",
-   "sources": [
-    "fossunited"
-   ],
-   "start": "2026-12-06T18:00:00+05:30",
-   "summary": "Type: Online Chapter: Delhi Technical Campus, Greater Noida Location: Online Start: 06 December 2026, 06:00 PM End: 06 December 2026, 08:30 PM Understand how applications work beneath the surface and how security vulnerabilities are uncovered. Join us to explore Reverse…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "CyberVerse: Rev Eng | Web Exploitation",
-   "topics": [
-    "Cybersecurity",
-    "Web & Mobile"
-   ],
-   "url": "https://fossunited.org/c/delhi-technical-campus-greater-noida/cyberverse",
-   "venue": "Online",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": null,
    "filling": false,
    "first_seen": "2026-11-30",
@@ -5169,7 +5168,7 @@
     "unstop"
    ],
    "start": null,
-   "summary": "Join the official group for information and updates: https://chat.whatsapp.com/KtW8LRvLU8cIiUavLT00oN CodeEncoders India 2026 is an exciting 36-hour national online hackathon where innovators build, collaborate and compete. Participants can earn exciting prizes, awards and…",
+   "summary": "Join the official group for information and updates: https://chat.whatsapp.com/KtW8LRvLU8cIiUavLT00oN About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Every participant: One complimentary .xyz domain / .cv domain Every participant…",
    "team_max": 6,
    "team_min": 1,
    "tier": "HIGH",
@@ -6123,6 +6122,48 @@
    "area": "Bellandur",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
+   "end": "2026-12-10T13:00:00+00:00",
+   "filling": true,
+   "first_seen": "2026-12-04",
+   "host": "BHIVE STARTUP LABS",
+   "id": "luma:evt-7m09hLebjBnFjQd",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "BHIVE STARTUP LABS, Sakshi",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (24 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-10T12:00:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "AI Founders Mixer",
+   "topics": [
+    "AI & Agents",
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/bhive-9a07",
+   "venue": "BHIVE Premium Bellandur Campus",
+   "where": "BHIVE Premium Bellandur Campus, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "Bellandur",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
    "end": null,
    "filling": false,
    "first_seen": "2026-12-05",
@@ -6161,48 +6202,6 @@
    "url": "https://www.meetup.com/bangalore-dbt-meetup/events/317351717/",
    "venue": "Fivetran, Redbrick Offices, 4th Floor, Campus 31, RMZ Ecoworld Rd, Bellandur, Bengaluru, Karnataka 560103, India",
    "where": "Fivetran, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "Bellandur",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2026-12-10T13:00:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-04",
-   "host": "BHIVE STARTUP LABS",
-   "id": "luma:evt-7m09hLebjBnFjQd",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "BHIVE STARTUP LABS, Sakshi",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-10T12:00:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "AI Founders Mixer",
-   "topics": [
-    "AI & Agents",
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/bhive-9a07",
-   "venue": "BHIVE Premium Bellandur Campus",
-   "where": "BHIVE Premium Bellandur Campus, Bengaluru"
   },
   {
    "archived": false,
@@ -6472,7 +6471,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -6891,7 +6890,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (18 spots left)"
+    "filling fast (16 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -6913,6 +6912,47 @@
    "url": "https://www.meetup.com/lspe-in/events/313629005/",
    "venue": "Yahoo!, Domlur, EGL, (Yahoo Software Development India Pvt Ltd).\"Torrey Pines\", EGL Business Park, Near Dell Office, Off Indiranagar- Koramangala",
    "where": "Yahoo!, Bangalore"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-12T08:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-05",
+   "host": "Go Girl Community",
+   "id": "luma:evt-J7fogbjmtfTnghm",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Go Girl Community, Go Girl Community",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T05:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI Hour with Go Girl",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/lhln4y38",
+   "venue": "World Trade Center",
+   "where": "World Trade Center, Bengaluru"
   },
   {
    "archived": false,
@@ -6955,47 +6995,6 @@
    "url": "https://www.meetup.com/bangalore-kafka-data-ai/events/317603085/",
    "venue": "Zeliot, 3rd Floor, 4/4, First Main Road, Service Road, next to Premananda Convention hall, West Of Chord Road, Industrial Town, Rajajina",
    "where": "Zeliot, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-12T08:30:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-05",
-   "host": "Go Girl Community",
-   "id": "luma:evt-J7fogbjmtfTnghm",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Go Girl Community, Go Girl Community",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-12T05:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "AI Hour with Go Girl",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/lhln4y38",
-   "venue": "World Trade Center",
-   "where": "World Trade Center, Bengaluru"
   },
   {
    "archived": false,
@@ -7195,6 +7194,173 @@
    "url": "https://www.meetup.com/electric-sheep/events/317639892/",
    "venue": "Online, on Discord, Bangalore",
    "where": "Online, Bangalore"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T10:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-05",
+   "host": "Magicball",
+   "id": "luma:evt-9RPZiN1UIik4NR1",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, Adarsh Chiriyamkandath Jose",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Break a Live Backend: Watch It Repair, Restructure and Recover Itself | Hack Hour by Backenly",
+   "topics": [],
+   "url": "https://luma.com/MBsummit-backenly",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T10:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-05",
+   "host": "Magicball",
+   "id": "luma:evt-3FOAoTztmyxjf7L",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, Abhishek, Rishabh Gupta, Vishwjeet Pawar, Tushar Sharma",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Build a context-aware AI agent in one hour | Hack Hour by PipesHub",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/MBsummit-pipeshub",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T10:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-05",
+   "host": "Magicball",
+   "id": "luma:evt-84bNqiQo26X8F3B",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, Vedant Vyawahare, Kalpesh Bhalekar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Cut Your Cloud Bill with an Agent: Prove Every Saving Before You Merge It | Hack Hour by Scoutflo",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps"
+   ],
+   "url": "https://luma.com/MBsummit-scoutflo",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T10:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-05",
+   "host": "Magicball",
+   "id": "luma:evt-940gR5OIlYl5B78",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, Kamal",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Review the Proof, Not the Diff: Trust the Code Your Agent Ships | Hack Hour by Quire",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/MBsummit-quire",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
   },
   {
    "archived": false,
@@ -7442,6 +7608,49 @@
     "AI & Agents"
    ],
    "url": "https://unstop.com/hackathons/cosmothon-cosmino-1843777",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-13T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-11-30",
+   "host": "ICFAI Business School (IBS), Hyderabad",
+   "id": "unstop:1829921",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "ICFAI Business School (IBS), Hyderabad",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-13T12:00:00+05:30",
+   "rounds": "Ties are broken by more correct answers on the hardest questions, then less time taken, then earlier submission. The organisers' decision is final.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Can you predict what a recursive function returns without running it? Spot why one loop is O(n log n)? Pick the right data structure in a second? Dry Run is a fast, focused test of the fundamentals every coding interview leans on. It's no-IDE and no-compiler: just you, the…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Dry Run: DSA Challenge",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/dry-run-dsa-challenge-ibs-hyderabad-1829921",
    "venue": "",
    "where": "Online"
   },
@@ -8398,19 +8607,21 @@
    "end": "2026-12-19T12:30:00+00:00",
    "filling": false,
    "first_seen": "2026-12-03",
-   "host": "",
+   "host": "Ankesh Bharti",
    "id": "luma:evt-zYn9WQhWYkqWfLk",
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "",
+   "org": "Ankesh Bharti, Govind Mohan, Team Lossfunk",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
-   "reasons": [],
+   "reasons": [
+    "tech event in Bangalore"
+   ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 0.0,
+   "score": 5.0,
    "sold_out": false,
    "source": "luma",
    "sources": [
@@ -8849,7 +9060,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-01-08T10:30:00+05:30",
+   "end": "2027-01-10T22:30:00+05:30",
    "filling": false,
    "first_seen": "2026-12-02",
    "host": "Gyan Setu",
@@ -10337,6 +10548,49 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-26T04:30:28+05:30",
+   "filling": false,
+   "first_seen": "2026-12-05",
+   "host": "WeCodeCoders",
+   "id": "unstop:1845013",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "WeCodeCoders",
+   "perks": "2000$ Prize Pool | Paid Internship Opportunity | Incubation Opportunity / 2000$ Prize Pool | Paid Internships Opportunity | Incubation Opportunity / 2000$ Prize Pool |Paid Internships Opportunity | Incubation Opportunity / .xyz Domain | Verified Certificate | 700$ credits",
+   "ppi": true,
+   "prize_inr": 0,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-01-26T04:30:28+05:30",
+   "rounds": "Join the group for more info : https://chat.whatsapp.com/GNuJMSxSXpGASMrwhCIgWV About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary .xyz domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Hackathon: 27th December 2026 - 6th",
+   "score": 110.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Join the group for more info : https://chat.whatsapp.com/GNuJMSxSXpGASMrwhCIgWV About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "CodeOfDuty Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/codeofduty-hackathon-wecodecoders-1845013",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2027-01-31T13:30:00+00:00",
@@ -10760,14 +11014,14 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-05T12:29:21+00:00",
+ "last_usable": "2026-12-05T17:55:23+00:00",
  "stats": {
-  "active_events": 206,
+  "active_events": 204,
   "avg_prize_inr": 492553,
-  "hackathons": 141,
+  "hackathons": 148,
   "office_visits": 3,
-  "organizers": 153,
-  "total_events": 259,
+  "organizers": 150,
+  "total_events": 265,
   "total_prize_inr": 31523403
  },
  "usd_inr": 88,
