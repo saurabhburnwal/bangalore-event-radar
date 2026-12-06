@@ -1212,7 +1212,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-07T23:59:00+05:30",
+   "end": "2026-12-31T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-04",
    "host": "Zyrelyx",
@@ -1228,7 +1228,7 @@
     "₹13,20,000 prize pool",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-07T23:59:00+05:30",
+   "reg_deadline": "2026-12-31T23:59:00+05:30",
    "rounds": "",
    "score": 135,
    "sold_out": false,
@@ -4642,8 +4642,8 @@
     "online tech event",
     "swag"
    ],
-   "reg_deadline": "2026-12-05T18:29:00+00:00",
-   "rounds": "",
+   "reg_deadline": "2026-12-06T17:30:00+00:00",
+   "rounds": "Quiz Round (online)",
    "score": 10.0,
    "sold_out": false,
    "source": "hackbriven",
@@ -5011,42 +5011,44 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-03-09T12:06:52+05:30",
+   "end": "2026-12-14T23:59:05+05:30",
    "filling": false,
-   "first_seen": "2026-11-21",
-   "host": "Revat Crypto Fund",
-   "id": "unstop:1820715",
+   "first_seen": "2026-11-11",
+   "host": "Droidecks",
+   "id": "unstop:1786652",
    "kind": "hackathon",
    "mode": "online",
    "office": false,
-   "org": "Revat Crypto Fund",
-   "perks": "",
-   "ppi": true,
-   "prize_inr": 110000,
+   "org": "Droidecks",
+   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
+   "ppi": false,
+   "prize_inr": 200000,
    "reasons": [
     "internship/PPO offer",
-    "₹1,10,000 prize pool",
-    "team 1–3"
+    "₹2,00,000 prize pool",
+    "team 2–4"
    ],
-   "reg_deadline": "2026-12-06T23:59:36+05:30",
-   "rounds": "",
-   "score": 120.5,
+   "reg_deadline": "2026-12-07T00:00:05+05:30",
+   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
+   "score": 125.0,
    "sold_out": false,
    "source": "unstop",
    "sources": [
     "unstop"
    ],
    "start": null,
-   "summary": "TAURAS – The Algorithmic Trading Hackathon Organised by Revat Crypto Fund Build. Optimise. Compete. Generate Alpha. TAURAS is a national-level algorithmic trading hackathon focused on developing quantitative trading strategies for cryptocurrency markets. It challenges…",
-   "team_max": 3,
-   "team_min": 1,
+   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
+   "team_max": 4,
+   "team_min": 2,
    "tier": "HIGH",
-   "title": "Tauras by Revat: Crypto Trading Hackathon | Prove Your Edge, Then Trade It Live",
+   "title": "VYTRON'26 Hackathon",
    "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
     "Web3 & Blockchain",
-    "Data & Analytics"
+    "Cybersecurity"
    ],
-   "url": "https://unstop.com/hackathons/tauras-by-revat-crypto-trading-hackathon-prove-your-edge-then-trade-it-live-revat-crypto-fund-1820715",
+   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
    "venue": "",
    "where": "Online"
   },
@@ -5539,17 +5541,17 @@
    "mode": "online",
    "office": false,
    "org": "Karma Enterprises",
-   "perks": "Perks worth $2,150+ per member: winner certificates + exclusive Unstop goodies + $100 Fueler Premium + $800 Fueler Digital Bundle + $1,250 Adaption credits + free .xyz domain + the biggest Rack'Em server discount + a feature on our site and socials / Winner certificates + free .xyz domain + bigger Rack'Em server discount + $800 Fueler Digital Bundle + $1,250 Adaption credits / Perks worth $3,050+ ",
+   "perks": "Perks worth $2,150+ per member: winner certificates + exclusive Unstop goodies + $100 Fueler Premium + 2 months of OxCode Pro + $800 Fueler Digital Bundle + $1,250 Adaption credits + free .xyz domain + the biggest Rack'Em server discount + a feature on our site and socials / Winner certificates + 1 month of OxCode Pro + free .xyz domain + bigger Rack'Em server discount + $800 Fueler Digital Bundle",
    "ppi": false,
-   "prize_inr": 0,
+   "prize_inr": 3000,
    "reasons": [
-    "hackathon",
+    "hackathon, ₹3,000 prizes",
     "team 1–4",
     "swag"
    ],
    "reg_deadline": "2026-12-08T19:00:00+05:30",
-   "rounds": "Rack It Up asks for more: build something real in a weekend, deploy it, and have it live on the internet by the final whistle. Best Use of Adaption: $1,000 in Adaption credits, Builder access and Adaption goodies for each member of the team that makes the best use of Adaption, judged by Adaption from the final submissions. Dates Registrations: 30 Oct to Tue 8 Dec 2026, 7 PM IST Adaption workshop: Wed 9 Dec, 7–8 PM IST (online) Hackathon: Fri 11 Dec, 6 PM IST to Sun 13 Dec 2026, 6 PM IST Shortlis",
-   "score": 15.0,
+   "rounds": "Rack It Up asks for more: build something real in a weekend, deploy it, and have it live on the internet by the final whistle. Claim here: https://adaptionlabs.ai/app/auth/referral?ref=325edeb6303f24f391a2f4bc OxCode is our Official Coding Partner : the Best Build with OxCode track wins INR 3,000 cash, 2 months of OxCode Pro and internship opportunities (commit your code with the OxCode agent to qualify). Best Use of Adaption: $1,000 in Adaption credits, Builder access and Adaption goodies for e",
+   "score": 15.2,
    "sold_out": false,
    "source": "unstop",
    "sources": [
@@ -5849,7 +5851,7 @@
     "unstop"
    ],
    "start": null,
-   "summary": "Agentic AI Hackathon 2026 Build Intelligent. Think Autonomous. Innovate Beyond Limits. INITIAL REGISTRATION CLOSING SOON! The initial registration deadline is 10 December 2026 . Participants are encouraged to complete their registration before the deadline. Stay Updated – Join…",
+   "summary": "Welcome to the Agentic AI Hackathon 2026, an online innovation challenge organised by Proton Solutions! Artificial Intelligence is rapidly evolving beyond traditional chatbots into intelligent systems capable of reasoning, planning, decision-making, tool usage, and autonomous…",
    "team_max": 2,
    "team_min": 1,
    "tier": "HIGH",
@@ -6092,7 +6094,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (19 spots left)"
+    "filling fast (15 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -6582,6 +6584,50 @@
    "archived": false,
    "area": "",
    "category": "Online events",
+   "city": "",
+   "end": "2027-03-15T12:06:52+05:30",
+   "filling": false,
+   "first_seen": "2026-11-21",
+   "host": "Revat Crypto Fund",
+   "id": "unstop:1820715",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Revat Crypto Fund",
+   "perks": "",
+   "ppi": true,
+   "prize_inr": 110000,
+   "reasons": [
+    "internship/PPO offer",
+    "₹1,10,000 prize pool",
+    "team 1–3"
+   ],
+   "reg_deadline": "2026-12-11T23:59:36+05:30",
+   "rounds": "",
+   "score": 120.5,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "TAURAS – The Algorithmic Trading Hackathon Organised by Revat Crypto Fund Build. Optimise. Compete. Generate Alpha. TAURAS is a national-level algorithmic trading hackathon focused on developing quantitative trading strategies for cryptocurrency markets. It challenges…",
+   "team_max": 3,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "Tauras by Revat: Crypto Trading Hackathon | Prove Your Edge, Then Trade It Live",
+   "topics": [
+    "Web3 & Blockchain",
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/tauras-by-revat-crypto-trading-hackathon-prove-your-edge-then-trade-it-live-revat-crypto-fund-1820715",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
    "city": "Erode",
    "end": "2026-12-20T09:00:00+05:30",
    "filling": false,
@@ -6658,6 +6704,47 @@
    "url": "https://hasgeek.com/rustbangalore/december-2026-rustacean-meetup/",
    "venue": "Acceldata, Bengaluru",
    "where": "Acceldata, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-12T04:00:00+00:00",
+   "filling": false,
+   "first_seen": "2026-11-30",
+   "host": "Founders Running Club",
+   "id": "luma:evt-CP2qNvoFNU5p61V",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Founders Running Club, Sandeep John, Mridul Agarwal, Aditi Maurya, Founders Running Club",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T01:15:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Founders Running Club :: Bengaluru",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/cvxvpdb9",
+   "venue": "Agara Village",
+   "where": "Agara Village, Bengaluru"
   },
   {
    "archived": false,
@@ -6787,6 +6874,47 @@
   },
   {
    "archived": false,
+   "area": "Embassy Tech Village",
+   "category": "Big-tech & networking",
+   "city": "Bangalore",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-06",
+   "host": "DotNet Bangalore (.net, Azure, MS tech)",
+   "id": "meetup:317286669",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-12T10:30:00+05:30",
+   "summary": "Hello All, Below is the agenda for the meetup. \\| From \\| To \\| Speaker \\| Topic \\| \\| \\-\\-\\-\\-\\-\\-\\| \\-\\-\\-\\-\\- \\| \\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\- \\| \\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\- \\| \\| 10:30 \\| 11:00 \\| Registration and Welcome \\|…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "27th Dot Net Bangalore Meetup: 12-December-2026",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://www.meetup.com/dotnetblr/events/317286669/",
+   "venue": "emagine Expertise Pvt Ltd (formerly known as DevOn Software Services Pvt Ltd) , Lower Ground Floor, 2A West Tower, Embassy Tech Village, Outer Ring Road, Devarabisanahalli, Varthur Hobli, Bangalore 560087",
+   "where": "emagine Expertise Pvt Ltd (formerly known as DevOn Software Services Pvt Ltd), Bangalore"
+  },
+  {
+   "archived": false,
    "area": "Koramangala",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -6831,47 +6959,6 @@
   },
   {
    "archived": false,
-   "area": "Embassy Tech Village",
-   "category": "Big-tech & networking",
-   "city": "Bangalore",
-   "end": null,
-   "filling": false,
-   "first_seen": "2026-12-06",
-   "host": "DotNet Bangalore (.net, Azure, MS tech)",
-   "id": "meetup:317286669",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "sources": [
-    "meetup"
-   ],
-   "start": "2026-12-12T10:30:00+05:30",
-   "summary": "Hello All, Below is the agenda for the meetup. \\| From \\| To \\| Speaker \\| Topic \\| \\| \\-\\-\\-\\-\\-\\-\\| \\-\\-\\-\\-\\- \\| \\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\- \\| \\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\- \\| \\| 10:30 \\| 11:00 \\| Registration and Welcome \\|…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "27th Dot Net Bangalore Meetup: 12-December-2026",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://www.meetup.com/dotnetblr/events/317286669/",
-   "venue": "emagine Expertise Pvt Ltd (formerly known as DevOn Software Services Pvt Ltd) , Lower Ground Floor, 2A West Tower, Embassy Tech Village, Outer Ring Road, Devarabisanahalli, Varthur Hobli, Bangalore 560087",
-   "where": "emagine Expertise Pvt Ltd (formerly known as DevOn Software Services Pvt Ltd), Bangalore"
-  },
-  {
-   "archived": false,
    "area": "Koramangala",
    "category": "Big-tech & networking",
    "city": "Bangalore",
@@ -6888,7 +6975,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (14 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7405,6 +7492,49 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T10:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-06",
+   "host": "Magicball",
+   "id": "luma:evt-G2gsuDFtohU56cO",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, Animesh Srivastava",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Security at Agent Speed: Prove Every Exposure, Then Prove the Fix | Hack Hour by Bugb",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity"
+   ],
+   "url": "https://luma.com/MBsummit-bugb",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "Koramangala",
    "category": "Big-tech & networking",
    "city": "Bangalore",
@@ -7655,47 +7785,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2026-12-13T04:00:00+00:00",
-   "filling": false,
-   "first_seen": "2026-11-30",
-   "host": "Founders Running Club",
-   "id": "luma:evt-CP2qNvoFNU5p61V",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Founders Running Club, Sandeep John, Mridul Agarwal, Aditi Maurya, Founders Running Club",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-13T01:15:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Founders Running Club :: Bengaluru",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/cvxvpdb9",
-   "venue": "Agara Village",
-   "where": "Agara Village, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-13T23:59:00+05:30",
@@ -7910,52 +7999,6 @@
     "Cybersecurity"
    ],
    "url": "https://unstop.com/hackathons/starlight-arena-ai-red-teaming-competition-starlight-arena-parsewave-ai-1824394",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-14T23:59:05+05:30",
-   "filling": false,
-   "first_seen": "2026-11-11",
-   "host": "Droidecks",
-   "id": "unstop:1786652",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Droidecks",
-   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
-   "ppi": false,
-   "prize_inr": 200000,
-   "reasons": [
-    "internship/PPO offer",
-    "₹2,00,000 prize pool",
-    "team 2–4"
-   ],
-   "reg_deadline": "2026-12-14T23:59:05+05:30",
-   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
-   "score": 125.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students, developers, and innovators from colleges across India to transform creative ideas into impactful real-world solutions. Participants can explore all technology…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "HIGH",
-   "title": "VYTRON'26 Hackathon",
-   "topics": [
-    "AI & Agents",
-    "Cloud & DevOps",
-    "Web3 & Blockchain",
-    "Cybersecurity"
-   ],
-   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
    "venue": "",
    "where": "Online"
   },
@@ -9363,6 +9406,49 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-01-06T10:00:45+05:30",
+   "filling": false,
+   "first_seen": "2026-12-05",
+   "host": "WeCodeCoders",
+   "id": "unstop:1845013",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "WeCodeCoders",
+   "perks": "2000$ Prize Pool | Paid Internship Opportunity | Incubation Opportunity / 2000$ Prize Pool | Paid Internships Opportunity | Incubation Opportunity / 2000$ Prize Pool |Paid Internships Opportunity | Incubation Opportunity / .xyz Domain | Verified Certificate | 700$ credits",
+   "ppi": true,
+   "prize_inr": 0,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-26T04:30:28+05:30",
+   "rounds": "Join the group for more info : https://chat.whatsapp.com/GNuJMSxSXpGASMrwhCIgWV About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary .xyz domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Hackathon: 27th December 2026 - 6th",
+   "score": 110.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Join the group for more info : https://chat.whatsapp.com/GNuJMSxSXpGASMrwhCIgWV About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "CodeOfDuty Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/codeofduty-hackathon-wecodecoders-1845013",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-01-07T10:00:00+05:30",
    "filling": false,
    "first_seen": "2026-11-27",
@@ -9887,7 +9973,7 @@
    "mode": "online",
    "office": false,
    "org": "Rabinja Squad",
-   "perks": "",
+   "perks": "Prizes upto 10K",
    "ppi": false,
    "prize_inr": 10000,
    "reasons": [
@@ -9914,6 +10000,51 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/rabinjathon-prime-1-rabinja-squad-1761846",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-06T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-06",
+   "host": "BuildVerse Community",
+   "id": "unstop:1845342",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "BuildVerse Community",
+   "perks": "2 tickets to an RCB Women's Premier League (WPL) match on 31 January 2027, Winner Certificate, exclusive feature on the BuildVerse website, social media recognition and an opportunity to join the BuildVerse Core Team. / First Runner-up Certificate, exclusive feature on the official BuildVerse website, social media recognition and an opportunity to join and contribute to the BuildVerse Core Team. /",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–2"
+   ],
+   "reg_deadline": "2026-12-31T23:59:00+05:30",
+   "rounds": "Competition Structure Round 1: Idea & Prototype Submission Participants are required to submit a PPT explaining their innovative solution to a real-world problem. Innovative ideas without prototypes will also be considered for shortlisting. Submission Deadline 31 December 2026, 11:59 PM IST. Shortlist Announcement 3 January 2027. Top-performing teams will qualify for the Grand Finale. Round 2: Grand Finale – Live Presentation The top-performing teams shortlisted from Round 1 will advance to the ",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "About the Hackathon VerseHack 1.0 is a national-level online innovation hackathon organised by BuildVerse, an independent student-led technology community focused on innovation, creativity, collaboration and practical learning. The hackathon provides students with an…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "VERSEHACK 1.0 -Open Innovation Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity",
+    "Fintech",
+    "Climate & Health"
+   ],
+   "url": "https://unstop.com/hackathons/versehack-10-open-innovation-hackathon-buildverse-community-1845342",
    "venue": "",
    "where": "Online"
   },
@@ -10631,49 +10762,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2027-01-26T04:30:28+05:30",
-   "filling": false,
-   "first_seen": "2026-12-05",
-   "host": "WeCodeCoders",
-   "id": "unstop:1845013",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "WeCodeCoders",
-   "perks": "2000$ Prize Pool | Paid Internship Opportunity | Incubation Opportunity / 2000$ Prize Pool | Paid Internships Opportunity | Incubation Opportunity / 2000$ Prize Pool |Paid Internships Opportunity | Incubation Opportunity / .xyz Domain | Verified Certificate | 700$ credits",
-   "ppi": true,
-   "prize_inr": 0,
-   "reasons": [
-    "internship/PPO offer",
-    "team 1–4"
-   ],
-   "reg_deadline": "2027-01-26T04:30:28+05:30",
-   "rounds": "Join the group for more info : https://chat.whatsapp.com/GNuJMSxSXpGASMrwhCIgWV About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary .xyz domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Hackathon: 27th December 2026 - 6th",
-   "score": 110.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Join the group for more info : https://chat.whatsapp.com/GNuJMSxSXpGASMrwhCIgWV About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital…",
-   "team_max": 4,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "CodeOfDuty Hackathon",
-   "topics": [
-    "AI & Agents",
-    "Design & Product"
-   ],
-   "url": "https://unstop.com/hackathons/codeofduty-hackathon-wecodecoders-1845013",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2027-01-31T13:30:00+00:00",
@@ -11187,15 +11275,15 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-06T07:13:21+00:00",
+ "last_usable": "2026-12-06T12:26:11+00:00",
  "stats": {
-  "active_events": 207,
-  "avg_prize_inr": 486093,
-  "hackathons": 149,
+  "active_events": 205,
+  "avg_prize_inr": 478883,
+  "hackathons": 151,
   "office_visits": 3,
-  "organizers": 154,
-  "total_events": 269,
-  "total_prize_inr": 32082203
+  "organizers": 151,
+  "total_events": 271,
+  "total_prize_inr": 32085203
  },
  "usd_inr": 88,
  "version": 1

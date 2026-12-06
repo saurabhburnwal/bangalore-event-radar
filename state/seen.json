@@ -45,17 +45,6 @@
     "team_min": 1,
     "v": 2
    },
-   "diversion2k27": {
-    "city": "Bidhannagar",
-    "desc": "The City Is Yours. The Game Is Ours. # **Diversion 2K27: Grand Theft Kolkata** **Diversion 2K27**, the annual hackathon organized by the **IEM-ACM Student Chapter**, returns with a new mission, a bolder vision, and a city ready to be reimagined. Inspired by the high-octane universe of **GTA VI**, this edition transforms Kolkata into an alternate reality where ambition fuels the chaos, technology drives the action, and every idea has the power to change the game. From neon-lit streets to futuristic skylines, the City of Joy becomes an open world built for creators, innovators, and digital rebels. More than a hackathon, **Diversion 2K27 is an open-world experience** where imagination knows no boundaries. From Artificial Intelligence and Web Development to Web3, AR/VR, and Cloud Computing, participants will turn unconventional ideas into extraordinary creations. At Diversion 2K27, it's time to: - ***Explore*** – Discover new frontiers and push beyond the limits of technology. - ***Build*** – Transform bold ideas into groundbreaking solutions. - ***Collaborate*** – Assemble your crew and create something legendary. - ***Conquer*** – Take on challenges, outplay the competition, and make",
-    "expires": 1796562795,
-    "location": "IEM Gurukul Building, EP Block, Sector V, Bidhannagar, Kolkata, West Bengal, India",
-    "prize_inr": 48400,
-    "rounds": "",
-    "team_max": 4,
-    "team_min": 1,
-    "v": 2
-   },
    "doubleslash5": {
     "city": "Bidhannagar",
     "desc": "Code. Commit. Push. IEEE Jadavpur University Student Branch Presents the 5th edition of our flagship hackathon - doubleSlash 5.0. Whether you are just a beginner, or a seasoned developer, // 5.0 provides you with one of the best hackathon environments, in one of the most premier institutes of the country. Register Now!",
@@ -208,6 +197,17 @@
     "rounds": "[Tracks here](https://makeathon9.mlsctiet.com/tracks) Follow our Instagram for all updates: [@mlsc_tiet](https://www.instagram.com/mlsc_tiet/) Round 1 — Online Screening There is no presentation to upload. Shortlisted teams will advance to the on-campus hackathon. Round 2 — On-Campus Hackathon Shortlisted teams will develop a functional prototype from scratch during the hackathon. Final Submission Each team must provide: - A functional prototype with a live demonstration. Judges’ decisions are f",
     "team_max": 4,
     "team_min": 2,
+    "v": 2
+   },
+   "makerspark": {
+    "city": "Thiruvananthapuram",
+    "desc": "**MakerSpark** is an 8-hour hardware-only hackathon organized by the **IEEE Sensors Council Kerala Chapter**, in collaboration with **Arduino, Maker Village, and Semicon Keralam**. Hosted at the **Indian Institute of Information Technology and Management–Kerala (IIITM-K), Technopark, Thiruvananthapuram**, the event brings together aspiring innovators, engineers, and technology enthusiasts to transform creative ideas into impactful hardware solutions. Shortlisted participants will be provided with **Arduino UNO Q** boards and will be required to develop Physical AI-based projects **using the board as a mandatory component** during the hackathon. ***TRACKS*** **1. Industry 2.0 – The Future of Automation** Centred on the future of industries, exploring intelligent automation, industrial transformation, robotics, and the evolution of manufacturing and production systems. **2. HealthTech – Beyond Boundaries** Exploring the role of technology in revolutionising healthcare, focusing on medical innovation, healthcare accessibility, patient well-being, and advancements in health technologies. **3. Utopia – Envisioning a Better World** Dedicated to technological innovation for a better futur",
+    "expires": 1796581555,
+    "location": "IIITMK Building, Technopark Road, Technopark Campus, Karyavattom, Kazhakkoottam, Thiruvananthapuram, Keralam, India",
+    "prize_inr": 0,
+    "rounds": "Shortlisted participants will be provided with Arduino UNO Q boards and will be required to develop Physical AI-based projects using the board as a mandatory component during the hackathon.",
+    "team_max": 4,
+    "team_min": 1,
     "v": 2
    },
    "minefesto2k27": {
@@ -430,7 +430,7 @@
    "1771511": {
     "rounds": "Submission of Idea Presentation / PPT (online) → Offline Round (in person)",
     "screen": true,
-    "u": "2026-11-18T10:16:14+05:30",
+    "u": "2026-12-06T13:46:21+05:30",
     "version": 1
    },
    "1771949": {
@@ -610,7 +610,7 @@
    "1806122": {
     "rounds": "Project Submission (online)",
     "screen": true,
-    "u": "2026-12-02T23:02:45+05:30",
+    "u": "2026-12-06T16:55:07+05:30",
     "version": 1
    },
    "1807596": {
@@ -661,6 +661,12 @@
     "u": "2026-11-28T15:44:28+05:30",
     "version": 1
    },
+   "1817736": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-06T12:47:52+05:30",
+    "version": 1
+   },
    "1820028": {
     "rounds": "",
     "screen": null,
@@ -694,19 +700,19 @@
    "1822546": {
     "rounds": "Prelims (online) → Finale (in person)",
     "screen": true,
-    "u": "2026-12-04T09:49:32+05:30",
+    "u": "2026-12-06T14:21:17+05:30",
     "version": 1
    },
    "1822587": {
     "rounds": "Prelims (online) → Finale (in person)",
     "screen": true,
-    "u": "2026-11-25T20:18:25+05:30",
+    "u": "2026-12-06T14:23:31+05:30",
     "version": 1
    },
    "1822588": {
     "rounds": "Preliminary Screening Round (online) → Final Contest (in person)",
     "screen": true,
-    "u": "2026-11-25T20:04:23+05:30",
+    "u": "2026-12-06T14:25:03+05:30",
     "version": 1
    },
    "1823379": {
@@ -736,7 +742,7 @@
    "1826211": {
     "rounds": "Round 1 (Online round-Free Participation) (online)",
     "screen": true,
-    "u": "2026-12-04T21:46:27+05:30",
+    "u": "2026-12-06T17:45:34+05:30",
     "version": 1
    },
    "1826269": {
@@ -784,7 +790,7 @@
    "1833609": {
     "rounds": "PPT Submission (online) → Offline Round (in person)",
     "screen": true,
-    "u": "2026-12-05T01:28:33+05:30",
+    "u": "2026-12-06T13:41:29+05:30",
     "version": 1
    },
    "1834806": {
@@ -820,7 +826,7 @@
    "1837898": {
     "rounds": "Opening & Track Reveal (in person) → Research & Development Phase - I (in person) → Development Phase - II (in person) → Submission & Evaluation (in person) → Prize Distribution & Closing (in person)",
     "screen": false,
-    "u": "2026-12-03T18:45:14+05:30",
+    "u": "2026-12-06T16:52:30+05:30",
     "version": 1
    },
    "1839104": {
@@ -859,6 +865,12 @@
     "u": "2026-12-05T17:49:29+05:30",
     "version": 1
    },
+   "1842576": {
+    "rounds": "Round 1: Online Evaluation (online) → Round 2: Grand Finale (Offline) (in person)",
+    "screen": true,
+    "u": "2026-12-06T17:55:32+05:30",
+    "version": 1
+   },
    "1843198": {
     "rounds": "",
     "screen": null,
@@ -878,9 +890,9 @@
     "version": 1
    },
    "1844897": {
-    "rounds": "ROUND 1 – THE QUALIFIER (online)",
+    "rounds": "ROUND 1 – THE QUALIFIER (online) → Finale - The Coding Gauntlet (in person)",
     "screen": true,
-    "u": "2026-12-05T21:00:54+05:30",
+    "u": "2026-12-06T13:44:09+05:30",
     "version": 1
    },
    "1844916": {
@@ -1835,7 +1847,7 @@
    "first_seen": "2026-12-04",
    "host": "Girls Who Code",
    "kind": "hackathon",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "listing_ids": [
     "devpost:32072"
    ],
@@ -2179,11 +2191,11 @@
    "correction_baseline": {
     "deadline": {
      "listing": "devpost:32231",
-     "value": "2026-12-07T18:29:00+00:00"
+     "value": "2026-12-31T18:29:00+00:00"
     },
     "listing": "devpost:32231"
    },
-   "end": "2026-12-07T23:59:00+05:30",
+   "end": "2026-12-31T23:59:00+05:30",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-04",
@@ -2207,7 +2219,7 @@
     "₹13,20,000 prize pool",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-07T23:59:00+05:30",
+   "reg_deadline": "2026-12-31T23:59:00+05:30",
    "rounds": "",
    "score": 135,
    "sold_out": false,
@@ -2757,7 +2769,7 @@
    "first_seen": "2026-11-30",
    "host": "HackBriven",
    "kind": "",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "listing_ids": [
     "hackbriven:contextos"
    ],
@@ -2775,8 +2787,8 @@
     "online tech event",
     "swag"
    ],
-   "reg_deadline": "2026-12-05T18:29:00+00:00",
-   "rounds": "",
+   "reg_deadline": "2026-12-06T17:30:00+00:00",
+   "rounds": "Quiz Round (online)",
    "score": 10.0,
    "sold_out": false,
    "source": "hackbriven",
@@ -3376,7 +3388,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (19 spots left)"
+    "filling fast (15 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -3731,7 +3743,7 @@
   "luma:evt-CP2qNvoFNU5p61V": {
    "alerted": false,
    "category": "Big-tech & networking",
-   "end": "2026-12-13T04:00:00+00:00",
+   "end": "2026-12-12T04:00:00+00:00",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-11-30",
@@ -3759,7 +3771,7 @@
    "score": 5.0,
    "sold_out": false,
    "source": "luma",
-   "start": "2026-12-13T01:15:00+00:00",
+   "start": "2026-12-12T01:15:00+00:00",
    "summary": "",
    "team_max": null,
    "team_min": null,
@@ -3894,6 +3906,50 @@
     "Cybersecurity"
    ],
    "url": "https://luma.com/b0vusjr0"
+  },
+  "luma:evt-G2gsuDFtohU56cO": {
+   "alerted": false,
+   "category": "Hackathons",
+   "end": "2026-12-12T10:30:00+00:00",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-06",
+   "host": "Magicball",
+   "kind": "",
+   "last_seen": "2026-12-06",
+   "listing_ids": [
+    "luma:evt-G2gsuDFtohU56cO"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "1st Sector"
+   },
+   "org": "Magicball, Vikram Bhandari, Animesh Srivastava",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Security at Agent Speed: Prove Every Exposure, Then Prove the Fix | Hack Hour by Bugb",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity"
+   ],
+   "url": "https://luma.com/MBsummit-bugb"
   },
   "luma:evt-H3iQwNsr0IlKYEZ": {
    "alerted": true,
@@ -5894,7 +5950,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (14 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7683,7 +7739,7 @@
     "venue": ""
    },
    "org": "Rabinja Squad",
-   "perks": "",
+   "perks": "Prizes upto 10K",
    "ppi": false,
    "prize_inr": 10000,
    "queued": true,
@@ -8245,18 +8301,18 @@
     "venue": ""
    },
    "org": "Karma Enterprises",
-   "perks": "Perks worth $2,150+ per member: winner certificates + exclusive Unstop goodies + $100 Fueler Premium + $800 Fueler Digital Bundle + $1,250 Adaption credits + free .xyz domain + the biggest Rack'Em server discount + a feature on our site and socials / Winner certificates + free .xyz domain + bigger Rack'Em server discount + $800 Fueler Digital Bundle + $1,250 Adaption credits / Perks worth $3,050+ ",
+   "perks": "Perks worth $2,150+ per member: winner certificates + exclusive Unstop goodies + $100 Fueler Premium + 2 months of OxCode Pro + $800 Fueler Digital Bundle + $1,250 Adaption credits + free .xyz domain + the biggest Rack'Em server discount + a feature on our site and socials / Winner certificates + 1 month of OxCode Pro + free .xyz domain + bigger Rack'Em server discount + $800 Fueler Digital Bundle",
    "ppi": false,
-   "prize_inr": 0,
+   "prize_inr": 3000,
    "queued": true,
    "reasons": [
-    "hackathon",
+    "hackathon, ₹3,000 prizes",
     "team 1–4",
     "swag"
    ],
    "reg_deadline": "2026-12-08T19:00:00+05:30",
-   "rounds": "Rack It Up asks for more: build something real in a weekend, deploy it, and have it live on the internet by the final whistle. Best Use of Adaption: $1,000 in Adaption credits, Builder access and Adaption goodies for each member of the team that makes the best use of Adaption, judged by Adaption from the final submissions. Dates Registrations: 30 Oct to Tue 8 Dec 2026, 7 PM IST Adaption workshop: Wed 9 Dec, 7–8 PM IST (online) Hackathon: Fri 11 Dec, 6 PM IST to Sun 13 Dec 2026, 6 PM IST Shortlis",
-   "score": 15.0,
+   "rounds": "Rack It Up asks for more: build something real in a weekend, deploy it, and have it live on the internet by the final whistle. Claim here: https://adaptionlabs.ai/app/auth/referral?ref=325edeb6303f24f391a2f4bc OxCode is our Official Coding Partner : the Best Build with OxCode track wins INR 3,000 cash, 2 months of OxCode Pro and internship opportunities (commit your code with the OxCode agent to qualify). Best Use of Adaption: $1,000 in Adaption credits, Builder access and Adaption goodies for e",
+   "score": 15.2,
    "sold_out": false,
    "source": "unstop",
    "start": null,
@@ -8364,7 +8420,7 @@
    "correction_baseline": {
     "deadline": {
      "listing": "unstop:1786652",
-     "value": "2026-12-14T18:29:05+00:00"
+     "value": "2026-12-06T18:30:05+00:00"
     },
     "listing": "unstop:1786652"
    },
@@ -8393,13 +8449,13 @@
     "₹2,00,000 prize pool",
     "team 2–4"
    ],
-   "reg_deadline": "2026-12-14T23:59:05+05:30",
+   "reg_deadline": "2026-12-07T00:00:05+05:30",
    "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
    "score": 125.0,
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students, developers, and innovators from colleges across India to transform creative ideas into impactful real-world solutions. Participants can explore all technology…",
+   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
    "team_max": 4,
    "team_min": 2,
    "tier": "HIGH",
@@ -10001,12 +10057,12 @@
   },
   "unstop:1817736": {
    "alerted": false,
-   "end": "2026-12-05T23:53:00+05:30",
+   "end": "2026-12-06T23:53:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
    "host": "Chandigarh University (CU), Ajitgarh, Punjab",
    "kind": "hackathon",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "listing_ids": [
     "unstop:1817736"
    ],
@@ -10020,7 +10076,7 @@
    "ppi": false,
    "prize_inr": 175000,
    "queued": true,
-   "reg_deadline": "2026-12-05T23:53:00+05:30",
+   "reg_deadline": "2026-12-06T23:53:00+05:30",
    "rounds": "Recognition of outstanding projects through final presentations and prize distribution. Event Schedule 5 February 2027 Registration and inauguration Welcome address and problem statement release Hackathon commencement Development sessions and mentor checkpoints 6 February 2027 Continued development Final project submission Project demonstrations and expert evaluation Final presentations Valedictory ceremony and prize distribution Why participate?",
    "sold_out": false,
    "source": "unstop",
@@ -10448,11 +10504,11 @@
    "correction_baseline": {
     "deadline": {
      "listing": "unstop:1820715",
-     "value": "2026-12-06T18:29:36+00:00"
+     "value": "2026-12-11T18:29:36+00:00"
     },
     "listing": "unstop:1820715"
    },
-   "end": "2027-03-09T12:06:52+05:30",
+   "end": "2027-03-15T12:06:52+05:30",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-11-21",
@@ -10477,7 +10533,7 @@
     "₹1,10,000 prize pool",
     "team 1–3"
    ],
-   "reg_deadline": "2026-12-06T23:59:36+05:30",
+   "reg_deadline": "2026-12-11T23:59:36+05:30",
    "rounds": "",
    "score": 120.5,
    "sold_out": false,
@@ -11150,7 +11206,7 @@
      "value": "Mlr institute of technology,Dundigal Police Station Road, Hyderabad, Telangana ,500043"
     }
    },
-   "end": "2026-12-13T13:30:42+05:30",
+   "end": "2026-12-13T17:45:33+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
    "host": "MLR Institute Of Technology (MLRIT), Hyderabad",
@@ -11169,7 +11225,7 @@
    "ppi": true,
    "prize_inr": 200000,
    "queued": false,
-   "reg_deadline": "2026-12-13T13:30:42+05:30",
+   "reg_deadline": "2026-12-13T17:45:33+05:30",
    "rounds": "Round 1 (Online round-Free Participation) (online)",
    "sold_out": false,
    "source": "unstop",
@@ -11641,7 +11697,7 @@
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "Agentic AI Hackathon 2026 Build Intelligent. Think Autonomous. Innovate Beyond Limits. INITIAL REGISTRATION CLOSING SOON! The initial registration deadline is 10 December 2026 . Participants are encouraged to complete their registration before the deadline. Stay Updated – Join…",
+   "summary": "Welcome to the Agentic AI Hackathon 2026, an online innovation challenge organised by Proton Solutions! Artificial Intelligence is rapidly evolving beyond traditional chatbots into intelligent systems capable of reasoning, planning, decision-making, tool usage, and autonomous…",
    "team_max": 2,
    "team_min": 1,
    "tier": "HIGH",
@@ -13202,11 +13258,11 @@
    "correction_baseline": {
     "deadline": {
      "listing": "unstop:1845013",
-     "value": "2027-01-25T23:00:28+00:00"
+     "value": "2026-12-25T23:00:28+00:00"
     },
     "listing": "unstop:1845013"
    },
-   "end": "2027-01-26T04:30:28+05:30",
+   "end": "2027-01-06T10:00:45+05:30",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-05",
@@ -13230,7 +13286,7 @@
     "internship/PPO offer",
     "team 1–4"
    ],
-   "reg_deadline": "2027-01-26T04:30:28+05:30",
+   "reg_deadline": "2026-12-26T04:30:28+05:30",
    "rounds": "Join the group for more info : https://chat.whatsapp.com/GNuJMSxSXpGASMrwhCIgWV About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary .xyz domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Hackathon: 27th December 2026 - 6th",
    "score": 110.0,
    "sold_out": false,
@@ -13246,6 +13302,52 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/codeofduty-hackathon-wecodecoders-1845013"
+  },
+  "unstop:1845342": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-01-06T23:59:00+05:30",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-06",
+   "host": "BuildVerse Community",
+   "kind": "hackathon",
+   "last_seen": "2026-12-06",
+   "listing_ids": [
+    "unstop:1845342"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "BuildVerse Community",
+   "perks": "2 tickets to an RCB Women's Premier League (WPL) match on 31 January 2027, Winner Certificate, exclusive feature on the BuildVerse website, social media recognition and an opportunity to join the BuildVerse Core Team. / First Runner-up Certificate, exclusive feature on the official BuildVerse website, social media recognition and an opportunity to join and contribute to the BuildVerse Core Team. /",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team 1–2"
+   ],
+   "reg_deadline": "2026-12-31T23:59:00+05:30",
+   "rounds": "Competition Structure Round 1: Idea & Prototype Submission Participants are required to submit a PPT explaining their innovative solution to a real-world problem. Innovative ideas without prototypes will also be considered for shortlisting. Submission Deadline 31 December 2026, 11:59 PM IST. Shortlist Announcement 3 January 2027. Top-performing teams will qualify for the Grand Finale. Round 2: Grand Finale – Live Presentation The top-performing teams shortlisted from Round 1 will advance to the ",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "About the Hackathon VerseHack 1.0 is a national-level online innovation hackathon organised by BuildVerse, an independent student-led technology community focused on innovation, creativity, collaboration and practical learning. The hackathon provides students with an…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "VERSEHACK 1.0 -Open Innovation Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity",
+    "Fintech",
+    "Climate & Health"
+   ],
+   "url": "https://unstop.com/hackathons/versehack-10-open-innovation-hackathon-buildverse-community-1845342"
   }
  },
  "fps": {
@@ -13339,6 +13441,7 @@
   "codeelitepune hack pune|2026-12-17": "unstop:1794522",
   "codeencoders india 2026 national hackathon|2026-12-09": "unstop:1823739",
   "codeencoders india 2026 national hackathon|2026-12-18": "unstop:1823739",
+  "codeofduty hackathon|2027-01-06": "unstop:1845013",
   "codeofduty hackathon|2027-01-26": "unstop:1845013",
   "codepulse 48 national hackathon|2026-12-29": "unstop:1827866",
   "codered 26|2026-12-02": "unstop:1810268",
@@ -13406,6 +13509,7 @@
   "founder s office eir meetup|2026-12-05": "luma:evt-4ANIlwRxQCzqltG",
   "founders day|2026-12-19": "luma:evt-uNz78DPtI4jBBe8",
   "founders running club|2026-12-06": "luma:evt-CP2qNvoFNU5p61V",
+  "founders running club|2026-12-12": "luma:evt-CP2qNvoFNU5p61V",
   "founders running club|2026-12-13": "luma:evt-CP2qNvoFNU5p61V",
   "from data to action agentic ai enterprise analytics|2026-12-05": "luma:evt-iGxfbYGJiHuVk0V",
   "frontier 26|2026-12-04": "devpost:32093",
@@ -13541,6 +13645,7 @@
   "saas marketing leaders roundtable edition xv|2026-12-11": "luma:evt-tgaMDIoCIWHmDwQ",
   "salt 3 theory focused ml paper reading group|2026-12-05": "luma:evt-oqnAxUC2ZVxtwlu",
   "sarvam guild voice agents|2026-12-04": "luma:evt-QwEGDkFHFTjADIK",
+  "security agent speed prove every exposure then prove fix hack hour by bugb|2026-12-12": "luma:evt-G2gsuDFtohU56cO",
   "seed hackathon 2026|2026-12-22": "unstop:1798287",
   "seed to scale physical ai applications|2026-12-16": "luma:evt-bOXDkZ9HkdFeGFB",
   "shaastra programming contest 2027|2027-01-04": "unstop:1782685",
@@ -13563,6 +13668,7 @@
   "superr selector season 2 help shape rajasthan royals ipl 2027 auction strategy|2026-12-07": "unstop:1792758",
   "systems 25th meetup fireside chat spencer kimball ceo co founder cockroach labs|2026-12-09": "hasgeek:bengalurusystemsmeetup/bengaluru-systems-25th-meetup",
   "tauras by revat crypto trading hackathon prove your edge then trade it live|2027-03-09": "unstop:1820715",
+  "tauras by revat crypto trading hackathon prove your edge then trade it live|2027-03-15": "unstop:1820715",
   "tech expo 2027|2027-01-29": "unstop:1771511",
   "techfiesta 27|2027-02-21": "unstop:1842625",
   "teens ai global challenge 2027|2026-11-15": "devpost:31905",
@@ -13581,6 +13687,7 @@
   "unihacks|2026-11-15": "devpost:32141",
   "urbanforge engineering tomorrow s cities|2026-12-01": "devpost:32282",
   "user agents|2026-12-19": "luma:evt-zYn9WQhWYkqWfLk",
+  "versehack 1 0 open innovation hackathon|2027-01-06": "unstop:1845342",
   "vibe jibe|2026-12-02": "luma:evt-mnd4TipptpcnCkH",
   "voice ai day|2026-12-10": "luma:evt-BXF7J70HpcoI1EX",
   "vytron 26 hackathon|2026-11-25": "unstop:1786652",
@@ -13613,11 +13720,9 @@
   "zyrelyx global ai hackathon|2026-12-01": "devpost:32231"
  },
  "health": {
-  "last_attempt": "2026-12-06T07:13:21+00:00",
-  "last_usable": "2026-12-06T07:13:21+00:00",
+  "last_attempt": "2026-12-06T12:26:11+00:00",
+  "last_usable": "2026-12-06T12:26:11+00:00",
   "polls": [
-   "2026-11-28T09:23:08+00:00",
-   "2026-11-28T12:12:04+00:00",
    "2026-11-28T17:41:44+00:00",
    "2026-11-28T22:57:18+00:00",
    "2026-11-29T03:39:15+00:00",
@@ -13646,67 +13751,68 @@
    "2026-12-05T12:29:21+00:00",
    "2026-12-05T17:55:23+00:00",
    "2026-12-05T23:58:05+00:00",
-   "2026-12-06T07:13:21+00:00"
+   "2026-12-06T07:13:21+00:00",
+   "2026-12-06T12:26:11+00:00"
   ],
   "sources": {
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-06T07:13:21+00:00",
+    "last_usable": "2026-12-06T12:26:11+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-06T07:13:21+00:00",
+    "last_usable": "2026-12-06T12:26:11+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-06T07:13:21+00:00",
+    "last_usable": "2026-12-06T12:26:11+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-06T07:13:21+00:00",
+    "last_usable": "2026-12-06T12:26:11+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-06T07:13:21+00:00",
+    "last_usable": "2026-12-06T12:26:11+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
-    "events": 0,
-    "last_usable": "2026-12-06T07:13:21+00:00",
+    "events": 1,
+    "last_usable": "2026-12-06T12:26:11+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-06T07:13:21+00:00",
+    "last_usable": "2026-12-06T12:26:11+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-06T07:13:21+00:00",
+    "last_usable": "2026-12-06T12:26:11+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-06T07:13:21+00:00",
+    "last_usable": "2026-12-06T12:26:11+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 20,
-    "last_usable": "2026-12-06T07:13:21+00:00",
+    "events": 19,
+    "last_usable": "2026-12-06T12:26:11+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-06T07:13:21+00:00",
+    "last_usable": "2026-12-06T12:26:11+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 191,
-    "last_usable": "2026-12-06T07:13:21+00:00",
+    "events": 193,
+    "last_usable": "2026-12-06T12:26:11+00:00",
     "outcome": "complete"
    }
   },
@@ -13897,7 +14003,40 @@
    "url": "https://unstop.com/hackathons/myonne-national-bug-bounty-challenge-2026-myonne-amora-private-limited-1817686"
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "category": "Hackathons",
+   "id": "luma:evt-G2gsuDFtohU56cO",
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "score": 10.0,
+   "source": "luma",
+   "title": "Security at Agent Speed: Prove Every Exposure, Then Prove the Fix | Hack Hour by Bugb",
+   "url": "https://luma.com/MBsummit-bugb",
+   "when": "2026-12-12T09:30:00+00:00",
+   "when_label": "Sat 12 Dec · 15:00 IST",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "category": "Online events",
+   "id": "unstop:1845342",
+   "reasons": [
+    "hackathon",
+    "team 1–2"
+   ],
+   "reg_deadline": "2026-12-31T23:59:00+05:30",
+   "score": 10.0,
+   "source": "unstop",
+   "title": "VERSEHACK 1.0 -Open Innovation Hackathon",
+   "url": "https://unstop.com/hackathons/versehack-10-open-innovation-hackathon-buildverse-community-1845342",
+   "when": "2027-01-06T23:59:00+05:30",
+   "when_label": "apply by Thu 31 Dec · 23:59 IST",
+   "where": "Online"
+  }
+ ],
  "reminders": {},
  "sources": {
   "devfolio": {
