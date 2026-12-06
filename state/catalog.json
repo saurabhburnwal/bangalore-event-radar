@@ -1677,7 +1677,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-05T23:59:00+05:30",
+   "end": "2026-12-07T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-04",
    "host": "Hackspire AI",
@@ -1693,7 +1693,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-05T23:59:00+05:30",
+   "reg_deadline": "2026-12-07T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -4540,91 +4540,6 @@
   },
   {
    "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-06T00:00:05+05:30",
-   "filling": false,
-   "first_seen": "2026-11-11",
-   "host": "Droidecks",
-   "id": "unstop:1786652",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Droidecks",
-   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
-   "ppi": false,
-   "prize_inr": 100000,
-   "reasons": [
-    "internship/PPO offer",
-    "₹1,00,000 prize pool",
-    "team 2–4"
-   ],
-   "reg_deadline": "2026-12-06T00:00:05+05:30",
-   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract & Project Submission Submit your project abstract along with the implementation, technical details, project files",
-   "score": 120.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "VYTRON 2026 – National Online Hackathon Website : https://vytron26.droidecks.sbs/ Registration Link : https://forms.gle/9r5Qj42Np9nZ6yhc7 Registration Fee: 79 per member Engineer the Extraordinary. About Organizer Droidecks is an Indian cybersecurity and technology services…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "HIGH",
-   "title": "VYTRON'26 Hackathon",
-   "topics": [
-    "AI & Agents",
-    "Cloud & DevOps",
-    "Web3 & Blockchain",
-    "Cybersecurity"
-   ],
-   "url": "https://unstop.com/hackathons/vytron26-droidecks-1786652",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2026-12-06T03:30:00+00:00",
-   "filling": false,
-   "first_seen": "2026-11-30",
-   "host": "",
-   "id": "luma:evt-CP2qNvoFNU5p61V",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 0.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-06T01:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Founders Running Club :: Bengaluru",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/cvxvpdb9",
-   "venue": "Agara Village",
-   "where": "Agara Village, Bengaluru"
-  },
-  {
-   "archived": false,
    "area": "BTM Layout",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -4641,7 +4556,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (1 spots left)"
+    "filling fast (4 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -4852,13 +4767,12 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
-    "team size not listed",
-    "full — waitlist only"
+    "team size not listed"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 15.0,
-   "sold_out": true,
+   "score": 10.0,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -6178,7 +6092,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (20 spots left)"
+    "filling fast (19 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -6917,6 +6831,47 @@
   },
   {
    "archived": false,
+   "area": "Embassy Tech Village",
+   "category": "Big-tech & networking",
+   "city": "Bangalore",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-06",
+   "host": "DotNet Bangalore (.net, Azure, MS tech)",
+   "id": "meetup:317286669",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-12T10:30:00+05:30",
+   "summary": "Hello All, Below is the agenda for the meetup. \\| From \\| To \\| Speaker \\| Topic \\| \\| \\-\\-\\-\\-\\-\\-\\| \\-\\-\\-\\-\\- \\| \\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\- \\| \\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\-\\- \\| \\| 10:30 \\| 11:00 \\| Registration and Welcome \\|…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "27th Dot Net Bangalore Meetup: 12-December-2026",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://www.meetup.com/dotnetblr/events/317286669/",
+   "venue": "emagine Expertise Pvt Ltd (formerly known as DevOn Software Services Pvt Ltd) , Lower Ground Floor, 2A West Tower, Embassy Tech Village, Outer Ring Road, Devarabisanahalli, Varthur Hobli, Bangalore 560087",
+   "where": "emagine Expertise Pvt Ltd (formerly known as DevOn Software Services Pvt Ltd), Bangalore"
+  },
+  {
+   "archived": false,
    "area": "Koramangala",
    "category": "Big-tech & networking",
    "city": "Bangalore",
@@ -6933,7 +6888,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (16 spots left)"
+    "filling fast (14 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7075,6 +7030,49 @@
    "url": "https://luma.com/1mjcegf0",
    "venue": "WeWork",
    "where": "WeWork, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-06",
+   "host": "Bangalore Ethical Hacking Meetup",
+   "id": "meetup:317534757",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-12T12:00:00+05:30",
+   "summary": "If you are interested in ethical hacking and dont know where to start then this course is for you Following modules are covered 1. Intro to Ethical hacking 2. Network hacking 3. Wifi hacking 4. Mobile Hacking 5. Website Hacking 6. System Hacking 7. Data Privacy All the above…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Learn Ethical Hacking",
+   "topics": [
+    "Cybersecurity",
+    "Data & Analytics",
+    "Web & Mobile"
+   ],
+   "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317534757/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -7657,6 +7655,47 @@
   {
    "archived": false,
    "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-13T04:00:00+00:00",
+   "filling": false,
+   "first_seen": "2026-11-30",
+   "host": "Founders Running Club",
+   "id": "luma:evt-CP2qNvoFNU5p61V",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Founders Running Club, Sandeep John, Mridul Agarwal, Aditi Maurya, Founders Running Club",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-13T01:15:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Founders Running Club :: Bengaluru",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/cvxvpdb9",
+   "venue": "Agara Village",
+   "where": "Agara Village, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-13T23:59:00+05:30",
@@ -7871,6 +7910,52 @@
     "Cybersecurity"
    ],
    "url": "https://unstop.com/hackathons/starlight-arena-ai-red-teaming-competition-starlight-arena-parsewave-ai-1824394",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-14T23:59:05+05:30",
+   "filling": false,
+   "first_seen": "2026-11-11",
+   "host": "Droidecks",
+   "id": "unstop:1786652",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Droidecks",
+   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
+   "ppi": false,
+   "prize_inr": 200000,
+   "reasons": [
+    "internship/PPO offer",
+    "₹2,00,000 prize pool",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-14T23:59:05+05:30",
+   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
+   "score": 125.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students, developers, and innovators from colleges across India to transform creative ideas into impactful real-world solutions. Participants can explore all technology…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "HIGH",
+   "title": "VYTRON'26 Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
+    "Web3 & Blockchain",
+    "Cybersecurity"
+   ],
+   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
    "venue": "",
    "where": "Online"
   },
@@ -9793,51 +9878,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-01-10T15:44:00+05:30",
-   "filling": false,
-   "first_seen": "2026-11-30",
-   "host": "Pranveer Singh Institute of Technology (PSIT), Kanpur",
-   "id": "unstop:1817757",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Pranveer Singh Institute of Technology (PSIT), Kanpur",
-   "perks": "Awarded to the their securing first position based on the final evaluation. / Runner-up Certificate, Recognition. Awarded to the the securing second position. / Runner-up Certificate, Recognition. Awarded to the thier securing third position.",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "solo only"
-   ],
-   "reg_deadline": "2026-12-31T18:30:00+05:30",
-   "rounds": "Inter-college teams are permitted, subject to the final registration rules. Process Stage 1 – Registration Register for NURN through the official Unstop opportunity. Stage 2 – Idea Submission Participants submit their proposed project idea, problem statement, proposed solution, innovation and technical approach. Stage 3 – Shortlisting The evaluation team reviews submissions based on originality, relevance, feasibility and innovation. Shortlisted participants will be informed through official com",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Overview Imagine. Innovate. Build What's Next. About NURN 2026 is an innovation-driven hackathon designed to bring together creative minds, aspiring developers, technology enthusiasts and student innovators from across India. NURN provides a platform for participants to…",
-   "team_max": 1,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Nurn 2026 – National Innovation & Technology Challenge",
-   "topics": [
-    "AI & Agents",
-    "Data & Analytics",
-    "Web & Mobile",
-    "Startups & Founders"
-   ],
-   "url": "https://unstop.com/hackathons/nurn-2026-national-innovation-technology-challenge-pranveer-singh-institute-of-technology-psit-kanpur-1817757",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2027-02-05T00:00:00+05:30",
    "filling": false,
    "first_seen": "2026-11-30",
@@ -10761,6 +10801,51 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-02-10T15:44:00+05:30",
+   "filling": false,
+   "first_seen": "2026-11-30",
+   "host": "Pranveer Singh Institute of Technology (PSIT), Kanpur",
+   "id": "unstop:1817757",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Pranveer Singh Institute of Technology (PSIT), Kanpur",
+   "perks": "Awarded to the their securing first position based on the final evaluation. / Runner-up Certificate, Recognition. Awarded to the the securing second position. / Runner-up Certificate, Recognition. Awarded to the thier securing third position.",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2027-01-31T18:30:00+05:30",
+   "rounds": "Inter-college teams are permitted, subject to the final registration rules. Process Stage 1 – Registration Register for NURN through the official Unstop opportunity. Stage 2 – Idea Submission Participants submit their proposed project idea, problem statement, proposed solution, innovation and technical approach. Stage 3 – Shortlisting The evaluation team reviews submissions based on originality, relevance, feasibility and innovation. Shortlisted participants will be informed through official com",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Overview Imagine. Innovate. Build What's Next. About NURN 2026 is an innovation-driven hackathon designed to bring together creative minds, aspiring developers, technology enthusiasts and student innovators from across India. NURN provides a platform for participants to…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Nurn 2026 – National Innovation & Technology Challenge",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics",
+    "Web & Mobile",
+    "Startups & Founders"
+   ],
+   "url": "https://unstop.com/hackathons/nurn-2026-national-innovation-technology-challenge-pranveer-singh-institute-of-technology-psit-kanpur-1817757",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-02-01T00:00:00+05:30",
    "filling": false,
    "first_seen": "2026-12-06",
@@ -11102,15 +11187,15 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-05T23:58:05+00:00",
+ "last_usable": "2026-12-06T07:13:21+00:00",
  "stats": {
-  "active_events": 204,
-  "avg_prize_inr": 490495,
-  "hackathons": 147,
+  "active_events": 207,
+  "avg_prize_inr": 486093,
+  "hackathons": 149,
   "office_visits": 3,
-  "organizers": 150,
-  "total_events": 267,
-  "total_prize_inr": 31882203
+  "organizers": 154,
+  "total_events": 269,
+  "total_prize_inr": 32082203
  },
  "usd_inr": 88,
  "version": 1

@@ -1,8 +1,7 @@
 {
- "last_attempt": "2026-12-05T23:58:05+00:00",
- "last_usable": "2026-12-05T23:58:05+00:00",
+ "last_attempt": "2026-12-06T07:13:21+00:00",
+ "last_usable": "2026-12-06T07:13:21+00:00",
  "polls": [
-  "2026-11-28T01:27:49+00:00",
   "2026-11-28T09:23:08+00:00",
   "2026-11-28T12:12:04+00:00",
   "2026-11-28T17:41:44+00:00",
@@ -32,67 +31,68 @@
   "2026-12-05T09:04:05+00:00",
   "2026-12-05T12:29:21+00:00",
   "2026-12-05T17:55:23+00:00",
-  "2026-12-05T23:58:05+00:00"
+  "2026-12-05T23:58:05+00:00",
+  "2026-12-06T07:13:21+00:00"
  ],
  "sources": {
   "devfolio": {
    "events": 24,
-   "last_usable": "2026-12-05T23:58:05+00:00",
+   "last_usable": "2026-12-06T07:13:21+00:00",
    "outcome": "complete"
   },
   "devpost": {
    "events": 28,
-   "last_usable": "2026-12-05T23:58:05+00:00",
+   "last_usable": "2026-12-06T07:13:21+00:00",
    "outcome": "complete"
   },
   "fossunited": {
    "events": 11,
-   "last_usable": "2026-12-05T23:58:05+00:00",
+   "last_usable": "2026-12-06T07:13:21+00:00",
    "outcome": "complete"
   },
   "gdg": {
    "events": 0,
-   "last_usable": "2026-12-05T23:58:05+00:00",
+   "last_usable": "2026-12-06T07:13:21+00:00",
    "outcome": "complete"
   },
   "googlealerts": {
    "events": 0,
-   "last_usable": "2026-12-05T23:58:05+00:00",
+   "last_usable": "2026-12-06T07:13:21+00:00",
    "outcome": "complete"
   },
   "hackbriven": {
    "events": 0,
-   "last_usable": "2026-12-05T23:58:05+00:00",
+   "last_usable": "2026-12-06T07:13:21+00:00",
    "outcome": "complete"
   },
   "hackerearth": {
    "events": 1,
-   "last_usable": "2026-12-05T23:58:05+00:00",
+   "last_usable": "2026-12-06T07:13:21+00:00",
    "outcome": "complete"
   },
   "hasgeek": {
    "events": 7,
-   "last_usable": "2026-12-05T23:58:05+00:00",
+   "last_usable": "2026-12-06T07:13:21+00:00",
    "outcome": "complete"
   },
   "luma": {
-   "events": 58,
-   "last_usable": "2026-12-05T23:58:05+00:00",
+   "events": 57,
+   "last_usable": "2026-12-06T07:13:21+00:00",
    "outcome": "complete"
   },
   "meetup": {
-   "events": 21,
-   "last_usable": "2026-12-05T23:58:05+00:00",
+   "events": 20,
+   "last_usable": "2026-12-06T07:13:21+00:00",
    "outcome": "complete"
   },
   "reliefweb": {
    "events": 0,
-   "last_usable": "2026-12-05T23:58:05+00:00",
+   "last_usable": "2026-12-06T07:13:21+00:00",
    "outcome": "complete"
   },
   "unstop": {
-   "events": 190,
-   "last_usable": "2026-12-05T23:58:05+00:00",
+   "events": 191,
+   "last_usable": "2026-12-06T07:13:21+00:00",
    "outcome": "complete"
   }
  },
