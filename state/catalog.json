@@ -4540,6 +4540,48 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-20T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-06",
+   "host": "Hackstead",
+   "id": "devpost:32161",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Hackstead",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 249040,
+   "reasons": [
+    "₹2,49,040 prize pool",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-20T23:59:00+05:30",
+   "rounds": "",
+   "score": 122.5,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-06T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Machine Learning/AI",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Hackstead: Winterfest",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://hackstead.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
    "area": "BTM Layout",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -5434,7 +5476,7 @@
    "team_max": 3,
    "team_min": 1,
    "tier": "DIGEST",
-   "title": "National Research & Cloud Innovation Challenge Season 4 by 3SVK — Powered by Adaption Labs | 4.9K+ Registrations",
+   "title": "National Research & Cloud Innovation Challenge Season 4 by 3SVK — Powered by Adaption Labs | 5K+ Registrations",
    "topics": [
     "AI & Agents",
     "Cloud & DevOps",
@@ -5526,51 +5568,6 @@
    "url": "https://luma.com/f7u2dbkd",
    "venue": "Binnamangala",
    "where": "Binnamangala, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-20T21:00:00+05:30",
-   "filling": false,
-   "first_seen": "2026-11-30",
-   "host": "Karma Enterprises",
-   "id": "unstop:1777639",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Karma Enterprises",
-   "perks": "Perks worth $2,150+ per member: winner certificates + exclusive Unstop goodies + $100 Fueler Premium + 2 months of OxCode Pro + $800 Fueler Digital Bundle + $1,250 Adaption credits + free .xyz domain + the biggest Rack'Em server discount + a feature on our site and socials / Winner certificates + 1 month of OxCode Pro + free .xyz domain + bigger Rack'Em server discount + $800 Fueler Digital Bundle",
-   "ppi": false,
-   "prize_inr": 3000,
-   "reasons": [
-    "hackathon, ₹3,000 prizes",
-    "team 1–4",
-    "swag"
-   ],
-   "reg_deadline": "2026-12-08T19:00:00+05:30",
-   "rounds": "Rack It Up asks for more: build something real in a weekend, deploy it, and have it live on the internet by the final whistle. Claim here: https://adaptionlabs.ai/app/auth/referral?ref=325edeb6303f24f391a2f4bc OxCode is our Official Coding Partner : the Best Build with OxCode track wins INR 3,000 cash, 2 months of OxCode Pro and internship opportunities (commit your code with the OxCode agent to qualify). Best Use of Adaption: $1,000 in Adaption credits, Builder access and Adaption goodies for e",
-   "score": 15.2,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Rack It Up 2026 is a free, online 48-hour hackathon by Rack'Em , the cloud hosting venture of Karma Enterprises , a student-founded company from Bengaluru. Most hackathons end with slides and a demo video. Rack It Up asks for more: build something real in a weekend, deploy it…",
-   "team_max": 4,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Rack It Up 2026: 48-Hour Online Hackathon by Rack'Em",
-   "topics": [
-    "AI & Agents",
-    "Cloud & DevOps",
-    "Design & Product"
-   ],
-   "url": "https://unstop.com/hackathons/rack-it-up-2026-48-hour-online-hackathon-by-rackem-karma-enterprises-1777639",
-   "venue": "",
-   "where": "Online"
   },
   {
    "archived": false,
@@ -5695,6 +5692,51 @@
    "url": "https://luma.com/1hnotk7j",
    "venue": "Amazon Development Center, Aquila",
    "where": "Amazon Development Center, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-20T21:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-11-30",
+   "host": "Karma Enterprises",
+   "id": "unstop:1777639",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Karma Enterprises",
+   "perks": "Perks worth $2,150+ per member: winner certificates + exclusive Unstop goodies + $100 Fueler Premium + 2 months of OxCode Pro + $800 Fueler Digital Bundle + $1,250 Adaption credits + free .xyz domain + the biggest Rack'Em server discount + a feature on our site and socials / Winner certificates + 1 month of OxCode Pro + free .xyz domain + bigger Rack'Em server discount + $800 Fueler Digital Bundle",
+   "ppi": false,
+   "prize_inr": 3000,
+   "reasons": [
+    "hackathon, ₹3,000 prizes",
+    "team 1–4",
+    "swag"
+   ],
+   "reg_deadline": "2026-12-09T13:30:00+05:30",
+   "rounds": "Rack It Up asks for more: build something real in a weekend, deploy it, and have it live on the internet by the final whistle. Claim here: https://adaptionlabs.ai/app/auth/referral?ref=325edeb6303f24f391a2f4bc OxCode is our Official Coding Partner : the Best Build with OxCode track wins INR 3,000 cash, 2 months of OxCode Pro and internship opportunities (commit your code with the OxCode agent to qualify). Best Use of Adaption: $1,000 in Adaption credits, Builder access and Adaption goodies for e",
+   "score": 15.2,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Rack It Up 2026 is a free, online 48-hour hackathon by Rack'Em , the cloud hosting venture of Karma Enterprises , a student-founded company from Bengaluru. Most hackathons end with slides and a demo video. Rack It Up asks for more: build something real in a weekend, deploy it…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Rack It Up 2026: 48-Hour Online Hackathon by Rack'Em",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/rack-it-up-2026-48-hour-online-hackathon-by-rackem-karma-enterprises-1777639",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -6094,7 +6136,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (15 spots left)"
+    "filling fast (12 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -6411,6 +6453,47 @@
    "url": "https://luma.com/future-bzpc",
    "venue": "Vanganahalli",
    "where": "Vanganahalli, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "Binnamangala",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-11T14:00:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-06",
+   "host": "Lossfunk Event Calendar",
+   "id": "luma:evt-KNrou6wGWBxzHKe",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Lossfunk Event Calendar, Team Lossfunk, Paras Chopra, Jay Joshi",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-11T13:00:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI as Normal (= Reliable) Technology",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/uuafm68r",
+   "venue": "Binnamangala",
+   "where": "Binnamangala, Bengaluru"
   },
   {
    "archived": false,
@@ -7204,6 +7287,48 @@
   {
    "archived": false,
    "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-12T11:30:00+00:00",
+   "filling": true,
+   "first_seen": "2026-12-06",
+   "host": "Bio + AI",
+   "id": "luma:evt-GlWfbHy8VIlG0UD",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Bio + AI, Setu Saurabh, Bitshala Bitspace",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (17 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Bio+AI Bengaluru Salon #1",
+   "topics": [
+    "AI & Agents",
+    "Climate & Health"
+   ],
+   "url": "https://luma.com/cp9wl9rr",
+   "venue": "Bitshala Bitspace",
+   "where": "Bitshala Bitspace, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
    "end": "2026-12-12T10:30:00+00:00",
@@ -7375,6 +7500,49 @@
    "city": "Bengaluru",
    "end": "2026-12-12T10:30:00+00:00",
    "filling": false,
+   "first_seen": "2026-12-06",
+   "host": "Magicball",
+   "id": "luma:evt-G2gsuDFtohU56cO",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, Animesh Srivastava",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Security at Agent Speed: Prove Every Exposure, Then Prove the Fix | Hack Hour by Bugb",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity"
+   ],
+   "url": "https://luma.com/MBsummit-bugb",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T10:30:00+00:00",
+   "filling": false,
    "first_seen": "2026-11-30",
    "host": "Magicball",
    "id": "luma:evt-PUSVEZyYzuyFtEA",
@@ -7489,49 +7657,6 @@
    "url": "https://www.meetup.com/electric-sheep/events/317639892/",
    "venue": "Online, on Discord, Bangalore",
    "where": "Online, Bangalore"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Hackathons",
-   "city": "Bengaluru",
-   "end": "2026-12-12T10:30:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-06",
-   "host": "Magicball",
-   "id": "luma:evt-G2gsuDFtohU56cO",
-   "kind": "hackathon",
-   "mode": "offline",
-   "office": false,
-   "org": "Magicball, Vikram Bhandari, Animesh Srivastava",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-12T09:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Security at Agent Speed: Prove Every Exposure, Then Prove the Fix | Hack Hour by Bugb",
-   "topics": [
-    "AI & Agents",
-    "Cybersecurity"
-   ],
-   "url": "https://luma.com/MBsummit-bugb",
-   "venue": "1st Sector",
-   "where": "1st Sector, Bengaluru"
   },
   {
    "archived": false,
@@ -7722,7 +7847,7 @@
     "team 1–4"
    ],
    "reg_deadline": "2026-12-12T23:59:00+05:30",
-   "rounds": "Round 2 features a classified surprise element that challenges the conventional hackathon format. Its true nature will be revealed exclusively to the Top 50 shortlisted teams. Event Details Organizer: Code Variant Event: PROTOCOL 03 Level: National Mode: Online Registration Fee: Free Eligibility: Open to all Team Size: 1–4 members Theme: Open Innovation Number of Rounds: 2 Shortlisted Teams: Top 50 Development Duration: 6 hours Individual participation, inter-college teams and interdisciplinary ",
+   "rounds": "Round 2 features a classified surprise element that challenges the conventional hackathon format. Its true nature will be revealed exclusively to the Top 50 shortlisted teams. Join THE WHATSAPP GROUP : https://chat.whatsapp.com/HhcpkX5ZkwEHMecaGb90ZQ Event Details Organizer: Code Variant Event: PROTOCOL 03 Level: National Mode: Online Registration Fee: Free Eligibility: Open to all Team Size: 1–4 members Theme: Open Innovation Number of Rounds: 2 Shortlisted Teams: Top 50 Development Duration: 6",
    "score": 10.0,
    "sold_out": false,
    "source": "unstop",
@@ -10638,6 +10763,51 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-01-10T00:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-06",
+   "host": "Code-A-Nova",
+   "id": "unstop:1846518",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Code-A-Nova",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-01-10T00:00:00+05:30",
+   "rounds": "Mission-Based Journey: Complete activities and progress through different stages.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "PROJECT ZERO 2027 FROM ZERO TO STARTUP — Imagine It. Build It. Showcase It. Organized by Code-A-Nova Welcome to PROJECT ZERO, an international 36-hour online hackathon designed for developers, designers, innovators, and problem-solvers. This is not just another traditional…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "PROJECT ZERO 2027 | International 36-Hour Online Hackathon – From Zero to Startup",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile",
+    "Design & Product",
+    "Startups & Founders"
+   ],
+   "url": "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-from-zero-to-startup-code-a-nova-1846518",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-01-16T13:42:00+05:30",
    "filling": false,
    "first_seen": "2026-11-30",
@@ -11275,15 +11445,15 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-06T12:26:11+00:00",
+ "last_usable": "2026-12-06T16:26:04+00:00",
  "stats": {
   "active_events": 205,
-  "avg_prize_inr": 478883,
-  "hackathons": 151,
+  "avg_prize_inr": 475503,
+  "hackathons": 150,
   "office_visits": 3,
   "organizers": 151,
-  "total_events": 271,
-  "total_prize_inr": 32085203
+  "total_events": 275,
+  "total_prize_inr": 32334243
  },
  "usd_inr": 88,
  "version": 1
