@@ -648,7 +648,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-06T23:59:00+05:30",
+   "end": "2026-12-07T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-04",
    "host": "Creators AI",
@@ -664,7 +664,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-06T23:59:00+05:30",
+   "reg_deadline": "2026-12-07T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -6216,7 +6216,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (5 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7138,7 +7138,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (6 spots left)"
+    "filling fast (5 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -11397,6 +11397,47 @@
   {
    "archived": false,
    "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2027-02-13T14:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-07",
+   "host": "Coffee with Founders",
+   "id": "luma:evt-A0hZTyGrgrVNZfy",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Coffee with Founders, Prabhakaran",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-02-13T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "BLR Marketing Mixer",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/n2d7jgou",
+   "venue": "Founder Startup House Bangalore",
+   "where": "Founder Startup House Bangalore, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-03-13T20:01:00+05:30",
@@ -11612,14 +11653,14 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-06T22:54:14+00:00",
+ "last_usable": "2026-12-07T03:58:21+00:00",
  "stats": {
-  "active_events": 203,
+  "active_events": 205,
   "avg_prize_inr": 475543,
-  "hackathons": 145,
+  "hackathons": 146,
   "office_visits": 3,
-  "organizers": 149,
-  "total_events": 279,
+  "organizers": 151,
+  "total_events": 280,
   "total_prize_inr": 32336943
  },
  "usd_inr": 88,

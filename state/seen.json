@@ -661,6 +661,12 @@
     "u": "2026-11-28T15:44:28+05:30",
     "version": 1
    },
+   "1817736": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-07T04:29:31+05:30",
+    "version": 1
+   },
    "1820028": {
     "rounds": "",
     "screen": null,
@@ -850,7 +856,7 @@
    "1842145": {
     "rounds": "Idea Submission (online) → Offline Hackathon (in person)",
     "screen": true,
-    "u": "2026-12-05T17:49:29+05:30",
+    "u": "2026-12-07T07:06:48+05:30",
     "version": 1
    },
    "1842576": {
@@ -892,33 +898,30 @@
   }
  },
  "digest_delivery": {
-  "day": "2026-12-06",
+  "day": "2026-12-07",
   "keys": [
    "closing:devfolio:promptwaves",
-   "closing:devpost:31307",
    "closing:devpost:31644",
    "closing:devpost:31973",
    "closing:devpost:32079",
    "closing:devpost:32133",
    "closing:devpost:32134",
    "closing:devpost:32220",
-   "closing:devpost:32231",
-   "closing:devpost:32248",
+   "closing:devpost:32251",
    "closing:devpost:32326",
    "closing:unstop:1652247",
    "closing:unstop:1777639",
-   "closing:unstop:1792025",
-   "closing:unstop:1799281",
-   "closing:unstop:1805946",
+   "closing:unstop:1786652",
+   "closing:unstop:1795775",
    "closing:unstop:1818490",
-   "closing:unstop:1820715",
    "closing:unstop:1820854",
-   "closing:unstop:1822884",
    "closing:unstop:1823739",
    "closing:unstop:1825506",
    "closing:unstop:1826157",
    "closing:unstop:1826250",
    "closing:unstop:1826567",
+   "closing:unstop:1828890",
+   "closing:unstop:1841214",
    "office:luma:evt-mp9kFFav6s6hCHQ",
    "office:meetup:316324557",
    "office:unstop:1844651"
@@ -1964,13 +1967,13 @@
   "devpost:32133": {
    "alerted": false,
    "category": "Online events",
-   "end": "2026-12-06T23:59:00+05:30",
+   "end": "2026-12-07T23:59:00+05:30",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-04",
    "host": "Creators AI",
    "kind": "hackathon",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "listing_ids": [
     "devpost:32133"
    ],
@@ -1988,7 +1991,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-06T23:59:00+05:30",
+   "reg_deadline": "2026-12-07T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -3451,7 +3454,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (5 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -3661,6 +3664,46 @@
    "start": "2026-12-02T12:00:00+00:00",
    "title": "Turing in Bengaluru: India at the AI Frontier",
    "url": "https://luma.com/bkkfqqer"
+  },
+  "luma:evt-A0hZTyGrgrVNZfy": {
+   "alerted": false,
+   "category": "Big-tech & networking",
+   "end": "2027-02-13T14:30:00+00:00",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-07",
+   "host": "Coffee with Founders",
+   "kind": "",
+   "last_seen": "2026-12-07",
+   "listing_ids": [
+    "luma:evt-A0hZTyGrgrVNZfy"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Founder Startup House Bangalore"
+   },
+   "org": "Coffee with Founders, Prabhakaran",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-02-13T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "BLR Marketing Mixer",
+   "topics": [],
+   "url": "https://luma.com/n2d7jgou"
   },
   "luma:evt-AmGkdwUNaGq6hva": {
    "alerted": false,
@@ -6135,7 +6178,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (6 spots left)"
+    "filling fast (5 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -6489,7 +6532,7 @@
    "first_seen": "2026-12-06",
    "host": "DotNet Bangalore (.net, Azure, MS tech)",
    "kind": "",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "listing_ids": [
     "meetup:317286669"
    ],
@@ -10315,12 +10358,12 @@
   },
   "unstop:1817736": {
    "alerted": false,
-   "end": "2026-12-06T23:53:00+05:30",
+   "end": "2026-12-07T11:53:00+05:30",
    "filling_alerted": false,
    "first_seen": "2026-11-25",
    "host": "Chandigarh University (CU), Ajitgarh, Punjab",
    "kind": "hackathon",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-07",
    "listing_ids": [
     "unstop:1817736"
    ],
@@ -10334,7 +10377,7 @@
    "ppi": false,
    "prize_inr": 175000,
    "queued": true,
-   "reg_deadline": "2026-12-06T23:53:00+05:30",
+   "reg_deadline": "2026-12-07T11:53:00+05:30",
    "rounds": "Recognition of outstanding projects through final presentations and prize distribution. Event Schedule 5 February 2027 Registration and inauguration Welcome address and problem statement release Hackathon commencement Development sessions and mentor checkpoints 6 February 2027 Continued development Final project submission Project demonstrations and expert evaluation Final presentations Valedictory ceremony and prize distribution Why participate?",
    "sold_out": false,
    "source": "unstop",
@@ -13874,6 +13917,7 @@
   "logithon 2026|2026-12-04": "unstop:1827287",
   "lovable builders|2026-12-12": "luma:evt-XozJ4jFTE0z8QzX",
   "makeathon 9 0|2027-01-30": "devfolio:makeathon-9",
+  "marketing mixer|2027-02-13": "luma:evt-A0hZTyGrgrVNZfy",
   "meetup ai b2b marketing fire goals founders|2026-12-04": "luma:evt-0L8HHImg1cTXU9s",
   "merry shipmas christmas ai hackathon|2026-12-12": "unstop:1820028",
   "merry shipmas|2026-12-12": "unstop:1820028",
@@ -14017,11 +14061,9 @@
   "zyrelyx global ai hackathon|2026-12-01": "devpost:32231"
  },
  "health": {
-  "last_attempt": "2026-12-06T22:54:14+00:00",
-  "last_usable": "2026-12-06T22:54:14+00:00",
+  "last_attempt": "2026-12-07T03:58:21+00:00",
+  "last_usable": "2026-12-07T03:58:21+00:00",
   "polls": [
-   "2026-11-28T22:57:18+00:00",
-   "2026-11-29T03:39:15+00:00",
    "2026-11-29T12:25:33+00:00",
    "2026-11-29T12:37:25+00:00",
    "2026-11-29T20:55:36+00:00",
@@ -14050,74 +14092,75 @@
    "2026-12-06T07:13:21+00:00",
    "2026-12-06T12:26:11+00:00",
    "2026-12-06T16:26:04+00:00",
-   "2026-12-06T22:54:14+00:00"
+   "2026-12-06T22:54:14+00:00",
+   "2026-12-07T03:58:21+00:00"
   ],
   "sources": {
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-06T22:54:14+00:00",
+    "last_usable": "2026-12-07T03:58:21+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-06T22:54:14+00:00",
+    "last_usable": "2026-12-07T03:58:21+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-06T22:54:14+00:00",
+    "last_usable": "2026-12-07T03:58:21+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-06T22:54:14+00:00",
+    "last_usable": "2026-12-07T03:58:21+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-06T22:54:14+00:00",
+    "last_usable": "2026-12-07T03:58:21+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 0,
-    "last_usable": "2026-12-06T22:54:14+00:00",
+    "last_usable": "2026-12-07T03:58:21+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-06T22:54:14+00:00",
+    "last_usable": "2026-12-07T03:58:21+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-06T22:54:14+00:00",
+    "last_usable": "2026-12-07T03:58:21+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 56,
-    "last_usable": "2026-12-06T22:54:14+00:00",
+    "events": 57,
+    "last_usable": "2026-12-07T03:58:21+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 20,
-    "last_usable": "2026-12-06T22:54:14+00:00",
+    "events": 19,
+    "last_usable": "2026-12-07T03:58:21+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-06T22:54:14+00:00",
+    "last_usable": "2026-12-07T03:58:21+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 190,
-    "last_usable": "2026-12-06T22:54:14+00:00",
+    "events": 191,
+    "last_usable": "2026-12-07T03:58:21+00:00",
     "outcome": "complete"
    }
   },
   "started_at": "2026-11-25T12:52:05+00:00"
  },
  "initialized": true,
- "last_digest_day": "2026-12-06",
+ "last_digest_day": "2026-12-07",
  "past": {
   "hasgeek:bengalurusystemsmeetup/women-in-systems2": {
    "end": "2026-11-29T00:00:00+05:30",
@@ -14337,118 +14380,7 @@
    "url": "https://unstop.com/hackathons/campus-to-cloud-hackathon-iit-bombay-1818968"
   }
  },
- "queue": [
-  {
-   "category": "Hackathons",
-   "id": "luma:evt-G2gsuDFtohU56cO",
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "score": 10.0,
-   "source": "luma",
-   "title": "Security at Agent Speed: Prove Every Exposure, Then Prove the Fix | Hack Hour by Bugb",
-   "url": "https://luma.com/MBsummit-bugb",
-   "when": "2026-12-12T09:30:00+00:00",
-   "when_label": "Sat 12 Dec · 15:00 IST",
-   "where": "1st Sector, Bengaluru"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1845342",
-   "reasons": [
-    "hackathon",
-    "team 1–2"
-   ],
-   "reg_deadline": "2026-12-31T23:59:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "VERSEHACK 1.0 -Open Innovation Hackathon",
-   "url": "https://unstop.com/hackathons/versehack-10-open-innovation-hackathon-buildverse-community-1845342",
-   "when": "2027-01-06T23:59:00+05:30",
-   "when_label": "apply by Thu 31 Dec · 23:59 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Other events",
-   "id": "luma:evt-KNrou6wGWBxzHKe",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "AI as Normal (= Reliable) Technology",
-   "url": "https://luma.com/uuafm68r",
-   "when": "2026-12-11T13:00:00+00:00",
-   "when_label": "Fri 11 Dec · 18:30 IST",
-   "where": "Binnamangala, Bengaluru"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1846518",
-   "reasons": [
-    "hackathon",
-    "team 1–4"
-   ],
-   "reg_deadline": "2027-01-10T00:00:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "PROJECT ZERO 2027 | International 36-Hour Online Hackathon – From Zero to Startup",
-   "url": "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-from-zero-to-startup-code-a-nova-1846518",
-   "when": "2027-01-10T00:00:00+05:30",
-   "when_label": "apply by Sun 10 Jan · 00:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "devpost:32251",
-   "reasons": [
-    "hackathon, ₹4,400 prizes",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-09T23:59:00+05:30",
-   "score": 10.2,
-   "source": "devpost",
-   "title": "TechArenaX Vibe Coding Challenge — Season 01",
-   "url": "https://techarenax-vcc-s01.devpost.com/",
-   "when": "2026-12-06T00:00:00+05:30",
-   "when_label": "Sun 6 Dec",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "meetup:317617213",
-   "reasons": [
-    "online tech event",
-    "swag"
-   ],
-   "reg_deadline": null,
-   "score": 10.0,
-   "source": "meetup",
-   "title": "Hands-on Workshop: Agentic Development — Build with AI Agents",
-   "url": "https://www.meetup.com/lead-with-tech-meetup-group/events/317617213/",
-   "when": "2026-12-07T18:00:00+05:30",
-   "when_label": "Mon 7 Dec · 18:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "meetup:317510663",
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "Introduction to AWS & Student Builder Group",
-   "url": "https://www.meetup.com/aws-sbg-at-dronacharya-college-of-engineering-gurugram/events/317510663/",
-   "when": "2026-12-07T13:00:00+05:30",
-   "when_label": "Mon 7 Dec · 13:00 IST",
-   "where": "Online"
-  }
- ],
+ "queue": [],
  "reminders": {},
  "sources": {
   "devfolio": {
