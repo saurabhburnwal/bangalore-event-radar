@@ -5568,6 +5568,50 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-07",
+   "host": "Chennai Artificial Intelligence Meetup Group",
+   "id": "meetup:316428288",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-08T12:30:00+05:30",
+   "summary": "Join us for a hands-on workshop to elevate your software development practice using Spec Coding & Agentic Engineering. **Please note that only those who complete the payment through Luma would be considered as confirmed registrations.** **Link to the Luma page…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Beyond Vibe Coding: Hands-on Workshop on Spec Coding & Agentic Engineering",
+   "topics": [
+    "AI & Agents",
+    "Fintech",
+    "Web & Mobile",
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/chennai-artificial-intelligence-meetup-group/events/316428288/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-20T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-02",
@@ -5648,6 +5692,47 @@
    "url": "https://luma.com/svr6zk1u",
    "venue": "4th Block",
    "where": "4th Block, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-07",
+   "host": "Lead With Tech Meetup Group",
+   "id": "meetup:317526805",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-08T18:00:00+05:30",
+   "summary": "AI is automating entry-level tech work faster than most orgs are ready for. Which raises the question every architect is quietly asking: *where does this leave me?* The short answer — in a stronger position than ever, if you understand what's actually shifting. Join us for a…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Role of an Architect in the Coming Age of AI",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://www.meetup.com/lead-with-tech-meetup-group/events/317526805/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -6218,7 +6303,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (1 spots left)"
+    "filling fast (2 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -6259,7 +6344,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (15 spots left)"
+    "filling fast (13 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -6539,6 +6624,46 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-11T17:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-07",
+   "host": "Code Hive",
+   "id": "unstop:1848111",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Code Hive",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-11T17:00:00+05:30",
+   "rounds": "Multiple rounds of competition.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Event Details: Date: 11 December 2026 Mode: Online Entry Fee: Free Platform: CodeHive About the Event: Want to experience competitive programming in a live 1v1 format? CodeHive Open Tournament is a free online DSA tournament where participants can compete against other students…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "CODEHIVE OPEN TOURNAMENT",
+   "topics": [],
+   "url": "https://unstop.com/hackathons/codehive-open-tournament-code-hive-1848111",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-11T14:30:00+00:00",
@@ -6700,6 +6825,47 @@
    "url": "https://luma.com/3m1jr9pj",
    "venue": "HAL 2nd Stage",
    "where": "HAL 2nd Stage, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "HSR Layout",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-11T18:30:00+00:00",
+   "filling": true,
+   "first_seen": "2026-12-07",
+   "host": "Amish Mittal",
+   "id": "luma:evt-FtoWHl3c1KhnjEQ",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Amish Mittal",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (22 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-11T15:00:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "First Person Robotics 01",
+   "topics": [
+    "Robotics & IoT"
+   ],
+   "url": "https://luma.com/xh4r6mll",
+   "venue": "HSR Layout",
+   "where": "HSR Layout, Bengaluru"
   },
   {
    "archived": false,
@@ -7912,6 +8078,47 @@
   {
    "archived": false,
    "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-12T14:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-07",
+   "host": "eChai Ventures",
+   "id": "luma:evt-5t403ZsqH3W6KZ7",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "eChai Ventures, eChai Ventures",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Bengaluru Startup Meetup",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/cllc3mcn",
+   "venue": "Founder Startup House Bangalore",
+   "where": "Founder Startup House Bangalore, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": null,
@@ -7950,47 +8157,6 @@
    "url": "https://www.meetup.com/aws-sbg-at-guru-gobind-singh-education-society-technical/events/317644065/",
    "venue": "",
    "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2026-12-12T14:30:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-07",
-   "host": "eChai Ventures",
-   "id": "luma:evt-5t403ZsqH3W6KZ7",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "eChai Ventures, eChai Ventures",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-12T12:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Bengaluru Startup Meetup",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/cllc3mcn",
-   "venue": "Founder Startup House Bangalore",
-   "where": "Founder Startup House Bangalore, Bengaluru"
   },
   {
    "archived": false,
@@ -8251,7 +8417,7 @@
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-13T12:30:00+00:00",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-07",
    "host": "Explanet Events",
    "id": "luma:evt-xZVLDGpxnBE32YO",
@@ -8263,11 +8429,11 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore"
+    "filling fast (20 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 105.0,
    "sold_out": false,
    "source": "luma",
    "sources": [
@@ -8277,57 +8443,12 @@
    "summary": "",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "Explanet Social · Bangalore Tech · Indiranagar Side (#12)",
    "topics": [],
    "url": "https://luma.com/ktg0m4ai",
    "venue": "Explanet House",
    "where": "Explanet House, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-13T23:00:00+05:30",
-   "filling": false,
-   "first_seen": "2026-11-30",
-   "host": "Indian Institute of Information Technology (IIIT), Allahabad",
-   "id": "unstop:1811349",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Indian Institute of Information Technology (IIIT), Allahabad",
-   "perks": "T Shirts, Sticker Sheets, etc",
-   "ppi": false,
-   "prize_inr": 80000,
-   "reasons": [
-    "hackathon, ₹80,000 prizes",
-    "solo only"
-   ],
-   "reg_deadline": "2026-12-13T23:00:00+05:30",
-   "rounds": "",
-   "score": 14.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "OpenCode '26 – Events & Prize Details Get ready for a month filled with technology, creativity, gaming, competition, and exciting opportunities! About OpenCode OpenCode '26 , organized by GeekHaven, IIIT Allahabad, is a month-long open-source hackathon designed to help students…",
-   "team_max": 1,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "OpenCode 2026",
-   "topics": [
-    "AI & Agents",
-    "Web3 & Blockchain",
-    "Cybersecurity",
-    "Web & Mobile"
-   ],
-   "url": "https://unstop.com/hackathons/opencode-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1811349",
-   "venue": "",
-   "where": "Online"
   },
   {
    "archived": false,
@@ -11400,6 +11521,51 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-16T23:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-11-30",
+   "host": "Indian Institute of Information Technology (IIIT), Allahabad",
+   "id": "unstop:1811349",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Indian Institute of Information Technology (IIIT), Allahabad",
+   "perks": "T Shirts, Sticker Sheets, etc",
+   "ppi": false,
+   "prize_inr": 80000,
+   "reasons": [
+    "hackathon, ₹80,000 prizes",
+    "solo only"
+   ],
+   "reg_deadline": "2027-01-16T23:00:00+05:30",
+   "rounds": "",
+   "score": 14.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "OpenCode '26 – Events & Prize Details Get ready for a month filled with technology, creativity, gaming, competition, and exciting opportunities! About OpenCode OpenCode '26 , organized by GeekHaven, IIIT Allahabad, is a month-long open-source hackathon designed to help students…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "OpenCode 2026",
+   "topics": [
+    "AI & Agents",
+    "Web3 & Blockchain",
+    "Cybersecurity",
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/opencode-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1811349",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bangalore & hybrid",
    "end": "2027-01-24T00:00:00+05:30",
@@ -12080,14 +12246,14 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-07T14:02:17+00:00",
+ "last_usable": "2026-12-07T15:00:31+00:00",
  "stats": {
-  "active_events": 214,
+  "active_events": 218,
   "avg_prize_inr": 451805,
-  "hackathons": 152,
+  "hackathons": 153,
   "office_visits": 4,
-  "organizers": 159,
-  "total_events": 290,
+  "organizers": 163,
+  "total_events": 294,
   "total_prize_inr": 32530023
  },
  "usd_inr": 88,

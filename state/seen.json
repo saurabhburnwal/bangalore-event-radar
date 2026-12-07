@@ -544,7 +544,7 @@
    "1798284": {
     "rounds": "Preliminary Round (online) → ICPC Style Team Contest (online) → Individual Contest (online)",
     "screen": true,
-    "u": "2026-12-03T16:31:48+05:30",
+    "u": "2026-12-07T20:24:22+05:30",
     "version": 1
    },
    "1798677": {
@@ -790,7 +790,7 @@
    "1834806": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-01T21:40:17+05:30",
+    "u": "2026-12-07T20:16:19+05:30",
     "version": 1
    },
    "1836653": {
@@ -3259,7 +3259,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (1 spots left)"
+    "filling fast (2 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -3612,7 +3612,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (15 spots left)"
+    "filling fast (13 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -4171,6 +4171,55 @@
     "Cybersecurity"
    ],
    "url": "https://luma.com/b0vusjr0"
+  },
+  "luma:evt-FtoWHl3c1KhnjEQ": {
+   "alerted": true,
+   "category": "Other events",
+   "correction_baseline": {
+    "listing": "luma:evt-FtoWHl3c1KhnjEQ",
+    "venue": {
+     "listing": "luma:evt-FtoWHl3c1KhnjEQ",
+     "value": "HSR Layout"
+    }
+   },
+   "end": "2026-12-11T18:30:00+00:00",
+   "filling": true,
+   "filling_alerted": true,
+   "first_seen": "2026-12-07",
+   "host": "Amish Mittal",
+   "kind": "",
+   "last_seen": "2026-12-07",
+   "listing_ids": [
+    "luma:evt-FtoWHl3c1KhnjEQ"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "HSR Layout"
+   },
+   "org": "Amish Mittal",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": false,
+   "reasons": [
+    "filling fast (22 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2026-12-11T15:00:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "First Person Robotics 01",
+   "topics": [
+    "Robotics & IoT"
+   ],
+   "url": "https://luma.com/xh4r6mll"
   },
   "luma:evt-G2gsuDFtohU56cO": {
    "alerted": false,
@@ -6089,11 +6138,18 @@
    "url": "https://luma.com/olake-s4bn"
   },
   "luma:evt-xZVLDGpxnBE32YO": {
-   "alerted": false,
+   "alerted": true,
    "category": "Other events",
+   "correction_baseline": {
+    "listing": "luma:evt-xZVLDGpxnBE32YO",
+    "venue": {
+     "listing": "luma:evt-xZVLDGpxnBE32YO",
+     "value": "Explanet House"
+    }
+   },
    "end": "2026-12-13T12:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
+   "filling": true,
+   "filling_alerted": true,
    "first_seen": "2026-12-07",
    "host": "Explanet Events",
    "kind": "",
@@ -6112,18 +6168,18 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "tech event in Bangalore"
+    "filling fast (20 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 105.0,
    "sold_out": false,
    "source": "luma",
    "start": "2026-12-13T11:00:00+00:00",
    "summary": "",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "Explanet Social · Bangalore Tech · Indiranagar Side (#12)",
    "topics": [],
    "url": "https://luma.com/ktg0m4ai"
@@ -6509,6 +6565,51 @@
    "start": "2026-12-01T12:30:00+05:30",
    "title": "Beyond Vibe Coding: Hands-on Workshop on Spec Coding & Agentic Engineering",
    "url": "https://www.meetup.com/chennai-artificial-intelligence-meetup-group/events/316428287/"
+  },
+  "meetup:316428288": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-07",
+   "host": "Chennai Artificial Intelligence Meetup Group",
+   "kind": "",
+   "last_seen": "2026-12-07",
+   "listing_ids": [
+    "meetup:316428288"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-08T12:30:00+05:30",
+   "summary": "Join us for a hands-on workshop to elevate your software development practice using Spec Coding & Agentic Engineering. **Please note that only those who complete the payment through Luma would be considered as confirmed registrations.** **Link to the Luma page…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Beyond Vibe Coding: Hands-on Workshop on Spec Coding & Agentic Engineering",
+   "topics": [
+    "AI & Agents",
+    "Fintech",
+    "Web & Mobile",
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/chennai-artificial-intelligence-meetup-group/events/316428288/"
   },
   "meetup:316892990": {
    "alerted": false,
@@ -7349,6 +7450,48 @@
    "start": "2026-12-04T11:00:00+05:30",
    "title": "AnalyticsCLUB JobExpo Virtual Business, Data & Technology Job Expo",
    "url": "https://www.meetup.com/ai-blr/events/317512145/"
+  },
+  "meetup:317526805": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-07",
+   "host": "Lead With Tech Meetup Group",
+   "kind": "",
+   "last_seen": "2026-12-07",
+   "listing_ids": [
+    "meetup:317526805"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-08T18:00:00+05:30",
+   "summary": "AI is automating entry-level tech work faster than most orgs are ready for. Which raises the question every architect is quietly asking: *where does this leave me?* The short answer — in a stronger position than ever, if you understand what's actually shifting. Join us for a…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Role of an Architect in the Coming Age of AI",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://www.meetup.com/lead-with-tech-meetup-group/events/317526805/"
   },
   "meetup:317534757": {
    "alerted": false,
@@ -10234,7 +10377,7 @@
   "unstop:1811349": {
    "alerted": false,
    "category": "Online events",
-   "end": "2026-12-13T23:00:00+05:30",
+   "end": "2027-01-16T23:00:00+05:30",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-11-30",
@@ -10258,7 +10401,7 @@
     "hackathon, ₹80,000 prizes",
     "solo only"
    ],
-   "reg_deadline": "2026-12-13T23:00:00+05:30",
+   "reg_deadline": "2027-01-16T23:00:00+05:30",
    "rounds": "",
    "score": 14.0,
    "sold_out": false,
@@ -14005,6 +14148,47 @@
     "Robotics & IoT"
    ],
    "url": "https://unstop.com/hackathons/ingenium-pragyan27-hardware-hackathon-national-institute-of-technology-nit-tiruchirappalli-1847928"
+  },
+  "unstop:1848111": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2026-12-11T17:00:00+05:30",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-07",
+   "host": "Code Hive",
+   "kind": "hackathon",
+   "last_seen": "2026-12-07",
+   "listing_ids": [
+    "unstop:1848111"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Code Hive",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-11T17:00:00+05:30",
+   "rounds": "Multiple rounds of competition.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "Event Details: Date: 11 December 2026 Mode: Online Entry Fee: Free Platform: CodeHive About the Event: Want to experience competitive programming in a live 1v1 format? CodeHive Open Tournament is a free online DSA tournament where participants can compete against other students…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "CODEHIVE OPEN TOURNAMENT",
+   "topics": [],
+   "url": "https://unstop.com/hackathons/codehive-open-tournament-code-hive-1848111"
   }
  },
  "fps": {
@@ -14049,6 +14233,7 @@
   "beyond limits 2027|2027-02-01": "unstop:1844080",
   "beyond vibe checks hands on workshop on evaluating llm apps rag agents|2026-12-12": "meetup:317510480",
   "beyond vibe coding hands on workshop on spec coding agentic engineering|2026-12-01": "meetup:316428287",
+  "beyond vibe coding hands on workshop on spec coding agentic engineering|2026-12-08": "meetup:316428288",
   "bharat academix global innovatex 2027|2027-01-03": "unstop:1826250",
   "bio ai salon 1|2026-12-12": "luma:evt-GlWfbHy8VIlG0UD",
   "biodiscovery exploring science life|2026-12-05": "devpost:32334",
@@ -14095,6 +14280,7 @@
   "codeelitepune hack pune|2026-12-17": "unstop:1794522",
   "codeencoders india 2026 national hackathon|2026-12-09": "unstop:1823739",
   "codeencoders india 2026 national hackathon|2026-12-18": "unstop:1823739",
+  "codehive open tournament|2026-12-11": "unstop:1848111",
   "codeofduty hackathon|2027-01-06": "unstop:1845013",
   "codeofduty hackathon|2027-01-26": "unstop:1845013",
   "codepulse 48 national hackathon|2026-12-29": "unstop:1827866",
@@ -14161,6 +14347,7 @@
   "fifth elephant winter edition 2026 discover new ideas networks|2027-01-22": "hasgeek:fifthelephant/winter-2027",
   "finance next hackathon 2026|2027-01-30": "unstop:1827472",
   "find zero day exploitable vulnerabilities hiding your tech stack hack hour by kira|2026-12-12": "luma:evt-eLzFgtld6CSftD9",
+  "first person robotics 01|2026-12-11": "luma:evt-FtoWHl3c1KhnjEQ",
   "forge|2027-01-12": "unstop:1787722",
   "founder breakfast mixer|2026-12-08": "luma:evt-hsDk7UWbeCdul5I",
   "founder s office eir meetup|2026-12-05": "luma:evt-4ANIlwRxQCzqltG",
@@ -14271,6 +14458,7 @@
   "ooty hacks|2026-12-17": "unstop:1768100",
   "open agentic web challenge|2026-11-11": "devpost:32026",
   "opencode 2026|2026-12-13": "unstop:1811349",
+  "opencode 2026|2027-01-16": "unstop:1811349",
   "openverse 26|2027-01-01": "unstop:1821473",
   "operation blackout doomsday protocol ctf|2027-01-02": "unstop:1841367",
   "operation blackout|2026-12-01": "unstop:1818820",
@@ -14309,6 +14497,7 @@
   "relate by neo4j hackathon|2026-11-11": "devpost:32024",
   "review proof not diff trust code your agent ships hack hour by quire|2026-12-12": "luma:evt-940gR5OIlYl5B78",
   "robotic colloquium|2026-12-10": "luma:evt-5HAsv9vMVUAlfCK",
+  "role architect coming age ai|2026-12-08": "meetup:317526805",
   "rootconf 2026 annual conference platforms ai ai platforms|2026-11-20": "hasgeek:rootconf/2026",
   "saas marketing leaders roundtable edition xv|2026-12-11": "luma:evt-tgaMDIoCIWHmDwQ",
   "salt 3 theory focused ml paper reading group|2026-12-05": "luma:evt-oqnAxUC2ZVxtwlu",
@@ -14390,8 +14579,8 @@
   "zyrelyx global ai hackathon|2026-12-01": "devpost:32231"
  },
  "health": {
-  "last_attempt": "2026-12-07T14:02:17+00:00",
-  "last_usable": "2026-12-07T14:02:17+00:00",
+  "last_attempt": "2026-12-07T15:00:31+00:00",
+  "last_usable": "2026-12-07T15:00:31+00:00",
   "polls": [
    "2026-11-29T20:55:36+00:00",
    "2026-11-30T02:37:07+00:00",
@@ -14421,67 +14610,68 @@
    "2026-12-06T16:26:04+00:00",
    "2026-12-06T22:54:14+00:00",
    "2026-12-07T03:58:21+00:00",
-   "2026-12-07T14:02:17+00:00"
+   "2026-12-07T14:02:17+00:00",
+   "2026-12-07T15:00:31+00:00"
   ],
   "sources": {
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-07T14:02:17+00:00",
+    "last_usable": "2026-12-07T15:00:31+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-07T14:02:17+00:00",
+    "last_usable": "2026-12-07T15:00:31+00:00",
     "outcome": "complete"
    },
    "fossunited": {
-    "events": 11,
-    "last_usable": "2026-12-07T14:02:17+00:00",
+    "events": 10,
+    "last_usable": "2026-12-07T15:00:31+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-07T14:02:17+00:00",
+    "last_usable": "2026-12-07T15:00:31+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-07T14:02:17+00:00",
+    "last_usable": "2026-12-07T15:00:31+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 0,
-    "last_usable": "2026-12-07T14:02:17+00:00",
+    "last_usable": "2026-12-07T15:00:31+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-07T14:02:17+00:00",
+    "last_usable": "2026-12-07T15:00:31+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-07T14:02:17+00:00",
+    "last_usable": "2026-12-07T15:00:31+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 58,
-    "last_usable": "2026-12-07T14:02:17+00:00",
+    "events": 59,
+    "last_usable": "2026-12-07T15:00:31+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 21,
-    "last_usable": "2026-12-07T14:02:17+00:00",
+    "last_usable": "2026-12-07T15:00:31+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-07T14:02:17+00:00",
+    "last_usable": "2026-12-07T15:00:31+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 192,
-    "last_usable": "2026-12-07T14:02:17+00:00",
+    "events": 193,
+    "last_usable": "2026-12-07T15:00:31+00:00",
     "outcome": "complete"
    }
   },
@@ -14871,21 +15061,6 @@
    "where": "Founder Startup House Bangalore, Bengaluru"
   },
   {
-   "category": "Other events",
-   "id": "luma:evt-xZVLDGpxnBE32YO",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "Explanet Social · Bangalore Tech · Indiranagar Side (#12)",
-   "url": "https://luma.com/ktg0m4ai",
-   "when": "2026-12-13T11:00:00+00:00",
-   "when_label": "Sun 13 Dec · 16:30 IST",
-   "where": "Explanet House, Bengaluru"
-  },
-  {
    "category": "Online events",
    "id": "unstop:1847086",
    "reasons": [
@@ -14947,6 +15122,52 @@
    "url": "https://hack4service-neurohack.devpost.com/",
    "when": "2026-12-07T00:00:00+05:30",
    "when_label": "Mon 7 Dec",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "unstop:1848111",
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-11T17:00:00+05:30",
+   "score": 10.0,
+   "source": "unstop",
+   "title": "CODEHIVE OPEN TOURNAMENT",
+   "url": "https://unstop.com/hackathons/codehive-open-tournament-code-hive-1848111",
+   "when": "2026-12-11T17:00:00+05:30",
+   "when_label": "apply by Fri 11 Dec · 17:00 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317526805",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "Role of an Architect in the Coming Age of AI",
+   "url": "https://www.meetup.com/lead-with-tech-meetup-group/events/317526805/",
+   "when": "2026-12-08T18:00:00+05:30",
+   "when_label": "Tue 8 Dec · 18:00 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:316428288",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "Beyond Vibe Coding: Hands-on Workshop on Spec Coding & Agentic Engineering",
+   "url": "https://www.meetup.com/chennai-artificial-intelligence-meetup-group/events/316428288/",
+   "when": "2026-12-08T12:30:00+05:30",
+   "when_label": "Tue 8 Dec · 12:30 IST",
    "where": "Online"
   }
  ],
