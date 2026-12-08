@@ -1367,7 +1367,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -1404,7 +1404,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -5396,52 +5396,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-08T00:00:05+05:30",
-   "filling": false,
-   "first_seen": "2026-11-11",
-   "host": "Droidecks",
-   "id": "unstop:1786652",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Droidecks",
-   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
-   "ppi": false,
-   "prize_inr": 200000,
-   "reasons": [
-    "internship/PPO offer",
-    "₹2,00,000 prize pool",
-    "team 2–4"
-   ],
-   "reg_deadline": "2026-12-08T00:00:05+05:30",
-   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
-   "score": 125.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "HIGH",
-   "title": "VYTRON'26 Hackathon",
-   "topics": [
-    "AI & Agents",
-    "Cloud & DevOps",
-    "Web3 & Blockchain",
-    "Cybersecurity"
-   ],
-   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-08T06:00:00+00:00",
@@ -5604,6 +5558,46 @@
     "Startups & Founders"
    ],
    "url": "https://www.meetup.com/chennai-artificial-intelligence-meetup-group/events/316428288/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-08T17:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-08",
+   "host": "The NIE IEEE Student Branch",
+   "id": "unstop:1848499",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "The NIE IEEE Student Branch",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-08T17:00:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "IPL 25.0 | Coding Competition Organized by NIE IEEE Student Branch (NISB) | Ankura 2026 IPL 25.0 is a flagship coding competition organized by the NIE IEEE Student Branch as part of Ankura 2026. The competition aims to bring together enthusiastic programmers and problem solvers…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "IPL 25.0",
+   "topics": [],
+   "url": "https://unstop.com/hackathons/ipl-250-the-nie-ieee-student-branch-1848499",
    "venue": "",
    "where": "Online"
   },
@@ -5858,6 +5852,94 @@
    "url": "https://hasgeek.com/bengalurusystemsmeetup/bengaluru-systems-25th-meetup/",
    "venue": "The Banyan Grand Ballroom, Bengaluru",
    "where": "The Banyan Grand Ballroom, Banyan Grand Ballroom, Slohh by Roach Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-09T00:00:05+05:30",
+   "filling": false,
+   "first_seen": "2026-11-11",
+   "host": "Droidecks",
+   "id": "unstop:1786652",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Droidecks",
+   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
+   "ppi": false,
+   "prize_inr": 200000,
+   "reasons": [
+    "internship/PPO offer",
+    "₹2,00,000 prize pool",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-09T00:00:05+05:30",
+   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
+   "score": 125.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "HIGH",
+   "title": "VYTRON'26 Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
+    "Web3 & Blockchain",
+    "Cybersecurity"
+   ],
+   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-09T22:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-08",
+   "host": "Lovely Professional University (LPU), Punjab",
+   "id": "unstop:1848639",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Lovely Professional University (LPU), Punjab",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–2"
+   ],
+   "reg_deadline": "2026-12-09T07:00:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "What was planned as a Developers Meet has now transformed into something much bigger!(https://hack2skill.com/event/promptwars-x-promptwarsinaiera) Introducing PROMPTWARS × MACBEASE Get ready for an AI-powered hackathon where you turn your ideas into real, working applications…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Promptwar hack2skill",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://unstop.com/hackathons/promptwar-hack2skill-lovely-professional-university-lpu-punjab-1848639",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -6344,7 +6426,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (13 spots left)"
+    "filling fast (2 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -6626,6 +6708,91 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-18T18:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-08",
+   "host": "",
+   "id": "devfolio:thunder-code-season",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-09T18:30:00+00:00",
+   "rounds": "The competition will have 3 rounds: PPT Presentation Video Demonstration Final Presentation Registration is completely FREE.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devfolio",
+   "sources": [
+    "devfolio"
+   ],
+   "start": "2026-12-10T18:30:00+00:00",
+   "summary": "PatronuX Thunder Coder Season 1 A 24-hour national-level online hackathon organized by PatronuX, where students from across India can participate individually or in teams of 1–4 members. The competition will have 3 rounds: PPT Presentation Video Demonstration Final Presentation…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Thunder Code Season 01",
+   "topics": [
+    "Design & Product",
+    "AI & Agents"
+   ],
+   "url": "https://thunder-code-season.devfolio.co/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-08",
+   "host": "Bangalore Startup Founder 101",
+   "id": "meetup:317735921",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-11T06:30:00+05:30",
+   "summary": "**Welcome to Startup Oasis in collaboration with Founder Institute!** We've made it to the **Division Championship** for 2026! In this specific meeting, we are featuring the founders who were voted the winners from our events throughout the year. Everything else will function…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Find a Co-Founder, Help or Join a Tech Startup",
+   "topics": [
+    "Design & Product",
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/bangalore-startup-founder-101/events/317735921/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-11T17:00:00+05:30",
    "filling": false,
    "first_seen": "2026-12-07",
@@ -6803,7 +6970,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7433,7 +7600,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (17 spots left)"
+    "filling fast (5 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -8160,6 +8327,45 @@
   },
   {
    "archived": false,
+   "area": "HSR Layout",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-12T14:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-08",
+   "host": "eChai Ventures",
+   "id": "luma:evt-bvikkukaCu1klFl",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "eChai Ventures, eChai Ventures",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Future Forward: Tech, Culture and Entrepreneurship",
+   "topics": [],
+   "url": "https://luma.com/19d2o6r9",
+   "venue": "UrbanVault HSR Layout 477",
+   "where": "UrbanVault HSR Layout 477, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -8429,7 +8635,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (20 spots left)"
+    "filling fast (15 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -8612,7 +8818,7 @@
     "unstop"
    ],
    "start": null,
-   "summary": "TechFiesta is the flagship international hackathon of Pune Institute of Computer Technology (PICT) - A platform where innovation meets impact. With a legacy of nurturing young innovators and problem-solvers, TechFiesta brings together the brightest minds from across the globe…",
+   "summary": "Note: Only registrations completed through our official websitw will be considered valid for TechFiesta’27. Official website : TechFiesta 2027 | Annual Hackathon by PICT College TechFiesta is the flagship international hackathon of Pune Institute of Computer Technology (PICT)…",
    "team_max": 6,
    "team_min": 1,
    "tier": "HIGH",
@@ -8845,6 +9051,50 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-01-03T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-02",
+   "host": "PanIIT Alumni India",
+   "id": "unstop:1836876",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "PanIIT Alumni India",
+   "perks": "2 complimentary passes for the PanIIT Odisha Summit 2027 for the winning team",
+   "ppi": false,
+   "prize_inr": 175000,
+   "reasons": [
+    "₹1,75,000 prize pool",
+    "team 1–5"
+   ],
+   "reg_deadline": "2026-12-15T23:59:00+05:30",
+   "rounds": "The Hackathon Journey: Stage 1 - Concept : Choose your challenge and submit your concept pitch by 15 December 2026 Stage 2 - Build : Develop, train and demonstrate a working prototype, 16 December 2026 to 3 January 2027 Finals : Shortlisted teams present live online demos, 4-5 January 2027 Awards : Winners announced on 6 January 2027 and felicitated on Summit Day, 9 January 2027, in Bhubaneswar Who Can Participate: Open to students, startups, companies, researchers and professionals Teams of 1-5",
+   "score": 118.8,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "PanIIT Alumni India, in collaboration with the Energy Department, Government of Odisha, invites you to the Odisha Energy Innovation Challenge & Hackathon 2027, part of the PanIIT Odisha Summit 2027. Build AI/ML solutions for real challenges faced by Odisha's power sector, from…",
+   "team_max": 5,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "INR 10.5 Lakh Odisha Energy Innovation Hackathon 2027 | Govt of Odisha × PanIIT",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics",
+    "Startups & Founders"
+   ],
+   "url": "https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-1836876",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-15T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-11-30",
@@ -8881,50 +9131,6 @@
     "Data & Analytics"
    ],
    "url": "https://unstop.com/hackathons/adaption-dataset-challenge-hackyard-technologies-pvt-limited-1799281",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-15T23:59:00+05:30",
-   "filling": false,
-   "first_seen": "2026-12-02",
-   "host": "PanIIT Alumni India",
-   "id": "unstop:1836876",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "PanIIT Alumni India",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team 1–5"
-   ],
-   "reg_deadline": "2026-12-15T23:59:00+05:30",
-   "rounds": "The Hackathon Journey: Stage 1 - Concept : Choose your challenge and submit your concept pitch by 15 December 2026 Stage 2 - Build : Develop, train and demonstrate a working prototype, 16 December 2026 to 3 January 2027 Finals : Shortlisted teams present live online demos, 4-5 January 2027 Awards : Winners announced on 6 January 2027 and felicitated on Summit Day, 9 January 2027, in Bhubaneswar Who Can Participate: Open to students, startups, companies, researchers and professionals Teams of 1-5",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "PanIIT Alumni India, in collaboration with the Energy Department, Government of Odisha, invites you to the Odisha Energy Innovation Challenge & Hackathon 2027, part of the PanIIT Odisha Summit 2027. Build AI/ML solutions for real challenges faced by Odisha's power sector, from…",
-   "team_max": 5,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Odisha Energy Innovation Challenge & Hackathon 2027",
-   "topics": [
-    "AI & Agents",
-    "Data & Analytics",
-    "Startups & Founders"
-   ],
-   "url": "https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-1836876",
    "venue": "",
    "where": "Online"
   },
@@ -9809,6 +10015,47 @@
   {
    "archived": false,
    "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-21T15:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-08",
+   "host": "Failproof AI (India)",
+   "id": "luma:evt-X75odvjGrNOogdS",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Failproof AI (India), Nivedit Jain, Nikita Agarwal",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-21T11:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "All Agents Festive: Christmas party for AI People",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/k7kwpwbb",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-04T10:01:20+05:30",
@@ -10159,6 +10406,48 @@
    "archived": false,
    "area": "",
    "category": "Online events",
+   "city": "Cochin",
+   "end": "2027-02-14T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-08",
+   "host": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
+   "id": "unstop:1837310",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-26T23:59:34+05:30",
+   "rounds": "Round 1 – National Online Quiz The competition begins with a team-based online quiz. The quiz will test participants across the following areas: AI Strategy Game Theory Quantitative Aptitude Financial Markets Risk Management Shortlisted teams will advance to the on-campus rounds at IIM Kozhikode, Kochi Campus. The organisers' decision will be final and binding.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "BOTFOLIO: The Finance X Game Theory Competition| STACK Organised by STACK of IIM Kozhikode, Kochi Campus , as part of Kaivalya 2027 , the BMS Flagship Fest, Botfolio is a team-based competition that brings together AI strategy, game theory, quantitative reasoning and financial…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "The Finance X Game Theory Competition",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://unstop.com/hackathons/bot-folio-indian-institute-of-management-iim-kozhikode-kochi-campus-1837310",
+   "venue": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
    "city": "",
    "end": "2027-01-07T10:00:00+05:30",
    "filling": false,
@@ -10194,6 +10483,50 @@
     "AI & Agents"
    ],
    "url": "https://unstop.com/hackathons/codeatscale-national-hackathon-hackwithpune-1830705",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-08T10:01:59+05:30",
+   "filling": false,
+   "first_seen": "2026-12-08",
+   "host": "BuildX",
+   "id": "unstop:1847820",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "BuildX",
+   "perks": "10,000 Rs Prize Pool | Paid Internship opportunities / 5,000Rs Prize Pool | Paid Internship opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits / 15,000 Rs Prize Pool | Paid Internship opportunities",
+   "ppi": true,
+   "prize_inr": 0,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-28T10:00:39+05:30",
+   "rounds": "Process Register for the event, join the official communication group and complete every announced round. Qualified participants will receive the instructions and submission details for the next stage.",
+   "score": 110.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Join the official group for information and updates : https://chat.whatsapp.com/BgJv9gp3SD6EUkNpSBDOnd Benefits and Opportunities: Top three teams: Paid internship opportunities Top three teams : Incubation Opportunity Top three teams Prize Pool: 30,000 Rs Every participant…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "MeetAndHack Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/meetandhack-hackathon-buildx-1847820",
    "venue": "",
    "where": "Online"
   },
@@ -10692,7 +11025,7 @@
     "team 2–5"
    ],
    "reg_deadline": "2026-12-31T23:59:00+05:30",
-   "rounds": "There are three rounds in this hackathon: Abstract Submission (Online): Submission of your idea through PPT. Final Round (Offline): Teams that clear the first two rounds will qualify for the offline final round, conducted at NIT Trichy during Pragyan on February 20, 2027, where final judgment will happen - participants must present a fully developed, functional hardware prototype corresponding to their chosen problem statement. Timeline: Round 1 - Registration + PPT Submission Deadline - 31st De",
+   "rounds": "There are three rounds in this hackathon: Abstract Submission (Online): Submission of your idea through PPT. Final Round (Offline): Teams that clear the first two rounds will qualify for the offline final round, conducted at NIT Trichy during Pragyan on February 20, 2027, where final judgment will happen - participants must present a fully developed, functional hardware prototype corresponding to their chosen problem statement. Certifications: Only Final round shortlists will get physical certif",
    "score": 117.5,
    "sold_out": false,
    "source": "unstop",
@@ -10710,6 +11043,46 @@
    ],
    "url": "https://unstop.com/hackathons/ingenium-pragyan27-hardware-hackathon-national-institute-of-technology-nit-tiruchirappalli-1847928",
    "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "Lucknow",
+   "end": "2027-02-06T16:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-08",
+   "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
+   "id": "unstop:1730325",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 50000,
+   "reasons": [
+    "hackathon, ₹50,000 prizes",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-31T23:59:00+05:30",
+   "rounds": "Craft N Code – Uttar Pradesh State Qualifier This State Round is exclusively for students studying in colleges across Uttar Pradesh. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Uttar Pradesh State Qualifier , organized by IIIT Bhubaneswar . This qualifier provides an opportunity for Uttar Pradesh's talented student innovators to showcase their skills and compete for a chance to advance to the Craft N Code National Hackathon , hosted by IIIT Bhubaneswa",
+   "score": 12.5,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Craft N Code – Uttar Pradesh State Qualifier This State Round is exclusively for students studying in colleges across Uttar Pradesh. Please register only if your institution is located in Uttar Pradesh. Get ready to showcase your innovation, creativity, and coding skills at the…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "DIGEST",
+   "title": "Craft N Code (UP)",
+   "topics": [],
+   "url": "https://unstop.com/hackathons/craft-n-code-up-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhu-1730325",
+   "venue": "IET Lucknow",
    "where": "Online"
   },
   {
@@ -11760,7 +12133,7 @@
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
-   "title": "NullOrigin: Beyond the Earth CTF | CyberHX International Space Cybersecurity Challenge 2027",
+   "title": "NullOrigin: 24 hour International CTF 2027",
    "topics": [
     "Cybersecurity",
     "Web & Mobile"
@@ -11980,8 +12353,8 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/n2d7jgou",
-   "venue": "Founder Startup House Bangalore",
-   "where": "Founder Startup House Bangalore, Bengaluru"
+   "venue": "7th Block",
+   "where": "7th Block, Bengaluru"
   },
   {
    "archived": false,
@@ -12246,15 +12619,15 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-07T15:00:31+00:00",
+ "last_usable": "2026-12-08T04:15:39+00:00",
  "stats": {
-  "active_events": 218,
-  "avg_prize_inr": 451805,
-  "hackathons": 153,
+  "active_events": 219,
+  "avg_prize_inr": 427105,
+  "hackathons": 152,
   "office_visits": 4,
-  "organizers": 163,
-  "total_events": 294,
-  "total_prize_inr": 32530023
+  "organizers": 161,
+  "total_events": 303,
+  "total_prize_inr": 30324463
  },
  "usd_inr": 88,
  "version": 1
