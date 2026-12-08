@@ -1595,45 +1595,6 @@
    "where": "Online"
   },
   {
-   "archived": false,
-   "area": "Doopanahalli",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-01T15:30:00+00:00",
-   "filling": false,
-   "first_seen": "2026-11-28",
-   "host": "",
-   "id": "luma:evt-LEn4OscJAeYr6I0",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 0.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-01T12:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "The Next Decade of Discovery: AI, Materials and the Future of Compute",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/AIMaterialsCompute",
-   "venue": "Doopanahalli",
-   "where": "Doopanahalli, Bengaluru"
-  },
-  {
    "archived": true,
    "area": "",
    "category": "Other events",
@@ -1671,6 +1632,45 @@
    "url": "https://luma.com/sjpddtbb",
    "venue": "Srirampuram",
    "where": "Srirampuram, Bengaluru"
+  },
+  {
+   "archived": true,
+   "area": "Doopanahalli",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-01T15:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-11-28",
+   "host": "",
+   "id": "luma:evt-LEn4OscJAeYr6I0",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 0.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-01T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "The Next Decade of Discovery: AI, Materials and the Future of Compute",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/AIMaterialsCompute",
+   "venue": "Doopanahalli",
+   "where": "Doopanahalli, Bengaluru"
   },
   {
    "archived": false,
@@ -5397,6 +5397,48 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-31T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-08",
+   "host": "Cal Poly San Luis Obispo",
+   "id": "devpost:32350",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Cal Poly San Luis Obispo",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 88000,
+   "reasons": [
+    "hackathon, ₹88,000 prizes",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-31T23:59:00+05:30",
+   "rounds": "",
+   "score": 14.4,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-08T00:00:00+05:30",
+   "summary": "Themes: Machine Learning/AI",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "CSAI RESEARCH | WINTER 26",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://csai-research-winter-26.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-08T00:00:00+05:30",
    "filling": false,
    "first_seen": "2026-11-30",
@@ -5814,6 +5856,47 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-08",
+   "host": "Dhaka Startup: Idea to IPO",
+   "id": "meetup:317436952",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-09T00:00:00+06:00",
+   "summary": "There are many groups promoting this event. Our meetup group is participating by promoting this event. This event is organized by Albert's List. This is an online event. Attendees can be located anywhere in the world! Registration is FREE In order to attend, please register…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "How to Land a Job in 2027: Build Your Strategy for the New YearD",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://www.meetup.com/dhaka-startup-idea-to-ipo/events/317436952/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Banyan Grand Ballroom, Slohh by Roach Bengaluru",
    "end": "2026-12-10T00:00:00+05:30",
@@ -5958,12 +6041,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "at Amazon office"
+    "at Amazon office",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 125.0,
-   "sold_out": false,
+   "score": 130.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -6624,6 +6708,48 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-08",
+   "host": "Bangalore Startup Founder 101",
+   "id": "meetup:317735921",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-10T18:30:00+05:30",
+   "summary": "**Welcome to Startup Oasis in collaboration with Founder Institute!** We've made it to the **Division Championship** for 2026! In this specific meeting, we are featuring the founders who were voted the winners from our events throughout the year. Everything else will function…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Find a Co-Founder, Help or Join a Tech Startup",
+   "topics": [
+    "Design & Product",
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/bangalore-startup-founder-101/events/317735921/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-10T16:15:00+00:00",
@@ -6836,48 +6962,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": null,
-   "filling": false,
-   "first_seen": "2026-12-08",
-   "host": "Bangalore Startup Founder 101",
-   "id": "meetup:317735921",
-   "kind": "event",
-   "mode": "online",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "sources": [
-    "meetup"
-   ],
-   "start": "2026-12-11T06:30:00+05:30",
-   "summary": "**Welcome to Startup Oasis in collaboration with Founder Institute!** We've made it to the **Division Championship** for 2026! In this specific meeting, we are featuring the founders who were voted the winners from our events throughout the year. Everything else will function…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Find a Co-Founder, Help or Join a Tech Startup",
-   "topics": [
-    "Design & Product",
-    "Startups & Founders"
-   ],
-   "url": "https://www.meetup.com/bangalore-startup-founder-101/events/317735921/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-11T17:00:00+05:30",
    "filling": false,
    "first_seen": "2026-12-07",
@@ -6998,6 +7082,45 @@
   },
   {
    "archived": false,
+   "area": "Indiranagar",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-11T14:00:00+00:00",
+   "filling": true,
+   "first_seen": "2026-12-08",
+   "host": "Java Capital",
+   "id": "luma:evt-VQKNZ2XHEkbbY6y",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Java Capital, Kritik Rajgaria",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (25 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-11T13:00:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Deep-Tech Fridays by Java Capital",
+   "topics": [],
+   "url": "https://luma.com/77w45r3o",
+   "venue": "BHIVE Platinum 100ft Road, Indiranagar",
+   "where": "BHIVE Platinum 100ft Road, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "Binnamangala",
    "category": "Other events",
    "city": "Bengaluru",
@@ -7036,45 +7159,6 @@
    "url": "https://luma.com/uuafm68r",
    "venue": "Binnamangala",
    "where": "Binnamangala, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "Indiranagar",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-11T14:00:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-08",
-   "host": "Java Capital",
-   "id": "luma:evt-VQKNZ2XHEkbbY6y",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Java Capital, Kritik Rajgaria",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-11T13:00:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Deep-Tech Fridays by Java Capital",
-   "topics": [],
-   "url": "https://luma.com/77w45r3o",
-   "venue": "BHIVE Platinum 100ft Road, Indiranagar",
-   "where": "BHIVE Platinum 100ft Road, Bengaluru"
   },
   {
    "archived": false,
@@ -7495,6 +7579,48 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T07:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-08",
+   "host": "Secure AI Futures Lab | SAFL",
+   "id": "luma:evt-h09lGbsuy9cv9BQ",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Secure AI Futures Lab | SAFL, Team SAFL",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T04:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI Buildathon for Economic Growth | Growth Teams x SAFL",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/uj0v0pm4",
+   "venue": "KHB Games Village",
+   "where": "KHB Games Village, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "Koramangala",
    "category": "Hackathons",
    "city": "Bengaluru",
@@ -7536,48 +7662,6 @@
    "url": "https://luma.com/t1bhjc0d",
    "venue": "Zo House Bangalore (Koramangala)",
    "where": "Zo House Bangalore (Koramangala), Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Hackathons",
-   "city": "Bengaluru",
-   "end": "2026-12-12T07:30:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-08",
-   "host": "Secure AI Futures Lab | SAFL",
-   "id": "luma:evt-h09lGbsuy9cv9BQ",
-   "kind": "hackathon",
-   "mode": "offline",
-   "office": false,
-   "org": "Secure AI Futures Lab | SAFL, Team SAFL",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-12T04:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "AI Buildathon for Economic Growth | Growth Teams x SAFL",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/uj0v0pm4",
-   "venue": "KHB Games Village",
-   "where": "KHB Games Village, Bengaluru"
   },
   {
    "archived": false,
@@ -8250,6 +8334,48 @@
    "city": "Bengaluru",
    "end": "2026-12-12T10:30:00+00:00",
    "filling": false,
+   "first_seen": "2026-12-08",
+   "host": "Magicball",
+   "id": "luma:evt-dDze8rQWgzrtaAM",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, Shashank Agarwal, Additi Upadhyay",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Can Your Agent Prove Its Fix Worked? Catch the Double Booking Before You Ship | Hack Hour by Noveum AI",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/MBsummit-noveum",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T10:30:00+00:00",
+   "filling": false,
    "first_seen": "2026-11-29",
    "host": "Magicball",
    "id": "luma:evt-eLzFgtld6CSftD9",
@@ -8334,11 +8460,11 @@
    "filling": false,
    "first_seen": "2026-12-08",
    "host": "Magicball",
-   "id": "luma:evt-dDze8rQWgzrtaAM",
+   "id": "luma:evt-EIcpPs9wHEDkNCh",
    "kind": "hackathon",
    "mode": "offline",
    "office": false,
-   "org": "Magicball, Vikram Bhandari, Shashank Agarwal, Additi Upadhyay",
+   "org": "Magicball, Vikram Bhandari, Nivedit Jain, Niki Agarwal",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -8359,11 +8485,11 @@
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
-   "title": "Can Your Agent Prove Its Fix Worked? Catch the Double Booking Before You Ship | Hack Hour by Noveum AI",
+   "title": "The Harness Engineering Challenge: Fix the Agent, Not the Model | Hack Hour by Failproof AI",
    "topics": [
     "AI & Agents"
    ],
-   "url": "https://luma.com/MBsummit-noveum",
+   "url": "https://luma.com/MBsummit-failproof",
    "venue": "1st Sector",
    "where": "1st Sector, Bengaluru"
   },
@@ -10632,7 +10758,7 @@
     "team 1–4"
    ],
    "reg_deadline": "2026-12-26T04:30:28+05:30",
-   "rounds": "Join the group for more info : https://chat.whatsapp.com/GNuJMSxSXpGASMrwhCIgWV About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary .xyz domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Hackathon: 27th December 2026 - 6th",
+   "rounds": "Join the group for more info : https://chat.whatsapp.com/Idb2dSR1pWG4gze6nuuR7A About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary .xyz domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Hackathon: 27th December 2026 - 6th",
    "score": 110.0,
    "sold_out": false,
    "source": "unstop",
@@ -10640,7 +10766,7 @@
     "unstop"
    ],
    "start": null,
-   "summary": "Join the group for more info : https://chat.whatsapp.com/GNuJMSxSXpGASMrwhCIgWV About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital…",
+   "summary": "Join the group for more info : https://chat.whatsapp.com/Idb2dSR1pWG4gze6nuuR7A About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital…",
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
@@ -13038,15 +13164,15 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-08T14:49:17+00:00",
+ "last_usable": "2026-12-08T15:42:59+00:00",
  "stats": {
-  "active_events": 225,
-  "avg_prize_inr": 417168,
-  "hackathons": 162,
+  "active_events": 227,
+  "avg_prize_inr": 412779,
+  "hackathons": 164,
   "office_visits": 4,
-  "organizers": 165,
-  "total_events": 313,
-  "total_prize_inr": 30870463
+  "organizers": 166,
+  "total_events": 316,
+  "total_prize_inr": 30958463
  },
  "usd_inr": 88,
  "version": 1
