@@ -694,7 +694,7 @@
    "end": "2026-12-13T00:00:00+05:30",
    "filling": false,
    "first_seen": "2026-11-11",
-   "host": "rootconf",
+   "host": "Rootconf",
    "id": "hasgeek:rootconf/2026",
    "kind": "event",
    "mode": "hybrid",
@@ -1906,7 +1906,7 @@
    "where": "Koramangala 1A Block, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bangalore Urban",
@@ -6213,7 +6213,7 @@
     "team 1–5",
     "swag"
    ],
-   "reg_deadline": "2026-12-08T18:29:00+00:00",
+   "reg_deadline": "2026-12-09T18:29:00+00:00",
    "rounds": "",
    "score": 17.0,
    "sold_out": false,
@@ -6231,6 +6231,49 @@
     "AI & Agents"
    ],
    "url": "https://promptwaves.devfolio.co/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-09",
+   "host": "Manifold AI Learning Meetup Group",
+   "id": "meetup:317698025",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-09T20:00:00+05:30",
+   "summary": "Think Like a Claude Certified Architect: Design an Agent System the Way Anthropic Expects, Live Free live workshop · Wednesday, 9 December 2026 · 8–9:30 PM IST Reserve your free place and get session access through Manifold…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Think Like a Claude Certified Architect: Design an Agent System Live",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/manifold-ai-learning-meetup-group/events/317698025/",
    "venue": "",
    "where": "Online"
   },
@@ -6297,7 +6340,7 @@
     "team 1–2"
    ],
    "reg_deadline": "2026-12-10T00:00:00+05:30",
-   "rounds": "Event Timeline 10 December 2026: Initial Registration Deadline 11–13 December 2026: Actual Registration Process, Email Communication & Confirmation 14 December 2026: Shortlisting & Selection Results Announcement 15 December 2026: Hackathon Guidelines, Problem Statements & Participation Instructions 18 December 2026: Day 1 – Ideation & Project Development 19 December 2026: Day 2 – Development, Implementation & Testing 20 December 2026: Day 3 – Final Submission, Demonstration & Evaluation 23 Decem",
+   "rounds": "Event Timeline Activity Date Initial Registration Deadline 10 December 2026 Actual Registration & Confirmation 11–13 December 2026 Shortlisting Results 14 December 2026 Guidelines & Problem Statements 15 December 2026 Day 1 – Ideation & Development 18 December 2026 Day 2 – Implementation & Testing 19 December 2026 Day 3 – Final Submission & Evaluation 20 December 2026 Winner Announcement 23 December 2026 Three-Day Hackathon Structure Day 1 – Ideation & Project Development (18 December) Understan",
    "score": 114.8,
    "sold_out": false,
    "source": "unstop",
@@ -6305,7 +6348,7 @@
     "unstop"
    ],
    "start": null,
-   "summary": "Welcome to the Agentic AI Hackathon 2026, an online innovation challenge organised by Proton Solutions! Artificial Intelligence is rapidly evolving beyond traditional chatbots into intelligent systems capable of reasoning, planning, decision-making, tool usage, and autonomous…",
+   "summary": "Agentic AI Hackathon 2026 Organised by Proton Solutions Build Intelligent. Think Autonomous. Innovate Beyond Limits. About the Hackathon Welcome to the Agentic AI Hackathon 2026 , a 100% online innovation challenge organised by Proton Solutions! Artificial Intelligence is…",
    "team_max": 2,
    "team_min": 1,
    "tier": "HIGH",
@@ -7046,6 +7089,47 @@
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
+   "end": "2026-12-11T14:00:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-09",
+   "host": "Together Fund",
+   "id": "luma:evt-rlj4E8D9GhrBzJQ",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Together Fund",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-11T11:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Building a Global Healthcare Company: A Roundtable with RapidClaims, SPRY & Confido",
+   "topics": [
+    "Climate & Health"
+   ],
+   "url": "https://luma.com/wx9a0xts",
+   "venue": "HAL 2nd Stage",
+   "where": "HAL 2nd Stage, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
    "end": "2026-12-11T14:30:00+00:00",
    "filling": false,
    "first_seen": "2026-12-05",
@@ -7142,7 +7226,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (25 spots left)"
+    "filling fast (17 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7210,7 +7294,7 @@
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-11T17:30:00+00:00",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-04",
    "host": "Ashkar Gomez",
    "id": "luma:evt-tgaMDIoCIWHmDwQ",
@@ -7222,12 +7306,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (5 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -7236,7 +7321,7 @@
    "summary": "",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "SaaS Marketing Leaders Roundtable | Bangalore - Edition XV",
    "topics": [
     "Startups & Founders"
@@ -7258,7 +7343,7 @@
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "Antler India, Prratham Kamat, Raghav Goyal, Nithin",
+   "org": "Antler India, Prratham Kamat, Raghav Goyal, Aditya Vijay, Nithin",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -7299,12 +7384,12 @@
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "Amish Mittal",
+   "org": "Amish Mittal, Rakshita Kumar",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (22 spots left)"
+    "filling fast (18 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7923,7 +8008,7 @@
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-12T08:30:00+00:00",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-05",
    "host": "Go Girl Community",
    "id": "luma:evt-J7fogbjmtfTnghm",
@@ -7935,11 +8020,53 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (17 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
+   "score": 10.0,
+   "sold_out": true,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T05:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI Hour with Go Girl & Google for Developers",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/lhln4y38",
+   "venue": "World Trade Center",
+   "where": "World Trade Center, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-12T10:00:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-09",
+   "host": "HackCulture",
+   "id": "luma:evt-AiqDvwMPbUHx74b",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "HackCulture, Hack Culture, Manju",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
    "sold_out": false,
    "source": "luma",
    "sources": [
@@ -7949,14 +8076,14 @@
    "summary": "",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
-   "title": "AI Hour with Go Girl & Google for Developers",
+   "tier": "DIGEST",
+   "title": "Logitech MX Roadshow 2: AI IDEs & Agentic Workflows | BLR Edition",
    "topics": [
     "AI & Agents"
    ],
-   "url": "https://luma.com/lhln4y38",
-   "venue": "World Trade Center",
-   "where": "World Trade Center, Bengaluru"
+   "url": "https://luma.com/n4l7riv7",
+   "venue": "Primeco The Hub",
+   "where": "Primeco The Hub, Bengaluru"
   },
   {
    "archived": false,
@@ -7999,47 +8126,6 @@
    "url": "https://www.meetup.com/bangalore-kafka-data-ai/events/317603085/",
    "venue": "Zeliot, 3rd Floor, 4/4, First Main Road, Service Road, next to Premananda Convention hall, West Of Chord Road, Industrial Town, Rajajina",
    "where": "Zeliot, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-12T10:00:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-09",
-   "host": "HackCulture",
-   "id": "luma:evt-AiqDvwMPbUHx74b",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "HackCulture, Hack Culture, Manju",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-12T05:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Logitech MX Roadshow 2: AI IDEs & Agentic Workflows | BLR Edition",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/n4l7riv7",
-   "venue": "Bengaluru",
-   "where": "Bengaluru"
   },
   {
    "archived": false,
@@ -9095,7 +9181,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (10 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9979,6 +10065,47 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-18T16:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-09",
+   "host": "Incentiv <> Mervex",
+   "id": "luma:evt-RHfdCGQxrBUilIB",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Incentiv <> Mervex, Yash Agarwal, Riya Madnani, Harsh Agarwal, Diganth",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-18T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Founders' Night Off",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/erzjbksy",
+   "venue": "Indira Nagar 1st Stage",
+   "where": "Indira Nagar 1st Stage, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "Sarjapur",
    "category": "Office visits",
    "city": "Bangalore",
@@ -10435,6 +10562,48 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-20T11:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-09",
+   "host": "HackBriven",
+   "id": "hackbriven:cyber-security-workshop7c7cf445",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "HackBriven",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-19T18:29:00+00:00",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "hackbriven",
+   "sources": [
+    "hackbriven"
+   ],
+   "start": "2026-12-20T10:30:00+00:00",
+   "summary": "Join HackBriven x CertifyX for a Cyber Security Workshop on 20 December 2026. Explore cybersecurity fundamentals, ethical hacking, threat analysis, network security, and digital forensics through expert-led sessions, real-world case studies, and practical learning. Join Group…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Cyber Security Workshop",
+   "topics": [
+    "Cybersecurity"
+   ],
+   "url": "https://hackbriven.com/events/cyber-security-workshop7c7cf445",
+   "venue": "Online",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-22T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-11-30",
@@ -10518,6 +10687,49 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-20T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-09",
+   "host": "Indian Institute of Technology (IIT), Madras",
+   "id": "unstop:1849206",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Indian Institute of Technology (IIT), Madras",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-20T23:59:00+05:30",
+   "rounds": "Important Dates: Registration and Submission Begins: 9 December 2026 Submission Closes: 20 December 2026 Shortlisting of Teams: 28 December 2026 Final Pitch: 9 January 2027 Prize Distribution: 9 January 2027 What to Submit: Every registered applicant need to submit: a complete code repository with a proper README, a demo video of up to 2 minutes, and a pitch deck. Detailed submission guidelines will be shared when the submission form opens. Selection Process: Application & Submission (9–20 Decem",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Build a solution that makes Indian roads safer. The Road Safety Innovation Challenge and Hackathon 2027 is open to students, startups, companies, professionals and researchers. Winners will be felicitated at the PanIIT Odisha Summit 2027, Mayfair Sanctuary, Bhubaneswar. Total…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "DIGEST",
+   "title": "Road Safety Hackathon 2027",
+   "topics": [
+    "Design & Product",
+    "Startups & Founders"
+   ],
+   "url": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-21T15:30:00+00:00",
@@ -10561,46 +10773,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-23T23:12:00+05:30",
-   "filling": false,
-   "first_seen": "2026-12-09",
-   "host": "Axis Institute of Technology and Management",
-   "id": "unstop:1850693",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Axis Institute of Technology and Management",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team 1–2"
-   ],
-   "reg_deadline": "2026-12-22T00:00:00+05:30",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Welcome to the Hackathon/Codechallenges - by Axis Institute of Technology and Management! A hackathon opportunity for teams ready to take on a coding challenge. About the Opportunity: Hackathon/Codechallenges is an online coding challenge organized by Axis Institute of…",
-   "team_max": 2,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Hackathon/Codechallenges",
-   "topics": [],
-   "url": "https://unstop.com/hackathons/hackathoncodechallenges-axis-institute-of-technology-and-management-1850693",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-22T00:00:00+05:30",
    "filling": false,
    "first_seen": "2026-12-09",
@@ -10633,6 +10805,46 @@
    "title": "BUG2GOLD",
    "topics": [],
    "url": "https://unstop.com/hackathons/bug2gold-pragati-engineering-college-pec-surampalem-1850229",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-23T23:12:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-09",
+   "host": "Axis Institute of Technology and Management",
+   "id": "unstop:1850693",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Axis Institute of Technology and Management",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–2"
+   ],
+   "reg_deadline": "2026-12-22T00:00:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Welcome to the Hackathon/Codechallenges - by Axis Institute of Technology and Management! A hackathon opportunity for teams ready to take on a coding challenge. About the Opportunity: Hackathon/Codechallenges is an online coding challenge organized by Axis Institute of…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Hackathon/Codechallenges",
+   "topics": [],
+   "url": "https://unstop.com/hackathons/hackathoncodechallenges-axis-institute-of-technology-and-management-1850693",
    "venue": "",
    "where": "Online"
   },
@@ -10809,6 +11021,48 @@
     "Startups & Founders"
    ],
    "url": "https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-31T12:01:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-09",
+   "host": "JustCode",
+   "id": "unstop:1850966",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "JustCode",
+   "perks": "50,000 Rs Prize pool and Paid Internship opportunities / 30,000 Rs Prize pool and Paid Internship opportunities / 20,000 Rs Prize pool and Paid Internship opportunities / Verified Certificate and 500$ Credits",
+   "ppi": true,
+   "prize_inr": 0,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-25T00:00:00+05:30",
+   "rounds": "Round 1 – Submit Your Idea 26 December 2026 at 12:00 PM to 28 December 2026 at 12:00 PM IST. Selected teams will advance to Round 2. Round 2 – Build Your Product 29 December 2026 at 10:00 AM to 31 December 2026 at 10:01 AM IST. Turn your Round 1 idea into a working product.",
+   "score": 110.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Join the group to receive all the info: https://chat.whatsapp.com/HXjkRpLP8cSKIZSQQqb3GS?s=cl&p=i&iam=2 JustCodeIt is a free, completely online hackathon. You can participate in 1-4 member . All participants receive Free domain and $500 in Adaption platform credits and a…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "JustCodeIt Hackathon",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/justcodeit-hackathon-justcode-1850966",
    "venue": "",
    "where": "Online"
   },
@@ -11055,11 +11309,11 @@
     "unstop"
    ],
    "start": null,
-   "summary": "BOTFOLIO: The Finance X Game Theory Competition| STACK Organised by STACK of IIM Kozhikode, Kochi Campus , as part of Kaivalya 2027 , the BMS Flagship Fest, Botfolio is a team-based competition that brings together AI strategy, game theory, quantitative reasoning and financial…",
+   "summary": "Bulls and Bears: The Finance X Game Theory Competition | STACK Organised by STACK of IIM Kozhikode, Kochi Campus , as part of Kaivalya 2027 , the BMS Flagship Fest, Bulls and Bears is a team-based competition that brings together AI strategy, game theory, quantitative reasoning…",
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
-   "title": "The Finance X Game Theory Competition",
+   "title": "Bulls and Bears: The Finance X Game Theory Competition",
    "topics": [
     "AI & Agents"
    ],
@@ -13412,15 +13666,15 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-09T01:28:25+00:00",
+ "last_usable": "2026-12-09T13:32:44+00:00",
  "stats": {
-  "active_events": 230,
-  "avg_prize_inr": 372856,
-  "hackathons": 166,
-  "office_visits": 4,
-  "organizers": 168,
-  "total_events": 322,
-  "total_prize_inr": 27964263
+  "active_events": 233,
+  "avg_prize_inr": 377490,
+  "hackathons": 168,
+  "office_visits": 3,
+  "organizers": 170,
+  "total_events": 328,
+  "total_prize_inr": 27934263
  },
  "usd_inr": 88,
  "version": 1
