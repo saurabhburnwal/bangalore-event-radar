@@ -1,6 +1,6 @@
 # Bangalore Event Radar status
 
-Latest poll on **9 Dec 2026, 19:02 IST**. Last usable poll on **9 Dec 2026, 19:02 IST**.
+Latest poll on **9 Dec 2026, 22:43 IST**. Last usable poll on **9 Dec 2026, 22:43 IST**.
 
 Coverage and freshness below are measured at the latest poll. Open the downloaded dashboard to see current freshness, including while workflows are idle.
 
@@ -12,18 +12,18 @@ Coverage and freshness below are measured at the latest poll. Open the downloade
 
 | Source | Latest attempt | Listings | Last usable check (IST) | Freshness at poll |
 | --- | --- | ---: | --- | --- |
-| devfolio | complete | 24 | 9 Dec 2026, 19:02 | Fresh |
-| devpost | complete | 28 | 9 Dec 2026, 19:02 | Fresh |
-| fossunited | complete | 12 | 9 Dec 2026, 19:02 | Fresh |
-| gdg | complete | 0 | 9 Dec 2026, 19:02 | Fresh |
-| googlealerts | complete | 0 | 9 Dec 2026, 19:02 | Fresh |
-| hackbriven | complete | 1 | 9 Dec 2026, 19:02 | Fresh |
-| hackerearth | complete | 1 | 9 Dec 2026, 19:02 | Fresh |
-| hasgeek | complete | 6 | 9 Dec 2026, 19:02 | Fresh |
-| luma | complete | 66 | 9 Dec 2026, 19:02 | Fresh |
-| meetup | complete | 21 | 9 Dec 2026, 19:02 | Fresh |
-| reliefweb | complete | 1 | 9 Dec 2026, 19:02 | Fresh |
-| unstop | complete | 208 | 9 Dec 2026, 19:02 | Fresh |
+| devfolio | complete | 24 | 9 Dec 2026, 22:43 | Fresh |
+| devpost | complete | 28 | 9 Dec 2026, 22:43 | Fresh |
+| fossunited | complete | 12 | 9 Dec 2026, 22:43 | Fresh |
+| gdg | complete | 0 | 9 Dec 2026, 22:43 | Fresh |
+| googlealerts | complete | 0 | 9 Dec 2026, 22:43 | Fresh |
+| hackbriven | complete | 1 | 9 Dec 2026, 22:43 | Fresh |
+| hackerearth | complete | 1 | 9 Dec 2026, 22:43 | Fresh |
+| hasgeek | complete | 6 | 9 Dec 2026, 22:43 | Fresh |
+| luma | complete | 65 | 9 Dec 2026, 22:43 | Fresh |
+| meetup | complete | 20 | 9 Dec 2026, 22:43 | Fresh |
+| reliefweb | complete | 1 | 9 Dec 2026, 22:43 | Fresh |
+| unstop | complete | 212 | 9 Dec 2026, 22:43 | Fresh |
 
 A feed is stale after 60 minutes. A partial result includes the listings from the pages that loaded.
 

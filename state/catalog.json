@@ -1791,7 +1791,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Bellandur",
    "category": "Other events",
    "city": "Bengaluru",
@@ -1830,7 +1830,7 @@
    "where": "Bellandur, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -1869,7 +1869,7 @@
    "where": "THE HUMMING TREE, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Koramangala",
    "category": "Other events",
    "city": "Bengaluru",
@@ -2017,7 +2017,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -6585,7 +6585,7 @@
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-10T14:30:00+00:00",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-04",
    "host": "AIBoomi",
    "id": "luma:evt-17Jp4qFHC7CFfuo",
@@ -6597,12 +6597,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (2 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -6611,7 +6612,7 @@
    "summary": "",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "AI GTM 101: run your whole go-to-market engine with AI",
    "topics": [
     "AI & Agents"
@@ -7389,7 +7390,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (18 spots left)"
+    "filling fast (15 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -8005,6 +8006,47 @@
   {
    "archived": false,
    "area": "",
+   "category": "Office visits",
+   "city": "Bengaluru",
+   "end": "2026-12-12T10:00:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-09",
+   "host": "HackCulture",
+   "id": "luma:evt-AiqDvwMPbUHx74b",
+   "kind": "event",
+   "mode": "offline",
+   "office": true,
+   "org": "HackCulture, Hack Culture, Manju, Paytm Community",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "organised by Paytm"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 125.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T05:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Logitech MX Roadshow 2: AI IDEs & Agentic Workflows | BLR Edition",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/n4l7riv7",
+   "venue": "Primeco The Hub",
+   "where": "Primeco The Hub, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-12T08:30:00+00:00",
@@ -8043,47 +8085,6 @@
    "url": "https://luma.com/lhln4y38",
    "venue": "World Trade Center",
    "where": "World Trade Center, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-12T10:00:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-09",
-   "host": "HackCulture",
-   "id": "luma:evt-AiqDvwMPbUHx74b",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "HackCulture, Hack Culture, Manju",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-12T05:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Logitech MX Roadshow 2: AI IDEs & Agentic Workflows | BLR Edition",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/n4l7riv7",
-   "venue": "Primeco The Hub",
-   "where": "Primeco The Hub, Bengaluru"
   },
   {
    "archived": false,
@@ -9249,6 +9250,47 @@
   {
    "archived": false,
    "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-14T12:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-09",
+   "host": "Roohi Kazi",
+   "id": "luma:evt-ZFKdcmDWYLfxOcw",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Roohi Kazi, Pranav Pawar, Riten Debnath",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-14T11:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Podcast with Riten: Founder of Fueler",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/g3cvlkgs",
+   "venue": "Sector 6",
+   "where": "Sector 6, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-15T23:59:00+05:30",
@@ -9898,7 +9940,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-19T17:00:00+05:30",
+   "end": "2026-12-17T00:00:00+05:30",
    "filling": false,
    "first_seen": "2026-12-03",
    "host": "Frontend Arena",
@@ -9976,6 +10018,49 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/codewarriors-india-2026-national-hackathon-buildx-1817737",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-18T17:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-09",
+   "host": "klymb AI",
+   "id": "unstop:1851398",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "klymb AI",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–3"
+   ],
+   "reg_deadline": "2026-12-18T17:00:00+05:30",
+   "rounds": "Single round: 48-hour online build.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Klymb AI Hackathon 2026 is a free, fully online 48-hour build for college students and working professionals. One hackathon, two ways to build. Pick yours. Way 1: Vibe Coding, Ship a Live Product: Build a complete, working product in 48 hours with the AI tools you choose…",
+   "team_max": 3,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Klymb AI Hackathon 2026: One Hackathon, Two Ways to Build",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/klymb-ai-hackathon-2026-one-hackathon-two-ways-to-build-klymb-ai-1851398",
    "venue": "",
    "where": "Online"
   },
@@ -10853,6 +10938,49 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-24T20:06:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-09",
+   "host": "Birla Institute of Technology & Science, Pilani Campus",
+   "id": "unstop:1852528",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Birla Institute of Technology & Science, Pilani Campus",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-23T00:00:00+05:30",
+   "rounds": "Format: Round 1: MCQ quiz (30 minutes, 20 to 30 questions, no negative marking). Round 2: case deck submission (5 slides, PDF). Round 3: finals with an 8 to 10 slide deck, working prototype and live presentation. Shortlisting: Shortlisted teams are informed by email. Recognition: Participation certificates are awarded to all teams that complete Round 2. The organizer's decision is final.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Participants will work on real problems in child digital safety, including online abuse reporting, cyber awareness for children and caregivers, and safer platform design. Format: Round 1: MCQ quiz (30 minutes, 20 to 30 questions, no negative marking). Round 2: case deck…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "DIGEST",
+   "title": "Digital Safety Hackathon 2026 (Sample Listing)",
+   "topics": [
+    "Cybersecurity",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/digital-safety-hackathon-2026-sample-listing-bits-1852528",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-01-04T10:01:20+05:30",
    "filling": false,
    "first_seen": "2026-12-02",
@@ -10889,6 +11017,49 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-09",
+   "host": "Bengaluru AI & Data Science Community — AI.Bharath.CLUB",
+   "id": "meetup:316292663",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-24T17:00:00+05:30",
+   "summary": "Are you working in artificial intelligence, data science, or machine learning? Whether you're a developer, researcher, startup founder, or aspiring tech enthusiast — **AIDataTech Connect** is your go-to **AI networking event online** designed to foster career growth, real-time…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AIDataTech Connect: Global Virtual Networking Event for AI, Data & Tech Pros",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics",
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/ai-blr/events/316292663/",
    "venue": "",
    "where": "Online"
   },
@@ -13666,14 +13837,14 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-09T13:32:44+00:00",
+ "last_usable": "2026-12-09T17:13:43+00:00",
  "stats": {
-  "active_events": 233,
+  "active_events": 234,
   "avg_prize_inr": 377490,
-  "hackathons": 168,
-  "office_visits": 3,
-  "organizers": 170,
-  "total_events": 328,
+  "hackathons": 169,
+  "office_visits": 4,
+  "organizers": 171,
+  "total_events": 332,
   "total_prize_inr": 27934263
  },
  "usd_inr": 88,
