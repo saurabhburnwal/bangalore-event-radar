@@ -648,7 +648,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-09T23:59:00+05:30",
+   "end": "2026-12-11T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-04",
    "host": "Creators AI",
@@ -664,7 +664,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-09T23:59:00+05:30",
+   "reg_deadline": "2026-12-11T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -1677,7 +1677,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-09T23:59:00+05:30",
+   "end": "2026-12-10T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-04",
    "host": "Hackspire AI",
@@ -1693,7 +1693,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-09T23:59:00+05:30",
+   "reg_deadline": "2026-12-10T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -6410,52 +6410,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-10T00:00:05+05:30",
-   "filling": false,
-   "first_seen": "2026-11-11",
-   "host": "Droidecks",
-   "id": "unstop:1786652",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Droidecks",
-   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
-   "ppi": false,
-   "prize_inr": 200000,
-   "reasons": [
-    "internship/PPO offer",
-    "₹2,00,000 prize pool",
-    "team 2–4"
-   ],
-   "reg_deadline": "2026-12-10T00:00:05+05:30",
-   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
-   "score": 125.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "HIGH",
-   "title": "VYTRON'26 Hackathon",
-   "topics": [
-    "AI & Agents",
-    "Cloud & DevOps",
-    "Web3 & Blockchain",
-    "Cybersecurity"
-   ],
-   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2027-01-31T07:49:00+05:30",
    "filling": false,
    "first_seen": "2026-12-03",
@@ -6582,6 +6536,47 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-10",
+   "host": "Amazon Web Services Meetup by Cloud.in",
+   "id": "meetup:317732559",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-10T15:30:00+05:30",
+   "summary": "Cloud migration doesn't have to mean downtime, disruption or a six-month project. For SMBs, every hour offline costs revenue and customer trust. That's why we built a blueprint that gets you onto AWS in **30 days, with zero downtime.** Join our free live webinar: **AWS…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AWS Migration Blueprint for SMBs: Zero Downtime, 30-Day Transition Strategies",
+   "topics": [
+    "Cloud & DevOps"
+   ],
+   "url": "https://www.meetup.com/amazon-web-services-aws-meetup-by-cloud-in-pune/events/317732559/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-10T14:30:00+00:00",
@@ -6627,7 +6622,7 @@
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-10T13:00:00+00:00",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-04",
    "host": "BHIVE STARTUP LABS",
    "id": "luma:evt-7m09hLebjBnFjQd",
@@ -6639,13 +6634,12 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
+    "filling fast (1 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
+   "score": 105.0,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -6654,7 +6648,7 @@
    "summary": "",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "AI Founders Mixer",
    "topics": [
     "AI & Agents",
@@ -6837,6 +6831,49 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-10T20:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-10",
+   "host": "MKSSS's Cummins College of Engineering for Women (CCOEW), Pune",
+   "id": "unstop:1852459",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "MKSSS's Cummins College of Engineering for Women (CCOEW), Pune",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-10T20:00:00+05:30",
+   "rounds": "Tailored specifically for FY students, this fast-paced challenge mirrors real-world tech hiring rounds with curated aptitude, logic, and DSA questions. Multiple tab switches may trigger auto-submission. Plagiarism checks will be run on all final submissions. Tie-Breaker: In case of a tie in scores, the participant with the faster submission time and fewer wrong-submission penalties will rank higher. Submission: Make sure to click Submit (not just Run) before the deadline.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Put your problem-solving and coding skills to the test in Code Club’s exclusive Online Assessment! Tailored specifically for FY students, this fast-paced challenge mirrors real-world tech hiring rounds with curated aptitude, logic, and DSA questions. Benchmark your speed…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Code Club Online Assessment- For First Year Students",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/code-club-online-assessment-for-first-year-students-mkssss-cummins-college-of-engineering-for-women-ccoew-pun-1852459",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-20T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-11-30",
@@ -7000,6 +7037,52 @@
     "AI & Agents"
    ],
    "url": "https://thunder-code-season.devfolio.co/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-11T00:00:05+05:30",
+   "filling": false,
+   "first_seen": "2026-11-11",
+   "host": "Droidecks",
+   "id": "unstop:1786652",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Droidecks",
+   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
+   "ppi": false,
+   "prize_inr": 200000,
+   "reasons": [
+    "internship/PPO offer",
+    "₹2,00,000 prize pool",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-11T00:00:05+05:30",
+   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
+   "score": 125.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "HIGH",
+   "title": "VYTRON'26 Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
+    "Web3 & Blockchain",
+    "Cybersecurity"
+   ],
+   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
    "venue": "",
    "where": "Online"
   },
@@ -8047,6 +8130,48 @@
   {
    "archived": false,
    "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": null,
+   "filling": true,
+   "first_seen": "2026-11-30",
+   "host": "Bangalore Apache Kafka®, Data & AI",
+   "id": "meetup:317603085",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (18 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-12T11:00:00+05:30",
+   "summary": "Hello everyone! Join us for an IN PERSON Apache Kafka® meetup on Dec 12th from 11:00AM, hosted by Zeliot in Bangalore! **IMPORTANT!** **Please fill out the below form for expense purposes.** https://forms.gle/2c82ghAY2AJ1JB5s7 **📍 Venue:** Zeliot Connected Services, 3rd Floor…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "IN PERSON! Apache Kafka® Meetup Bangalore- Dec 2026",
+   "topics": [
+    "Data & Analytics",
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/bangalore-kafka-data-ai/events/317603085/",
+   "venue": "Zeliot, 3rd Floor, 4/4, First Main Road, Service Road, next to Premananda Convention hall, West Of Chord Road, Industrial Town, Rajajina",
+   "where": "Zeliot, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-12T08:30:00+00:00",
@@ -8085,48 +8210,6 @@
    "url": "https://luma.com/lhln4y38",
    "venue": "World Trade Center",
    "where": "World Trade Center, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": null,
-   "filling": false,
-   "first_seen": "2026-11-30",
-   "host": "Bangalore Apache Kafka®, Data & AI",
-   "id": "meetup:317603085",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "sources": [
-    "meetup"
-   ],
-   "start": "2026-12-12T11:00:00+05:30",
-   "summary": "Hello everyone! Join us for an IN PERSON Apache Kafka® meetup on Dec 12th from 11:00AM, hosted by Zeliot in Bangalore! **IMPORTANT!** **Please fill out the below form for expense purposes.** https://forms.gle/2c82ghAY2AJ1JB5s7 **📍 Venue:** Zeliot Connected Services, 3rd Floor…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "IN PERSON! Apache Kafka® Meetup Bangalore- Dec 2026",
-   "topics": [
-    "Data & Analytics",
-    "Startups & Founders"
-   ],
-   "url": "https://www.meetup.com/bangalore-kafka-data-ai/events/317603085/",
-   "venue": "Zeliot, 3rd Floor, 4/4, First Main Road, Service Road, next to Premananda Convention hall, West Of Chord Road, Industrial Town, Rajajina",
-   "where": "Zeliot, Bengaluru"
   },
   {
    "archived": false,
@@ -9639,7 +9722,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-01-03T23:59:00+05:30",
+   "end": "2026-12-22T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-02",
    "host": "PanIIT Alumni India",
@@ -9940,7 +10023,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-17T00:00:00+05:30",
+   "end": "2026-12-19T11:01:00+05:30",
    "filling": false,
    "first_seen": "2026-12-03",
    "host": "Frontend Arena",
@@ -10478,6 +10561,47 @@
    "url": "https://www.meetup.com/bangalore-ai-tech-talks/events/317653072/",
    "venue": "Primeco The Hub, Sy no 8, Infront of, 2 and 9, Police Station, Sarjapur Main Rd, Bellandur, Bengaluru, Karnataka 560103, India",
    "where": "Primeco The Hub, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-19T10:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-10",
+   "host": "WeMakeDevs",
+   "id": "luma:evt-lnArf4IsnCQ4OhX",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "WeMakeDevs, WeMakeDevs, Aayush Sharma, Sachin Sharma, Tanisha Sharma",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T04:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Voice AI Mixer",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/voice-mixer",
+   "venue": "Bolna : AI Voice Agents | Automated conversational AI",
+   "where": "Bolna : AI Voice Agents | Automated conversational AI, Bengaluru"
   },
   {
    "archived": false,
@@ -12897,7 +13021,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-01-10T00:00:00+05:30",
+   "end": "2027-02-15T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-06",
    "host": "Code-A-Nova",
@@ -13272,6 +13396,48 @@
     "Web & Mobile"
    ],
    "url": "https://unstop.com/hackathons/nullorigin-beyond-the-earth-ctf-cyberhx-international-space-cybersecurity-challenge-2027-cyber-hx-1832268",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-31T00:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-10",
+   "host": "Mishuk Labs",
+   "id": "unstop:1853268",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Mishuk Labs",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-01-31T00:00:00+05:30",
+   "rounds": "Detailed event dates, submission deadlines, evaluation criteria, prize details and participation guidelines will be shared with registered participants.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Think It. Bring It to Life | The Vibe Coding HR Hackathon AARAMBH 2027 is a virtual innovation competition that brings together HR students and working professionals to solve real-world HR challenges using AI, vibe coding and workflow automation. The idea is simple: instead of…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "AARAMBH -The HR Hackathon",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://unstop.com/hackathons/aarambh-the-hr-hackathon-mishuk-labs-1853268",
    "venue": "",
    "where": "Online"
   },
@@ -13837,15 +14003,15 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-09T17:13:43+00:00",
+ "last_usable": "2026-12-10T04:31:36+00:00",
  "stats": {
-  "active_events": 234,
-  "avg_prize_inr": 377490,
+  "active_events": 235,
+  "avg_prize_inr": 386581,
   "hackathons": 169,
   "office_visits": 4,
-  "organizers": 171,
-  "total_events": 332,
-  "total_prize_inr": 27934263
+  "organizers": 173,
+  "total_events": 336,
+  "total_prize_inr": 27833863
  },
  "usd_inr": 88,
  "version": 1
