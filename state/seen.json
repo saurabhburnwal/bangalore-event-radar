@@ -592,7 +592,7 @@
    "1806122": {
     "rounds": "Project Submission (online)",
     "screen": true,
-    "u": "2026-12-09T18:53:27+05:30",
+    "u": "2026-12-11T00:59:53+05:30",
     "version": 1
    },
    "1807596": {
@@ -646,7 +646,7 @@
    "1820028": {
     "rounds": "",
     "screen": null,
-    "u": "2026-11-22T01:59:57+05:30",
+    "u": "2026-12-11T01:26:07+05:30",
     "version": 1
    },
    "1820851": {
@@ -935,6 +935,12 @@
     "rounds": "Online Project Submission (online) → Offline Round (in person)",
     "screen": true,
     "u": "2026-12-10T15:07:22+05:30",
+    "version": 1
+   },
+   "1853619": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-11T00:27:56+05:30",
     "version": 1
    },
    "1853844": {
@@ -4779,7 +4785,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (10 spots left)"
+    "filling fast (8 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -8567,7 +8573,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (12 spots left)"
+    "filling fast (11 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12174,7 +12180,7 @@
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
-   "title": "Merry Shipmas · Bengaluru",
+   "title": "Merry Shipmas | +U$10,000 in prizes | Bengaluru",
    "topics": [
     "AI & Agents",
     "Startups & Founders"
@@ -16319,6 +16325,50 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/build-with-nova-20-bridgeye-1854919"
+  },
+  "unstop:1855031": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-02-25T23:59:00+05:30",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-11",
+   "host": "Indian Institute of Technology (IIT), Jodhpur",
+   "kind": "hackathon",
+   "last_seen": "2026-12-11",
+   "listing_ids": [
+    "unstop:1855031"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Indian Institute of Technology (IIT), Jodhpur",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team 1–2"
+   ],
+   "reg_deadline": "2027-02-25T23:59:00+05:30",
+   "rounds": "ELIGIBILITY AND TEAM FORMATION Eligibility: Open to all undergraduate and postgraduate students across India Team Size: 2 to 5 members Inter-College Team Members: Allowed Inter-Specialization Team Members: Allowed EVENT FORMAT AND STRUCTURE Mode: Offline (On-campus at IIT Jodhpur) Total Duration: 24 Hours (Continuous offline hackathon followed by final evaluation) Number of Problem Statements: 1 Core Problem Statement / Multiple Tracks Process and Schedule: The problem statement and detailed hac",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "Hack'A'Day is the flagship 24-hour offline web and mobile application development hackathon under Prometeo 2027, the National Technical and Entrepreneurial Festival of IIT Jodhpur. Participants will ideate, design, code, test, and deploy complete software solutions within a…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Hack'A'Day",
+   "topics": [
+    "Web & Mobile",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/hackaday-prometeo-70-indian-institute-of-technology-iit-jodhpur-1855031"
   }
  },
  "fps": {
@@ -16538,6 +16588,7 @@
   "gronex engineering cup 2 production incident debugging contest|2026-12-18": "unstop:1847086",
   "ground truth physical ai data|2026-12-04": "luma:evt-m43f9VIlXRYCvjz",
   "hack cats 2026|2026-12-05": "devpost:31307",
+  "hack day|2027-02-25": "unstop:1855031",
   "hack era 2 0|2026-12-10": "unstop:1771785",
   "hack hardware|2026-12-20": "unstop:1820851",
   "hack summit 2026|2026-12-12": "luma:evt-DcQ8q9w3Yy64aDE",
@@ -16613,6 +16664,7 @@
   "meetup ai b2b marketing fire goals founders|2026-12-04": "luma:evt-0L8HHImg1cTXU9s",
   "meltdown hacks|2026-12-10": "devpost:32339",
   "merry shipmas christmas ai hackathon|2026-12-12": "unstop:1820028",
+  "merry shipmas u 10 000 prizes|2026-12-12": "unstop:1820028",
   "merry shipmas|2026-12-12": "unstop:1820028",
   "minimalist hack|2026-12-05": "devpost:32326",
   "monthly meetup december 2026 ai business e commerce|2026-12-12": "meetup:317606744",
@@ -16763,8 +16815,8 @@
   "zyrelyx global ai hackathon|2026-12-01": "devpost:32231"
  },
  "health": {
-  "last_attempt": "2026-12-10T18:47:14+00:00",
-  "last_usable": "2026-12-10T18:47:14+00:00",
+  "last_attempt": "2026-12-10T20:05:23+00:00",
+  "last_usable": "2026-12-10T20:05:23+00:00",
   "polls": [
    "2026-12-03T02:58:11+00:00",
    "2026-12-03T18:03:08+00:00",
@@ -16791,67 +16843,68 @@
    "2026-12-09T13:32:44+00:00",
    "2026-12-09T17:13:43+00:00",
    "2026-12-10T04:31:36+00:00",
-   "2026-12-10T18:47:14+00:00"
+   "2026-12-10T18:47:14+00:00",
+   "2026-12-10T20:05:23+00:00"
   ],
   "sources": {
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-10T18:47:14+00:00",
+    "last_usable": "2026-12-10T20:05:23+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-10T18:47:14+00:00",
+    "last_usable": "2026-12-10T20:05:23+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 12,
-    "last_usable": "2026-12-10T18:47:14+00:00",
+    "last_usable": "2026-12-10T20:05:23+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-10T18:47:14+00:00",
+    "last_usable": "2026-12-10T20:05:23+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-10T18:47:14+00:00",
+    "last_usable": "2026-12-10T20:05:23+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-10T18:47:14+00:00",
+    "last_usable": "2026-12-10T20:05:23+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-10T18:47:14+00:00",
+    "last_usable": "2026-12-10T20:05:23+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 6,
-    "last_usable": "2026-12-10T18:47:14+00:00",
+    "last_usable": "2026-12-10T20:05:23+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-10T18:47:14+00:00",
+    "last_usable": "2026-12-10T20:05:23+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 16,
-    "last_usable": "2026-12-10T18:47:14+00:00",
+    "last_usable": "2026-12-10T20:05:23+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-10T18:47:14+00:00",
+    "last_usable": "2026-12-10T20:05:23+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 206,
-    "last_usable": "2026-12-10T18:47:14+00:00",
+    "events": 208,
+    "last_usable": "2026-12-10T20:05:23+00:00",
     "outcome": "complete"
    }
   },
@@ -17697,6 +17750,22 @@
    "when": "2026-12-14T10:30:00+05:30",
    "when_label": "Mon 14 Dec · 10:30 IST",
    "where": "SJBIT INSTITUTE OF TECHNOLOGY, Bengaluru"
+  },
+  {
+   "category": "Online events",
+   "id": "unstop:1855031",
+   "reasons": [
+    "hackathon",
+    "team 1–2"
+   ],
+   "reg_deadline": "2027-02-25T23:59:00+05:30",
+   "score": 10.0,
+   "source": "unstop",
+   "title": "Hack'A'Day",
+   "url": "https://unstop.com/hackathons/hackaday-prometeo-70-indian-institute-of-technology-iit-jodhpur-1855031",
+   "when": "2027-02-25T23:59:00+05:30",
+   "when_label": "apply by Thu 25 Feb · 23:59 IST",
+   "where": "Online"
   }
  ],
  "reminders": {},
