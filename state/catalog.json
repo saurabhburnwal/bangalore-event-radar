@@ -2091,7 +2091,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -2167,7 +2167,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -6410,6 +6410,212 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-26T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-11",
+   "host": "GlobalInnovationLeague",
+   "id": "devpost:32372",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "GlobalInnovationLeague",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-26T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-10T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Education, Low/No Code",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Smart Infrastructure",
+   "topics": [],
+   "url": "https://smart-infrastructure.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-26T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-11",
+   "host": "GlobalInnovationLeague",
+   "id": "devpost:32370",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "GlobalInnovationLeague",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-26T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-10T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Design, DevOps",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Future Materials",
+   "topics": [
+    "Design & Product",
+    "Cloud & DevOps"
+   ],
+   "url": "https://future-materials.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-26T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-11",
+   "host": "GlobalInnovationLeague",
+   "id": "devpost:32369",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "GlobalInnovationLeague",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-26T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-10T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Education, Low/No Code",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Computational Science Challenge",
+   "topics": [],
+   "url": "https://computational-science.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-10T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-11",
+   "host": "Open Health AI Collective",
+   "id": "devpost:32343",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Open Health AI Collective",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2027-01-10T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-10T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Fintech, Machine Learning/AI",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI in Finance: Investing & Financial Decisions",
+   "topics": [
+    "Fintech",
+    "AI & Agents"
+   ],
+   "url": "https://ai-in-finance-investing.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-16T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-11",
+   "host": "Markham Hackers",
+   "id": "devpost:32339",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Markham Hackers",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-16T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-10T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Gaming, Open Ended",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Meltdown Hacks",
+   "topics": [],
+   "url": "https://meltdown-hacks.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-01-31T07:49:00+05:30",
    "filling": false,
    "first_seen": "2026-12-03",
@@ -7045,52 +7251,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-11T00:00:05+05:30",
-   "filling": false,
-   "first_seen": "2026-11-11",
-   "host": "Droidecks",
-   "id": "unstop:1786652",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Droidecks",
-   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
-   "ppi": false,
-   "prize_inr": 200000,
-   "reasons": [
-    "internship/PPO offer",
-    "₹2,00,000 prize pool",
-    "team 2–4"
-   ],
-   "reg_deadline": "2026-12-11T00:00:05+05:30",
-   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
-   "score": 125.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "HIGH",
-   "title": "VYTRON'26 Hackathon",
-   "topics": [
-    "AI & Agents",
-    "Cloud & DevOps",
-    "Web3 & Blockchain",
-    "Cybersecurity"
-   ],
-   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": null,
    "filling": false,
    "first_seen": "2026-12-08",
@@ -7212,6 +7372,48 @@
   {
    "archived": false,
    "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-11T15:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-09",
+   "host": "Antler India",
+   "id": "luma:evt-2fFkyEGH37fOEA5",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Antler India, Prratham Kamat, Raghav Goyal, Aditya Vijay, Nithin",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": true,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-11T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Founder Poker Night",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/gal7gyds",
+   "venue": "Garden Layout",
+   "where": "Garden Layout, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-11T14:30:00+00:00",
@@ -7298,7 +7500,7 @@
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-11T14:00:00+00:00",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-08",
    "host": "Java Capital",
    "id": "luma:evt-VQKNZ2XHEkbbY6y",
@@ -7310,12 +7512,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (17 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -7324,7 +7527,7 @@
    "summary": "",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Deep-Tech Fridays by Java Capital",
    "topics": [],
    "url": "https://luma.com/77w45r3o",
@@ -7416,47 +7619,6 @@
   },
   {
    "archived": false,
-   "area": "Koramangala",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2026-12-11T16:30:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-09",
-   "host": "Antler India",
-   "id": "luma:evt-2fFkyEGH37fOEA5",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Antler India, Prratham Kamat, Raghav Goyal, Aditya Vijay, Nithin",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-11T13:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Founder Poker Night",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/gal7gyds",
-   "venue": "Koramangala 4-B Block",
-   "where": "Koramangala 4-B Block, Bengaluru"
-  },
-  {
-   "archived": false,
    "area": "HSR Layout",
    "category": "Other events",
    "city": "Bengaluru",
@@ -7473,7 +7635,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (15 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7581,50 +7743,6 @@
    ],
    "url": "https://unstop.com/hackathons/hackday-dec-trishulx-1828678",
    "venue": "Vel Tech, Avadi, Chennai, Tamil Nadu",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2027-03-15T12:06:52+05:30",
-   "filling": false,
-   "first_seen": "2026-11-21",
-   "host": "Revat Crypto Fund",
-   "id": "unstop:1820715",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Revat Crypto Fund",
-   "perks": "",
-   "ppi": true,
-   "prize_inr": 110000,
-   "reasons": [
-    "internship/PPO offer",
-    "₹1,10,000 prize pool",
-    "team 1–3"
-   ],
-   "reg_deadline": "2026-12-11T23:59:36+05:30",
-   "rounds": "",
-   "score": 120.5,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "TAURAS – The Algorithmic Trading Hackathon Organised by Revat Crypto Fund Build. Optimise. Compete. Generate Alpha. TAURAS is a national-level algorithmic trading hackathon focused on developing quantitative trading strategies for cryptocurrency markets. It challenges…",
-   "team_max": 3,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "Tauras by Revat: Crypto Trading Hackathon | Prove Your Edge, Then Trade It Live",
-   "topics": [
-    "Web3 & Blockchain",
-    "Data & Analytics"
-   ],
-   "url": "https://unstop.com/hackathons/tauras-by-revat-crypto-trading-hackathon-prove-your-edge-then-trade-it-live-revat-crypto-fund-1820715",
-   "venue": "",
    "where": "Online"
   },
   {
@@ -7747,6 +7865,52 @@
    "url": "https://hasgeek.com/rustbangalore/december-2026-rustacean-meetup/",
    "venue": "Acceldata, Bengaluru",
    "where": "Acceldata, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-12T00:00:05+05:30",
+   "filling": false,
+   "first_seen": "2026-11-11",
+   "host": "Droidecks",
+   "id": "unstop:1786652",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Droidecks",
+   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
+   "ppi": false,
+   "prize_inr": 200000,
+   "reasons": [
+    "internship/PPO offer",
+    "₹2,00,000 prize pool",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-12T00:00:05+05:30",
+   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
+   "score": 125.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "HIGH",
+   "title": "VYTRON'26 Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
+    "Web3 & Blockchain",
+    "Cybersecurity"
+   ],
+   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -7886,7 +8050,7 @@
    "kind": "hackathon",
    "mode": "offline",
    "office": false,
-   "org": "MERRY SHIPMAS 🎄, NERDCONF, Nebius Developer Community, Fetch.ai Innovation Lab, Deepak Chawla",
+   "org": "MERRY SHIPMAS 🎄, NERDCONF, Nebius Developer Community, Fetch.ai Innovation Lab, Deepak Chawla, AI House",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -7935,25 +8099,29 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma",
     "meetup"
    ],
    "start": "2026-12-12T05:00:00+00:00",
-   "summary": "**Venue:** [DataArt Bengaluru](https://www.dataart.com/contact-us/bengaluru) **Agenda**: 1030-1050 : Entry & Networking 1050-1100 : Intro 1100-1130 :[ Understanding User Behaviour using Double Machine Learning](https://github.com/bangpypers/meetup-talks/issues/107) \\- Vinoth…",
+   "summary": "DataArt India Tech Community is teaming up with **BangPypers** to host the final Python & AI meetup of 2026 at our Bengaluru office! Join fellow developers, data scientists, and AI enthusiasts for a Saturday morning packed with practical tech talks, live demos, snacks, and…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
    "title": "BangPypers X DataArt Meetup",
    "topics": [
-    "AI & Agents"
+    "AI & Agents",
+    "Cybersecurity",
+    "Data & Analytics",
+    "Open Source"
    ],
    "url": "https://luma.com/96jftvx2",
    "venue": "DATAART TECHNOLOGIES INDIA PRIVATE LIMITED",
@@ -8145,7 +8313,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (18 spots left)"
+    "filling fast (12 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -8334,90 +8502,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-12T11:30:00+00:00",
-   "filling": true,
-   "first_seen": "2026-12-06",
-   "host": "Bio + AI",
-   "id": "luma:evt-GlWfbHy8VIlG0UD",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Bio + AI, Setu Saurabh, Bitshala Bitspace",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "filling fast (17 spots left)"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-12T09:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "HIGH",
-   "title": "Bio+AI Bengaluru Salon #1",
-   "topics": [
-    "AI & Agents",
-    "Climate & Health"
-   ],
-   "url": "https://luma.com/cp9wl9rr",
-   "venue": "Bitshala Bitspace",
-   "where": "Bitshala Bitspace, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Hackathons",
-   "city": "Bengaluru",
-   "end": "2026-12-12T10:30:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-05",
-   "host": "Magicball",
-   "id": "luma:evt-3FOAoTztmyxjf7L",
-   "kind": "hackathon",
-   "mode": "offline",
-   "office": false,
-   "org": "Magicball, Vikram Bhandari, Abhishek, Rishabh Gupta, Vishwjeet Pawar, Tushar Sharma",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-12T09:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Build a context-aware AI agent in one hour | Hack Hour by PipesHub",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/MBsummit-pipeshub",
-   "venue": "1st Sector",
-   "where": "1st Sector, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
    "end": "2026-12-12T10:30:00+00:00",
@@ -8589,49 +8673,6 @@
    "city": "Bengaluru",
    "end": "2026-12-12T10:30:00+00:00",
    "filling": false,
-   "first_seen": "2026-12-06",
-   "host": "Magicball",
-   "id": "luma:evt-G2gsuDFtohU56cO",
-   "kind": "hackathon",
-   "mode": "offline",
-   "office": false,
-   "org": "Magicball, Vikram Bhandari, Animesh Srivastava",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-12T09:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Security at Agent Speed: Prove Every Exposure, Then Prove the Fix | Hack Hour by Bugb",
-   "topics": [
-    "AI & Agents",
-    "Cybersecurity"
-   ],
-   "url": "https://luma.com/MBsummit-bugb",
-   "venue": "1st Sector",
-   "where": "1st Sector, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Hackathons",
-   "city": "Bengaluru",
-   "end": "2026-12-12T10:30:00+00:00",
-   "filling": false,
    "first_seen": "2026-11-30",
    "host": "Magicball",
    "id": "luma:evt-PUSVEZyYzuyFtEA",
@@ -8791,6 +8832,90 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T10:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-11",
+   "host": "Magicball",
+   "id": "luma:evt-SInu6KcUtjj0EdY",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, Chaitanya Giri",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Build your own office of AI coworkers | Hack Hour by Munder Difflin",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/MBsummit-munderdifflin",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-12T11:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-06",
+   "host": "Bio + AI",
+   "id": "luma:evt-GlWfbHy8VIlG0UD",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Bio + AI, Setu Saurabh, Bitshala Bitspace",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Bio + AI Field Building Meetup in Bengaluru #1",
+   "topics": [
+    "AI & Agents",
+    "Climate & Health"
+   ],
+   "url": "https://luma.com/cp9wl9rr",
+   "venue": "Bitshala Bitspace",
+   "where": "Bitshala Bitspace, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "Koramangala",
    "category": "Big-tech & networking",
    "city": "Bangalore",
@@ -8830,6 +8955,131 @@
    "url": "https://www.meetup.com/bengaluruwordpress/events/317606744/",
    "venue": "CodeTrappers, 2nd Floor, Sony World Signal, SJR Koramangala, Plot 36, 100 Feet Rd, Bengaluru, Karnataka 560095",
    "where": "CodeTrappers, Bangalore"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T11:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-05",
+   "host": "Magicball",
+   "id": "luma:evt-3FOAoTztmyxjf7L",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, Abhishek, Rishabh Gupta, Vishwjeet Pawar, Tushar Sharma",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T10:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Build a context-aware AI agent in one hour | Hack Hour by PipesHub",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/MBsummit-pipeshub",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T11:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-06",
+   "host": "Magicball",
+   "id": "luma:evt-G2gsuDFtohU56cO",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, Animesh Srivastava",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T10:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Find Every Exposure, Fix It, Keep It Fixed | Hack Hour by Bugb",
+   "topics": [],
+   "url": "https://luma.com/MBsummit-bugb",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T11:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-11",
+   "host": "Magicball",
+   "id": "luma:evt-XfxBbepteYUQRgG",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, Aniket Maurya",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T10:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Build an AI agent that reviews your PRs for bugs and security issues | Hack Hour by Celesto",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity"
+   ],
+   "url": "https://luma.com/MBsummit-celesto",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
   },
   {
    "archived": false,
@@ -9265,7 +9515,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9329,6 +9579,48 @@
    "url": "https://unstop.com/hackathons/ghanex-end-of-year-buildathon-2026-ghanextech-1836017",
    "venue": "",
    "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-11",
+   "host": "AWS SBG at SJB Institute of Technology",
+   "id": "meetup:317768002",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-14T10:30:00+05:30",
+   "summary": "# 🚀 AWS Student Builder Group (AWS SBG) SJBIT - Launch Event Join us for the official launch of the AWS Student Builder Group (AWS SBG) at SJBIT! AWS SBG SJBIT is a student-led community focused on Cloud Computing, Artificial Intelligence, and hands-on learning with AWS…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AWS Student Builder Group (AWS SBG) SJBIT - Launch Event",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps"
+   ],
+   "url": "https://www.meetup.com/aws-sbg-at-sjb-institute-of-technology/events/317768002/",
+   "venue": "SJBIT INSTITUTE OF TECHNOLOGY, SJBIT INSTITUTE OF TECHNOLOGY, BGS GLOBAL INSTITUTE, Kodipalya, Bengaluru, Karnataka 560060, India",
+   "where": "SJBIT INSTITUTE OF TECHNOLOGY, Bengaluru"
   },
   {
    "archived": false,
@@ -9456,6 +9748,50 @@
     "Cybersecurity"
    ],
    "url": "https://unstop.com/hackathons/starlight-arena-ai-red-teaming-competition-starlight-arena-parsewave-ai-1824394",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-03-20T12:06:52+05:30",
+   "filling": false,
+   "first_seen": "2026-11-21",
+   "host": "Revat Crypto Fund",
+   "id": "unstop:1820715",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Revat Crypto Fund",
+   "perks": "",
+   "ppi": true,
+   "prize_inr": 110000,
+   "reasons": [
+    "internship/PPO offer",
+    "₹1,10,000 prize pool",
+    "team 1–3"
+   ],
+   "reg_deadline": "2026-12-14T23:59:36+05:30",
+   "rounds": "",
+   "score": 120.5,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "TAURAS – The Algorithmic Trading Hackathon Organised by Revat Crypto Fund Build. Optimise. Compete. Generate Alpha. TAURAS is a national-level algorithmic trading hackathon focused on developing quantitative trading strategies for cryptocurrency markets. It challenges…",
+   "team_max": 3,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "Tauras by Revat: Crypto Trading Hackathon | Prove Your Edge, Then Trade It Live",
+   "topics": [
+    "Web3 & Blockchain",
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/tauras-by-revat-crypto-trading-hackathon-prove-your-edge-then-trade-it-live-revat-crypto-fund-1820715",
    "venue": "",
    "where": "Online"
   },
@@ -9610,7 +9946,7 @@
     "team 2–4"
    ],
    "reg_deadline": "2026-12-15T10:00:00+05:30",
-   "rounds": "Hackathon Format Round 1 – Online Ideathon Registration opens: November 5, 2026 Submission deadline: December 15, 2026 Participation fee: Free Teams must identify a real-world problem from one of the six tracks and submit an innovative solution proposal in the prescribed format. The top 20 teams will qualify for Round 2. Round 2 – Offline 24-Hour Hackathon Dates: January 29-30, 2027 Venue: College of Engineering, Guindy, Anna University Fresh problem statements will be provided one week before t",
+   "rounds": "Hackathon Format Round 1 – Online Ideathon Registration opens: November 5, 2026 Submission deadline: December 16, 2026 Participation fee: Free Teams must identify a real-world problem from one of the six tracks and submit an innovative solution proposal in the prescribed format. The top 20 teams will qualify for Round 2. Round 2 – Offline 24-Hour Hackathon Dates: January 29-30, 2027 Venue: College of Engineering, Guindy, Anna University Fresh problem statements will be provided one week before t",
    "score": 119.2,
    "sold_out": false,
    "source": "unstop",
@@ -10484,6 +10820,47 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-19T10:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-10",
+   "host": "WeMakeDevs",
+   "id": "luma:evt-lnArf4IsnCQ4OhX",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "WeMakeDevs, WeMakeDevs, Aayush Sharma, Sachin Sharma, Tanisha Sharma",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T04:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Voice AI Mixer",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/voice-mixer",
+   "venue": "Bolna : AI Voice Agents | Automated conversational AI",
+   "where": "Bolna : AI Voice Agents | Automated conversational AI, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "Embassy Tech Village",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -10561,47 +10938,6 @@
    "url": "https://www.meetup.com/bangalore-ai-tech-talks/events/317653072/",
    "venue": "Primeco The Hub, Sy no 8, Infront of, 2 and 9, Police Station, Sarjapur Main Rd, Bellandur, Bengaluru, Karnataka 560103, India",
    "where": "Primeco The Hub, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2026-12-19T10:30:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-10",
-   "host": "WeMakeDevs",
-   "id": "luma:evt-lnArf4IsnCQ4OhX",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "WeMakeDevs, WeMakeDevs, Aayush Sharma, Sachin Sharma, Tanisha Sharma",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T04:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Voice AI Mixer",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/voice-mixer",
-   "venue": "Bolna : AI Voice Agents | Automated conversational AI",
-   "where": "Bolna : AI Voice Agents | Automated conversational AI, Bengaluru"
   },
   {
    "archived": false,
@@ -10912,10 +11248,10 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
-    "team 2–4"
+    "team 1–4"
    ],
    "reg_deadline": "2026-12-20T23:59:00+05:30",
-   "rounds": "Important Dates: Registration and Submission Begins: 9 December 2026 Submission Closes: 20 December 2026 Shortlisting of Teams: 28 December 2026 Final Pitch: 9 January 2027 Prize Distribution: 9 January 2027 What to Submit: Every registered applicant need to submit: a complete code repository with a proper README, a demo video of up to 2 minutes, and a pitch deck. Detailed submission guidelines will be shared when the submission form opens. Selection Process: Application & Submission (9–20 Decem",
+   "rounds": "Important Dates: Registration and Submission Begins: 9 December 2026 Submission Closes: 20 December 2026 Shortlisting of Teams: 28 December 2026 Final Pitch: 9 January 2027 Prize Distribution: 9 January 2027 What to Submit: Idea submission (required for every registered applicant): a short description of your idea as a doc, PDF or PPT. Detailed submission guidelines will be in the document attached in the submission section Selection Process: Application & Submission (9–20 December 2026): shortl",
    "score": 10.0,
    "sold_out": false,
    "source": "unstop",
@@ -10925,7 +11261,7 @@
    "start": null,
    "summary": "Build a solution that makes Indian roads safer. The Road Safety Innovation Challenge and Hackathon 2027 is open to students, startups, companies, professionals and researchers. Winners will be felicitated at the PanIIT Odisha Summit 2027, Mayfair Sanctuary, Bhubaneswar. Total…",
    "team_max": 4,
-   "team_min": 2,
+   "team_min": 1,
    "tier": "DIGEST",
    "title": "Road Safety Hackathon 2027",
    "topics": [
@@ -11149,6 +11485,94 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-24T00:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-11",
+   "host": "Bridgeye",
+   "id": "unstop:1854919",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Bridgeye",
+   "perks": "2 Months of Nova Pro  Nova Merchandise  Winner Hamper  Certificate  Feature across Nova's social channels  Project showcase by Nova / 2 Months of Nova Pro  Nova Merchandise  Runner-Up Hamper  Certificate  Social Media Feature",
+   "ppi": false,
+   "prize_inr": 5000,
+   "reasons": [
+    "hackathon, ₹5,000 prizes",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-24T00:00:00+05:30",
+   "rounds": "Participants can identify a problem they want to solve, develop their own product or solution, and use Nova CLI throughout the process to build, iterate, debug, experiment, and ship their final project. Possible areas include: Developer productivity Coding and development tools Debugging and testing Documentation Workflow automation Developer utilities Software engineering tools Build for the Future: The focus is on the quality of the idea, the problem being addressed, the execution, and the pot",
+   "score": 10.2,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Build With Nova is a 48-hour online hackathon organised by Nova, bringing together developers, students, builders, AI enthusiasts, indie hackers, and technology creators to build and launch working products within a limited timeframe. The hackathon is designed around one simple…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Build With Nova 2.0",
+   "topics": [
+    "AI & Agents",
+    "Climate & Health",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/build-with-nova-20-bridgeye-1854919",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-26T20:30:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-11",
+   "host": "IBM User Group Jalandhar",
+   "id": "unstop:1854634",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "IBM User Group Jalandhar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-24T00:00:00+05:30",
+   "rounds": "Submission: Teams submit their project repositories, project descriptions, documentation, and demonstration videos. Final results: Winners and outstanding projects are announced through official ibm user group jalandhar communication channels. Decisions made by the evaluation panel will be final.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "IBM buildathon 2027 is a national-level online hackathon organised by ibm user group jalandhar, bringing together student developers, innovators, and technology enthusiasts from across india to build practical solutions to real-world problems. The hackathon aims to encourage…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "DevSprint 2027 - National Online Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
+    "Cybersecurity"
+   ],
+   "url": "https://unstop.com/hackathons/devsprint-2027-national-online-hackathon-ibm-user-group-jalandhar-1854634",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": null,
    "filling": false,
    "first_seen": "2026-12-09",
@@ -11296,7 +11720,7 @@
     "team 1–4"
    ],
    "reg_deadline": "2026-12-25T00:00:00+05:30",
-   "rounds": "About the Hackathon Welcome to BuildSetu 2026: National Prototype & AI Hackathon, a practical, multi-stage online build challenge organized by Gyan Setu, an active student-led developer community of 500+ builders across India. Designed for college students who want to turn ideas into working software, this hackathon guides teams from structured problem-solving in Round 1 to building and shipping a functional prototype in the Finale. Hackathon Structure & Rounds Stage 1 – Registration & Team Form",
+   "rounds": "About the Hackathon Welcome to BuildSetu 2026: National Prototype & AI Hackathon, a practical, multi-stage online build challenge organized by Gyan Setu, an active student-led developer community of 500+ builders across India. Designed for college students who want to turn ideas into working software, this hackathon guides teams from structured problem-solving in Round 1 to building and shipping a functional prototype in the Finale. Stay Connected & Join the Gyan Setu Community All official roun",
    "score": 120.0,
    "sold_out": false,
    "source": "unstop",
@@ -11402,6 +11826,49 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/codepulse-48-national-hackathon-wecodecoders-1827866",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-27T20:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-11",
+   "host": "Cosmicraft Labs",
+   "id": "unstop:1852831",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Cosmicraft Labs",
+   "perks": "₹ 25000 prize pool worth + merit certificate + Merch (T-shirt) / ₹ 15000 prize pool worth + merit certificate + Merch (T-shirt) / prize pool worth ₹10000 + merit certificate + Merch (T-shirt) / Assured rewards + participants certificate",
+   "ppi": false,
+   "prize_inr": 50000,
+   "reasons": [
+    "hackathon, ₹50,000 prizes",
+    "team 1–4",
+    "swag"
+   ],
+   "reg_deadline": "2026-12-25T23:59:00+05:30",
+   "rounds": "Quiz Round: immediately after the opening ceremony, participants will take part in an interactive quiz consisting of questions related to technology, AI and general problem-solving. Participants will earn points based on their answers, and the points secured in this round will be carried forward and considered in the final evaluation. Final testing, deployment and project submission. Submission Requirements: Every participating team must submit: GitHub Repository: a public repository containing ",
+   "score": 17.5,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "About Cosmicraft Labs: Cosmicraft Labs is a tech-driven education and innovation company focused on enabling the next generation of creators, thinkers and problem-solvers. Our mission is to create opportunities for people to learn, build, connect and innovate through…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "AI AGENT HACKATHON 2026",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://unstop.com/hackathons/ai-agent-hackathon-2026-cosmicraft-labs-1852831",
    "venue": "",
    "where": "Online"
   },
@@ -12978,6 +13445,47 @@
   },
   {
    "archived": false,
+   "area": "BTM Layout",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-11",
+   "host": "GeekyAnts Events Meetup Group",
+   "id": "meetup:317574640",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2027-01-09T14:00:00+05:30",
+   "summary": "AI is changing the way we write code, build applications, and solve problems. But how much can AI really do? Join us at **GeekyAnts, Bengaluru**, for an exciting community meetup bringing together developers, AI enthusiasts, engineers, and tech innovators. ### 🔥 What to Expect?…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI Coding & Software Factory",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://www.meetup.com/geekyants-events-meetup-group/events/317574640/",
+   "venue": "GeekyAnts, Bannerghatta Main Road, BTM Layout, 2nd Stage, 2nd Main Road, No 18, First Floor, Industrial Area, BTM Layout 2nd Stage, BTM Lay",
+   "where": "GeekyAnts, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -13705,6 +14213,92 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-02-20T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-11",
+   "host": "Indian Institute of Technology (IIT), Jodhpur",
+   "id": "unstop:1853976",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Indian Institute of Technology (IIT), Jodhpur",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-02-20T23:59:00+05:30",
+   "rounds": "Teams must enter solutions into the submission window on the same page where the puzzle is displayed. The fastest solving time per level (measured by earliest submission of any team member) is recorded. All decisions by moderators in case of technical errors or disputes are final.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "The Cryptic Hunt at Prometeo 7.0 is a thrilling online puzzle-solving competition that mimics a digital treasure hunt. Participants must decipher clues, interpret hidden patterns, decode ciphers, and track digital breadcrumbs scattered across the web. Instead of simply using…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Cryptic Hunt",
+   "topics": [
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/cryptic-hunt-prometeo-70-indian-institute-of-technology-iit-jodhpur-1853976",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-02-25T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-11",
+   "host": "Indian Institute of Technology (IIT), Jodhpur",
+   "id": "unstop:1854313",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Indian Institute of Technology (IIT), Jodhpur",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–3"
+   ],
+   "reg_deadline": "2027-02-25T23:59:00+05:30",
+   "rounds": "Total Duration: 1 Day (1-day time limit for Round 1 and Round 2). Round 1 (Ideation and Architecture - Qualifying Round): Teams analyze the given problem statement and submit a system architecture proposal. Shortlisting for the final round is based on Round 1 evaluation scores. Round 2 (Code Implementation and Optimization - Final Round): Shortlisted teams implement, optimize, and test their system using the provided baseline code template. Submission Guidelines: Round 1 - Ideation And Architect",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "About The Opportunity: Big-O Battle is the System Design and Backend Optimization Hackathon under Prometeo 2027, the seventh installment of IIT Jodhpur's National Technical and Entrepreneurial Festival. The competition challenges teams to architect, implement, and optimize…",
+   "team_max": 3,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Big'O'Battle",
+   "topics": [
+    "Data & Analytics",
+    "Web & Mobile",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/bigobattle-prometeo-70-indian-institute-of-technology-iit-jodhpur-1854313",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-03-13T20:01:00+05:30",
    "filling": false,
    "first_seen": "2026-11-30",
@@ -14003,15 +14597,15 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-10T04:31:36+00:00",
+ "last_usable": "2026-12-10T18:47:14+00:00",
  "stats": {
-  "active_events": 235,
-  "avg_prize_inr": 386581,
-  "hackathons": 169,
+  "active_events": 234,
+  "avg_prize_inr": 386706,
+  "hackathons": 173,
   "office_visits": 4,
-  "organizers": 173,
-  "total_events": 336,
-  "total_prize_inr": 27833863
+  "organizers": 168,
+  "total_events": 350,
+  "total_prize_inr": 27842863
  },
  "usd_inr": 88,
  "version": 1
