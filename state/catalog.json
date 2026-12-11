@@ -648,7 +648,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-11T23:59:00+05:30",
+   "end": "2026-12-12T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-04",
    "host": "Creators AI",
@@ -664,7 +664,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-11T23:59:00+05:30",
+   "reg_deadline": "2026-12-12T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -694,7 +694,7 @@
    "end": "2026-12-13T00:00:00+05:30",
    "filling": false,
    "first_seen": "2026-11-11",
-   "host": "Rootconf",
+   "host": "rootconf",
    "id": "hasgeek:rootconf/2026",
    "kind": "event",
    "mode": "hybrid",
@@ -1677,7 +1677,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-10T23:59:00+05:30",
+   "end": "2026-12-12T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-04",
    "host": "Hackspire AI",
@@ -1693,7 +1693,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-10T23:59:00+05:30",
+   "reg_deadline": "2026-12-12T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -2130,7 +2130,7 @@
    "where": "Phase II, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -2370,7 +2370,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -2559,7 +2559,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -2599,7 +2599,7 @@
    "where": "BOB Colony, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -2638,7 +2638,7 @@
    "where": "Parangi Palaya, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Doopanahalli",
    "category": "Other events",
    "city": "Bengaluru",
@@ -2677,7 +2677,7 @@
    "where": "Doopanahalli, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -2716,7 +2716,7 @@
    "where": "1st Sector, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -2756,7 +2756,7 @@
    "where": "HAL 3rd Stage, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -2795,7 +2795,7 @@
    "where": "Vaani HQ, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Koramangala",
    "category": "Other events",
    "city": "Bengaluru",
@@ -2834,7 +2834,7 @@
    "where": "Koramangala 4-B Block, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Indiranagar",
    "category": "Other events",
    "city": "Bengaluru",
@@ -2871,7 +2871,7 @@
    "where": "BHIVE Platinum 100ft Road, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -2910,7 +2910,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -2950,7 +2950,7 @@
    "where": "Chikku Lakshmaiah Layout, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Yelahanka",
    "category": "Hackathons",
    "city": "Yelahanka",
@@ -7803,14 +7803,14 @@
    "org": "",
    "perks": "",
    "ppi": false,
-   "prize_inr": 184360,
+   "prize_inr": 546128,
    "reasons": [
-    "₹1,84,360 prize pool",
+    "₹5,46,128 prize pool",
     "team 1–5"
    ],
-   "reg_deadline": "2026-12-11T16:30:00+00:00",
+   "reg_deadline": "2026-12-11T20:30:00+00:00",
    "rounds": "",
-   "score": 119.2,
+   "score": 135,
    "sold_out": false,
    "source": "devfolio",
    "sources": [
@@ -7921,7 +7921,7 @@
    "end": "2026-12-13T00:00:00+05:30",
    "filling": false,
    "first_seen": "2026-11-17",
-   "host": "rustbangalore",
+   "host": "Rust Bangalore",
    "id": "hasgeek:rustbangalore/december-2026-rustacean-meetup",
    "kind": "event",
    "mode": "offline",
@@ -7951,52 +7951,6 @@
    "url": "https://hasgeek.com/rustbangalore/december-2026-rustacean-meetup/",
    "venue": "Acceldata, Bengaluru",
    "where": "Acceldata, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-12T00:00:05+05:30",
-   "filling": false,
-   "first_seen": "2026-11-11",
-   "host": "Droidecks",
-   "id": "unstop:1786652",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Droidecks",
-   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
-   "ppi": false,
-   "prize_inr": 200000,
-   "reasons": [
-    "internship/PPO offer",
-    "₹2,00,000 prize pool",
-    "team 2–4"
-   ],
-   "reg_deadline": "2026-12-12T00:00:05+05:30",
-   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
-   "score": 125.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "HIGH",
-   "title": "VYTRON'26 Hackathon",
-   "topics": [
-    "AI & Agents",
-    "Cloud & DevOps",
-    "Web3 & Blockchain",
-    "Cybersecurity"
-   ],
-   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
-   "venue": "",
-   "where": "Online"
   },
   {
    "archived": false,
@@ -8100,12 +8054,13 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
-    "team size not listed"
+    "team size not listed",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
+   "score": 15.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -8154,16 +8109,13 @@
     "meetup"
    ],
    "start": "2026-12-12T05:00:00+00:00",
-   "summary": "DataArt India Tech Community is teaming up with **BangPypers** to host the final Python & AI meetup of 2026 at our Bengaluru office! Join fellow developers, data scientists, and AI enthusiasts for a Saturday morning packed with practical tech talks, live demos, snacks, and…",
+   "summary": "**Venue:** [DataArt Bengaluru](https://www.dataart.com/contact-us/bengaluru) **Agenda**: 10:30-10:50 : Entry & Networking 10:50-11:00 : Intro 11:00-11:45 :[ ](https://github.com/bangpypers/meetup-talks/issues/107)[Extending the Reachy Mini with an arm for getting it to play…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
    "title": "BangPypers X DataArt Meetup",
    "topics": [
-    "AI & Agents",
-    "Cybersecurity",
-    "Data & Analytics",
-    "Open Source"
+    "AI & Agents"
    ],
    "url": "https://luma.com/96jftvx2",
    "venue": "DATAART TECHNOLOGIES INDIA PRIVATE LIMITED",
@@ -8272,7 +8224,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (1 spots left)"
+    "filling fast (2 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -8505,6 +8457,48 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-12T11:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-11-30",
+   "host": "NEXORA Navyug",
+   "id": "unstop:1817824",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "NEXORA Navyug",
+   "perks": "There is a prize pool of Rs 15000- 50000 and it depends on number of submissions. You will also receive certificate for participating.",
+   "ppi": false,
+   "prize_inr": 15000,
+   "reasons": [
+    "hackathon, ₹15,000 prizes",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-12T11:59:00+05:30",
+   "rounds": "",
+   "score": 10.8,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Registration Step: PromptWars x NEXORA: [https://hack2skill.com/event/promptwars-x-nexora/registration?utm_source=hack2skill&utm_medium=homepage] You all have to first register on the link given above and then register on Unstop otherwise the registration will not be counted.…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "PromptWars x NEXORA",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://unstop.com/hackathons/promptwars-x-nexora-promptwars-x-nexora-nexora-navyug-1817824",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-12T19:55:00+05:30",
    "filling": false,
    "first_seen": "2026-12-08",
@@ -8715,53 +8709,13 @@
    "city": "Bengaluru",
    "end": "2026-12-12T10:30:00+00:00",
    "filling": false,
-   "first_seen": "2026-12-05",
-   "host": "Magicball",
-   "id": "luma:evt-9RPZiN1UIik4NR1",
-   "kind": "hackathon",
-   "mode": "offline",
-   "office": false,
-   "org": "Magicball, Vikram Bhandari, Adarsh Chiriyamkandath Jose",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-12T09:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Break a Live Backend: Watch It Repair, Restructure and Recover Itself | Hack Hour by Backenly",
-   "topics": [],
-   "url": "https://luma.com/MBsummit-backenly",
-   "venue": "1st Sector",
-   "where": "1st Sector, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Hackathons",
-   "city": "Bengaluru",
-   "end": "2026-12-12T10:30:00+00:00",
-   "filling": false,
    "first_seen": "2026-12-08",
    "host": "Magicball",
    "id": "luma:evt-EIcpPs9wHEDkNCh",
    "kind": "hackathon",
    "mode": "offline",
    "office": false,
-   "org": "Magicball, Vikram Bhandari, Nivedit Jain, Niki Agarwal",
+   "org": "Magicball, Vikram Bhandari, Nivedit Jain, Niki Agarwal, Siddartha A Y",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -8879,48 +8833,6 @@
    "city": "Bengaluru",
    "end": "2026-12-12T10:30:00+00:00",
    "filling": false,
-   "first_seen": "2026-12-08",
-   "host": "Magicball",
-   "id": "luma:evt-dDze8rQWgzrtaAM",
-   "kind": "hackathon",
-   "mode": "offline",
-   "office": false,
-   "org": "Magicball, Vikram Bhandari, Shashank Agarwal, Additi Upadhyay",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-12T09:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Can Your Agent Prove Its Fix Worked? Catch the Double Booking Before You Ship | Hack Hour by Noveum AI",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/MBsummit-noveum",
-   "venue": "1st Sector",
-   "where": "1st Sector, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Hackathons",
-   "city": "Bengaluru",
-   "end": "2026-12-12T10:30:00+00:00",
-   "filling": false,
    "first_seen": "2026-11-29",
    "host": "Magicball",
    "id": "luma:evt-eLzFgtld6CSftD9",
@@ -8995,6 +8907,48 @@
    "url": "https://www.meetup.com/electric-sheep/events/317639892/",
    "venue": "Online, on Discord, Bangalore",
    "where": "Online, Bangalore"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T10:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-12",
+   "host": "Magicball",
+   "id": "luma:evt-jMovnoVFnZPxk59",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, Shreyansh Chandak, Parth Kashikar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Terraform for Agents: Replace One You Pay For With One You Own | Hack Hour by Ren AI",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/MBsummit-ren",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
   },
   {
    "archived": false,
@@ -9208,6 +9162,297 @@
   {
    "archived": false,
    "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T11:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-12",
+   "host": "Magicball",
+   "id": "luma:evt-xObb7AdlDHsv0CK",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, Laxman Srivastava, Manit Bohra",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T10:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Turn your Claude Code history into an RL gym | Hack Hour by Bandr",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/MBsummit-bandr",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-12T12:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-12",
+   "host": "v18hub – Project Based AI Learning Ecosystem",
+   "id": "luma:evt-SmGx21WfvxGHeOe",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "v18hub – Project Based AI Learning Ecosystem, Neeraj Sharma",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T11:00:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Is Vibe Coding Enough to Build AI Products?",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/eheewkob",
+   "venue": "Bengaluru",
+   "where": "Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T12:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-05",
+   "host": "Magicball",
+   "id": "luma:evt-9RPZiN1UIik4NR1",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, Adarsh Chiriyamkandath Jose",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T11:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Break a Live Backend: Watch It Repair, Restructure and Recover Itself | Hack Hour by Backenly",
+   "topics": [],
+   "url": "https://luma.com/MBsummit-backenly",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T12:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-08",
+   "host": "Magicball",
+   "id": "luma:evt-dDze8rQWgzrtaAM",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, Shashank Agarwal, Additi Upadhyay",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T11:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Build, Call and Test Your First Voice Agent | Hack Hour by Noveum AI",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/MBsummit-noveum",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T12:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-12",
+   "host": "Magicball",
+   "id": "luma:evt-yRxwNA84Fgq9roq",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, Abdul",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T11:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Build an Agentic Retrieval Pipeline and Cut Agent Costs by at Least 50% | Hack Hour by Ninebark",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/MBsummit-ninebark",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T12:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-12",
+   "host": "Magicball",
+   "id": "luma:evt-SDYZGejB8o0GMd1",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, Sudhanshu Dasgupta",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T11:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Protect your dev machine, AI agent and repo from supply chain attacks | Hack Hour by SafeDep",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/MBsummit-safedep",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T12:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-12",
+   "host": "Magicball",
+   "id": "luma:evt-LxphGKLQ7R6vmGP",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, subal BAIN",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T11:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Two Agents, One Repo: Give Claude Code and Codex a Shared Memory | Hack Hour by Memro",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/MBsummit-memro",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-12T15:30:00+00:00",
@@ -9245,6 +9490,46 @@
    "url": "https://luma.com/b0vusjr0",
    "venue": "Sector 6",
    "where": "Sector 6, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-19T18:01:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-02",
+   "host": "Code Variant",
+   "id": "unstop:1836910",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Code Variant",
+   "perks": "1st Rank / 2nd Rank / 3rd Rank / TOP 10 Teams / Top 50 Teams",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-12T18:00:00+05:30",
+   "rounds": "Round 2 features a classified surprise element that challenges the conventional hackathon format. Its true nature will be revealed exclusively to the Top 50 shortlisted teams. Join THE WHATSAPP GROUP : https://chat.whatsapp.com/HhcpkX5ZkwEHMecaGb90ZQ Event Details Organizer: Code Variant Event: PROTOCOL 03 Level: National Mode: Online Registration Fee: Free Eligibility: Open to all Team Size: 1–4 members Theme: Open Innovation Number of Rounds: 2 Shortlisted Teams: Top 50 Development Duration: 6",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Protocol 03 — National Level Hackathon Your idea is only the beginning. Following the successful completion of our previous two hackathons, Code Variant presents Protocol 03 — a national-level hackathon that challenges innovation, technical execution, problem-solving and…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Protocol-03 National Level Hackathon",
+   "topics": [],
+   "url": "https://unstop.com/hackathons/protocol-03-code-variant-1836910",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -9420,88 +9705,6 @@
    "city": "",
    "end": "2026-12-12T23:59:00+05:30",
    "filling": false,
-   "first_seen": "2026-11-30",
-   "host": "NEXORA Navyug",
-   "id": "unstop:1817824",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "NEXORA Navyug",
-   "perks": "There is a prize pool of Rs 15000- 50000 and it depends on number of submissions. You will also receive certificate for participating.",
-   "ppi": false,
-   "prize_inr": 15000,
-   "reasons": [
-    "hackathon, ₹15,000 prizes",
-    "solo only"
-   ],
-   "reg_deadline": "2026-12-12T23:59:00+05:30",
-   "rounds": "",
-   "score": 10.8,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Registration Step: PromptWars x NEXORA: [https://hack2skill.com/event/promptwars-x-nexora/registration?utm_source=hack2skill&utm_medium=homepage] You all have to first register on the link given above and then register on Unstop otherwise the registration will not be counted.…",
-   "team_max": 1,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "PromptWars x NEXORA",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://unstop.com/hackathons/promptwars-x-nexora-promptwars-x-nexora-nexora-navyug-1817824",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-19T18:01:00+05:30",
-   "filling": false,
-   "first_seen": "2026-12-02",
-   "host": "Code Variant",
-   "id": "unstop:1836910",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Code Variant",
-   "perks": "1st Rank / 2nd Rank / 3rd Rank / TOP 10 Teams / Top 50 Teams",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team 1–4"
-   ],
-   "reg_deadline": "2026-12-12T23:59:00+05:30",
-   "rounds": "Round 2 features a classified surprise element that challenges the conventional hackathon format. Its true nature will be revealed exclusively to the Top 50 shortlisted teams. Join THE WHATSAPP GROUP : https://chat.whatsapp.com/HhcpkX5ZkwEHMecaGb90ZQ Event Details Organizer: Code Variant Event: PROTOCOL 03 Level: National Mode: Online Registration Fee: Free Eligibility: Open to all Team Size: 1–4 members Theme: Open Innovation Number of Rounds: 2 Shortlisted Teams: Top 50 Development Duration: 6",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Protocol 03 — National Level Hackathon Your idea is only the beginning. Following the successful completion of our previous two hackathons, Code Variant presents Protocol 03 — a national-level hackathon that challenges innovation, technical execution, problem-solving and…",
-   "team_max": 4,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Protocol-03 National Level Hackathon",
-   "topics": [],
-   "url": "https://unstop.com/hackathons/protocol-03-code-variant-1836910",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-12T23:59:00+05:30",
-   "filling": false,
    "first_seen": "2026-12-05",
    "host": "Cosmino",
    "id": "unstop:1843777",
@@ -9534,6 +9737,52 @@
     "AI & Agents"
    ],
    "url": "https://unstop.com/hackathons/cosmothon-cosmino-1843777",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-13T00:00:05+05:30",
+   "filling": false,
+   "first_seen": "2026-11-11",
+   "host": "Droidecks",
+   "id": "unstop:1786652",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Droidecks",
+   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
+   "ppi": false,
+   "prize_inr": 200000,
+   "reasons": [
+    "internship/PPO offer",
+    "₹2,00,000 prize pool",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-13T00:00:05+05:30",
+   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
+   "score": 125.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "HIGH",
+   "title": "VYTRON'26 Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
+    "Web3 & Blockchain",
+    "Cybersecurity"
+   ],
+   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
    "venue": "",
    "where": "Online"
   },
@@ -9639,7 +9888,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (5 spots left)"
+    "filling fast (2 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -10174,6 +10423,47 @@
     "Web & Mobile"
    ],
    "url": "https://unstop.com/hackathons/ctf-capture-the-flag-iit-madras-1782683",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-12",
+   "host": "Microsoft Reactor Bengaluru",
+   "id": "meetup:317792368",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-15T21:30:00+05:30",
+   "summary": "Join us live to see how GitHub Copilot keeps your work moving from idea to merge, using Copilot Fusion to choose the right models for each task and automations to run the work that repeats, so you can focus on what ships. Then try the workflows yourself. What you’ll explore at…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "GitHub Copilot Day",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/microsoft-reactor-bengaluru/events/317792368/",
    "venue": "",
    "where": "Online"
   },
@@ -10734,6 +11024,49 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-30T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-12",
+   "host": "R.V. College of Engineering (RVCE), Bangalore",
+   "id": "unstop:1847407",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "R.V. College of Engineering (RVCE), Bangalore",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–3"
+   ],
+   "reg_deadline": "2026-12-18T23:59:00+05:30",
+   "rounds": "Event Structure: Sherlock'D will be conducted in two rounds: Round 1 – Online Qualifier: Date : 20 December 2026 Timings : 10 AM - 10 PM IST Mode : Online Participants will compete online through a series of cybersecurity challenges. At the end of Round 1, the Top 50 teams will qualify for the final round. Round 2 – Offline Finale: Date : 30 January 2027 Venue : RV College of Engineering, Bengaluru Eligibility & Registration Guidelines: Target Audience : Anyone interested in cybersecurity and CT",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "A case has landed on our desk, and we need detectives. Google Developer Groups On Campus RVCE presents Sherlock'D, a mystery-themed Capture The Flag (CTF) challenge where every flag is a piece of evidence and every challenge is a lead waiting to be followed. Break encrypted…",
+   "team_max": 3,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Sherlock'D : A Detective-Themed Capture the Flag Challenge",
+   "topics": [
+    "Cybersecurity",
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/sherlockd-a-detective-themed-capture-the-flag-challenge-rv-college-of-engineering-rvce-bangalore-1847407",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
    "area": "Sarjapur",
    "category": "Office visits",
    "city": "Bangalore",
@@ -11142,6 +11475,47 @@
    "url": "https://luma.com/39738mc4",
    "venue": "BHIVE Workspace MG Road",
    "where": "BHIVE Workspace MG Road, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "HSR Layout",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-19T12:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-12",
+   "host": "Aditi Bhatnagar",
+   "id": "luma:evt-oFnefWBjRFhuUS9",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Aditi Bhatnagar, Ayush",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T10:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Caffeinated Hours | Security Circle",
+   "topics": [
+    "Cybersecurity"
+   ],
+   "url": "https://luma.com/tpvbpmjx",
+   "venue": "HSR Layout",
+   "where": "HSR Layout, Bengaluru"
   },
   {
    "archived": false,
@@ -11956,6 +12330,46 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-25T00:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-12",
+   "host": "Pragati university",
+   "id": "unstop:1856112",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Pragati university",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-25T00:00:00+05:30",
+   "rounds": "Bug2gold is an exciting coding challenge designed to test your debugging skills, programming knowledge, logical thinking, and problem-solving abilities through three thrilling rounds. Event Rounds: Round 1 – Erratix: spot the errors, fix the mistakes, and choose the correct output! Round 2 – Code Clash: complete the missing pieces of code by filling in the blanks to achieve the expected output. Round 3 – Reverse Coding: given an output, write the code that produces it.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Think you can turn errors into excellence? It's time to put your coding skills to the ultimate test! Bug2gold is an exciting coding challenge designed to test your debugging skills, programming knowledge, logical thinking, and problem-solving abilities through three thrilling…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "EBHIGNA 2K27 Bug2Gold",
+   "topics": [],
+   "url": "https://unstop.com/hackathons/ebhigna-2k27-bug2gold-pragati-university-1856112",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-29T10:00:51+05:30",
    "filling": false,
    "first_seen": "2026-11-25",
@@ -12389,7 +12803,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-31T00:00:00+05:30",
+   "end": "2026-12-31T06:03:00+05:30",
    "filling": false,
    "first_seen": "2026-11-27",
    "host": "InteractUp",
@@ -13742,6 +14156,95 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-10T20:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-12",
+   "host": "Pepper Build",
+   "id": "unstop:1856934",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Pepper Build",
+   "perks": "Everyone who has at least one meaningful commit, will be getting the certificate / TBA",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–3"
+   ],
+   "reg_deadline": "2027-01-10T20:00:00+05:30",
+   "rounds": "Competition Format (Single 48-Hour Build Round): Mode: 100% online (single round) Number of problem statements: 3–4 focused build tracks / problem briefs (spanning full-stack web, ai & agentic workflows, and developer/productivity tools), plus an open innovation option. Build & submission round (jan 8, 2027, 8:00 pm ist – jan 10, 2027, 8:00 pm ist): Duration: 48 hours continuous build window: Public github repository url (created strictly after kickoff) Live deployed application url 2-minute une",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Spice 01 is a 48-hour online build sprint hosted by pepperbuild for student and indie developers who care about shipping real, working software. No canva slide decks. no theoretical pitches. you get 48 hours to take an idea from a blank github repository to a live, deployed…",
+   "team_max": 3,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "SPICE 01",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile",
+    "Design & Product",
+    "Startups & Founders"
+   ],
+   "url": "https://unstop.com/hackathons/spice-01-spice-01-pepper-build-1856934",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "OJone Building, Bengaluru.",
+   "end": "2027-01-19T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-12",
+   "host": "Moss",
+   "id": "devpost:32377",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Moss",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 50000,
+   "reasons": [
+    "hackathon, ₹50,000 prizes",
+    "team size not listed",
+    "swag"
+   ],
+   "reg_deadline": "2027-01-19T23:59:00+05:30",
+   "rounds": "",
+   "score": 17.5,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2027-01-13T00:00:00+05:30",
+   "summary": "About the challenge Agent Heist: Moss Inference Hackathon is a multi-city builder sprint across Indore, Pune and Bengaluru. Kickoff is 24 December 2026, online, and each city closes with its own offline finale. Bengaluru's finale is at AI House on 24 January 2027, 11:00 AM to…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Moss Inference Hackathon (Bengaluru Edition)",
+   "topics": [
+    "AI & Agents",
+    "Robotics & IoT"
+   ],
+   "url": "https://moss-inference-hackathon-blb.devpost.com/",
+   "venue": "OJone Building, Bengaluru.",
+   "where": "OJone Building, OJone Building, Bengaluru."
+  },
+  {
+   "archived": false,
    "area": "Whitefield",
    "category": "Office visits",
    "city": "Bengaluru",
@@ -14723,15 +15226,15 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-11T10:14:20+00:00",
+ "last_usable": "2026-12-11T19:59:51+00:00",
  "stats": {
-  "active_events": 236,
-  "avg_prize_inr": 391706,
-  "hackathons": 173,
+  "active_events": 237,
+  "avg_prize_inr": 391981,
+  "hackathons": 180,
   "office_visits": 4,
-  "organizers": 170,
-  "total_events": 353,
-  "total_prize_inr": 28202863
+  "organizers": 166,
+  "total_events": 365,
+  "total_prize_inr": 28614631
  },
  "usd_inr": 88,
  "version": 1
