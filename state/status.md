@@ -1,6 +1,6 @@
 # Bangalore Event Radar status
 
-Latest poll on **12 Dec 2026, 08:57 IST**. Last usable poll on **12 Dec 2026, 08:57 IST**.
+Latest poll on **13 Dec 2026, 00:18 IST**. Last usable poll on **13 Dec 2026, 00:18 IST**.
 
 Coverage and freshness below are measured at the latest poll. Open the downloaded dashboard to see current freshness, including while workflows are idle.
 
@@ -8,22 +8,22 @@ Coverage and freshness below are measured at the latest poll. Open the downloade
 
 ## Hourly coverage
 
-13% coverage across 22 of 168 completed hours in the seven-day window. Longest gap observed was 14h 15m.
+12% coverage across 20 of 168 completed hours in the seven-day window. Longest gap observed was 15h 21m.
 
 | Source | Latest attempt | Listings | Last usable check (IST) | Freshness at poll |
 | --- | --- | ---: | --- | --- |
-| devfolio | failed | 0 | 12 Dec 2026, 01:29 | Stale |
-| devpost | complete | 29 | 12 Dec 2026, 08:57 | Fresh |
-| fossunited | complete | 13 | 12 Dec 2026, 08:57 | Fresh |
-| gdg | complete | 0 | 12 Dec 2026, 08:57 | Fresh |
-| googlealerts | complete | 0 | 12 Dec 2026, 08:57 | Fresh |
-| hackbriven | complete | 1 | 12 Dec 2026, 08:57 | Fresh |
-| hackerearth | complete | 1 | 12 Dec 2026, 08:57 | Fresh |
-| hasgeek | complete | 6 | 12 Dec 2026, 08:57 | Fresh |
-| luma | complete | 65 | 12 Dec 2026, 08:57 | Fresh |
-| meetup | complete | 18 | 12 Dec 2026, 08:57 | Fresh |
-| reliefweb | complete | 1 | 12 Dec 2026, 08:57 | Fresh |
-| unstop | complete | 202 | 12 Dec 2026, 08:57 | Fresh |
+| devfolio | complete | 24 | 13 Dec 2026, 00:18 | Fresh |
+| devpost | complete | 29 | 13 Dec 2026, 00:18 | Fresh |
+| fossunited | complete | 10 | 13 Dec 2026, 00:18 | Fresh |
+| gdg | complete | 0 | 13 Dec 2026, 00:18 | Fresh |
+| googlealerts | complete | 0 | 13 Dec 2026, 00:18 | Fresh |
+| hackbriven | complete | 1 | 13 Dec 2026, 00:18 | Fresh |
+| hackerearth | complete | 1 | 13 Dec 2026, 00:18 | Fresh |
+| hasgeek | complete | 4 | 13 Dec 2026, 00:18 | Fresh |
+| luma | complete | 60 | 13 Dec 2026, 00:18 | Fresh |
+| meetup | complete | 17 | 13 Dec 2026, 00:18 | Fresh |
+| reliefweb | complete | 1 | 13 Dec 2026, 00:18 | Fresh |
+| unstop | complete | 199 | 13 Dec 2026, 00:18 | Fresh |
 
 A feed is stale after 60 minutes. A partial result includes the listings from the pages that loaded.
 
