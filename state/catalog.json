@@ -7874,6 +7874,49 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-13T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "IEEE RAS Studendent Branch at COMSAT ATD",
+   "id": "devpost:32378",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "IEEE RAS Studendent Branch at COMSAT ATD",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-13T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-12T00:00:00+05:30",
+   "summary": "Themes: Machine Learning/AI, Robotic Process Automation, Beginner Friendly",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Global AI and Robotics Hackathon 2026",
+   "topics": [
+    "AI & Agents",
+    "Robotics & IoT"
+   ],
+   "url": "https://aimlhacktathon2026.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Hackathons",
    "city": "Bangalore",
    "end": "2026-12-12T00:00:00+05:30",
@@ -7914,49 +7957,6 @@
    "url": "https://unstop.com/hackathons/merry-shipmas-bengaluru-christmas-ai-hackathon-nerdconf-1820028",
    "venue": "Bengaluru, Karnataka, India (venue to be confirmed)",
    "where": "Bengaluru, Bangalore (hybrid)"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-13T23:59:00+05:30",
-   "filling": false,
-   "first_seen": "2026-12-13",
-   "host": "IEEE RAS Studendent Branch at COMSAT ATD",
-   "id": "devpost:32378",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "IEEE RAS Studendent Branch at COMSAT ATD",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-13T23:59:00+05:30",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devpost",
-   "sources": [
-    "devpost"
-   ],
-   "start": "2026-12-12T00:00:00+05:30",
-   "summary": "Themes: Machine Learning/AI, Robotic Process Automation, Beginner Friendly",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Global AI and Robotics Hackathon 2026",
-   "topics": [
-    "AI & Agents",
-    "Robotics & IoT"
-   ],
-   "url": "https://aimlhacktathon2026.devpost.com/",
-   "venue": "",
-   "where": "Online"
   },
   {
    "archived": false,
@@ -10506,6 +10506,48 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-16T18:29:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "",
+   "id": "devfolio:hackerzember",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 3–5"
+   ],
+   "reg_deadline": "2026-12-14T06:30:00+00:00",
+   "rounds": "🚨 HACKERZ-EMBER IS HERE 🚨 A 3-round online hackathon by Technostics where YOU pick the problem in Round 1 and then take on the challenge in the next rounds 💻🔥 Round 1: No fixed problem statements here, no limits on creativity. Submit in 2 days ⏰ Unlimited entries, and the top 40 teams get shortlisted 🚀 Round 2: The top 40 teams solves the problem statement which they had submitted in the ppt/first round. From these, the top 10 move ahead 🎯 Round 3: The top 10 get a fresh problem statement and ha",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devfolio",
+   "sources": [
+    "devfolio"
+   ],
+   "start": "2026-12-14T18:30:00+00:00",
+   "summary": "🚨 HACKERZ-EMBER IS HERE 🚨 A 3-round online hackathon by Technostics where YOU pick the problem in Round 1 and then take on the challenge in the next rounds 💻🔥 Round 1: No fixed problem statements here, no limits on creativity. We'll just drop 5 domains. Pick 1, think of a…",
+   "team_max": 5,
+   "team_min": 3,
+   "tier": "DIGEST",
+   "title": "Hackerz-Ember",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://hackerzember.devfolio.co/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-28T21:00:00+05:30",
    "filling": false,
    "first_seen": "2026-11-30",
@@ -10593,48 +10635,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-16T18:29:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-13",
-   "host": "",
-   "id": "devfolio:hackerzember",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team 3–5"
-   ],
-   "reg_deadline": "2026-12-14T06:30:00+00:00",
-   "rounds": "🚨 HACKERZ-EMBER IS HERE 🚨 A 3-round online hackathon by Technostics where YOU pick the problem in Round 1 and then take on the challenge in the next rounds 💻🔥 Round 1: No fixed problem statements here, no limits on creativity. Submit in 2 days ⏰ Unlimited entries, and the top 40 teams get shortlisted 🚀 Round 2: The top 40 teams solves the problem statement which they had submitted in the ppt/first round. From these, the top 10 move ahead 🎯 Round 3: The top 10 get a fresh problem statement and ha",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devfolio",
-   "sources": [
-    "devfolio"
-   ],
-   "start": "2026-12-14T18:30:00+00:00",
-   "summary": "🚨 HACKERZ-EMBER IS HERE 🚨 A 3-round online hackathon by Technostics where YOU pick the problem in Round 1 and then take on the challenge in the next rounds 💻🔥 Round 1: No fixed problem statements here, no limits on creativity. We'll just drop 5 domains. Pick 1, think of a…",
-   "team_max": 5,
-   "team_min": 3,
-   "tier": "DIGEST",
-   "title": "Hackerz-Ember",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://hackerzember.devfolio.co/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2027-01-30T12:00:00+05:30",
    "filling": false,
    "first_seen": "2026-11-14",
@@ -10678,47 +10678,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-15T14:30:00+00:00",
-   "filling": false,
-   "first_seen": "2026-11-30",
-   "host": "Startup Pitches - Bengaluru",
-   "id": "luma:evt-tSnCVCJwISycb8D",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Startup Pitches - Bengaluru, Akash Akku, CEDAT",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-15T12:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Startup Pitches by CEDAT",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/kdvp6tvi",
-   "venue": "IKP EDEN",
-   "where": "IKP EDEN, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-15T14:00:00+00:00",
@@ -10756,6 +10715,47 @@
    "url": "https://luma.com/daowlqh0",
    "venue": "Garden Layout",
    "where": "Garden Layout, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-15T14:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-11-30",
+   "host": "Startup Pitches - Bengaluru",
+   "id": "luma:evt-tSnCVCJwISycb8D",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Startup Pitches - Bengaluru, Akash Akku, CEDAT",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-15T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Startup Pitches by CEDAT",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/kdvp6tvi",
+   "venue": "IKP EDEN",
+   "where": "IKP EDEN, Bengaluru"
   },
   {
    "archived": false,
@@ -11939,6 +11939,47 @@
   {
    "archived": false,
    "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-19T08:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "Harness",
+   "id": "luma:evt-cJneiOuiBocLXZ9",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Harness, Pritesh, Harness",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T04:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Beyond the Black Box: Observability in the Age of AI",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/9yqqenri",
+   "venue": "Harness.io R&D Labs",
+   "where": "Harness.io R&D Labs, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-19T10:30:00+00:00",
@@ -12057,47 +12098,6 @@
    "url": "https://luma.com/kjj2efjt",
    "venue": "Bellandur",
    "where": "Bellandur, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-19T08:30:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-13",
-   "host": "Harness",
-   "id": "luma:evt-cJneiOuiBocLXZ9",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Harness, Pritesh, Harness",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T04:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Beyond the Black Box: Observability in the Age of AI",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/9yqqenri",
-   "venue": "Harness.io R&D Labs",
-   "where": "Harness.io R&D Labs, Bengaluru"
   },
   {
    "archived": false,
@@ -16264,7 +16264,7 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-12T18:48:48+00:00",
+ "last_usable": "2026-12-12T18:50:42+00:00",
  "stats": {
   "active_events": 216,
   "avg_prize_inr": 387005,
