@@ -3374,7 +3374,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Bellandur",
    "category": "Office visits",
    "city": "Bengaluru",
@@ -8260,7 +8260,7 @@
    "kind": "event",
    "mode": "offline",
    "office": true,
-   "org": "HackCulture, Hack Culture, Manju, Paytm Community",
+   "org": "HackCulture, Hack Culture, Manju, Paytm Community, T Pavan Teja",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -8869,48 +8869,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Other events",
-   "city": "Bangalore",
-   "end": null,
-   "filling": false,
-   "first_seen": "2026-11-30",
-   "host": "Electric Sheep",
-   "id": "meetup:317639892",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "meetup",
-   "sources": [
-    "meetup"
-   ],
-   "start": "2026-12-12T15:00:00+05:30",
-   "summary": "Organized by Electric Sheep [www.electricsheep.is](http://www.electricsheep.is) **Click here for the registration link: [https://luma.com/bder512o](https://luma.com/bder512o)** Animal welfare organisations are facing real problems that the right technology could help solve. And…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Code for Compassion Bangalore | Winter Edition",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://www.meetup.com/electric-sheep/events/317639892/",
-   "venue": "Online, on Discord, Bangalore",
-   "where": "Online, Bangalore"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
    "end": "2026-12-12T10:30:00+00:00",
@@ -8949,6 +8907,48 @@
    "url": "https://luma.com/MBsummit-ren",
    "venue": "1st Sector",
    "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bangalore",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-11-30",
+   "host": "Electric Sheep",
+   "id": "meetup:317639892",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": true,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-12T15:00:00+05:30",
+   "summary": "Organized by Electric Sheep [www.electricsheep.is](http://www.electricsheep.is) **Click here for the registration link: [https://luma.com/bder512o](https://luma.com/bder512o)** Animal welfare organisations are facing real problems that the right technology could help solve. And…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Code for Compassion Bangalore | Winter Edition",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://www.meetup.com/electric-sheep/events/317639892/",
+   "venue": "Online, on Discord, Bangalore",
+   "where": "Online, Bangalore"
   },
   {
    "archived": false,
@@ -9289,6 +9289,90 @@
    "city": "Bengaluru",
    "end": "2026-12-12T12:30:00+00:00",
    "filling": false,
+   "first_seen": "2026-12-12",
+   "host": "Magicball",
+   "id": "luma:evt-LxphGKLQ7R6vmGP",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, subal BAIN",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T11:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Two Agents, One Repo: Give Claude Code and Codex a Shared Memory | Hack Hour by Memro",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/MBsummit-memro",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T12:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-12",
+   "host": "Magicball",
+   "id": "luma:evt-SDYZGejB8o0GMd1",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Magicball, Vikram Bhandari, Sudhanshu Dasgupta",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T11:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Protect your dev machine, AI agent and repo from supply chain attacks | Hack Hour by SafeDep",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/MBsummit-safedep",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-12T12:30:00+00:00",
+   "filling": false,
    "first_seen": "2026-12-08",
    "host": "Magicball",
    "id": "luma:evt-dDze8rQWgzrtaAM",
@@ -9363,90 +9447,6 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/MBsummit-ninebark",
-   "venue": "1st Sector",
-   "where": "1st Sector, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Hackathons",
-   "city": "Bengaluru",
-   "end": "2026-12-12T12:30:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-12",
-   "host": "Magicball",
-   "id": "luma:evt-SDYZGejB8o0GMd1",
-   "kind": "hackathon",
-   "mode": "offline",
-   "office": false,
-   "org": "Magicball, Vikram Bhandari, Sudhanshu Dasgupta",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-12T11:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Protect your dev machine, AI agent and repo from supply chain attacks | Hack Hour by SafeDep",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/MBsummit-safedep",
-   "venue": "1st Sector",
-   "where": "1st Sector, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Hackathons",
-   "city": "Bengaluru",
-   "end": "2026-12-12T12:30:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-12",
-   "host": "Magicball",
-   "id": "luma:evt-LxphGKLQ7R6vmGP",
-   "kind": "hackathon",
-   "mode": "offline",
-   "office": false,
-   "org": "Magicball, Vikram Bhandari, subal BAIN",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-12T11:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Two Agents, One Repo: Give Claude Code and Codex a Shared Memory | Hack Hour by Memro",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/MBsummit-memro",
    "venue": "1st Sector",
    "where": "1st Sector, Bengaluru"
   },
@@ -9888,7 +9888,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (2 spots left)"
+    "filling fast (1 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -15226,7 +15226,7 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-11T19:59:51+00:00",
+ "last_usable": "2026-12-12T03:27:21+00:00",
  "stats": {
   "active_events": 237,
   "avg_prize_inr": 391981,

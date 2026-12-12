@@ -271,7 +271,7 @@
     "city": "",
     "desc": "About the challenge Agent Heist: Moss Inference Hackathon is a multi-city builder sprint across Indore, Pune and Bengaluru. Kickoff is 24 December 2026, online, and each city closes with its own offline finale. Bengaluru's finale is at AI House on 24 January 2027, 11:00 AM to 5:00 PM. The problem is simple. Your agent already has the context, so why is it still waiting on slow infrastructure? A fragmented RAG pipeline pays for every network hop before the first token appears, 1,240ms before the agent even speaks. Moss Inference collapses that stack. Retrieval, persistent memory, small language models and tool execution run on one host, so agents start answering in under 200ms. Three tracks run inside every city mission. Voice AI for real-time duplex conversations, Personal Agents that remember across sessions and act across apps, and Long-Horizon Agents that run multi-step tasks with decision history and clean recovery. Prize pool Bangaluru cities: ₹50,000 in cash and LLM token credits, plus bounties, swag and your own Agent Card. Get started 1. Registration and platform submission open by Monday on HiDevs: https://app.hidevs.xyz/hackathons/moss-inference-hackathon-2027 2. Pick you",
     "end": "",
-    "expires": 1797040760,
+    "expires": 1797067631,
     "start": "",
     "v": 1,
     "venue": ""
@@ -914,7 +914,7 @@
    "1853619": {
     "rounds": "Abstract submission (online) → The Final Build — 24 Hours. All In. (in person)",
     "screen": true,
-    "u": "2026-12-11T19:52:12+05:30",
+    "u": "2026-12-12T02:56:50+05:30",
     "version": 1
    },
    "1853844": {
@@ -4412,7 +4412,7 @@
     "where": "Primeco The Hub, Bengaluru",
     "why": "organised by Paytm"
    },
-   "org": "HackCulture, Hack Culture, Manju, Paytm Community",
+   "org": "HackCulture, Hack Culture, Manju, Paytm Community, T Pavan Teja",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -7256,7 +7256,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (2 spots left)"
+    "filling fast (1 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7438,39 +7438,6 @@
    "start": "2026-12-05T03:00:00+00:00",
    "title": "💜AI-SEC COMMUNITY December Summit | Bangalore Chapter 2026",
    "url": "https://luma.com/00se3goc"
-  },
-  "meetup:312771185": {
-   "alerted": true,
-   "correction_baseline": {
-    "listing": "meetup:312771185",
-    "venue": {
-     "listing": "meetup:312771185",
-     "value": "Microsoft Prestige Ferns Galaxy, 6/18, Bellandur Gate Rd"
-    }
-   },
-   "end": null,
-   "filling_alerted": false,
-   "first_seen": "2026-11-30",
-   "last_seen": "2026-11-30",
-   "listing_ids": [
-    "meetup:312771185"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Microsoft Prestige Ferns Galaxy, 6/18, Bellandur Gate Rd"
-   },
-   "office": {
-    "when_label": "Sat 5 Dec · 08:00 IST",
-    "where": "Microsoft Prestige Ferns Galaxy, Bengaluru",
-    "why": "at Microsoft office"
-   },
-   "queued": false,
-   "reg_deadline": null,
-   "source": "meetup",
-   "start": "2026-12-05T08:00:00+05:30",
-   "title": "HTMD Conference 2026",
-   "url": "https://www.meetup.com/htmdin/events/312771185/"
   },
   "meetup:312819341": {
    "alerted": false,
@@ -16810,7 +16777,6 @@
   "health ai field building meetup 1|2026-12-12": "luma:evt-GlWfbHy8VIlG0UD",
   "how to crack maang interviews target 50 lpa job 4 months|2026-12-06": "meetup:317122826",
   "how to land job 2027 build your strategy new yeard|2026-12-08": "meetup:317436952",
-  "htmd conference 2026|2026-12-05": "meetup:312771185",
   "ideathon futurex innovating global challenges|2026-12-19": "unstop:1803074",
   "inceptrix 3 0|2026-11-05": "devpost:32017",
   "inceptrix 3 0|2027-02-20": "unstop:1794479",
@@ -17009,10 +16975,9 @@
   "zyrelyx global ai hackathon|2026-12-01": "devpost:32231"
  },
  "health": {
-  "last_attempt": "2026-12-11T19:59:51+00:00",
-  "last_usable": "2026-12-11T19:59:51+00:00",
+  "last_attempt": "2026-12-12T03:27:21+00:00",
+  "last_usable": "2026-12-12T03:27:21+00:00",
   "polls": [
-   "2026-12-04T02:34:29+00:00",
    "2026-12-04T04:43:00+00:00",
    "2026-12-04T09:37:48+00:00",
    "2026-12-04T18:24:15+00:00",
@@ -17038,67 +17003,68 @@
    "2026-12-10T18:47:14+00:00",
    "2026-12-10T20:05:23+00:00",
    "2026-12-11T10:14:20+00:00",
-   "2026-12-11T19:59:51+00:00"
+   "2026-12-11T19:59:51+00:00",
+   "2026-12-12T03:27:21+00:00"
   ],
   "sources": {
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-11T19:59:51+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-11T19:59:51+00:00",
+    "last_usable": "2026-12-12T03:27:21+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 13,
-    "last_usable": "2026-12-11T19:59:51+00:00",
+    "last_usable": "2026-12-12T03:27:21+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-11T19:59:51+00:00",
+    "last_usable": "2026-12-12T03:27:21+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-11T19:59:51+00:00",
+    "last_usable": "2026-12-12T03:27:21+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-11T19:59:51+00:00",
+    "last_usable": "2026-12-12T03:27:21+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-11T19:59:51+00:00",
+    "last_usable": "2026-12-12T03:27:21+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 6,
-    "last_usable": "2026-12-11T19:59:51+00:00",
+    "last_usable": "2026-12-12T03:27:21+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 63,
-    "last_usable": "2026-12-11T19:59:51+00:00",
+    "events": 65,
+    "last_usable": "2026-12-12T03:27:21+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-11T19:59:51+00:00",
+    "last_usable": "2026-12-12T03:27:21+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-11T19:59:51+00:00",
+    "last_usable": "2026-12-12T03:27:21+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 202,
-    "last_usable": "2026-12-11T19:59:51+00:00",
+    "last_usable": "2026-12-12T03:27:21+00:00",
     "outcome": "complete"
    }
   },
@@ -17564,6 +17530,29 @@
    "start": "2026-12-04T12:30:00+00:00",
    "title": "Who Speaks Next? Inside the Decision Layer of Voice AI",
    "url": "https://luma.com/dje7mi8d"
+  },
+  "meetup:312771185": {
+   "end": null,
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "listing_ids": [
+    "meetup:312771185"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Microsoft Prestige Ferns Galaxy, 6/18, Bellandur Gate Rd"
+   },
+   "office": {
+    "when_label": "Sat 5 Dec · 08:00 IST",
+    "where": "Microsoft Prestige Ferns Galaxy, Bengaluru",
+    "why": "at Microsoft office"
+   },
+   "reg_deadline": null,
+   "source": "meetup",
+   "start": "2026-12-05T08:00:00+05:30",
+   "title": "HTMD Conference 2026",
+   "url": "https://www.meetup.com/htmdin/events/312771185/"
   },
   "meetup:316428287": {
    "end": null,
@@ -18244,7 +18233,8 @@
  "reminders": {},
  "sources": {
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
