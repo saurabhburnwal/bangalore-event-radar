@@ -3044,48 +3044,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-06T23:59:00+05:30",
-   "filling": false,
-   "first_seen": "2026-12-05",
-   "host": "ACM",
-   "id": "devpost:31307",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "ACM",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-06T23:59:00+05:30",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devpost",
-   "sources": [
-    "devpost"
-   ],
-   "start": "2026-12-05T00:00:00+05:30",
-   "summary": "Themes: Beginner Friendly, Cybersecurity",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Hack Cats 2026",
-   "topics": [
-    "Cybersecurity"
-   ],
-   "url": "https://hack-cats-2026.devpost.com/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-12T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-05",
@@ -3331,7 +3289,49 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-06T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-05",
+   "host": "ACM",
+   "id": "devpost:31307",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "ACM",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-06T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-05T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Cybersecurity",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Hack Cats 2026",
+   "topics": [
+    "Cybersecurity"
+   ],
+   "url": "https://hack-cats-2026.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -5000,7 +5000,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -10329,52 +10329,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-14T00:00:05+05:30",
-   "filling": false,
-   "first_seen": "2026-11-11",
-   "host": "Droidecks",
-   "id": "unstop:1786652",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Droidecks",
-   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
-   "ppi": false,
-   "prize_inr": 200000,
-   "reasons": [
-    "internship/PPO offer",
-    "₹2,00,000 prize pool",
-    "team 2–4"
-   ],
-   "reg_deadline": "2026-12-14T00:00:05+05:30",
-   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
-   "score": 125.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "HIGH",
-   "title": "VYTRON'26 Hackathon",
-   "topics": [
-    "AI & Agents",
-    "Cloud & DevOps",
-    "Web3 & Blockchain",
-    "Cybersecurity"
-   ],
-   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": null,
@@ -10413,6 +10367,49 @@
    "url": "https://www.meetup.com/aws-sbg-at-sjb-institute-of-technology/events/317768002/",
    "venue": "SJBIT INSTITUTE OF TECHNOLOGY, SJBIT INSTITUTE OF TECHNOLOGY, BGS GLOBAL INSTITUTE, Kodipalya, Bengaluru, Karnataka 560060, India",
    "where": "SJBIT INSTITUTE OF TECHNOLOGY, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-14",
+   "host": "AgileWoW",
+   "id": "meetup:317733077",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-14T10:30:00+05:30",
+   "summary": "**Are you still managing your product backlog the old-fashioned way?** In 2026, AI is no longer just a buzzword; it is a strategic partner. If you want to stay ahead in product management, ask yourself: * Do you want to use AI to proactively identify new product opportunities?…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "[PAID]-AI Training for Product Owners (PSPO-AI)",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/agilewow/events/317733077/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -10495,6 +10492,48 @@
    "url": "https://luma.com/g3cvlkgs",
    "venue": "Sector 6",
    "where": "Sector 6, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-14",
+   "host": "Lead With Tech Meetup Group",
+   "id": "meetup:317618283",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event",
+    "swag"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-14T18:00:00+05:30",
+   "summary": "Development agents for code generation, review, and refactoring Testing agents that write and maintain test suites CI/CD agents that automate your deployment pipeline A project structure with best practices baked in from Day 1 **✅ What's included** * A 2 Hour 6 PM IST – 8:30 PM…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Hands-on Workshop: Agentic Development — Build with AI Agents",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://www.meetup.com/lead-with-tech-meetup-group/events/317618283/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -10804,6 +10843,52 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-15T00:00:05+05:30",
+   "filling": false,
+   "first_seen": "2026-11-11",
+   "host": "Droidecks",
+   "id": "unstop:1786652",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Droidecks",
+   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
+   "ppi": false,
+   "prize_inr": 200000,
+   "reasons": [
+    "internship/PPO offer",
+    "₹2,00,000 prize pool",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-15T00:00:05+05:30",
+   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
+   "score": 125.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "HIGH",
+   "title": "VYTRON'26 Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
+    "Web3 & Blockchain",
+    "Cybersecurity"
+   ],
+   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-01-30T12:00:00+05:30",
    "filling": false,
    "first_seen": "2026-11-14",
@@ -10862,7 +10947,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (10 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -11871,7 +11956,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (14 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12353,49 +12438,6 @@
   },
   {
    "archived": false,
-   "area": "",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-19T09:00:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-13",
-   "host": "Khushi Trivedi",
-   "id": "luma:evt-tmlWNJoyzyZF2mT",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Khushi Trivedi, Ram Iyengar, CleanStart",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T05:00:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Future Of Open Source Security In An AI-dominated World",
-   "topics": [
-    "AI & Agents",
-    "Cybersecurity",
-    "Open Source"
-   ],
-   "url": "https://luma.com/vby9eesg",
-   "venue": "",
-   "where": "Bengaluru"
-  },
-  {
-   "archived": false,
    "area": "HSR Layout",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -12437,6 +12479,49 @@
    "url": "https://luma.com/browse-h1l9",
    "venue": "UrbanVault HSR Layout 477",
    "where": "UrbanVault HSR Layout 477, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-19T09:00:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "Khushi Trivedi",
+   "id": "luma:evt-tmlWNJoyzyZF2mT",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Khushi Trivedi, Ram Iyengar, CleanStart",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T05:00:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Future Of Open Source Security In An AI-dominated World",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity",
+    "Open Source"
+   ],
+   "url": "https://luma.com/vby9eesg",
+   "venue": "",
+   "where": "Bengaluru"
   },
   {
    "archived": false,
@@ -12648,47 +12733,6 @@
   },
   {
    "archived": false,
-   "area": "HSR Layout",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-19T12:30:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-12",
-   "host": "Aditi Bhatnagar",
-   "id": "luma:evt-oFnefWBjRFhuUS9",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Aditi Bhatnagar, Ayush",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T10:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Caffeinated Hours | Security Circle",
-   "topics": [
-    "Cybersecurity"
-   ],
-   "url": "https://luma.com/tpvbpmjx",
-   "venue": "HSR Layout",
-   "where": "HSR Layout, Bengaluru"
-  },
-  {
-   "archived": false,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -12733,6 +12777,47 @@
    "area": "HSR Layout",
    "category": "Other events",
    "city": "Bengaluru",
+   "end": "2026-12-19T12:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-12",
+   "host": "Aditi Bhatnagar",
+   "id": "luma:evt-oFnefWBjRFhuUS9",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Aditi Bhatnagar, Ayush",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T10:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Caffeinated Hours | Security Circle",
+   "topics": [
+    "Cybersecurity"
+   ],
+   "url": "https://luma.com/tpvbpmjx",
+   "venue": "HSR Layout",
+   "where": "HSR Layout, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "HSR Layout",
+   "category": "Other events",
+   "city": "Bengaluru",
    "end": "2026-12-19T16:00:00+00:00",
    "filling": true,
    "first_seen": "2026-12-13",
@@ -12746,7 +12831,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (18 spots left)"
+    "filling fast (17 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12768,48 +12853,6 @@
    "url": "https://luma.com/xgwkct7n",
    "venue": "HSR Layout",
    "where": "HSR Layout, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2026-12-19T14:30:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-13",
-   "host": "JOIN WITH FOUNDERS",
-   "id": "luma:evt-Ofj6TotOJYnhk1G",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "JOIN WITH FOUNDERS, JOIN WITH FOUNDERS",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T12:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "AI Builders Night · Join With Founders",
-   "topics": [
-    "AI & Agents",
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/lae7gzfc",
-   "venue": "873, 28th Main Rd",
-   "where": "873, Bengaluru"
   },
   {
    "archived": false,
@@ -12852,6 +12895,48 @@
    "url": "https://luma.com/mj2my4e8",
    "venue": "Enzyme HSR 22 - Flexible Office Space Solutions in HSR Layout",
    "where": "Enzyme HSR 22 - Flexible Office Space Solutions in HSR Layout, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-19T14:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "JOIN WITH FOUNDERS",
+   "id": "luma:evt-Ofj6TotOJYnhk1G",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "JOIN WITH FOUNDERS, JOIN WITH FOUNDERS",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI Builders Night · Join With Founders",
+   "topics": [
+    "AI & Agents",
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/lae7gzfc",
+   "venue": "873, 28th Main Rd",
+   "where": "873, Bengaluru"
   },
   {
    "archived": false,
@@ -12933,6 +13018,47 @@
    "title": "Collzap College Fest'26 (Hackathon)",
    "topics": [],
    "url": "https://unstop.com/hackathons/collzap-college-fest26-hackathon-collzap-college-fest26-collzap-1821495",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-14",
+   "host": "Indo-Japan Kai",
+   "id": "meetup:316455880",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-20T11:00:00+05:30",
+   "summary": "**Namaste & Konnichiwa! 🇮🇳🇯🇵** Every month, at 11am IST on the third Sunday we hold our monthly meetup for IJK (Indo-Japan Kai). And if you wish to contribute to the topic of the month please suggest the topic in the IJK Lounge channel on our WhatsApp Community. **Topic for…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Visas, End to End: Work, Student, Startup & Family | Indo-Japan Kai | Dec 2026",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/indo-japan-kai/events/316455880/",
    "venue": "",
    "where": "Online"
   },
@@ -13058,6 +13184,51 @@
     "Climate & Health"
    ],
    "url": "https://unstop.com/hackathons/adaptics-open-innovation-hackathon-makers-need-more-mnm-1823604",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-02-06T18:36:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-14",
+   "host": "Shree Venkateshwara Hi-Tech Engineering College",
+   "id": "unstop:1860794",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Shree Venkateshwara Hi-Tech Engineering College",
+   "perks": "Winner Certificate",
+   "ppi": false,
+   "prize_inr": 175000,
+   "reasons": [
+    "₹1,75,000 prize pool",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-20T23:53:13+05:30",
+   "rounds": "The solution should support multilingual health assistance, preliminary symptom assessment, emergency alerts, medical record management and connectivity with healthcare professionals while protecting patient privacy.",
+   "score": 118.8,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "HACKTRON 2026 – Global AI & Innovation Hackathon Engineer the Extraordinary. About the Hackathon HACKTRON 2026 is a global hackathon bringing together students, developers, innovators and technology enthusiasts to solve real-world challenges through cutting-edge technology.…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "Hacktron 2026",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity",
+    "Climate & Health",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/hacktron-2026-shree-venkateshwara-hi-tech-engineering-college-1860794",
    "venue": "",
    "where": "Online"
   },
@@ -17191,15 +17362,15 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-13T18:17:40+00:00",
+ "last_usable": "2026-12-13T23:15:19+00:00",
  "stats": {
   "active_events": 228,
-  "avg_prize_inr": 370061,
-  "hackathons": 165,
+  "avg_prize_inr": 372248,
+  "hackathons": 162,
   "office_visits": 4,
   "organizers": 178,
-  "total_events": 412,
-  "total_prize_inr": 28124703
+  "total_events": 416,
+  "total_prize_inr": 28290903
  },
  "usd_inr": 88,
  "version": 1
