@@ -648,7 +648,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-12T23:59:00+05:30",
+   "end": "2026-12-14T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-04",
    "host": "Creators AI",
@@ -664,7 +664,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-12T23:59:00+05:30",
+   "reg_deadline": "2026-12-14T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -1677,7 +1677,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-12T23:59:00+05:30",
+   "end": "2026-12-14T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-04",
    "host": "Hackspire AI",
@@ -1693,7 +1693,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-12T23:59:00+05:30",
+   "reg_deadline": "2026-12-14T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -4284,7 +4284,49 @@
    "where": "All In Capital, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-05T14:00:00+00:00",
+   "filling": false,
+   "first_seen": "2026-11-30",
+   "host": "The Ecosystem Community",
+   "id": "luma:evt-4ANIlwRxQCzqltG",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "The Ecosystem Community, Rishav Agarwal",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-05T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Founder's Office & EIR | Meetup - Bengaluru",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/tdjx9hdi",
+   "venue": "Parangi Palaya",
+   "where": "Parangi Palaya, Bengaluru"
+  },
+  {
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -4326,48 +4368,6 @@
    "url": "https://unstop.com/hackathons/agentx-ai-academia-1824377",
    "venue": "",
    "where": "Online"
-  },
-  {
-   "archived": true,
-   "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2026-12-05T14:00:00+00:00",
-   "filling": false,
-   "first_seen": "2026-11-30",
-   "host": "The Ecosystem Community",
-   "id": "luma:evt-4ANIlwRxQCzqltG",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "The Ecosystem Community, Rishav Agarwal",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-05T12:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Founder's Office & EIR | Meetup - Bengaluru",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/tdjx9hdi",
-   "venue": "Parangi Palaya",
-   "where": "Parangi Palaya, Bengaluru"
   },
   {
    "archived": true,
@@ -4704,7 +4704,7 @@
    "where": "Founder Startup House Bangalore, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -4789,7 +4789,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -4831,7 +4831,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
@@ -4873,7 +4873,7 @@
    "where": "Nirguna Mandir Layout, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "Greater Noida",
@@ -4916,7 +4916,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -4939,7 +4939,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "meetup",
    "sources": [
     "meetup"
@@ -4958,7 +4958,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -10417,6 +10417,47 @@
   {
    "archived": false,
    "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-14T11:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "OpenAI Student Collective at Alliance University",
+   "id": "luma:evt-fEdSIIgQNy6fqWB",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "OpenAI Student Collective at Alliance University, Ansh Raj",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-14T08:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "ByteBound | AI & the Mystery Coding Challenge",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/gcawftnm",
+   "venue": "Alliance University",
+   "where": "Alliance University, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-14T12:30:00+00:00",
@@ -10809,7 +10850,7 @@
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-15T14:00:00+00:00",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-13",
    "host": "Merstra Foundation",
    "id": "luma:evt-NcbDvM5lCnHnKxm",
@@ -10821,11 +10862,11 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 105.0,
    "sold_out": false,
    "source": "luma",
    "sources": [
@@ -10835,7 +10876,7 @@
    "summary": "",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "scaleupCIRCUIT Bengaluru: No Agenda Founders Meetup",
    "topics": [
     "Startups & Founders"
@@ -11147,50 +11188,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-23T18:37:00+05:30",
-   "filling": false,
-   "first_seen": "2026-12-02",
-   "host": "Ofpeople Foundation",
-   "id": "unstop:1840412",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Ofpeople Foundation",
-   "perks": "Winner certificate and featured on OfEd and LinkedIn / Certificate and featured on OfEd / Special prize for the best agent that works in Tamil or another Indian language / Special prize for the agent with the strongest social impact",
-   "ppi": false,
-   "prize_inr": 25000,
-   "reasons": [
-    "hackathon, ₹25,000 prizes",
-    "team 1–4"
-   ],
-   "reg_deadline": "2026-12-16T00:00:00+05:30",
-   "rounds": "Rounds Round 1 – Idea (13–16 Dec): Submit a one-page approach and your agent design. About 100 teams are shortlisted on 17 Dec. Round 2 – Build (18 Dec, 6 PM to 20 Dec, 6 PM): 48 hours to build on OfEd (ofed.app). Round 3 – Finale (22 Dec, 6 PM, online): The top 10 teams demo live to the jury.",
-   "score": 11.2,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Anyone can demo an AI agent once. Engineers prove it works, with data and evals. This hackathon is about building an agent and measuring it. This is a free, fully online national hackathon by OfEd, an initiative of OfPeople Foundation, a non-profit. Teams pick one real problem…",
-   "team_max": 4,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation – Build and Measure AI Agents",
-   "topics": [
-    "AI & Agents",
-    "Climate & Health",
-    "Data & Analytics"
-   ],
-   "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-18T19:30:00+00:00",
    "filling": false,
    "first_seen": "2026-11-30",
@@ -11269,6 +11266,50 @@
    "url": "https://unstop.com/hackathons/codeunited-india-national-hackathon-hackwithpune-1817749",
    "venue": "",
    "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "Whitefield",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "AWS SBG at Gopalan College of Engineering and Management",
+   "id": "meetup:317761057",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-16T13:30:00+05:30",
+   "summary": "AWS CLOUD EXPLORER Explore Cloud Computing. Discover Real-World Applications. Join us for an interactive learning session introducing Amazon Web Services (AWS) and the world of cloud computing. The session includes a quick AWS quiz, an introduction to AWS fundamentals and key…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AWS CLOUD EXPLORER",
+   "topics": [
+    "Cloud & DevOps",
+    "Climate & Health",
+    "Web & Mobile",
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/aws-sbg-at-gopalan-college-of-engineering-and-management/events/317761057/",
+   "venue": "Gopalan College of Engineering and Management, Whitefield",
+   "where": "Gopalan College of Engineering and Management, Bengaluru"
   },
   {
    "archived": false,
@@ -11495,7 +11536,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (22 spots left)"
+    "filling fast (13 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -11830,7 +11871,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (16 spots left)"
+    "filling fast (14 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12039,12 +12080,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -12354,6 +12396,50 @@
   },
   {
    "archived": false,
+   "area": "HSR Layout",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-19T08:00:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "BrowserStack QA Virtual Meetups",
+   "id": "luma:evt-LH2Iiaum0C7Ulfi",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "BrowserStack QA Virtual Meetups",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma",
+    "meetup"
+   ],
+   "start": "2026-12-19T05:00:00+00:00",
+   "summary": "**The software testing world is moving faster than shift-left can keep up with.** Automating more tests, earlier, is no longer enough. Quality and security need to become part of how software is designed, developed and delivered. Join us for a practical session on building an…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "BrowserStack QA Meetup Bengaluru: Beyond Shift-Left - AI-Driven Quality and Security",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity",
+    "Design & Product"
+   ],
+   "url": "https://luma.com/browse-h1l9",
+   "venue": "UrbanVault HSR Layout 477",
+   "where": "UrbanVault HSR Layout 477, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -12430,8 +12516,9 @@
    "title": "Inflight Continuum 1.0",
    "topics": [
     "AI & Agents",
-    "Fintech",
-    "Data & Analytics"
+    "Data & Analytics",
+    "Design & Product",
+    "Startups & Founders"
    ],
    "url": "https://www.meetup.com/data-ai-forum/events/317669016/",
    "venue": "43 Workspace, 232, 9th Main Rd, HRBR Layout 1st Block, 1st Block, Kalyan Nagar, Bengaluru, Karnataka 560043, India",
@@ -12519,6 +12606,48 @@
   },
   {
    "archived": false,
+   "area": "Indiranagar",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-19T11:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "The AI Collective",
+   "id": "luma:evt-kpJ95M8remQw5DE",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "The AI Collective, The AI Collective, Women in Product Marketing™",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T08:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "A Very Merry 3D Christmas",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://luma.com/aic-christmas",
+   "venue": "Indiranagar",
+   "where": "Indiranagar, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "HSR Layout",
    "category": "Other events",
    "city": "Bengaluru",
@@ -12560,6 +12689,47 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-19T13:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "Claude Community Events",
+   "id": "luma:evt-UAuXgaptoqYGH8G",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Claude Community Events, Sumeet G Doshi",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T10:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Bangalore | Claude for Everyone",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/claude-Bangalore",
+   "venue": "South",
+   "where": "South, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "HSR Layout",
    "category": "Other events",
    "city": "Bengaluru",
@@ -12571,7 +12741,7 @@
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "Breakathon, Ragesh Nair",
+   "org": "Breakathon, Raaga",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -12598,6 +12768,90 @@
    "url": "https://luma.com/xgwkct7n",
    "venue": "HSR Layout",
    "where": "HSR Layout, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-19T14:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "JOIN WITH FOUNDERS",
+   "id": "luma:evt-Ofj6TotOJYnhk1G",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "JOIN WITH FOUNDERS, JOIN WITH FOUNDERS",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI Builders Night · Join With Founders",
+   "topics": [
+    "AI & Agents",
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/lae7gzfc",
+   "venue": "873, 28th Main Rd",
+   "where": "873, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "HSR Layout",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-19T14:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "openhour",
+   "id": "luma:evt-5rISWxkSBr2h1bC",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "openhour, Avinash Pinto",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI, SaaS & Deeptech Founders Meetup",
+   "topics": [
+    "AI & Agents",
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/mj2my4e8",
+   "venue": "Enzyme HSR 22 - Flexible Office Space Solutions in HSR Layout",
+   "where": "Enzyme HSR 22 - Flexible Office Space Solutions in HSR Layout, Bengaluru"
   },
   {
    "archived": false,
@@ -13161,7 +13415,7 @@
     "team 1–4"
    ],
    "reg_deadline": "2026-12-23T13:00:00+05:30",
-   "rounds": "Process Register for the event, join the official communication group and complete every announced round. Qualified participants will receive the instructions and submission details for the next stage.",
+   "rounds": "Process Register for the event, join the official communication group and complete every announced round. Qualified participants will receive the instructions and submission details for the next stage. Teams selected for Round 3 pay a participation fee of ₹399 per team. Registration and Rounds 1 and 2 remain free; the fee applies only once your team is selected for Round 3.",
    "score": 110.0,
    "sold_out": false,
    "source": "unstop",
@@ -13535,7 +13789,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-01-08T21:31:00+05:30",
+   "end": "2027-01-08T21:32:00+05:30",
    "filling": false,
    "first_seen": "2026-12-12",
    "host": "Pragati university",
@@ -13592,7 +13846,7 @@
     "team 1–4"
    ],
    "reg_deadline": "2026-12-25T06:06:26+05:30",
-   "rounds": "A participant must complete the hackathon and make a valid final submission to receive a verifiable digital certificate. Registration alone will not qualify a participant for a certificate.",
+   "rounds": "A participant must complete the hackathon and make a valid final submission to receive a verifiable digital certificate. Registration alone will not qualify a participant for a certificate. Teams selected for Round 3 pay a participation fee of ₹399 per team. Registration and Rounds 1 and 2 remain free; the fee applies only once your team is selected for Round 3.",
    "score": 110.0,
    "sold_out": false,
    "source": "unstop",
@@ -13834,6 +14088,47 @@
   {
    "archived": false,
    "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "JSLovers-Bengaluru",
+   "id": "meetup:317809375",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-26T08:00:00+05:30",
+   "summary": "Let's take a break from our screens and spend a fun morning outdoors! 🌿 As we get ready to welcome 2027, **AWS User Group Bangalore** and **JS Lovers Bangalore** are coming together for a different kind of community meetup - **The Builders' Day Out!** This time, we're swapping…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "The Builders' Day Out 🍃",
+   "topics": [
+    "Cloud & DevOps"
+   ],
+   "url": "https://www.meetup.com/jslovers-bengaluru/events/317809375/",
+   "venue": "Cubbon Park, Nunegundlapalli, Ambedkar Veedhi, Bengaluru, Karnataka 560001, India",
+   "where": "Cubbon Park, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "Cochin",
    "end": "2027-02-14T23:59:00+05:30",
@@ -13937,7 +14232,7 @@
     "team 1–4"
    ],
    "reg_deadline": "2026-12-28T10:00:39+05:30",
-   "rounds": "Process Register for the event, join the official communication group and complete every announced round. Qualified participants will receive the instructions and submission details for the next stage.",
+   "rounds": "Process Register for the event, join the official communication group and complete every announced round. Qualified participants will receive the instructions and submission details for the next stage. Teams selected for Round 3 pay a participation fee of ₹399 per team. Registration and Rounds 1 and 2 remain free; the fee applies only once your team is selected for Round 3.",
    "score": 110.0,
    "sold_out": false,
    "source": "unstop",
@@ -15369,19 +15664,21 @@
    "end": "2027-01-09T08:00:00+00:00",
    "filling": false,
    "first_seen": "2026-11-30",
-   "host": "",
+   "host": "AI Garage 🇮🇳",
    "id": "luma:evt-m5FQuTffDaTSU3h",
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "",
+   "org": "AI Garage 🇮🇳, AI Garage, Shubham Mittal, Shipraa Shreyaa",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
-   "reasons": [],
+   "reasons": [
+    "tech event in Bangalore"
+   ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 0.0,
+   "score": 5.0,
    "sold_out": false,
    "source": "luma",
    "sources": [
@@ -15662,6 +15959,84 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Office visits",
+   "city": "Bengaluru",
+   "end": "2027-01-13T11:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "NVIDIA",
+   "id": "luma:evt-hMFxPIMzgex30WE",
+   "kind": "event",
+   "mode": "offline",
+   "office": true,
+   "org": "NVIDIA, Kavita Aroor",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "organised by NVIDIA"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 125.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-13T03:00:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Build-A-Claw: Bangalore",
+   "topics": [],
+   "url": "https://luma.com/mysa6bo6",
+   "venue": "",
+   "where": "Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bangalore & Hybrid",
+   "end": "2027-01-16T00:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "The Fifth Elephant",
+   "id": "hasgeek:fifthelephant/ai-and-safety-workshop",
+   "kind": "event",
+   "mode": "hybrid",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "hasgeek",
+   "sources": [
+    "hasgeek"
+   ],
+   "start": "2027-01-15T00:00:00+05:30",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Testing Safety in Open Models: Trace refusal behaviour, measure model responses, and strengthen safeguards",
+   "topics": [],
+   "url": "https://hasgeek.com/fifthelephant/ai-and-safety-workshop/",
+   "venue": "Lossfunk, Bengaluru",
+   "where": "Lossfunk, Bangalore & Hybrid (hybrid)"
+  },
+  {
+   "archived": false,
    "area": "Whitefield",
    "category": "Office visits",
    "city": "Bengaluru",
@@ -15701,6 +16076,47 @@
    "url": "https://www.meetup.com/ksug-in/events/316324557/",
    "venue": "Hewlett Packard Enterprise, IWF Campus, White Field, IWF Campus - Bengaluru Survey.No.192, Whitefield Main Rd, B Narayanapura, Mahadevapura, Bengaluru, Karnataka 560016",
    "where": "Hewlett Packard Enterprise, Bengaluru (hybrid)"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2027-01-16T12:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "Women in Product Marketing™",
+   "id": "luma:evt-WvKqz41eXCujIP4",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Women in Product Marketing™, Ashkar Gomez",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-16T10:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Beyond the Launch: The New Rules of Fintech",
+   "topics": [
+    "Fintech"
+   ],
+   "url": "https://luma.com/r48q4msm",
+   "venue": "Sanctuary Creative Studio",
+   "where": "Sanctuary Creative Studio, Bengaluru"
   },
   {
    "archived": false,
@@ -15750,12 +16166,98 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-27T23:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-02",
+   "host": "Ofpeople Foundation",
+   "id": "unstop:1840412",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Ofpeople Foundation",
+   "perks": "Winner certificate and featured on OfEd and LinkedIn / Certificate and featured on OfEd / Special prize for the best agent that works in Tamil or another Indian language / Special prize for the agent with the strongest social impact",
+   "ppi": false,
+   "prize_inr": 25000,
+   "reasons": [
+    "hackathon, ₹25,000 prizes",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-01-18T00:00:00+05:30",
+   "rounds": "Rounds Round 1 – Idea (until 18 Jan; kickoff on YouTube Live on 11 Jan): Submit a one-page approach and your agent design. About 100 teams are shortlisted for the build. Round 2 – Build (22 Jan, 6 PM to 24 Jan, 6 PM): 48 hours to build on OfEd (ofed.app). Round 3 – Finale (27 Jan, 6 PM, online): The top 10 teams demo live to the jury. Results: 27 Jan, at the finale.",
+   "score": 11.2,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Anyone can demo an AI agent once. Engineers prove it works, with data and evals. This hackathon is about building an agent and measuring it. This is a free, fully online national hackathon by OfEd, an initiative of OfPeople Foundation, a non-profit. Teams pick one real problem…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "OfEd Agent Engineering Hackathon 2027: Data, Evals & Optimisation – Build and Measure AI Agents",
+   "topics": [
+    "AI & Agents",
+    "Climate & Health",
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-19T17:28:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "HiDevs",
+   "id": "unstop:1856898",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "HiDevs",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–2"
+   ],
+   "reg_deadline": "2027-01-19T17:28:00+05:30",
+   "rounds": "Join the WhatsApp group for kickoff reminders, mentor sessions and deadlines Bengaluru : https://chat.whatsapp.com/JqEhccjAt862YM88gycSFx Join the WhatsApp group for kickoff reminders, mentor sessions and deadlines Pune : https://chat.whatsapp.com/KJOykyiyEvWKVuvmrb42mi Join the WhatsApp group for kickoff reminders, mentor sessions and deadlines Indore : https://chat.whatsapp.com/HQtAjk89XRnEQiPK6uUUDl Registration and platform submission open by Monday on HiDevs: https://app.hidevs.xyz/hackatho",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Join the WhatsApp group for kickoff reminders, mentor sessions and deadlines Bengaluru : https://chat.whatsapp.com/JqEhccjAt862YM88gycSFx Join the WhatsApp group for kickoff reminders, mentor sessions and deadlines Pune : https://chat.whatsapp.com/KJOykyiyEvWKVuvmrb42mi Join…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Moss Inference Hackathon (Bengaluru Edition): Build Sub-200ms AI Agents.",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://unstop.com/hackathons/moss-inference-hackathon-bengaluru-edition-build-sub-200ms-ai-agents-moss-inference-hackathon-blr-hidevs-1856898",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bangalore & hybrid",
    "end": "2027-01-24T00:00:00+05:30",
    "filling": false,
    "first_seen": "2026-11-19",
-   "host": "The Fifth Elephant",
+   "host": "fifthelephant",
    "id": "hasgeek:fifthelephant/winter-2027",
    "kind": "event",
    "mode": "hybrid",
@@ -16689,14 +17191,14 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-13T07:47:57+00:00",
+ "last_usable": "2026-12-13T18:17:40+00:00",
  "stats": {
-  "active_events": 223,
+  "active_events": 228,
   "avg_prize_inr": 370061,
-  "hackathons": 162,
-  "office_visits": 3,
-  "organizers": 173,
-  "total_events": 400,
+  "hackathons": 165,
+  "office_visits": 4,
+  "organizers": 178,
+  "total_events": 412,
   "total_prize_inr": 28124703
  },
  "usd_inr": 88,
