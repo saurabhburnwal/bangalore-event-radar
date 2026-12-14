@@ -22,6 +22,48 @@
    "archived": false,
    "area": "",
    "category": "Online events",
+   "city": "Online",
+   "end": "2027-08-01T00:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-14",
+   "host": "fifthelephant",
+   "id": "hasgeek:fifthelephant/the-fifth-elephant-sponsorship-deck",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "hasgeek",
+   "sources": [
+    "hasgeek"
+   ],
+   "start": "2026-09-15T00:00:00+05:30",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "The Fifth Elephant Sponsorship Prospectus: Engage with data and AI practitioners",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics"
+   ],
+   "url": "https://hasgeek.com/fifthelephant/the-fifth-elephant-sponsorship-deck/",
+   "venue": "Online",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
    "city": "",
    "end": "2027-06-26T23:59:00+05:30",
    "filling": false,
@@ -5177,7 +5219,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -10082,48 +10124,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": null,
-   "filling": false,
-   "first_seen": "2026-12-13",
-   "host": "AI for Everyone Bengaluru | Beginner to Expert · AumOS",
-   "id": "meetup:317480824",
-   "kind": "event",
-   "mode": "online",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "sources": [
-    "meetup"
-   ],
-   "start": "2026-12-13T14:30:00+05:30",
-   "summary": "A live, interactive AumOS session, open to everyone. Level: engineering / security / operations. **What you will do:** Understand how a tool-using workflow can fail and define explicit boundaries, tests and operator evidence. **Prerequisites:** Basic APIs or software workflow…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Make an agent safer to operate: permissions, tests and traces",
-   "topics": [
-    "AI & Agents",
-    "Cybersecurity"
-   ],
-   "url": "https://www.meetup.com/aumos-bengaluru-ai-builders-open-source/events/317480824/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-13T12:00:00+00:00",
@@ -10585,6 +10585,89 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-14",
+   "host": "AWS SBG at St Josephs College of Engineering and Technology",
+   "id": "meetup:317802901",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-14T19:00:00+05:30",
+   "summary": "What if learning AWS came with $579 worth of rewards? ☁️ AWS SBG SJCET presents CLOUD KICKOFF, an introductory session on the AWS Builder Center Student Rewards programme. Explore what you can unlock: 🎓 $449 \\| AWS Skill Builder Premium ☁️ $30 \\| AWS Credits 🏆 $100 \\|…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Cloud Kickoff",
+   "topics": [
+    "Cloud & DevOps"
+   ],
+   "url": "https://www.meetup.com/aws-sbg-at-st-josephs-college-engineering-technology-pailai/events/317802901/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "AI for Everyone Bengaluru | Beginner to Expert · AumOS",
+   "id": "meetup:317480824",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-14T20:30:00+05:30",
+   "summary": "A live, interactive AumOS session, open to everyone. Level: engineering / security / operations. **What you will do:** Understand how a tool-using workflow can fail and define explicit boundaries, tests and operator evidence. **Prerequisites:** Basic APIs or software workflow…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Make an agent safer to operate: permissions, tests and traces",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity"
+   ],
+   "url": "https://www.meetup.com/aumos-bengaluru-ai-builders-open-source/events/317480824/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-14T23:00:00+05:30",
    "filling": false,
    "first_seen": "2026-11-30",
@@ -10620,50 +10703,6 @@
     "Cybersecurity"
    ],
    "url": "https://unstop.com/hackathons/starlight-arena-ai-red-teaming-competition-starlight-arena-parsewave-ai-1824394",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2027-03-20T12:06:52+05:30",
-   "filling": false,
-   "first_seen": "2026-11-21",
-   "host": "Revat Crypto Fund",
-   "id": "unstop:1820715",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Revat Crypto Fund",
-   "perks": "",
-   "ppi": true,
-   "prize_inr": 110000,
-   "reasons": [
-    "internship/PPO offer",
-    "₹1,10,000 prize pool",
-    "team 1–3"
-   ],
-   "reg_deadline": "2026-12-14T23:59:36+05:30",
-   "rounds": "",
-   "score": 120.5,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "TAURAS – The Algorithmic Trading Hackathon Organised by Revat Crypto Fund Build. Optimise. Compete. Generate Alpha. TAURAS is a national-level algorithmic trading hackathon focused on developing quantitative trading strategies for cryptocurrency markets. It challenges…",
-   "team_max": 3,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "Tauras by Revat: Crypto Trading Hackathon | Prove Your Edge, Then Trade It Live",
-   "topics": [
-    "Web3 & Blockchain",
-    "Data & Analytics"
-   ],
-   "url": "https://unstop.com/hackathons/tauras-by-revat-crypto-trading-hackathon-prove-your-edge-then-trade-it-live-revat-crypto-fund-1820715",
    "venue": "",
    "where": "Online"
   },
@@ -10932,6 +10971,47 @@
   {
    "archived": false,
    "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-15T14:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "Together Fund",
+   "id": "luma:evt-tcj8R4eJLwdF1EB",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Together Fund, riffle, The Product Folks 🚀",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-15T11:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Beneath the interface: engineering and design at riffle",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://luma.com/dqq7kr35",
+   "venue": "Halasuru",
+   "where": "Halasuru, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-15T14:00:00+00:00",
@@ -10947,7 +11027,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (2 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -11010,47 +11090,6 @@
    "url": "https://luma.com/kdvp6tvi",
    "venue": "IKP EDEN",
    "where": "IKP EDEN, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-15T14:30:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-13",
-   "host": "Together Fund",
-   "id": "luma:evt-tcj8R4eJLwdF1EB",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Together Fund, riffle, The Product Folks 🚀",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-15T13:00:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Beneath the interface: engineering and design at riffle",
-   "topics": [
-    "Design & Product"
-   ],
-   "url": "https://luma.com/dqq7kr35",
-   "venue": "Halasuru",
-   "where": "Halasuru, Bengaluru"
   },
   {
    "archived": false,
@@ -11566,6 +11605,50 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-03-22T12:06:52+05:30",
+   "filling": false,
+   "first_seen": "2026-11-21",
+   "host": "Revat Crypto Fund",
+   "id": "unstop:1820715",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Revat Crypto Fund",
+   "perks": "",
+   "ppi": true,
+   "prize_inr": 110000,
+   "reasons": [
+    "internship/PPO offer",
+    "₹1,10,000 prize pool",
+    "team 1–3"
+   ],
+   "reg_deadline": "2026-12-16T23:59:36+05:30",
+   "rounds": "",
+   "score": 120.5,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "TAURAS – The Algorithmic Trading Hackathon Organised by Revat Crypto Fund Build. Optimise. Compete. Generate Alpha. TAURAS is a national-level algorithmic trading hackathon focused on developing quantitative trading strategies for cryptocurrency markets. It challenges…",
+   "team_max": 3,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "Tauras by Revat: Crypto Trading Hackathon | Prove Your Edge, Then Trade It Live",
+   "topics": [
+    "Web3 & Blockchain",
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/tauras-by-revat-crypto-trading-hackathon-prove-your-edge-then-trade-it-live-revat-crypto-fund-1820715",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-19T11:01:00+05:30",
    "filling": false,
    "first_seen": "2026-12-03",
@@ -11621,7 +11704,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (13 spots left)"
+    "filling fast (16 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -11643,6 +11726,47 @@
    "url": "https://luma.com/cmuyaju1",
    "venue": "HSR Layout",
    "where": "HSR Layout, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-17T14:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-14",
+   "host": "Jyoti Prabha",
+   "id": "luma:evt-DmHNoB257GXDAxE",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Jyoti Prabha, Ravi, Armature AI Labs",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-17T13:00:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "The Robotic Colloquium 2",
+   "topics": [
+    "Robotics & IoT"
+   ],
+   "url": "https://luma.com/5yg8s6bx",
+   "venue": "XP Robotics",
+   "where": "XP Robotics, Bengaluru"
   },
   {
    "archived": false,
@@ -11706,7 +11830,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (6 spots left)"
+    "filling fast (4 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12473,8 +12597,7 @@
    "title": "BrowserStack QA Meetup Bengaluru: Beyond Shift-Left - AI-Driven Quality and Security",
    "topics": [
     "AI & Agents",
-    "Cybersecurity",
-    "Design & Product"
+    "Cybersecurity"
    ],
    "url": "https://luma.com/browse-h1l9",
    "venue": "UrbanVault HSR Layout 477",
@@ -12691,6 +12814,45 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-19T15:00:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-14",
+   "host": "Natasha",
+   "id": "luma:evt-7B0GrEt5MRcrJgh",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Natasha",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T07:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "The hirist techground",
+   "topics": [],
+   "url": "https://luma.com/5a5y0igr",
+   "venue": "CONCEPT01",
+   "where": "CONCEPT01, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "Indiranagar",
    "category": "Other events",
    "city": "Bengaluru",
@@ -12749,12 +12911,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -12831,7 +12994,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (17 spots left)"
+    "filling fast (15 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13217,14 +13380,13 @@
     "unstop"
    ],
    "start": null,
-   "summary": "HACKTRON 2026 – Global AI & Innovation Hackathon Engineer the Extraordinary. About the Hackathon HACKTRON 2026 is a global hackathon bringing together students, developers, innovators and technology enthusiasts to solve real-world challenges through cutting-edge technology.…",
+   "summary": "HACKTRON 2026 – Global AI & Innovation Hackathon Engineer the Extraordinary. Join on WhatsApp group https://chat.whatsapp.com/CiNuqRcR3GX6orGMDCjilZ About the Hackathon HACKTRON 2026 is a global hackathon bringing together students, developers, innovators and technology…",
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
    "title": "Hacktron 2026",
    "topics": [
     "AI & Agents",
-    "Cybersecurity",
     "Climate & Health",
     "Design & Product"
    ],
@@ -13315,6 +13477,49 @@
     "Startups & Founders"
    ],
    "url": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-24T07:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-14",
+   "host": "National Institute of Technology Karnataka (NITK), Surathkal",
+   "id": "unstop:1861419",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "National Institute of Technology Karnataka (NITK), Surathkal",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–2"
+   ],
+   "reg_deadline": "2026-12-20T23:59:57+05:30",
+   "rounds": "Online Assessment An online assessment round will evaluate participants' technical understanding and problem-solving abilities. Shortlisted teams will advance to the hackathon. The 24-Hour Hackathon The grand finale!",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Event Dates: 18–24 December 2026 Organised by: IEEE Student Branch, NIT Karnataka, in association with the IEEE Bangalore Section. Get ready to innovate, engineer, and compete at ROBOTRIX, a nationwide robotics initiative bringing together some of the brightest engineering…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Robotrix - IEEE Hackathon",
+   "topics": [
+    "Robotics & IoT",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/robotrix-ieee-hackathon-nitk-surathkal-1861419",
    "venue": "",
    "where": "Online"
   },
@@ -14259,17 +14464,59 @@
   {
    "archived": false,
    "area": "",
-   "category": "Big-tech & networking",
+   "category": "Office visits",
    "city": "Bengaluru",
-   "end": null,
+   "end": "2026-12-26T05:00:00+00:00",
    "filling": false,
    "first_seen": "2026-12-13",
-   "host": "JSLovers-Bengaluru",
+   "host": "AWS UG BLR meet-ups",
    "id": "meetup:317809375",
    "kind": "event",
    "mode": "offline",
+   "office": true,
+   "org": "AWS UG BLR meet-ups, Avinash Shashikant Dalvi, Omshree Butani, Smile Gupta",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "organised by AWS"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 125.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma",
+    "meetup"
+   ],
+   "start": "2026-12-26T02:30:00+00:00",
+   "summary": "Let's take a break from our screens and spend a fun morning outdoors! 🌿 As we get ready to welcome 2027, **AWS User Group Bangalore** and **JS Lovers Bangalore** are coming together for a different kind of community meetup - **The Builders' Day Out!** This time, we're swapping…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "The Builders' Day Out 🍃",
+   "topics": [
+    "Cloud & DevOps"
+   ],
+   "url": "https://luma.com/6bm9qxrq",
+   "venue": "Cubbon Park Gate 1",
+   "where": "Cubbon Park Gate 1, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-27T12:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-14",
+   "host": "GAVS",
+   "id": "luma:evt-EgYLlXFwjQDjmAp",
+   "kind": "event",
+   "mode": "offline",
    "office": false,
-   "org": "",
+   "org": "GAVS, Gowtham Abhimanyu",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -14280,22 +14527,22 @@
    "rounds": "",
    "score": 5.0,
    "sold_out": false,
-   "source": "meetup",
+   "source": "luma",
    "sources": [
-    "meetup"
+    "luma"
    ],
-   "start": "2026-12-26T08:00:00+05:30",
-   "summary": "Let's take a break from our screens and spend a fun morning outdoors! 🌿 As we get ready to welcome 2027, **AWS User Group Bangalore** and **JS Lovers Bangalore** are coming together for a different kind of community meetup - **The Builders' Day Out!** This time, we're swapping…",
+   "start": "2026-12-26T04:30:00+00:00",
+   "summary": "",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
-   "title": "The Builders' Day Out 🍃",
+   "title": "GAVS Invitation to Startups: Join - Meet - Connect - Share",
    "topics": [
-    "Cloud & DevOps"
+    "Startups & Founders"
    ],
-   "url": "https://www.meetup.com/jslovers-bengaluru/events/317809375/",
-   "venue": "Cubbon Park, Nunegundlapalli, Ambedkar Veedhi, Bengaluru, Karnataka 560001, India",
-   "where": "Cubbon Park, Bengaluru"
+   "url": "https://luma.com/h9mbh0x9",
+   "venue": "Bangalore Palace",
+   "where": "Bangalore Palace, Bengaluru"
   },
   {
    "archived": false,
@@ -15294,7 +15541,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (8 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -15425,7 +15672,7 @@
     "solo only"
    ],
    "reg_deadline": "2027-01-03T00:00:00+05:30",
-   "rounds": "Key Details Registration: 13 December 2026 – 3 January 2027 Hackathon Date: Sunday, 3 January 2027 (results, and certificates on the same day) Mode: Online- totally free hackathon Participation: Individual only Format: Problem statement-based, 1 rounds Tech Stack: Open to all Pre-built projects: Not allowed Rounds Round 1: Build Your Project Problem statements are released on the day of the event. Round 2: Evaluation & Results Judges evaluate all submissions on innovation, technical implementati",
+   "rounds": "[ Join ] - https://chat.whatsapp.com/Dt87L7lU5SOBSfKDKuNS8s Key Details Registration: 13 December 2026 – 3 January 2027 Hackathon Date: Sunday, 3 January 2027 (results, and certificates on the same day) Mode: Online- totally free hackathon Participation: Individual only Format: Problem statement-based, 1 rounds Tech Stack: Open to all Pre-built projects: Not allowed Rounds Round 1: Build Your Project Problem statements are released on the day of the event. Round 2: Evaluation & Results Judges ev",
    "score": 10.7,
    "sold_out": false,
    "source": "unstop",
@@ -15439,7 +15686,6 @@
    "tier": "DIGEST",
    "title": "ASIA Hackathon",
    "topics": [
-    "AI & Agents",
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609",
@@ -17362,14 +17608,14 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-13T23:15:19+00:00",
+ "last_usable": "2026-12-14T10:53:00+00:00",
  "stats": {
-  "active_events": 228,
+  "active_events": 232,
   "avg_prize_inr": 372248,
   "hackathons": 162,
-  "office_visits": 4,
-  "organizers": 178,
-  "total_events": 416,
+  "office_visits": 5,
+  "organizers": 182,
+  "total_events": 422,
   "total_prize_inr": 28290903
  },
  "usd_inr": 88,
