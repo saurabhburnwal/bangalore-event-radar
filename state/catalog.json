@@ -690,7 +690,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-14T23:59:00+05:30",
+   "end": "2026-12-15T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-04",
    "host": "Creators AI",
@@ -706,7 +706,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-14T23:59:00+05:30",
+   "reg_deadline": "2026-12-15T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -1719,7 +1719,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-14T23:59:00+05:30",
+   "end": "2026-12-15T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-04",
    "host": "Hackspire AI",
@@ -1735,7 +1735,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-14T23:59:00+05:30",
+   "reg_deadline": "2026-12-15T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -3335,6 +3335,48 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-07T23:59:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-05",
+   "host": "GlushkovCompany",
+   "id": "devpost:32326",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "GlushkovCompany",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-07T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-05T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Gaming, Mobile",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Minimalist Hack",
+   "topics": [
+    "Web & Mobile"
+   ],
+   "url": "https://minimum-hack.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-06T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-11-30",
@@ -3370,48 +3412,6 @@
     "Web & Mobile"
    ],
    "url": "https://unstop.com/hackathons/oblivion-the-ultimate-capture-the-flag-ctf-competition-indian-institute-of-technology-iit-ropar-1770730",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": true,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-07T23:59:00+05:30",
-   "filling": false,
-   "first_seen": "2026-12-05",
-   "host": "GlushkovCompany",
-   "id": "devpost:32326",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "GlushkovCompany",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-07T23:59:00+05:30",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devpost",
-   "sources": [
-    "devpost"
-   ],
-   "start": "2026-12-05T00:00:00+05:30",
-   "summary": "Themes: Beginner Friendly, Gaming, Mobile",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Minimalist Hack",
-   "topics": [
-    "Web & Mobile"
-   ],
-   "url": "https://minimum-hack.devpost.com/",
    "venue": "",
    "where": "Online"
   },
@@ -5562,7 +5562,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -5585,7 +5585,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -5686,7 +5686,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -10670,48 +10670,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-02-21T00:54:00+05:30",
-   "filling": false,
-   "first_seen": "2026-12-04",
-   "host": "Pune Institute Of Computer Technology (PICT) Pune",
-   "id": "unstop:1842625",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Pune Institute Of Computer Technology (PICT) Pune",
-   "perks": "total prize pool",
-   "ppi": false,
-   "prize_inr": 350000,
-   "reasons": [
-    "₹3,50,000 prize pool",
-    "team 1–6"
-   ],
-   "reg_deadline": "2026-12-15T00:00:00+05:30",
-   "rounds": "Exciting Competition Format: With ₹3.5+ lakh in prizes and three high-energy stages — from idea submission to a 24-hour on-site grand finale — TechFiesta '27 is more than just a hackathon.",
-   "score": 127.5,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Note: Only registrations completed through our official website will be considered valid for TechFiesta’27. Official website : TechFiesta 2027 | Annual Hackathon by PICT College TechFiesta is the flagship international hackathon of Pune Institute of Computer Technology (PICT)…",
-   "team_max": 6,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "TechFiesta'27",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://unstop.com/hackathons/techfiesta27-pune-institute-of-computer-technology-pict-pune-1842625",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-16T18:29:00+00:00",
    "filling": false,
    "first_seen": "2026-12-13",
@@ -10886,48 +10844,6 @@
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
-   "end": "2026-12-15T11:30:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-13",
-   "host": "OpenAI Student Collective at Alliance University",
-   "id": "luma:evt-fEdSIIgQNy6fqWB",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "OpenAI Student Collective at Alliance University, Ansh Raj, Satyasundar",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-15T08:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "[Postponed] ByteBound | AI & the Mystery Coding Challenge",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/gcawftnm",
-   "venue": "Alliance University",
-   "where": "Alliance University, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Other events",
-   "city": "Bengaluru",
    "end": "2026-12-15T14:30:00+00:00",
    "filling": false,
    "first_seen": "2026-12-13",
@@ -10970,7 +10886,7 @@
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-15T14:00:00+00:00",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-13",
    "host": "Merstra Foundation",
    "id": "luma:evt-NcbDvM5lCnHnKxm",
@@ -10982,12 +10898,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (3 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -10996,7 +10913,7 @@
    "summary": "",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "scaleupCIRCUIT Bengaluru: No Agenda Founders Meetup",
    "topics": [
     "Startups & Founders"
@@ -11051,6 +10968,47 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-15",
+   "host": "MoonBrain: Build a Second Income with AI",
+   "id": "meetup:316676876",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-15T17:00:00+04:00",
+   "summary": "One hour, online, every two weeks. In this session: I show the AI setup that sorts my mail, turns messages into a task list and drafts the replies, running on my own laptop with Obsidian and Claude. You see what it handles now and where it went wrong first. Then your questions…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "MoonBrain Online Hour: build your own AI office assistant",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://www.meetup.com/moonlighters-build-a-second-income-with-ai/events/316676876/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-01-06T17:00:00+05:30",
    "filling": false,
    "first_seen": "2026-11-30",
@@ -11096,6 +11054,48 @@
    "city": "",
    "end": null,
    "filling": false,
+   "first_seen": "2026-12-15",
+   "host": "AI Engineering Lab – Bengaluru",
+   "id": "meetup:317745169",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-15T20:30:00+05:30",
+   "summary": "In this free, hands-on workshop, we will explore **Function Calling and Tool Calling**, two closely related concepts that form the foundation of modern AI applications and AI agents. Instead of relying on AI frameworks, we will build a working application from scratch using…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI Function Calling & Tool Calling: Build AI That Takes Action",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/ai-engineering-lab-bengaluru/events/317745169/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "filling": false,
    "first_seen": "2026-12-12",
    "host": "Microsoft Reactor Bengaluru",
    "id": "meetup:317792368",
@@ -11127,6 +11127,48 @@
     "Design & Product"
    ],
    "url": "https://www.meetup.com/microsoft-reactor-bengaluru/events/317792368/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-02-21T00:54:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-04",
+   "host": "Pune Institute Of Computer Technology (PICT) Pune",
+   "id": "unstop:1842625",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Pune Institute Of Computer Technology (PICT) Pune",
+   "perks": "total prize pool",
+   "ppi": false,
+   "prize_inr": 350000,
+   "reasons": [
+    "₹3,50,000 prize pool",
+    "team 1–6"
+   ],
+   "reg_deadline": "2026-12-15T23:59:00+05:30",
+   "rounds": "Exciting Competition Format: With ₹3.5+ lakh in prizes and three high-energy stages — from idea submission to a 24-hour on-site grand finale — TechFiesta '27 is more than just a hackathon.",
+   "score": 127.5,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Note: Only registrations completed through our official website will be considered valid for TechFiesta’27. Official website : TechFiesta 2027 | Annual Hackathon by PICT College TechFiesta is the flagship international hackathon of Pune Institute of Computer Technology (PICT)…",
+   "team_max": 6,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "TechFiesta'27",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://unstop.com/hackathons/techfiesta27-pune-institute-of-computer-technology-pict-pune-1842625",
    "venue": "",
    "where": "Online"
   },
@@ -11690,6 +11732,48 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-17T11:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "host": "OpenAI Student Collective at Alliance University",
+   "id": "luma:evt-fEdSIIgQNy6fqWB",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "OpenAI Student Collective at Alliance University, Ansh Raj, Satyasundar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": true,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-17T08:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "[Postponed] ByteBound | AI & the Mystery Coding Challenge",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/gcawftnm",
+   "venue": "Alliance University",
+   "where": "Alliance University, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "HSR Layout",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -11706,7 +11790,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -11811,6 +11895,49 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/codewarriors-india-2026-national-hackathon-buildx-1817737",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-22T09:45:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-15",
+   "host": "Neta ji shuabsh university of technology",
+   "id": "unstop:1864183",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Neta ji shuabsh university of technology",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–2"
+   ],
+   "reg_deadline": "2026-12-18T00:00:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Get ready for 24 hours of creativity, coding, collaboration, and innovation! This hackathon invites passionate students, aspiring data scientists, and technology enthusiasts to come together and solve real-world challenges using the power of Data Science, Artificial…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "HackTheData",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/hackthedata-neta-ji-shuabsh-university-of-technology-1864183",
    "venue": "",
    "where": "Online"
   },
@@ -12104,6 +12231,45 @@
    "url": "https://luma.com/erzjbksy",
    "venue": "Indira Nagar 1st Stage",
    "where": "Indira Nagar 1st Stage, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "Indiranagar",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-18T14:00:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-15",
+   "host": "Java Capital",
+   "id": "luma:evt-10pJiChS6fyS0sZ",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Java Capital, Kritik Rajgaria",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-18T13:00:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Deep-Tech Fridays by Java Capital",
+   "topics": [],
+   "url": "https://luma.com/buzot6mz",
+   "venue": "BHIVE Platinum 100ft Road, Indiranagar",
+   "where": "BHIVE Platinum 100ft Road, Bengaluru"
   },
   {
    "archived": false,
@@ -12453,7 +12619,7 @@
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "Harness, Pritesh, Harness",
+   "org": "Harness, Pritesh, Harness, Teja Kummarikuntla",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -13188,6 +13354,88 @@
   },
   {
    "archived": false,
+   "area": "HSR Layout",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-19T14:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-15",
+   "host": "eChai Ventures",
+   "id": "luma:evt-HTynFqAqwhMVtPN",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "eChai Ventures, eChai Ventures",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Bengaluru Startup Meetup : HSR Edition",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/zotm66te",
+   "venue": "UrbanVault HSR Layout 477",
+   "where": "UrbanVault HSR Layout 477, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-19T14:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-15",
+   "host": "eChai Ventures",
+   "id": "luma:evt-hda8NIiMHwG33x6",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "eChai Ventures, eChai Ventures",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Bengaluru Startup Meetup : Koramangala Edition",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/wkfpjbpy",
+   "venue": "Founder Startup House Bangalore",
+   "where": "Founder Startup House Bangalore, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -13918,7 +14166,7 @@
     "team 1–4"
    ],
    "reg_deadline": "2026-12-23T13:00:00+05:30",
-   "rounds": "Process Register for the event, join the official communication group and complete every announced round. Qualified participants will receive the instructions and submission details for the next stage. Teams selected for Round 3 pay a participation fee of ₹399 per team. Registration and Rounds 1 and 2 remain free; the fee applies only once your team is selected for Round 3.",
+   "rounds": "Process Register for the event, join the official communication group and complete every announced round. Qualified participants will receive the instructions and submission details for the next stage.",
    "score": 110.0,
    "sold_out": false,
    "source": "unstop",
@@ -14548,6 +14796,51 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-01-11T00:01:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-15",
+   "host": "Atal Bihari Vajpayee-Indian Institute of Information Technology and Management",
+   "id": "unstop:1860594",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Atal Bihari Vajpayee-Indian Institute of Information Technology and Management",
+   "perks": "Top Contributor in Each Challenge will get the direct access to the Round 2 for our upcoming flagship Hackathon (Hacksagon) with the waiver in their accomodation fees (T&C Applied) / Elegible Contributors will get an Certificate of Appreciation form Microsoft SA and ABV-IIITM IEEE Student branch for their contribution in the Open source Code Camp",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-25T23:59:00+05:30",
+   "rounds": "OPEN SOURCE CODE CAMP 2.0 About the Competition Open Source Code Camp 2.0 , organized by ABV-IIITM IEEE Student Branch , is a competitive, GitHub-based open-source coding initiative featuring three weekly technical challenge rounds. Special Opportunity: Top contributors in each weekly challenge will receive direct entry to the Finals of our upcoming flagship Hackathon, Hacksagon , along with a free stay on campus, subject to applicable terms and conditions. COMPETITION TIMELINE AND STRUCTURE Ove",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "OPEN SOURCE CODE CAMP 2.0 About the Competition Open Source Code Camp 2.0 , organized by ABV-IIITM IEEE Student Branch , is a competitive, GitHub-based open-source coding initiative featuring three weekly technical challenge rounds. Running from December 15, 2026, to January…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Open Source Code Camp 2.0 – Open-Source Coding Competition",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics",
+    "Web & Mobile",
+    "Open Source"
+   ],
+   "url": "https://unstop.com/hackathons/open-source-code-camp-20-open-source-coding-competition-atal-bihari-vajpayee-indian-institute-of-information--1860594",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-28T00:00:00+05:30",
    "filling": false,
    "first_seen": "2026-12-13",
@@ -14644,7 +14937,7 @@
    "kind": "event",
    "mode": "offline",
    "office": true,
-   "org": "AWS UG BLR meet-ups, Avinash Shashikant Dalvi, Omshree Butani, Smile Gupta, Jones Zachariah Noel 🥑, Ayyanar Jeyakrishnan",
+   "org": "AWS UG BLR meet-ups, Avinash Shashikant Dalvi, Omshree Butani, Smile Gupta, Jones Zachariah Noel 🥑, Ayyanar Jeyakrishnan, Bhuvaneswari Subramani",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -14865,7 +15158,7 @@
     "team 1–4"
    ],
    "reg_deadline": "2026-12-28T10:00:39+05:30",
-   "rounds": "Process Register for the event, join the official communication group and complete every announced round. Qualified participants will receive the instructions and submission details for the next stage. Teams selected for Round 3 pay a participation fee of ₹399 per team. Registration and Rounds 1 and 2 remain free; the fee applies only once your team is selected for Round 3.",
+   "rounds": "Process Register for the event, join the official communication group and complete every announced round. Qualified participants will receive the instructions and submission details for the next stage.",
    "score": 110.0,
    "sold_out": false,
    "source": "unstop",
@@ -14928,6 +15221,49 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-06T20:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-15",
+   "host": "Produck",
+   "id": "unstop:1864011",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Produck",
+   "perks": "Plus Free Produck Pro (3 months for Day-7 retention bonus earners) / AirPods — awarded to the team whose captured workflows other teams reuse the most / Tech goodies worth ₹5,000 for the best post about Quackathon on X",
+   "ppi": false,
+   "prize_inr": 68000,
+   "reasons": [
+    "hackathon, ₹68,000 prizes",
+    "team 1–4",
+    "swag"
+   ],
+   "reg_deadline": "2026-12-29T00:00:00+05:30",
+   "rounds": "₹13,000), awarded to the team whose captured workflows get reused the most by other teams Best X post: ₹5,000 worth of tech goodies for the best post about the hackathon All valid submissions get 1 month of Produck Pro (3 months if you hit the day-7 usage bonus) Timeline (IST) Now to Dec 28, 2026: Rolling profile screening and acceptances (final batch out by Dec 28) Dec 29, 2026, 8:00 PM IST: Discord kickoff, theme draw, and build starts Dec 30, 2026, 8:00 PM IST: Submissions close By Jan 6, 202",
+   "score": 18.4,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Solo or Team (1-4 people). You can participate alone or in a team of up to 4. Everyone registers individually on Unstop so we can review each person's profile. Once accepted, you form your team on the hackathon portal before kickoff. Website: https://hack.produck.dev/quack/…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Quackathon - 24-Hour Coding Agent Hackathon by Produck",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011",
    "venue": "",
    "where": "Online"
   },
@@ -16331,6 +16667,48 @@
    "url": "https://luma.com/fwxra365",
    "venue": "1st Block Koramangala",
    "where": "1st Block Koramangala, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "Koramangala",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-15",
+   "host": "DevDay - Bangalore",
+   "id": "meetup:317820228",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2027-01-09T09:30:00+05:30",
+   "summary": "**Note** **🚨Important Registration Information🚨** This is an **invite-only event with limited capacity.** To be considered for attendance, please register using the registration link provided in this Meetup description. Submitting an **RSVP on Meetup** alone **will not be…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Hands On Workshop on Evaluating LLM Apps, RAG and Agents",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/devday_bangalore/events/317820228/",
+   "venue": "Sahaj Software, 3rd Floor, Sulochana Building, 365, 1st Cross Rd, 3rd Block, Santhosapuram, Koramangala 3 Block, Koramangala, Bengaluru, Karnata",
+   "where": "Sahaj Software, Bengaluru"
   },
   {
    "archived": false,
@@ -17911,15 +18289,15 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-14T19:55:11+00:00",
+ "last_usable": "2026-12-15T08:09:51+00:00",
  "stats": {
-  "active_events": 230,
-  "avg_prize_inr": 355673,
-  "hackathons": 162,
+  "active_events": 240,
+  "avg_prize_inr": 352122,
+  "hackathons": 166,
   "office_visits": 6,
-  "organizers": 178,
-  "total_events": 429,
-  "total_prize_inr": 28453903
+  "organizers": 188,
+  "total_events": 438,
+  "total_prize_inr": 28521903
  },
  "usd_inr": 88,
  "version": 1
