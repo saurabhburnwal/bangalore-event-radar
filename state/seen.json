@@ -962,7 +962,7 @@
    "1858769": {
     "rounds": "Round 1 - Online (online) → Offline Round (in person)",
     "screen": true,
-    "u": "2026-12-16T19:00:53+05:30",
+    "u": "2026-12-16T20:22:10+05:30",
     "version": 1
    },
    "1859645": {
@@ -984,9 +984,9 @@
     "version": 1
    },
    "1863289": {
-    "rounds": "",
-    "screen": null,
-    "u": "2026-12-16T20:09:05+05:30",
+    "rounds": "Online Round (online)",
+    "screen": false,
+    "u": "2026-12-16T20:24:21+05:30",
     "version": 1
    },
    "1863433": {
@@ -19278,10 +19278,9 @@
   "zyrelyx global ai hackathon|2026-12-01": "devpost:32231"
  },
  "health": {
-  "last_attempt": "2026-12-16T14:45:44+00:00",
-  "last_usable": "2026-12-16T14:45:44+00:00",
+  "last_attempt": "2026-12-16T14:55:32+00:00",
+  "last_usable": "2026-12-16T14:55:32+00:00",
   "polls": [
-   "2026-12-08T14:49:17+00:00",
    "2026-12-08T15:42:59+00:00",
    "2026-12-09T01:28:25+00:00",
    "2026-12-09T13:32:44+00:00",
@@ -19302,67 +19301,68 @@
    "2026-12-15T08:09:51+00:00",
    "2026-12-15T23:41:45+00:00",
    "2026-12-16T03:43:35+00:00",
-   "2026-12-16T14:45:44+00:00"
+   "2026-12-16T14:45:44+00:00",
+   "2026-12-16T14:55:32+00:00"
   ],
   "sources": {
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-16T14:45:44+00:00",
+    "last_usable": "2026-12-16T14:55:32+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-16T14:45:44+00:00",
+    "last_usable": "2026-12-16T14:55:32+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 9,
-    "last_usable": "2026-12-16T14:45:44+00:00",
+    "last_usable": "2026-12-16T14:55:32+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-16T14:45:44+00:00",
+    "last_usable": "2026-12-16T14:55:32+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-16T14:45:44+00:00",
+    "last_usable": "2026-12-16T14:55:32+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-16T14:45:44+00:00",
+    "last_usable": "2026-12-16T14:55:32+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-16T14:45:44+00:00",
+    "last_usable": "2026-12-16T14:55:32+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-16T14:45:44+00:00",
+    "last_usable": "2026-12-16T14:55:32+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 67,
-    "last_usable": "2026-12-16T14:45:44+00:00",
+    "last_usable": "2026-12-16T14:55:32+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-16T14:45:44+00:00",
+    "last_usable": "2026-12-16T14:55:32+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-16T14:45:44+00:00",
+    "last_usable": "2026-12-16T14:55:32+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 235,
-    "last_usable": "2026-12-16T14:45:44+00:00",
+    "last_usable": "2026-12-16T14:55:32+00:00",
     "outcome": "complete"
    }
   },
