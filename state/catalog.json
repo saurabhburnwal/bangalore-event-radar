@@ -674,9 +674,9 @@
    "org": "XR Bootcamp",
    "perks": "",
    "ppi": false,
-   "prize_inr": 4488000,
+   "prize_inr": 5720000,
    "reasons": [
-    "₹44,88,000 prize pool",
+    "₹57,20,000 prize pool",
     "team size not listed"
    ],
    "reg_deadline": "2027-02-01T23:59:00+05:30",
@@ -4737,7 +4737,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -6079,7 +6079,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Banyan Grand Ballroom, Slohh by Roach Bengaluru",
@@ -6121,7 +6121,7 @@
    "where": "The Banyan Grand Ballroom, Banyan Grand Ballroom, Slohh by Roach Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -6428,7 +6428,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -6470,7 +6470,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -10707,6 +10707,47 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-02-14T18:29:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "",
+   "id": "hackerearth:forge-2027-2",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2027-02-14T18:29:00+00:00",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "hackerearth",
+   "sources": [
+    "hackerearth"
+   ],
+   "start": "2026-12-14T12:30:00+00:00",
+   "summary": "Unlike conventional hackathons that focus primarily on building a working prototype, ..",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "FORGE 2027 - dec",
+   "topics": [],
+   "url": "https://www.hackerearth.com/challenges/hackathon/forge-2027-2/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-15T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-11-25",
@@ -12009,53 +12050,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-17T00:00:05+05:30",
-   "filling": false,
-   "first_seen": "2026-11-11",
-   "food_drink": "",
-   "host": "Droidecks",
-   "id": "unstop:1786652",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Droidecks",
-   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
-   "ppi": false,
-   "prize_inr": 200000,
-   "reasons": [
-    "internship/PPO offer",
-    "₹2,00,000 prize pool",
-    "team 2–4"
-   ],
-   "reg_deadline": "2026-12-17T00:00:05+05:30",
-   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
-   "score": 125.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "HIGH",
-   "title": "VYTRON'26 Hackathon",
-   "topics": [
-    "AI & Agents",
-    "Cloud & DevOps",
-    "Web3 & Blockchain",
-    "Cybersecurity"
-   ],
-   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-17T08:00:00+05:30",
    "filling": false,
    "first_seen": "2026-12-16",
@@ -12106,7 +12100,7 @@
    "kind": "hackathon",
    "mode": "offline",
    "office": false,
-   "org": "Daksh, Rod Rivera, Rasa",
+   "org": "Daksh, Rod Rivera, Rasa, Souvik Ghosh",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -12177,6 +12171,49 @@
    "url": "https://luma.com/gcawftnm",
    "venue": "Alliance University",
    "where": "Alliance University, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "ShiftSync India - QA & Software Testing Community",
+   "id": "meetup:317642406",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-17T14:00:00+05:30",
+   "summary": "To participate in the webinar, please complete free registration…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Evaluate AI apps: Chatbots, RAG systems & AI agents using DeepEval+Hugging Face",
+   "topics": [
+    "AI & Agents",
+    "Open Source"
+   ],
+   "url": "https://www.meetup.com/shiftsync-india-qa-software-testing-community/events/317642406/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -12270,7 +12307,7 @@
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-17T14:30:00+00:00",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-16",
    "food_drink": "",
    "host": "Sherlock",
@@ -12283,12 +12320,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (2 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -12297,7 +12335,7 @@
    "summary": "",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "AI Founders Demo Night @ Sherlock.sh (Bangalore)",
    "topics": [
     "AI & Agents",
@@ -12441,6 +12479,51 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-20T10:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "superkreatives",
+   "id": "unstop:1867890",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "superkreatives",
+   "perks": "Full-time remote job offer as AI-First Software Engineer at SuperKreatives + Certificate of Excellence / Certifications will be provided",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "internship/PPO offer",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-18T00:00:00+05:30",
+   "rounds": "What You'll Do: During the buildathon, you will: Understand a client brief from the mortgage and finance space and identify the real problem Design the system architecture Build a working web product with AI features (websites, AI chatbots, agents) Integrate APIs, a backend and a database Deploy it and show it working live Who Should Participate: People who can take an idea from 0 to 1 and ship it Builders comfortable with AI-assisted coding (Cursor, Copilot, Claude, ChatGPT, etc.) Familiarity w",
+   "score": 110.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "This is a hands-on, build-first hackathon for people who want to ship real products, not just present ideas or mockups. SuperKreatives is a marketing agency that helps mortgage professionals build a strong online presence through social media, content and the digital tools that…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "SuperKreatives Buildathon",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-22T09:45:00+05:30",
    "filling": false,
    "first_seen": "2026-12-15",
@@ -12477,6 +12560,53 @@
     "Data & Analytics"
    ],
    "url": "https://unstop.com/hackathons/hackthedata-neta-ji-shuabsh-university-of-technology-1864183",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-18T00:00:05+05:30",
+   "filling": false,
+   "first_seen": "2026-11-11",
+   "food_drink": "",
+   "host": "Droidecks",
+   "id": "unstop:1786652",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Droidecks",
+   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
+   "ppi": false,
+   "prize_inr": 200000,
+   "reasons": [
+    "internship/PPO offer",
+    "₹2,00,000 prize pool",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-18T00:00:05+05:30",
+   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
+   "score": 125.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "HIGH",
+   "title": "VYTRON'26 Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
+    "Web3 & Blockchain",
+    "Cybersecurity"
+   ],
+   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
    "venue": "",
    "where": "Online"
   },
@@ -12839,7 +12969,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13113,7 +13243,7 @@
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
-   "title": "Ship Day by Airtribe - Build a Company in a Day - Bengaluru Edition",
+   "title": "Ship Day : Build a Company in a Day - Airtribe",
    "topics": [
     "AI & Agents"
    ],
@@ -13756,6 +13886,48 @@
    "url": "https://luma.com/5a5y0igr",
    "venue": "CONCEPT01",
    "where": "CONCEPT01, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-19T10:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "Dhruva P Gowda",
+   "id": "luma:evt-DAR9UhVvv2O5vMJ",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Dhruva P Gowda, Aditya, Prem Tawar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T07:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI Alignment Meetup Bangalore",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/k20yj8z4",
+   "venue": "Matteo Coffea",
+   "where": "Matteo Coffea, Bengaluru"
   },
   {
    "archived": false,
@@ -14413,7 +14585,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (4 spots left)"
+    "filling fast (3 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -14949,6 +15121,49 @@
    "topics": [],
    "url": "https://unstop.com/hackathons/hackathoncodechallenges-axis-institute-of-technology-and-management-1850693",
    "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "Bhilai",
+   "end": "2027-02-06T16:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
+   "id": "unstop:1746234",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 50000,
+   "reasons": [
+    "hackathon, ₹50,000 prizes",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-22T13:00:11+05:30",
+   "rounds": "Craft N Code – Tamil Nadu State Qualifier This State Round is exclusively for students studying in colleges across Tamil Nadu. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Tamil Nadu State Qualifier . This qualifier provides an opportunity for Tamil Nadu's talented student innovators to showcase their skills and compete for a chance to advance to the Craft N Code National Hackathon , hosted by IIIT Bhubaneswar. The Tamil Nadu State Qualifier will follo",
+   "score": 12.5,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Craft N Code – Tamil Nadu State Qualifier This State Round is exclusively for students studying in colleges across Tamil Nadu. Please register only if your institution is located in Tamil Nadu. Get ready to showcase your innovation, creativity, and coding skills at the Craft N…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "DIGEST",
+   "title": "Craft N Code (Tamil Nadu)",
+   "topics": [
+    "Climate & Health"
+   ],
+   "url": "https://unstop.com/hackathons/craft-n-code-tamil-nadu-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology--1746234",
+   "venue": "SSTC Bhilai",
    "where": "Online"
   },
   {
@@ -16097,7 +16312,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-26T12:00:00+05:30",
+   "end": "2026-12-26T12:00:32+05:30",
    "filling": false,
    "first_seen": "2026-12-16",
    "food_drink": "",
@@ -16107,16 +16322,17 @@
    "mode": "online",
    "office": false,
    "org": "Unstop Igniters Club SRM AP",
-   "perks": "",
+   "perks": "Unstop goodies for the Top 5 finalists from SRM University-AP. Participants from other institutions will receive a Certificate of Recognition.",
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
     "hackathon",
-    "solo only"
+    "solo only",
+    "swag"
    ],
-   "reg_deadline": "2026-12-26T12:00:00+05:30",
+   "reg_deadline": "2026-12-26T12:00:32+05:30",
    "rounds": "Welcome to Coding in Christmas , an exciting two-stage coding Quiz and project-building challenge designed to test your technical knowledge, creativity, and rapid development skills. Event Format & Timeline The competition consists of two elimination/qualifying rounds : Round 1: The Christmas Tech Quiz (Online) Date: 26th December 2026 Time Window: 12:00 PM – 6:00 PM IST Format: An online assessment covering core programming concepts, data structures, algorithms, logic, and general tech trivia. ",
-   "score": 10.0,
+   "score": 15.0,
    "sold_out": false,
    "source": "unstop",
    "sources": [
@@ -16532,6 +16748,49 @@
    ],
    "url": "https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178",
    "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "Bhubaneswar",
+   "end": "2027-02-06T16:00:13+05:30",
+   "filling": false,
+   "first_seen": "2026-11-30",
+   "food_drink": "",
+   "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
+   "id": "unstop:1831394",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 50000,
+   "reasons": [
+    "hackathon, ₹50,000 prizes",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-28T23:59:17+05:30",
+   "rounds": "Craft N Code – Punjab State Qualifier This State Round is exclusively for students studying in colleges across Punjab. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Punjab State Qualifier , organized by IIIT Bhubaneswar in collaboration with NIT Jalandhar . This qualifier provides an opportunity for Punjab's talented student innovators to showcase their skills and compete for a chance to advance to the Craft N Code National Hackathon , hosted by IIIT Bh",
+   "score": 12.5,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Craft N Code – Punjab State Qualifier This State Round is exclusively for students studying in colleges across Punjab. Please register only if your institution is located in Punjab. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Punjab…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "DIGEST",
+   "title": "Craft N Code (Punjab)",
+   "topics": [
+    "Climate & Health"
+   ],
+   "url": "https://unstop.com/hackathons/craft-n-code-punjab-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1831394",
+   "venue": "IIIT Bhubaneswar",
    "where": "Online"
   },
   {
@@ -16958,7 +17217,7 @@
     "team 2–4"
    ],
    "reg_deadline": "2026-12-31T00:00:43+05:30",
-   "rounds": "Craft N Code – West Bengal State Qualifier This State Round is exclusively for students studying in colleges across West Bengal. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code West Bengal State Qualifier , organized by Jadavpur University . This qualifier provides an opportunity for West Bengal's talented student innovators to showcase their skills and compete for a chance to advance to the Craft N Code National Hackathon , hosted by IIIT Bhubaneswar. Th",
+   "rounds": "Craft N Code – West Bengal State Qualifier This State Round is exclusively for students studying in colleges across West Bengal. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code West Bengal State Qualifier, organized by IIIT Bhubaneswar in collaboration with Jadavpur University and IGNITEX, RCCIIT . This qualifier provides an opportunity for West Bengal's talented student innovators to showcase their skills and compete for a chance to advance to the Craft ",
    "score": 12.5,
    "sold_out": false,
    "source": "unstop",
@@ -17449,12 +17708,12 @@
    "area": "",
    "category": "Online events",
    "city": "Bhubaneswar",
-   "end": "2027-02-06T16:00:13+05:30",
+   "end": "2027-02-06T16:00:05+05:30",
    "filling": false,
-   "first_seen": "2026-11-30",
+   "first_seen": "2026-12-17",
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
-   "id": "unstop:1831394",
+   "id": "unstop:1868505",
    "kind": "hackathon",
    "mode": "online",
    "office": false,
@@ -17464,10 +17723,10 @@
    "prize_inr": 50000,
    "reasons": [
     "hackathon, ₹50,000 prizes",
-    "team 2–4"
+    "solo only"
    ],
    "reg_deadline": "2026-12-31T23:59:17+05:30",
-   "rounds": "Craft N Code – Punjab State Qualifier This State Round is exclusively for students studying in colleges across Punjab. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Punjab State Qualifier, organized by IIIT Bhubaneswar. This qualifier provides an opportunity for Punjab's talented student innovators to showcase their skills and compete for a chance to advance to the Craft N Code National Hackathon, hosted by IIIT Bhubaneswar. The Punjab State Qualifier w",
+   "rounds": "Craft N Code – IIT Madras BS Qualifier This Qualifier Round is exclusively for students enrolled in the IIT Madras BS Degree. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code IIT Madras BS Qualifier, organized by IIIT Bhubaneswar. This individual qualifier provides an opportunity for IIT Madras BS student innovators to showcase their skills and compete for a chance to advance to the Craft N Code National Hackathon, hosted by IIIT Bhubaneswar. The IIT Madra",
    "score": 12.5,
    "sold_out": false,
    "source": "unstop",
@@ -17475,15 +17734,13 @@
     "unstop"
    ],
    "start": null,
-   "summary": "Craft N Code – Punjab State Qualifier This State Round is exclusively for students studying in colleges across Punjab. Please register only if your institution is located in Punjab. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Punjab…",
-   "team_max": 4,
-   "team_min": 2,
+   "summary": "Craft N Code – IIT Madras BS Qualifier This Qualifier Round is exclusively for students enrolled in the IIT Madras BS Degree. Please register only if you are an active student of the IIT Madras BS Degree. If a participant is found not to possess a valid IIT Madras BS roll…",
+   "team_max": 1,
+   "team_min": 1,
    "tier": "DIGEST",
-   "title": "Craft N Code (Punjab)",
-   "topics": [
-    "Climate & Health"
-   ],
-   "url": "https://unstop.com/hackathons/craft-n-code-punjab-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1831394",
+   "title": "Craft N Code IIT-M BS",
+   "topics": [],
+   "url": "https://unstop.com/hackathons/craft-n-code-iit-m-bs-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-ii-1868505",
    "venue": "IIIT Bhubaneswar",
    "where": "Online"
   },
@@ -18537,6 +18794,49 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "Bhubaneswar",
+   "end": "2027-02-07T16:00:43+05:30",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
+   "id": "unstop:1868952",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 15000,
+   "reasons": [
+    "hackathon, ₹15,000 prizes",
+    "team 1–3"
+   ],
+   "reg_deadline": "2027-01-11T23:59:17+05:30",
+   "rounds": "The competition will consist of two stages: an online zonal preliminary round followed by a hybrid live market trading finale hosted by IIIT Bhubaneswar. Timeline Stage 1 (Zonal Round): Online Zone-wise Competition | 12 January 2026 Stage 2 (Final Round): Hybrid (On-site at IIIT Bhubaneswar / Online) | Registration Deadline: 11 January 2026 Eligibility Criteria Open to all full-time Undergraduate (UG) and Postgraduate (PG) students (including B.Tech, B.E., B.Sc., M.Tech, M.Sc., and Integrated Du",
+   "score": 10.8,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Get ready for QuantFest , a national quantitative finance competition under D³ Fest 2026–27 , hosted by the Tech Society, IIIT Bhubaneswar . Quantitative Finance is the application of mathematical models, statistics, and computer science to price assets, manage risk, and build…",
+   "team_max": 3,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "QuantFest",
+   "topics": [
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubanesw-1868952",
+   "venue": "IIIT Bhubaneswar",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Hackathons",
    "city": "OJone Building, Bengaluru.",
    "end": "2027-01-19T23:59:00+05:30",
@@ -19162,7 +19462,7 @@
     "unstop"
    ],
    "start": null,
-   "summary": "Hack On-Line 2027 is a free, 24-hour global online hackathon where builders ship working software from scratch—no slide-only pitches. Open to students, professionals, and independent developers worldwide (solo or teams of up to 5). Dates: Feb 27, 2027 (9:00 AM IST) – Feb 28…",
+   "summary": "Join our WhatsApp Community: https://chat.whatsapp.com/LYhryjRH1Ae4Ah2pajac93 Hack On-Line 2027 is a free, 24-hour global online hackathon where builders ship working software from scratch—no slide-only pitches. Open to students, professionals, and independent developers…",
    "team_max": 5,
    "team_min": 1,
    "tier": "DIGEST",
@@ -20016,15 +20316,15 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-16T14:55:32+00:00",
+ "last_usable": "2026-12-16T22:35:20+00:00",
  "stats": {
-  "active_events": 258,
-  "avg_prize_inr": 318324,
-  "hackathons": 184,
+  "active_events": 259,
+  "avg_prize_inr": 322408,
+  "hackathons": 186,
   "office_visits": 6,
-  "organizers": 197,
-  "total_events": 468,
-  "total_prize_inr": 29604175
+  "organizers": 196,
+  "total_events": 475,
+  "total_prize_inr": 30951175
  },
  "usd_inr": 88,
  "version": 1
