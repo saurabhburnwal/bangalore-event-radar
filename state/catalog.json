@@ -690,7 +690,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-15T23:59:00+05:30",
+   "end": "2026-12-17T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-04",
    "host": "Creators AI",
@@ -706,7 +706,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-15T23:59:00+05:30",
+   "reg_deadline": "2026-12-17T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -1719,7 +1719,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-15T23:59:00+05:30",
+   "end": "2026-12-17T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-04",
    "host": "Hackspire AI",
@@ -1735,7 +1735,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-15T23:59:00+05:30",
+   "reg_deadline": "2026-12-17T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -11435,7 +11435,7 @@
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-16T15:30:00+00:00",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-13",
    "host": "Sneha George",
    "id": "luma:evt-qi69ewSERIoEnqi",
@@ -11447,13 +11447,12 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
+    "filling fast (1 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
+   "score": 105.0,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -11462,7 +11461,7 @@
    "summary": "",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "Agents After Hours - Exclusive Dinner for AI Leaders",
    "topics": [
     "AI & Agents"
@@ -12857,45 +12856,6 @@
   },
   {
    "archived": false,
-   "area": "Embassy Tech Village",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": null,
-   "filling": false,
-   "first_seen": "2026-11-20",
-   "host": "Software Architects Bangalore",
-   "id": "meetup:317478246",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "sources": [
-    "meetup"
-   ],
-   "start": "2026-12-19T10:00:00+05:30",
-   "summary": "Excited to announce upcoming meetup will be held in-person on 19th December 2026. As usual, it will be full day event at Emagine (Formerly Devon office) in Bangalore. Calling out speakers to nominate for the talks, as the slots (4) are limited, please fill up at the earliest…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Software Architects Meetup (in-person) on 19-December-2026",
-   "topics": [],
-   "url": "https://www.meetup.com/softwarearchitectsbangalore/events/317478246/",
-   "venue": "DevOn Software, 2A, Embassy Tech Village Rd, Devarabisanahalli, Bengaluru, Karnataka 560103, India",
-   "where": "DevOn Software, Bengaluru"
-  },
-  {
-   "archived": false,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -12932,6 +12892,45 @@
    "url": "https://luma.com/6va240ih",
    "venue": "6th Block",
    "where": "6th Block, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "Embassy Tech Village",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-11-20",
+   "host": "Software Architects Bangalore",
+   "id": "meetup:317478246",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-19T10:00:00+05:30",
+   "summary": "Excited to announce upcoming meetup will be held in-person on 19th December 2026. As usual, it will be full day event at Emagine (Formerly Devon office) in Bangalore. Calling out speakers to nominate for the talks, as the slots (4) are limited, please fill up at the earliest…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Software Architects Meetup (in-person) on 19-December-2026",
+   "topics": [],
+   "url": "https://www.meetup.com/softwarearchitectsbangalore/events/317478246/",
+   "venue": "DevOn Software, 2A, Embassy Tech Village Rd, Devarabisanahalli, Bengaluru, Karnataka 560103, India",
+   "where": "DevOn Software, Bengaluru"
   },
   {
    "archived": false,
@@ -13726,47 +13725,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": null,
-   "filling": false,
-   "first_seen": "2026-12-14",
-   "host": "Indo-Japan Kai",
-   "id": "meetup:316455880",
-   "kind": "event",
-   "mode": "online",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "sources": [
-    "meetup"
-   ],
-   "start": "2026-12-20T11:00:00+05:30",
-   "summary": "**Namaste & Konnichiwa! 🇮🇳🇯🇵** Every month, at 11am IST on the third Sunday we hold our monthly meetup for IJK (Indo-Japan Kai). And if you wish to contribute to the topic of the month please suggest the topic in the IJK Lounge channel on our WhatsApp Community. **Topic for…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Visas, End to End: Work, Student, Startup & Family | Indo-Japan Kai | Dec 2026",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://www.meetup.com/indo-japan-kai/events/316455880/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-20T07:30:00+00:00",
@@ -13804,6 +13762,47 @@
    "url": "https://luma.com/c806yv12",
    "venue": "Founder Startup House Bangalore",
    "where": "Founder Startup House Bangalore, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-14",
+   "host": "Indo-Japan Kai",
+   "id": "meetup:316455880",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-20T11:00:00+05:30",
+   "summary": "**Namaste & Konnichiwa! 🇮🇳🇯🇵** Every month, at 11am IST on the third Sunday we hold our monthly meetup for IJK (Indo-Japan Kai). And if you wish to contribute to the topic of the month please suggest the topic in the IJK Lounge channel on our WhatsApp Community. **Topic for…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Visas, End to End: Work, Student, Startup & Family | Indo-Japan Kai | Dec 2026",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/indo-japan-kai/events/316455880/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -17862,25 +17861,27 @@
    "office": false,
    "org": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
    "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
+   "ppi": true,
+   "prize_inr": 300000,
    "reasons": [
-    "hackathon",
-    "solo only"
+    "internship/PPO offer",
+    "₹3,00,000 prize pool",
+    "solo only",
+    "swag"
    ],
    "reg_deadline": "2027-01-20T00:00:00+05:30",
-   "rounds": "",
-   "score": 10.0,
+   "rounds": "To deploy it is mandatory to use this lin k http://serverpod.dev/to/ codestorm-console It will give free trial to every participant and it is mandatory to deploy your project using servepod Join our offical community for all updates and announcements : https://chat.whatsapp.com/ G2p88qektKF8cF9mjvqbXh?s=cl&p= a&iam=2 Highlights: Pre-placement interview opportunity Prize pool Existing projects are welcome Solo participation — no teammate required Online and open to all Dates: 15 December – 20 Jan",
+   "score": 135.0,
    "sold_out": false,
    "source": "unstop",
    "sources": [
     "unstop"
    ],
    "start": null,
-   "summary": "Bring your existing project or build something new, deploy it and participate in CodeStorm. Highlights: Pre-placement interview opportunity Prize pool Existing projects are welcome Solo participation — no teammate required Online and open to all Dates: 15 December – 20 January…",
+   "summary": "Bring your existing project or build something new, deploy it and participate in CodeStorm. Give your existing project a new opportunity to shine, strengthen your resume and unlock career opportunities! Compete with talented students, showcase your technical skills, and stand a…",
    "team_max": 1,
    "team_min": 1,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "CodeStorm",
    "topics": [],
    "url": "https://unstop.com/hackathons/codestorm-igdtuw-delhi-1854921",
@@ -18918,15 +18919,15 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-15T23:41:45+00:00",
+ "last_usable": "2026-12-16T03:43:35+00:00",
  "stats": {
-  "active_events": 244,
-  "avg_prize_inr": 331266,
-  "hackathons": 172,
+  "active_events": 246,
+  "avg_prize_inr": 330911,
+  "hackathons": 174,
   "office_visits": 6,
-  "organizers": 185,
+  "organizers": 187,
   "total_events": 453,
-  "total_prize_inr": 28820175
+  "total_prize_inr": 29120175
  },
  "usd_inr": 88,
  "version": 1

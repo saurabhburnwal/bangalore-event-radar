@@ -1,6 +1,6 @@
 # Bangalore Event Radar status
 
-Latest poll on **16 Dec 2026, 05:11 IST**. Last usable poll on **16 Dec 2026, 05:11 IST**.
+Latest poll on **16 Dec 2026, 09:13 IST**. Last usable poll on **16 Dec 2026, 09:13 IST**.
 
 Coverage and freshness below are measured at the latest poll. Open the downloaded dashboard to see current freshness, including while workflows are idle.
 
@@ -12,18 +12,18 @@ Coverage and freshness below are measured at the latest poll. Open the downloade
 
 | Source | Latest attempt | Listings | Last usable check (IST) | Freshness at poll |
 | --- | --- | ---: | --- | --- |
-| devfolio | complete | 24 | 16 Dec 2026, 05:11 | Fresh |
-| devpost | complete | 29 | 16 Dec 2026, 05:11 | Fresh |
-| fossunited | complete | 9 | 16 Dec 2026, 05:11 | Fresh |
-| gdg | complete | 0 | 16 Dec 2026, 05:11 | Fresh |
-| googlealerts | complete | 0 | 16 Dec 2026, 05:11 | Fresh |
-| hackbriven | complete | 1 | 16 Dec 2026, 05:11 | Fresh |
-| hackerearth | complete | 1 | 16 Dec 2026, 05:11 | Fresh |
-| hasgeek | complete | 6 | 16 Dec 2026, 05:11 | Fresh |
-| luma | complete | 67 | 16 Dec 2026, 05:11 | Fresh |
-| meetup | complete | 18 | 16 Dec 2026, 05:11 | Fresh |
-| reliefweb | complete | 1 | 16 Dec 2026, 05:11 | Fresh |
-| unstop | complete | 222 | 16 Dec 2026, 05:11 | Fresh |
+| devfolio | complete | 24 | 16 Dec 2026, 09:13 | Fresh |
+| devpost | complete | 29 | 16 Dec 2026, 09:13 | Fresh |
+| fossunited | complete | 9 | 16 Dec 2026, 09:13 | Fresh |
+| gdg | complete | 0 | 16 Dec 2026, 09:13 | Fresh |
+| googlealerts | complete | 0 | 16 Dec 2026, 09:13 | Fresh |
+| hackbriven | complete | 1 | 16 Dec 2026, 09:13 | Fresh |
+| hackerearth | complete | 1 | 16 Dec 2026, 09:13 | Fresh |
+| hasgeek | complete | 6 | 16 Dec 2026, 09:13 | Fresh |
+| luma | complete | 67 | 16 Dec 2026, 09:13 | Fresh |
+| meetup | complete | 17 | 16 Dec 2026, 09:13 | Fresh |
+| reliefweb | complete | 1 | 16 Dec 2026, 09:13 | Fresh |
+| unstop | complete | 222 | 16 Dec 2026, 09:13 | Fresh |
 
 A feed is stale after 60 minutes. A partial result includes the listings from the pages that loaded.
 

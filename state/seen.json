@@ -488,7 +488,7 @@
    "1786992": {
     "rounds": "",
     "screen": false,
-    "u": "2026-11-05T11:39:32+05:30",
+    "u": "2026-12-16T09:12:11+05:30",
     "version": 1
    },
    "1786997": {
@@ -986,7 +986,7 @@
    "1865347": {
     "rounds": "Idea Submission Round (On Unstop) (online)",
     "screen": true,
-    "u": "2026-12-15T22:35:02+05:30",
+    "u": "2026-12-16T08:59:41+05:30",
     "version": 1
    },
    "1865683": {
@@ -998,23 +998,27 @@
   }
  },
  "digest_delivery": {
-  "day": "2026-12-15",
+  "day": "2026-12-16",
   "keys": [
-   "closing:devpost:32060",
    "closing:devpost:32133",
    "closing:devpost:32134",
+   "closing:devpost:32265",
+   "closing:devpost:32318",
    "closing:devpost:32339",
-   "closing:unstop:1782683",
    "closing:unstop:1786652",
-   "closing:unstop:1799281",
-   "closing:unstop:1803074",
    "closing:unstop:1817737",
    "closing:unstop:1817749",
    "closing:unstop:1820715",
-   "closing:unstop:1836876",
+   "closing:unstop:1829674",
    "closing:unstop:1842146",
    "closing:unstop:1842625",
+   "closing:unstop:1844651",
+   "closing:unstop:1845918",
+   "closing:unstop:1847086",
+   "closing:unstop:1847407",
+   "closing:unstop:1851398",
    "closing:unstop:1864183",
+   "closing:unstop:1866404",
    "office:luma:evt-hMFxPIMzgex30WE",
    "office:meetup:316324557",
    "office:meetup:317302507",
@@ -2020,13 +2024,13 @@
   "devpost:32133": {
    "alerted": false,
    "category": "Online events",
-   "end": "2026-12-15T23:59:00+05:30",
+   "end": "2026-12-17T23:59:00+05:30",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-04",
    "host": "Creators AI",
    "kind": "hackathon",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "listing_ids": [
     "devpost:32133"
    ],
@@ -2044,7 +2048,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-15T23:59:00+05:30",
+   "reg_deadline": "2026-12-17T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -2064,13 +2068,13 @@
   "devpost:32134": {
    "alerted": false,
    "category": "Online events",
-   "end": "2026-12-15T23:59:00+05:30",
+   "end": "2026-12-17T23:59:00+05:30",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-04",
    "host": "Hackspire AI",
    "kind": "hackathon",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "listing_ids": [
     "devpost:32134"
    ],
@@ -2088,7 +2092,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-15T23:59:00+05:30",
+   "reg_deadline": "2026-12-17T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -7493,7 +7497,7 @@
     }
    },
    "end": "2026-12-16T15:30:00+00:00",
-   "filling": false,
+   "filling": true,
    "filling_alerted": true,
    "first_seen": "2026-12-13",
    "host": "Sneha George",
@@ -7513,19 +7517,18 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
+    "filling fast (1 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
+   "score": 105.0,
+   "sold_out": false,
    "source": "luma",
    "start": "2026-12-16T11:30:00+00:00",
    "summary": "",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "Agents After Hours - Exclusive Dinner for AI Leaders",
    "topics": [
     "AI & Agents"
@@ -16965,8 +16968,15 @@
    "url": "https://unstop.com/hackathons/build-with-nova-20-bridgeye-1854919"
   },
   "unstop:1854921": {
-   "alerted": false,
+   "alerted": true,
    "category": "Online events",
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1854921",
+     "value": "2027-01-19T18:30:00+00:00"
+    },
+    "listing": "unstop:1854921"
+   },
    "end": "2027-01-20T23:59:00+05:30",
    "filling": false,
    "filling_alerted": false,
@@ -16984,23 +16994,25 @@
    },
    "org": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
    "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
+   "ppi": true,
+   "prize_inr": 300000,
    "queued": true,
    "reasons": [
-    "hackathon",
-    "solo only"
+    "internship/PPO offer",
+    "₹3,00,000 prize pool",
+    "solo only",
+    "swag"
    ],
    "reg_deadline": "2027-01-20T00:00:00+05:30",
-   "rounds": "",
-   "score": 10.0,
+   "rounds": "To deploy it is mandatory to use this lin k http://serverpod.dev/to/ codestorm-console It will give free trial to every participant and it is mandatory to deploy your project using servepod Join our offical community for all updates and announcements : https://chat.whatsapp.com/ G2p88qektKF8cF9mjvqbXh?s=cl&p= a&iam=2 Highlights: Pre-placement interview opportunity Prize pool Existing projects are welcome Solo participation — no teammate required Online and open to all Dates: 15 December – 20 Jan",
+   "score": 135.0,
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "Bring your existing project or build something new, deploy it and participate in CodeStorm. Highlights: Pre-placement interview opportunity Prize pool Existing projects are welcome Solo participation — no teammate required Online and open to all Dates: 15 December – 20 January…",
+   "summary": "Bring your existing project or build something new, deploy it and participate in CodeStorm. Give your existing project a new opportunity to shine, strengthen your resume and unlock career opportunities! Compete with talented students, showcase your technical skills, and stand a…",
    "team_max": 1,
    "team_min": 1,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "CodeStorm",
    "topics": [],
    "url": "https://unstop.com/hackathons/codestorm-igdtuw-delhi-1854921"
@@ -18534,8 +18546,8 @@
   "zyrelyx global ai hackathon|2026-12-01": "devpost:32231"
  },
  "health": {
-  "last_attempt": "2026-12-15T23:41:45+00:00",
-  "last_usable": "2026-12-15T23:41:45+00:00",
+  "last_attempt": "2026-12-16T03:43:35+00:00",
+  "last_usable": "2026-12-16T03:43:35+00:00",
   "polls": [
    "2026-12-08T04:15:39+00:00",
    "2026-12-08T14:49:17+00:00",
@@ -18557,74 +18569,75 @@
    "2026-12-14T10:53:00+00:00",
    "2026-12-14T19:55:11+00:00",
    "2026-12-15T08:09:51+00:00",
-   "2026-12-15T23:41:45+00:00"
+   "2026-12-15T23:41:45+00:00",
+   "2026-12-16T03:43:35+00:00"
   ],
   "sources": {
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-15T23:41:45+00:00",
+    "last_usable": "2026-12-16T03:43:35+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-15T23:41:45+00:00",
+    "last_usable": "2026-12-16T03:43:35+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 9,
-    "last_usable": "2026-12-15T23:41:45+00:00",
+    "last_usable": "2026-12-16T03:43:35+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-15T23:41:45+00:00",
+    "last_usable": "2026-12-16T03:43:35+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-15T23:41:45+00:00",
+    "last_usable": "2026-12-16T03:43:35+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-15T23:41:45+00:00",
+    "last_usable": "2026-12-16T03:43:35+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-15T23:41:45+00:00",
+    "last_usable": "2026-12-16T03:43:35+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 6,
-    "last_usable": "2026-12-15T23:41:45+00:00",
+    "last_usable": "2026-12-16T03:43:35+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 67,
-    "last_usable": "2026-12-15T23:41:45+00:00",
+    "last_usable": "2026-12-16T03:43:35+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 18,
-    "last_usable": "2026-12-15T23:41:45+00:00",
+    "events": 17,
+    "last_usable": "2026-12-16T03:43:35+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-15T23:41:45+00:00",
+    "last_usable": "2026-12-16T03:43:35+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 222,
-    "last_usable": "2026-12-15T23:41:45+00:00",
+    "last_usable": "2026-12-16T03:43:35+00:00",
     "outcome": "complete"
    }
   },
   "started_at": "2026-11-25T12:52:05+00:00"
  },
  "initialized": true,
- "last_digest_day": "2026-12-15",
+ "last_digest_day": "2026-12-16",
  "past": {
   "devfolio:udaya-2-o": {
    "end": "2026-12-04T14:15:00+00:00",
@@ -21706,245 +21719,7 @@
    "url": "https://unstop.com/hackathons/ipl-250-the-nie-ieee-student-branch-1848499"
   }
  },
- "queue": [
-  {
-   "category": "Other events",
-   "id": "luma:evt-8hRNOLtv3XqKsp3",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "Sarvam Guild : Document AI",
-   "url": "https://luma.com/ae5uvcxa",
-   "when": "2026-12-17T12:30:00+00:00",
-   "when_label": "Thu 17 Dec · 18:00 IST",
-   "where": "Doopanahalli, Bengaluru"
-  },
-  {
-   "category": "Other events",
-   "id": "luma:evt-cDqgCBOa8hlKCak",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "Ship Day by Airtribe - Build a Company in a Day - Bengaluru Edition",
-   "url": "https://luma.com/p6twbphi",
-   "when": "2026-12-19T03:30:00+00:00",
-   "when_label": "Sat 19 Dec · 09:00 IST",
-   "where": "1st Sector, Bengaluru"
-  },
-  {
-   "category": "Other events",
-   "id": "luma:evt-rOPE68JkusrdQN9",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "ContextCon Build: Bengaluru",
-   "url": "https://luma.com/6va240ih",
-   "when": "2026-12-19T04:30:00+00:00",
-   "when_label": "Sat 19 Dec · 10:00 IST",
-   "where": "6th Block, Bengaluru"
-  },
-  {
-   "category": "Big-tech & networking",
-   "id": "luma:evt-AxUEJFF2zftivoQ",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "AI Founders Demo Night @ Sherlock.sh (Bangalore)",
-   "url": "https://luma.com/8cmdbayo",
-   "when": "2026-12-17T12:30:00+00:00",
-   "when_label": "Thu 17 Dec · 18:00 IST",
-   "where": "Sherlock.sh India HQ, Bengaluru"
-  },
-  {
-   "category": "Other events",
-   "id": "luma:evt-7wiSAXAheAv9LAD",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "eChai's Startup Open House in Bengaluru",
-   "url": "https://luma.com/c806yv12",
-   "when": "2026-12-20T05:30:00+00:00",
-   "when_label": "Sun 20 Dec · 11:00 IST",
-   "where": "Founder Startup House Bangalore, Bengaluru"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1866404",
-   "reasons": [
-    "hackathon",
-    "team 1–2"
-   ],
-   "reg_deadline": "2026-12-17T08:00:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "Code Craft",
-   "url": "https://unstop.com/hackathons/code-craft-anurag-university-1866404",
-   "when": "2026-12-17T08:00:00+05:30",
-   "when_label": "apply by Thu 17 Dec · 08:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1866367",
-   "reasons": [
-    "hackathon",
-    "solo only"
-   ],
-   "reg_deadline": "2026-12-23T18:00:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "INVENTRA 2026 – National Innovation Hackathon",
-   "url": "https://unstop.com/hackathons/inventra-2026-national-innovation-hackathon-altairx-tech-1866367",
-   "when": "2026-12-24T18:00:00+05:30",
-   "when_label": "apply by Wed 23 Dec · 18:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1854921",
-   "reasons": [
-    "hackathon",
-    "solo only"
-   ],
-   "reg_deadline": "2027-01-20T00:00:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "CodeStorm",
-   "url": "https://unstop.com/hackathons/codestorm-igdtuw-delhi-1854921",
-   "when": "2027-01-20T23:59:00+05:30",
-   "when_label": "apply by Wed 20 Jan · 00:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1845929",
-   "reasons": [
-    "hackathon, ₹30,000 prizes",
-    "team 1–3"
-   ],
-   "reg_deadline": "2026-12-21T02:41:27+05:30",
-   "score": 11.5,
-   "source": "unstop",
-   "title": "Pulse Quest",
-   "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
-   "when": "2027-01-03T15:00:28+05:30",
-   "when_label": "apply by Mon 21 Dec · 02:41 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1845918",
-   "reasons": [
-    "hackathon, ₹20,000 prizes",
-    "team 1–5"
-   ],
-   "reg_deadline": "2026-12-17T14:24:41+05:30",
-   "score": 11.0,
-   "source": "unstop",
-   "title": "Game Jam",
-   "url": "https://unstop.com/hackathons/game-jam-elan-nvision-2027-iit-hyderabad-1845918",
-   "when": "2027-01-08T02:24:07+05:30",
-   "when_label": "apply by Thu 17 Dec · 14:24 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1845849",
-   "reasons": [
-    "hackathon, ₹20,000 prizes",
-    "team 1–3",
-    "swag"
-   ],
-   "reg_deadline": "2027-01-03T23:59:09+05:30",
-   "score": 16.0,
-   "source": "unstop",
-   "title": "Enigma CTF",
-   "url": "https://unstop.com/hackathons/enigma-ctf-elan-nvision-2027-iit-hyderabad-1845849",
-   "when": "2027-01-05T23:53:34+05:30",
-   "when_label": "apply by Sun 3 Jan · 23:59 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1865177",
-   "reasons": [
-    "hackathon, ₹5,000 prizes",
-    "solo only"
-   ],
-   "reg_deadline": "2026-12-24T17:00:00+05:30",
-   "score": 10.2,
-   "source": "unstop",
-   "title": "ZŌKEI JAM - 造形",
-   "url": "https://unstop.com/hackathons/zokei-jam-opencode-indian-institute-of-information-technology-iiit-allahabad-1865177",
-   "when": "2026-12-24T17:00:00+05:30",
-   "when_label": "apply by Thu 24 Dec · 17:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1865172",
-   "reasons": [
-    "hackathon, ₹10,000 prizes",
-    "team 1–3"
-   ],
-   "reg_deadline": "2027-01-10T23:59:00+05:30",
-   "score": 10.5,
-   "source": "unstop",
-   "title": "Data Blitz 2026",
-   "url": "https://unstop.com/hackathons/data-blitz-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1865172",
-   "when": "2027-01-11T23:59:00+05:30",
-   "when_label": "apply by Sun 10 Jan · 23:59 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1845850",
-   "reasons": [
-    "hackathon, ₹15,000 prizes",
-    "solo only",
-    "swag"
-   ],
-   "reg_deadline": "2027-01-03T00:00:00+05:30",
-   "score": 15.8,
-   "source": "unstop",
-   "title": "Code Clash",
-   "url": "https://unstop.com/hackathons/code-clash-elan-nvision-2027-iit-hyderabad-1845850",
-   "when": "2027-01-07T05:55:00+05:30",
-   "when_label": "apply by Sun 3 Jan · 00:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "devfolio:skyvex",
-   "reasons": [
-    "hackathon",
-    "team 2–3"
-   ],
-   "reg_deadline": "2026-12-28T18:29:00+00:00",
-   "score": 10.0,
-   "source": "devfolio",
-   "title": "SKYVEX'27",
-   "url": "https://skyvex.devfolio.co/",
-   "when": "2026-12-15T13:00:00+00:00",
-   "when_label": "Tue 15 Dec · 18:30 IST",
-   "where": "Online"
-  }
- ],
+ "queue": [],
  "reminders": {},
  "sources": {
   "devfolio": {
