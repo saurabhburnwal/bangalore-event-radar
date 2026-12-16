@@ -1,141 +1,205 @@
-import { Bookmark, Compass, Database, Moon, Radio, Search, Sun } from 'lucide-react'
-import { istShortDate } from '../lib/format'
+import { ChevronDown, ExternalLink, Moon, Rss, Search, Send, Sun } from 'lucide-react'
+import { fmtDayMonthYear, istDateTime } from '../lib/format'
 import { stale } from '../lib/status'
 import type { StatusData, ViewTab } from '../types'
+import { Popover } from './ui'
 
 interface NavbarProps {
   view: ViewTab
   onSelectView: (view: ViewTab) => void
   savedCount: number
   status: StatusData | null
+  repository: string
   dark: boolean
   onToggleTheme: () => void
   onOpenPalette: () => void
 }
+
+const TABS: Array<{ id: ViewTab; label: string }> = [
+  { id: 'discover', label: 'Discover' },
+  { id: 'database', label: 'Database' },
+  { id: 'saved', label: 'Saved' },
+]
 
 export function Navbar({
   view,
   onSelectView,
   savedCount,
   status,
+  repository,
   dark,
   onToggleTheme,
   onOpenPalette,
 }: NavbarProps) {
   const now = Date.now()
   const last = status?.last_usable
-  const freshLabel = last ? stale(last, now) : 'Unknown'
-  const freshText = last ? `${freshLabel} · ${istShortDate.format(Date.parse(last))}` : 'Status unknown'
+  const freshness = last ? stale(last, now) : 'Unknown'
+  const sources = Object.entries(status?.sources ?? {})
+  const healthy = sources.filter(([, row]) => row.outcome === 'complete').length
+  const unhealthy = sources.filter(([, row]) => row.outcome !== 'complete').map(([name]) => name)
+  const dotClass = freshness === 'Fresh' ? 'bg-accent' : freshness === 'Stale' ? 'bg-urgent' : 'bg-muted'
+  const repoUrl = `https://github.com/${repository}`
 
-  const tabs: Array<{ id: ViewTab; label: string; icon: typeof Compass; count?: number }> = [
-    { id: 'discover', label: 'Discover', icon: Compass },
-    { id: 'database', label: 'Browse Database', icon: Database },
-    { id: 'saved', label: 'Saved', icon: Bookmark, count: savedCount },
-    { id: 'status', label: 'Feed Status', icon: Radio },
-  ]
+  const iconBtn = 'ctl h-9 w-9 justify-center px-0 border-transparent bg-transparent hover:bg-transparent'
 
   return (
-    <header className="sticky top-0 z-30 border-b border-slate-200/80 bg-[#f4f6f9]/85 backdrop-blur-xl dark:border-white/[0.08] dark:bg-[#090b10]/85">
-      <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6">
+    <header className="sticky top-0 z-30 border-b border-line bg-canvas/90 backdrop-blur">
+      <div className="mx-auto grid max-w-[88rem] grid-cols-[1fr_auto] items-center gap-x-4 px-4 sm:px-6 lg:grid-cols-[1fr_auto_1fr]">
         <button
           type="button"
           onClick={() => onSelectView('discover')}
-          className="flex cursor-pointer items-center gap-2.5 text-left transition-opacity hover:opacity-85"
+          className="flex h-14 items-center gap-4 justify-self-start text-left"
+          aria-label="Bangalore Event Radar, go to Discover"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-teal-500/15 text-base ring-1 ring-teal-500/30">
-            🇮🇳
+          <span className="text-xl font-bold tracking-tight">
+            BLR <span className="font-normal text-muted">/</span> <span className="text-accent">Radar</span>
           </span>
-          <div>
-            <span className="block text-sm font-bold tracking-tight text-slate-900 dark:text-slate-100">
-              Bangalore Event Radar
-            </span>
-            <span className="hidden text-[11px] font-medium text-slate-500 dark:text-slate-400 sm:block">
-              Hackathons · Office Visits · Tech Meetups
-            </span>
-          </div>
+          <span className="hidden border-l border-line pl-4 text-sm text-muted xl:inline">Bangalore Event Radar</span>
         </button>
 
         <nav
-          className="flex flex-wrap items-center gap-1 rounded-xl border border-slate-200/70 bg-white/70 p-1 dark:border-white/[0.07] dark:bg-white/[0.03]"
           aria-label="Primary"
+          className="order-3 col-span-2 -mb-px flex justify-center gap-8 border-t border-line/60 lg:order-none lg:col-span-1 lg:border-t-0"
         >
-          {tabs.map(({ id, label, icon: Icon, count }) => {
+          {TABS.map(({ id, label }) => {
             const active = view === id
             return (
               <button
                 key={id}
                 type="button"
                 onClick={() => onSelectView(id)}
-                className={`inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-medium transition-all sm:text-sm ${
-                  active
-                    ? 'bg-teal-600 text-white shadow-sm dark:bg-teal-500/20 dark:text-teal-300 dark:ring-1 dark:ring-teal-400/30'
-                    : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900 dark:text-slate-400 dark:hover:bg-white/[0.06] dark:hover:text-slate-100'
-                }`}
+                aria-current={active ? 'page' : undefined}
+                className={`relative h-11 text-[15px] transition-colors lg:h-14 ${
+                  active ? 'font-semibold text-ink' : 'font-medium text-ink/80 hover:text-ink'
+                } after:absolute after:inset-x-0 after:bottom-0 after:h-0.5 ${active ? 'after:bg-accent' : 'after:bg-transparent'}`}
               >
-                <Icon className="h-3.5 w-3.5" />
-                <span>{label}</span>
-                {count !== undefined && (
-                  <span
-                    className={`rounded-full px-1.5 py-0.5 text-[11px] font-semibold tabular-nums leading-none ${
-                      active
-                        ? 'bg-white/20 text-white dark:bg-teal-400/20 dark:text-teal-200'
-                        : 'bg-slate-200/80 text-slate-700 dark:bg-white/[0.08] dark:text-slate-300'
-                    }`}
-                  >
-                    {count}
-                  </span>
+                {label}
+                {id === 'saved' && savedCount > 0 && (
+                  <span className="ml-1.5 text-xs font-normal tabular-nums text-muted">{savedCount}</span>
                 )}
               </button>
             )
           })}
         </nav>
 
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={onOpenPalette}
-            title="Quick search & commands (⌘K or /)"
-            className="hidden cursor-pointer items-center gap-2 rounded-lg border border-slate-200/90 bg-white px-2.5 py-1 text-xs font-medium text-slate-500 transition-colors hover:border-teal-500/40 hover:text-slate-900 dark:border-white/[0.09] dark:bg-white/[0.04] dark:text-slate-400 dark:hover:border-teal-400/40 dark:hover:text-slate-200 md:inline-flex"
+        <div className="flex items-center justify-self-end">
+          <Popover
+            label="Feed status"
+            renderTrigger={({ open, toggle }) => (
+              <button
+                type="button"
+                onClick={toggle}
+                aria-expanded={open}
+                aria-label={`Feed status: ${freshness}`}
+                className="inline-flex h-9 items-center gap-2 rounded-md px-2.5 text-sm font-medium"
+              >
+                <span className={`h-2 w-2 rounded-full ${dotClass}`} aria-hidden />
+                <span className="hidden sm:inline">{freshness === 'Unknown' ? 'Feed Status' : freshness}</span>
+                <ChevronDown className="h-3.5 w-3.5 text-muted" aria-hidden />
+              </button>
+            )}
           >
-            <Search className="h-3.5 w-3.5" />
-            <span>Quick Jump</span>
-            <kbd className="rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-semibold text-slate-500 dark:bg-white/[0.08] dark:text-slate-400">
-              ⌘K
-            </kbd>
-          </button>
+            {close => (
+              <div className="space-y-3 text-sm">
+                <div className="flex items-center gap-2 font-semibold">
+                  <span className={`h-2 w-2 rounded-full ${dotClass}`} aria-hidden />
+                  Feed {freshness.toLowerCase()}
+                </div>
+                <dl className="space-y-1.5 text-muted">
+                  <div className="flex justify-between gap-4">
+                    <dt>Last usable check</dt>
+                    <dd className="text-ink">{last ? `${istDateTime.format(Date.parse(last))} IST` : 'Unknown'}</dd>
+                  </div>
+                  {status?.started_at && (
+                    <div className="flex justify-between gap-4">
+                      <dt>Tracking since</dt>
+                      <dd className="text-ink">{fmtDayMonthYear(Date.parse(status.started_at))}</dd>
+                    </div>
+                  )}
+                  {sources.length > 0 && (
+                    <div className="flex justify-between gap-4">
+                      <dt>Sources complete</dt>
+                      <dd className={unhealthy.length ? 'font-semibold text-urgent' : 'text-ink'}>
+                        {healthy}/{sources.length}
+                      </dd>
+                    </div>
+                  )}
+                </dl>
+                {unhealthy.length > 0 && <p className="text-urgent">Needs attention: {unhealthy.join(', ')}</p>}
+                <div className="flex gap-2 pt-1">
+                  <button
+                    type="button"
+                    className="ctl ctl-primary"
+                    onClick={() => {
+                      onSelectView('status')
+                      close()
+                    }}
+                  >
+                    Full status
+                  </button>
+                  <a
+                    className="ctl"
+                    href={`${repoUrl}/actions/workflows/poll.yml`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Poll workflow
+                    <ExternalLink className="h-3.5 w-3.5" aria-hidden />
+                  </a>
+                </div>
+              </div>
+            )}
+          </Popover>
 
-          <button
-            type="button"
-            onClick={() => onSelectView('status')}
-            title="View feed health & coverage"
-            className={`inline-flex cursor-pointer items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-semibold transition-colors ${
-              freshLabel === 'Fresh'
-                ? 'border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
-                : freshLabel === 'Stale'
-                  ? 'border-amber-500/30 bg-amber-500/10 text-amber-700 dark:text-amber-300'
-                  : 'border-slate-300 bg-slate-100 text-slate-600 dark:border-white/10 dark:bg-white/[0.05] dark:text-slate-400'
-            }`}
+          <span className="mx-1 hidden h-6 w-px bg-line sm:block" aria-hidden />
+
+          <Popover
+            label="Telegram alerts"
+            renderTrigger={({ open, toggle }) => (
+              <button
+                type="button"
+                onClick={toggle}
+                aria-expanded={open}
+                aria-label="Telegram alerts"
+                className="inline-flex h-9 items-center gap-2 rounded-md px-2.5 text-sm font-medium"
+              >
+                <Send className="h-[18px] w-[18px]" aria-hidden />
+                <span className="hidden md:inline">Telegram</span>
+              </button>
+            )}
           >
-            <span
-              className={`h-1.5 w-1.5 rounded-full ${
-                freshLabel === 'Fresh'
-                  ? 'animate-pulse bg-emerald-500'
-                  : freshLabel === 'Stale'
-                    ? 'bg-amber-500'
-                    : 'bg-slate-400'
-              }`}
-            />
-            {freshText}
-          </button>
+            <div className="space-y-3 text-sm">
+              <p className="font-semibold">Telegram alerts</p>
+              <p className="text-muted">
+                Instant alerts for big-tech office visits, ₹1L+ hackathons, internship offers and filling-fast events,
+                plus a 09:00 IST daily digest. Alerts come from a bot you set up yourself from the repository.
+              </p>
+              <div className="flex flex-wrap gap-2 pt-1">
+                <a className="ctl ctl-primary" href={repoUrl} target="_blank" rel="noopener noreferrer">
+                  Setup instructions
+                  <ExternalLink className="h-3.5 w-3.5" aria-hidden />
+                </a>
+                <a className="ctl" href="./feed.xml" target="_blank" rel="noopener noreferrer" title="Subscribe via RSS 2.0">
+                  <Rss className="h-3.5 w-3.5" aria-hidden />
+                  RSS feed
+                </a>
+              </div>
+            </div>
+          </Popover>
 
+          <span className="mx-1 hidden h-6 w-px bg-line sm:block" aria-hidden />
+
+          <button type="button" onClick={onOpenPalette} className={`${iconBtn} hidden sm:inline-flex`} aria-label="Quick search and commands" title="Quick search & commands (⌘K or /)">
+            <Search className="h-[18px] w-[18px]" aria-hidden />
+          </button>
           <button
             type="button"
             onClick={onToggleTheme}
-            aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'}
-            title={dark ? 'Switch to light mode' : 'Switch to dark mode'}
-            className="inline-flex h-8 w-8 cursor-pointer items-center justify-center rounded-lg border border-slate-200/90 bg-white text-slate-600 transition-colors hover:bg-slate-100 hover:text-slate-900 dark:border-white/[0.09] dark:bg-white/[0.04] dark:text-slate-300 dark:hover:bg-white/[0.08] dark:hover:text-white"
+            aria-label={dark ? 'Switch to Paperback light theme' : 'Switch to Dark Noir theme'}
+            title={dark ? 'Switch to light theme' : 'Switch to dark theme'}
+            className={iconBtn}
           >
-            {dark ? <Sun className="h-4 w-4 text-amber-300" /> : <Moon className="h-4 w-4 text-slate-700" />}
+            {dark ? <Moon className="h-[18px] w-[18px]" aria-hidden /> : <Sun className="h-[18px] w-[18px]" aria-hidden />}
           </button>
         </div>
       </div>

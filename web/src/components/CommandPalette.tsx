@@ -1,13 +1,13 @@
-import { useEffect, useMemo, useState } from 'react'
-import { Bookmark, Compass, Database, Moon, Radio, Search, Sun, X } from 'lucide-react'
-import { MODE_LABELS, SOURCE_LABELS, fmtWhen } from '../lib/format'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { Bookmark, CalendarDays, Compass, Database, Moon, Radio, Search, Sun, X } from 'lucide-react'
+import { MODE_LABELS, TYPE_LABELS, eventType, fmtWhen, sourceText } from '../lib/format'
 import type { EventItem, ViewTab } from '../types'
 
 interface CommandPaletteProps {
   open: boolean
   onClose: () => void
   events: EventItem[]
-  dark: boolean
+  'dark': boolean
   onToggleTheme: () => void
   onSelectView: (view: ViewTab) => void
   onSelectEvent: (ev: EventItem) => void
@@ -25,21 +25,29 @@ export function CommandPalette({
   const [query, setQuery] = useState('')
   const [cursor, setCursor] = useState(0)
 
-  useEffect(() => {
+  const input = useRef<HTMLInputElement>(null)
+  const activeItem = useRef<HTMLButtonElement>(null)
+
+  useLayoutEffect(() => {
     if (!open) return
+    const previous = document.activeElement
     setQuery('')
     setCursor(0)
+    input.current?.focus()
+    return () => {
+      if (previous instanceof HTMLElement) previous.focus({ preventScroll: true })
+    }
   }, [open])
 
   const actions = useMemo(
     () => [
-      { id: 'view:discover', label: 'Go to Discover Bangalore', icon: Compass, run: () => onSelectView('discover') },
-      { id: 'view:database', label: 'Go to Browse Database', icon: Database, run: () => onSelectView('database') },
-      { id: 'view:saved', label: 'Go to Saved Events', icon: Bookmark, run: () => onSelectView('saved') },
-      { id: 'view:status', label: 'Go to Feed Status', icon: Radio, run: () => onSelectView('status') },
+      { id: 'view:discover', label: 'Go to Discover', icon: Compass, run: () => onSelectView('discover') },
+      { id: 'view:database', label: 'Go to Database', icon: Database, run: () => onSelectView('database') },
+      { id: 'view:saved', label: 'Go to Saved events', icon: Bookmark, run: () => onSelectView('saved') },
+      { id: 'view:status', label: 'Go to Feed status', icon: Radio, run: () => onSelectView('status') },
       {
         id: 'theme',
-        label: dark ? 'Switch to Light Mode' : 'Switch to Dark Mode',
+        label: dark ? 'Switch to Paperback (light) theme' : 'Switch to Dark Noir theme',
         icon: dark ? Sun : Moon,
         run: onToggleTheme,
       },
@@ -63,6 +71,10 @@ export function CommandPalette({
   }, [events, query])
 
   const totalItems = matchedActions.length + matchedEvents.length
+
+  useEffect(() => {
+    if (open) activeItem.current?.scrollIntoView({ block: 'nearest' })
+  }, [open, cursor, query])
 
   useEffect(() => {
     if (!open) return
@@ -90,15 +102,18 @@ export function CommandPalette({
         }
       }
     }
-    window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
+    window.addEventListener('keydown', onKey, true)
+    return () => window.removeEventListener('keydown', onKey, true)
   }, [open, cursor, totalItems, matchedActions, matchedEvents, onClose, onSelectEvent])
 
   if (!open) return null
 
+  const rowClass = 'flex w-full items-center gap-3 rounded-lg px-3 py-2 text-left text-sm transition-colors hover:bg-ink/5 aria-[current=true]:bg-ink/10 aria-[current=true]:[&>svg]:text-accent'
+  const iconClass = 'h-4 w-4 shrink-0 text-muted'
+
   return (
     <div
-      className="fixed inset-0 z-50 flex items-start justify-center bg-slate-950/70 px-4 pt-[12vh] backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-start justify-center bg-scrim px-4 pt-[12dvh] backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
       aria-label="Quick command palette"
@@ -106,56 +121,55 @@ export function CommandPalette({
         if (e.target === e.currentTarget) onClose()
       }}
     >
-      <div className="w-full max-w-xl overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-2xl dark:border-white/10 dark:bg-[#111520]">
-        <div className="flex items-center gap-2.5 border-b border-slate-200 px-4 py-3 dark:border-white/[0.08]">
-          <Search className="h-4 w-4 shrink-0 text-slate-400" />
-          <input
-            autoFocus
-            type="text"
-            value={query}
-            onChange={e => {
-              setQuery(e.target.value)
-              setCursor(0)
-            }}
-            placeholder="Search events, topics, hosts, or jump to a view…"
-            className="w-full bg-transparent text-sm text-slate-900 placeholder-slate-400 outline-none dark:text-slate-100"
-          />
+      <div className="panel animate-panel-in flex max-h-[84dvh] w-full max-w-xl flex-col overflow-hidden">
+        <div className="flex items-center gap-2 border-b border-line p-3">
+          <div className="relative min-w-0 flex-1">
+            <Search className="absolute inset-y-0 left-3 my-auto h-4 w-4 text-muted" aria-hidden />
+            <input
+              ref={input}
+              type="text"
+              value={query}
+              onChange={e => {
+                setQuery(e.target.value)
+                setCursor(0)
+              }}
+              aria-label="Search events and commands"
+              placeholder="Search events, topics, hosts, or jump to a view…"
+              className="field"
+            />
+          </div>
           <button
             type="button"
             onClick={onClose}
             aria-label="Close palette"
-            className="rounded-md p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-700 dark:hover:bg-white/[0.06] dark:hover:text-slate-200"
+            className="rounded-lg p-2 text-muted hover:bg-ink/5 hover:text-ink"
           >
-            <X className="h-4 w-4" />
+            <X className="h-4 w-4" aria-hidden />
           </button>
         </div>
 
-        <div className="max-h-[60vh] overflow-y-auto p-2">
+        <div className="max-h-[60dvh] overflow-y-auto overscroll-contain p-2">
           {matchedActions.length > 0 && (
             <div className="mb-2">
-              <div className="px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
-                Navigation &amp; Preferences
-              </div>
+              <div className="eyebrow px-3 py-1">Navigation &amp; preferences</div>
               {matchedActions.map((act, idx) => {
                 const Icon = act.icon
                 const active = cursor === idx
                 return (
                   <button
                     key={act.id}
+                    ref={active ? activeItem : null}
                     type="button"
+                    aria-current={active || undefined}
                     onMouseEnter={() => setCursor(idx)}
                     onClick={() => {
                       act.run()
                       onClose()
                     }}
-                    className={`flex w-full cursor-pointer items-center gap-2.5 rounded-xl px-3 py-2 text-left text-sm transition-colors ${
-                      active
-                        ? 'bg-teal-500/15 text-teal-700 dark:text-teal-200'
-                        : 'text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-white/[0.05]'
-                    }`}
+                    className={rowClass}
                   >
-                    <Icon className="h-4 w-4 shrink-0" />
-                    <span>{act.label}</span>
+                    <Icon className={iconClass} aria-hidden />
+                    {act.label}
                   </button>
                 )
               })}
@@ -164,52 +178,44 @@ export function CommandPalette({
 
           {matchedEvents.length > 0 && (
             <div>
-              <div className="px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
-                Events ({matchedEvents.length})
-              </div>
+              <div className="eyebrow px-3 py-1">Events ({matchedEvents.length})</div>
               {matchedEvents.map((ev, idx) => {
                 const index = matchedActions.length + idx
                 const active = cursor === index
                 return (
                   <button
                     key={ev.id}
+                    ref={active ? activeItem : null}
                     type="button"
+                    aria-current={active || undefined}
                     onMouseEnter={() => setCursor(index)}
                     onClick={() => {
                       onSelectEvent(ev)
                       onClose()
                     }}
-                    className={`flex w-full cursor-pointer items-center justify-between gap-3 rounded-xl px-3 py-2 text-left transition-colors ${
-                      active
-                        ? 'bg-teal-500/15 text-teal-800 dark:text-teal-200'
-                        : 'text-slate-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-white/[0.05]'
-                    }`}
+                    className={rowClass}
                   >
-                    <div className="min-w-0">
-                      <div className="truncate text-sm font-medium">{ev.title}</div>
-                      <div className="truncate text-xs text-slate-500 dark:text-slate-400">
-                        {SOURCE_LABELS[ev.source] || ev.source} · {MODE_LABELS[ev.mode] || ev.mode} · {fmtWhen(ev)}
-                      </div>
-                    </div>
-                    {ev.office && (
-                      <span className="shrink-0 rounded-full bg-amber-500/15 px-2 py-0.5 text-[10px] font-semibold text-amber-700 dark:text-amber-300">
-                        Office
+                    <CalendarDays className={iconClass} aria-hidden />
+                    <span className="min-w-0">
+                      <span className="block truncate font-medium">{ev.title}</span>
+                      <span className="block text-xs text-muted">
+                        {TYPE_LABELS[eventType(ev)]} · {sourceText(ev)} · {MODE_LABELS[ev.mode] || ev.mode} · {fmtWhen(ev)}
                       </span>
-                    )}
+                    </span>
                   </button>
                 )
               })}
             </div>
           )}
 
-          {totalItems === 0 && (
-            <div className="p-8 text-center text-sm text-slate-500 dark:text-slate-400">No matches found.</div>
-          )}
+          {totalItems === 0 && <p className="p-8 text-center text-sm text-muted">No matches found.</p>}
         </div>
 
-        <div className="flex items-center justify-between border-t border-slate-100 px-3.5 py-2 text-[11px] text-slate-400 dark:border-white/[0.06]">
-          <span>↑↓ to navigate · ↵ to select · Esc to close</span>
-          <span>⌘K / Ctrl+K</span>
+        <div className="flex flex-wrap items-center justify-between gap-2 border-t border-line px-4 py-3 text-xs text-muted">
+          <span>
+            <kbd className="kbd">↑↓</kbd> Navigate · <kbd className="kbd">↵</kbd> Select · <kbd className="kbd">Esc</kbd> Close
+          </span>
+          <span className="kbd">⌘K / Ctrl+K</span>
         </div>
       </div>
     </div>

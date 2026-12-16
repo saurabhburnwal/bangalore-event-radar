@@ -182,3 +182,50 @@ def test_build_catalog_strips_college_tags_and_backfills_cache(cfg):
     assert "Build AI tools" in ev["summary"]
     assert ev["area"] == "Indiranagar"
     assert "Indiranagar" in catalog["areas"]
+
+
+def test_catalog_marks_events_that_give_food_or_drinks(cfg):
+    def rec(title, **extra):
+        return {
+            "title": title,
+            "url": "https://luma.com/" + title.split()[0].lower(),
+            "source": "luma",
+            "start": (NOW + timedelta(days=2)).isoformat(),
+            "location": {"city": "Bengaluru", "venue": "HSR Layout", "mode": "offline"},
+            **extra,
+        }
+
+    state = st.empty()
+    state["events"] = {
+        "luma:flag": rec("Flag hack", food_drink="both"),
+        "luma:none": rec("None hack", food_drink="", summary="Free food and drinks"),
+        "luma:perks": rec("Perks hack", perks="Swag / Lunch"),
+        "luma:summary": rec("Summary hack", summary="Snacks and refreshments will be served."),
+        "luma:tea": rec("Tea hack", summary="Registration 10am. Tea 11:15. Keynote."),
+        "luma:break": rec("Break hack", summary="Lunch break at 1 pm. Coffee break at 4.", perks="Certificate"),
+    }
+    items = {e["id"]: e for e in web.build_catalog(state, cfg, NOW)["events"]}
+    assert items["luma:flag"]["food_drink"] == "both"
+    assert items["luma:none"]["food_drink"] == ""  # a stored answer wins over a fallback guess
+    assert items["luma:perks"]["food_drink"] == "food"
+    assert items["luma:summary"]["food_drink"] == "both"
+    assert items["luma:tea"]["food_drink"] == "drinks"
+    assert items["luma:break"]["food_drink"] == ""
+
+
+def test_refresh_stores_food_drink_from_full_description():
+    ev = Event(source="luma", native_id="f1", title="Hack", url="https://luma.com/f1",
+               description="x " * 400 + "Lunch and dinner will be provided.")
+    rec = st.new_record(ev, "2026-12-04")
+    assert rec["food_drink"] == "food"
+    ev.description = "Lunch break at 1 pm. Free coffee all night."
+    st.refresh(rec, ev, "2026-12-05")
+    assert rec["food_drink"] == "drinks"
+    ev.description = "Lunch break at 1 pm."
+    st.refresh(rec, ev, "2026-12-06")
+    assert rec["food_drink"] == ""
+    ev.description = "Snacks and tea."
+    st.refresh(rec, ev, "2026-12-07")
+    bare = Event(source="luma", native_id="f2", title="Hack", url="https://luma.com/f2")
+    st.refresh(rec, bare, "2026-12-08")
+    assert rec["food_drink"] == "both"  # no text this poll: keep the last answer

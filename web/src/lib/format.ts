@@ -15,69 +15,6 @@ export const SOURCE_LABELS: Record<string, string> = {
   googlealerts: 'Google Alerts',
 }
 
-export const SOURCE_STYLE: Record<string, { badge: string; bar: string; short: string }> = {
-  luma: {
-    badge: 'bg-pink-500/12 text-pink-700 ring-pink-500/25 dark:text-pink-300',
-    bar: 'bg-pink-500',
-    short: 'LU',
-  },
-  unstop: {
-    badge: 'bg-blue-500/12 text-blue-700 ring-blue-500/25 dark:text-blue-300',
-    bar: 'bg-blue-500',
-    short: 'UN',
-  },
-  devfolio: {
-    badge: 'bg-indigo-500/12 text-indigo-700 ring-indigo-500/25 dark:text-indigo-300',
-    bar: 'bg-indigo-500',
-    short: 'DF',
-  },
-  devpost: {
-    badge: 'bg-cyan-500/12 text-cyan-700 ring-cyan-500/25 dark:text-cyan-300',
-    bar: 'bg-cyan-500',
-    short: 'DP',
-  },
-  hackerearth: {
-    badge: 'bg-violet-500/12 text-violet-700 ring-violet-500/25 dark:text-violet-300',
-    bar: 'bg-violet-500',
-    short: 'HE',
-  },
-  meetup: {
-    badge: 'bg-rose-500/12 text-rose-700 ring-rose-500/25 dark:text-rose-300',
-    bar: 'bg-rose-500',
-    short: 'MU',
-  },
-  gdg: {
-    badge: 'bg-sky-500/12 text-sky-700 ring-sky-500/25 dark:text-sky-300',
-    bar: 'bg-sky-500',
-    short: 'GD',
-  },
-  hasgeek: {
-    badge: 'bg-orange-500/12 text-orange-700 ring-orange-500/25 dark:text-orange-300',
-    bar: 'bg-orange-500',
-    short: 'HG',
-  },
-  hackbriven: {
-    badge: 'bg-amber-500/12 text-amber-700 ring-amber-500/25 dark:text-amber-300',
-    bar: 'bg-amber-500',
-    short: 'HB',
-  },
-  fossunited: {
-    badge: 'bg-emerald-500/12 text-emerald-700 ring-emerald-500/25 dark:text-emerald-300',
-    bar: 'bg-emerald-500',
-    short: 'FU',
-  },
-  reliefweb: {
-    badge: 'bg-teal-500/12 text-teal-700 ring-teal-500/25 dark:text-teal-300',
-    bar: 'bg-teal-500',
-    short: 'RW',
-  },
-  googlealerts: {
-    badge: 'bg-slate-500/12 text-slate-700 ring-slate-500/25 dark:text-slate-300',
-    bar: 'bg-slate-400',
-    short: 'GA',
-  },
-}
-
 export function fmtCountdown(iso: string | null | undefined, nowMs: number, prefix: string): string {
   if (!iso) return ''
   const target = Date.parse(iso)
@@ -161,6 +98,13 @@ export function isClosingSoon(ev: EventItem, nowMs: number, windowHours = 72): b
   const dl = parseMs(ev.reg_deadline)
   const windowMs = windowHours * 3600000
   return dl !== null && dl > nowMs && dl <= nowMs + windowMs
+}
+
+export const FOOD_DRINK_LABELS = { food: 'Food', drinks: 'Drinks', both: 'Food / Drinks' } as const
+
+/** "Food", "Drinks" or "Food / Drinks"; empty when the listing says neither. */
+export function foodDrinkLabel(ev: { food_drink?: string }): string {
+  return FOOD_DRINK_LABELS[ev.food_drink as keyof typeof FOOD_DRINK_LABELS] ?? ''
 }
 
 export function fmtInr(n: number): string {
@@ -255,4 +199,125 @@ export function downloadIcs(ev: EventItem): void {
   a.download = `${ev.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').slice(0, 40)}.ics`
   a.click()
   URL.revokeObjectURL(a.href)
+}
+
+export type EventType = 'hackathon' | 'meetup' | 'office' | 'volunteer'
+
+export const TYPE_LABELS: Record<EventType, string> = {
+  hackathon: 'Hackathon',
+  meetup: 'Meetup',
+  office: 'Office visit',
+  volunteer: 'Volunteering',
+}
+
+/** Primary type of an event. Office visits and volunteering outrank hackathon; everything else is a meetup. */
+export function eventType(ev: EventItem): EventType {
+  if (ev.office) return 'office'
+  if (ev.kind === 'volunteer') return 'volunteer'
+  if (ev.kind === 'hackathon') return 'hackathon'
+  return 'meetup'
+}
+
+/** "Luma" for one source, "Luma +1" when the event is listed on several. */
+export function sourceText(ev: EventItem): string {
+  const list = ev.sources?.length ? ev.sources : [ev.source]
+  const first = SOURCE_LABELS[list[0]] || list[0] || ''
+  return list.length > 1 ? `${first} +${list.length - 1}` : first
+}
+
+export function whereText(ev: EventItem): string {
+  return ev.where || (ev.mode === 'online' ? 'Online' : 'Bengaluru')
+}
+
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+
+function istYmd(ms: number): { y: number; m: number; d: number } {
+  const [y, m, d] = istDayKey.format(ms).split('-').map(Number)
+  return { y, m, d }
+}
+
+/** Compact date for cards and tables: "Dec 19 – 20, 2026". */
+export function fmtDateShort(ev: EventItem): string {
+  const s = parseMs(ev.start)
+  const e = parseMs(ev.end)
+  if (s !== null) {
+    const a = istYmd(s)
+    const b = e !== null ? istYmd(e) : a
+    const same = a.y === b.y && a.m === b.m && a.d === b.d
+    if (same) return `${MONTHS[a.m - 1]} ${a.d}, ${a.y}`
+    if (a.y === b.y && a.m === b.m) return `${MONTHS[a.m - 1]} ${a.d} – ${b.d}, ${a.y}`
+    if (a.y === b.y) return `${MONTHS[a.m - 1]} ${a.d} – ${MONTHS[b.m - 1]} ${b.d}, ${a.y}`
+    return `${MONTHS[a.m - 1]} ${a.d}, ${a.y} – ${MONTHS[b.m - 1]} ${b.d}, ${b.y}`
+  }
+  if (e !== null) {
+    const b = istYmd(e)
+    return `Ends ${MONTHS[b.m - 1]} ${b.d}, ${b.y}`
+  }
+  const dl = parseMs(ev.reg_deadline)
+  if (dl !== null) {
+    const b = istYmd(dl)
+    return `Apply by ${MONTHS[b.m - 1]} ${b.d}, ${b.y}`
+  }
+  return 'Date TBA'
+}
+
+export function fmtDayMonth(ms: number): string {
+  const a = istYmd(ms)
+  return `${MONTHS[a.m - 1]} ${a.d}`
+}
+
+export function fmtDayMonthYear(ms: number): string {
+  const a = istYmd(ms)
+  return `${MONTHS[a.m - 1]} ${a.d}, ${a.y}`
+}
+
+const istClock = new Intl.DateTimeFormat('en-IN', {
+  hour: 'numeric',
+  minute: '2-digit',
+  hour12: true,
+  timeZone: 'Asia/Kolkata',
+})
+
+function dayDiff(targetMs: number, nowMs: number): number {
+  const t = istYmd(targetMs)
+  const n = istYmd(nowMs)
+  return Math.round((Date.UTC(t.y, t.m - 1, t.d) - Date.UTC(n.y, n.m - 1, n.d)) / 86400000)
+}
+
+export interface DeadlineInfo {
+  text: string
+  /** True when the text should use the urgency colour. */
+  urgent: boolean
+}
+
+/**
+ * Footer line for a card or row. Built only from real fields: registration deadline,
+ * filling/sold-out flags, and the start date. Returns empty text when nothing is known.
+ */
+export function deadlineInfo(ev: EventItem, nowMs: number, closingHours: number): DeadlineInfo {
+  const status = eventStatus(ev, nowMs)
+  if (status === 'past') {
+    const end = parseMs(ev.end || ev.start)
+    // Undated listings count as past once their deadline passes, even if an end date is still ahead.
+    if (end === null || end >= nowMs) return { text: 'Registration closed', urgent: false }
+    return { text: `Ended ${fmtDayMonthYear(end)}`, urgent: false }
+  }
+  const dl = parseMs(ev.reg_deadline)
+  if (dl !== null && dl > nowMs) {
+    const flag = ev.filling ? 'Filling fast · ' : ev.sold_out ? 'Waitlist · ' : ''
+    if (isClosingSoon(ev, nowMs, closingHours)) {
+      const days = dayDiff(dl, nowMs)
+      const clock = istClock.format(dl).toUpperCase()
+      if (days <= 0) return { text: `${flag}Closes today, ${clock}`, urgent: true }
+      if (days === 1) return { text: `${flag}Closes tomorrow, ${clock}`, urgent: true }
+      return { text: `${flag}Closes in ${days} days (${fmtDayMonth(dl)})`, urgent: true }
+    }
+    return { text: `${flag}Closes ${fmtDayMonthYear(dl)}`, urgent: !!ev.filling }
+  }
+  if (dl !== null) return { text: 'Registration closed', urgent: false }
+  if (ev.filling) return { text: 'Filling fast', urgent: true }
+  if (ev.sold_out) return { text: 'Waitlist only', urgent: false }
+  if (status === 'ongoing') return { text: 'Happening now', urgent: false }
+  const starts = fmtCountdown(ev.start, nowMs, 'Starts in')
+  return { text: starts, urgent: false }
 }

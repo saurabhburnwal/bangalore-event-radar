@@ -15,6 +15,7 @@ from xml.etree import ElementTree as ET
 
 from . import config, messages
 from . import state as st
+from .food import food_drink
 from .models import Event
 from .score import CAT_HACK, CAT_NET, CAT_OFFICE, CAT_ONLINE, CAT_OTHER, CAT_VOLUNTEER, Scorer, _find
 from .util import https_url, inr, parse_dt
@@ -164,6 +165,8 @@ def _normalize_record(
         "prize_inr": rec.get("prize_inr") or cached.get("prize_inr") or 0,
         "ppi": bool(rec.get("ppi")),
         "perks": rec.get("perks") or "",
+        # "food", "drinks", "both" or "". Records saved before this existed fall back to the short summary and perks.
+        "food_drink": rec["food_drink"] if "food_drink" in rec else food_drink(summary, perks=rec.get("perks") or ""),
         "team_min": rec.get("team_min") if rec.get("team_min") is not None else cached.get("team_min"),
         "team_max": rec.get("team_max") if rec.get("team_max") is not None else cached.get("team_max"),
         "rounds": rec.get("rounds") or cached.get("rounds") or "",

@@ -1,47 +1,61 @@
-import { useMemo, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
 import {
   ArrowDown,
+  ArrowRight,
   ArrowUp,
   ArrowUpDown,
+  Bookmark,
   CalendarDays,
   ChevronLeft,
   ChevronRight,
   Columns3,
   Download,
-  Search,
+  MapPin,
   Table2,
   X,
 } from 'lucide-react'
 import {
   MODE_LABELS,
   SOURCE_LABELS,
-  SOURCE_STYLE,
+  TYPE_LABELS,
+  deadlineInfo,
   downloadCsv,
   eventStatus,
+  eventType,
+  fmtDateShort,
   fmtInr,
   fmtTeam,
   fmtWhen,
+  foodDrinkLabel,
   istDayKey,
-  istShortDate,
   parseMs,
+  safeUrl,
+  sourceText,
+  whereText,
 } from '../lib/format'
 import type { ColumnConfig, DbViewMode, EventItem, SortField, Timeframe } from '../types'
+import { FilterSelect, Popover, SearchField } from './ui'
 
 interface DatabaseViewProps {
   events: EventItem[]
+  closingHours: number
+  saved: Set<string>
+  onToggleSave: (id: string) => void
   onOpen: (ev: EventItem) => void
+  onOpenPalette: () => void
   onExportCsv?: (count: number) => void
 }
 
+const PAGE_SIZE = 50
 const DEFAULT_COLUMNS: ColumnConfig[] = [
-  { key: 'source', label: 'Source', on: true },
-  { key: 'title', label: 'Title', on: true },
-  { key: 'mode', label: 'Format', on: true },
-  { key: 'start', label: 'Start Date', on: true },
-  { key: 'deadline', label: 'Deadline', on: true },
-  { key: 'prize', label: 'Prize Pool', on: true },
-  { key: 'team', label: 'Team Size', on: true },
-  { key: 'where', label: 'Location / Host', on: true },
+  { key: 'title', label: 'Event', on: true },
+  { key: 'source', label: 'Type / Source', on: true },
+  { key: 'start', label: 'Event date', on: true },
+  { key: 'deadline', label: 'Registration deadline', on: true },
+  { key: 'mode', label: 'Mode', on: true },
+  { key: 'where', label: 'Location', on: true },
+  { key: 'team', label: 'Team size', on: true },
+  { key: 'prize', label: 'Prize / Opportunity', on: true },
   { key: 'topics', label: 'Topics', on: false },
 ]
 
@@ -52,20 +66,69 @@ const SORTABLE_COLUMN: Partial<Record<ColumnConfig['key'], SortField>> = {
   prize: 'prize',
 }
 
-export function DatabaseView({ events, onOpen, onExportCsv }: DatabaseViewProps) {
-  const [timeframe, setTimeframe] = useState<Timeframe>('active')
+const TIMEFRAMES = [
+  { value: 'all', label: 'All' },
+  { value: 'active', label: 'Upcoming' },
+  { value: 'past', label: 'Past' },
+] as const
+
+const VIEWS = [
+  { value: 'table', label: 'Table', icon: Table2 },
+  { value: 'calendar', label: 'Calendar', icon: CalendarDays },
+] as const
+
+const typeOptions = Object.entries(TYPE_LABELS).map(([value, label]) => ({ value, label }))
+const modeOptions = Object.entries(MODE_LABELS).map(([value, label]) => ({ value, label }))
+const segment = 'inline-flex h-9 items-center gap-1.5 rounded-lg px-3 text-[13px] font-medium hover:bg-ink/5 aria-pressed:bg-accent aria-pressed:text-on-accent'
+
+interface Query {
+  timeframe: Timeframe
+  search: string
+  type: string
+  source: string
+  format: string
+  sort: SortField
+  asc: boolean
+}
+
+export function DatabaseView({
+  events,
+  closingHours,
+  saved,
+  onToggleSave,
+  onOpen,
+  onOpenPalette,
+  onExportCsv,
+}: DatabaseViewProps) {
+  const [query, setQuery] = useState<Query>({
+    timeframe: 'active', search: '', type: '', source: '', format: '', sort: 'date', asc: true,
+  })
+  const { timeframe, search, type, source, format, sort, asc } = query
   const [mode, setMode] = useState<DbViewMode>('table')
-  const [search, setSearch] = useState('')
-  const [sort, setSort] = useState<SortField>('date')
-  const [asc, setAsc] = useState(true)
+  const [page, setPage] = useState(1)
+  const tableScroll = useRef<HTMLDivElement>(null)
   const [columns, setColumns] = useState<ColumnConfig[]>(DEFAULT_COLUMNS)
   const [calMonth, setCalMonth] = useState(() => new Date())
   const [selectedDayKey, setSelectedDayKey] = useState<string | null>(null)
 
+  const update = (patch: Partial<Query>) => {
+    setQuery(prev => ({ ...prev, ...patch }))
+    setPage(1)
+  }
+
+  const sourceOptions = useMemo(() => {
+    const sources = new Set(events.flatMap(ev => [ev.source, ...(ev.sources || [])]).filter(Boolean))
+    return [...sources].sort().map(value => ({ value, label: SOURCE_LABELS[value] || value }))
+  }, [events])
+
   const rows = useMemo(() => {
     const nowMs = Date.now()
     const weekMs = nowMs + 7 * 86400000
+    const q = search.trim().toLowerCase()
     const filtered = events.filter(ev => {
+      if (type && eventType(ev) !== type) return false
+      if (source && ev.source !== source && !ev.sources?.includes(source)) return false
+      if (format && ev.mode !== format) return false
       const st = eventStatus(ev, nowMs)
       if (timeframe === 'active' && st === 'past') return false
       if (timeframe === 'ongoing' && st !== 'ongoing') return false
@@ -75,9 +138,8 @@ export function DatabaseView({ events, onOpen, onExportCsv }: DatabaseViewProps)
         const ms = parseMs(ev.start || ev.reg_deadline || ev.end)
         if (ms !== null && ms > weekMs) return false
       }
-      if (search) {
-        const q = search.toLowerCase()
-        const hay = [ev.title, ev.host, ev.where, ev.source, ...(ev.topics || [])].join(' ').toLowerCase()
+      if (q) {
+        const hay = [ev.title, ev.host, ev.org, ev.where, ev.source, ...(ev.topics || [])].join(' ').toLowerCase()
         if (!hay.includes(q)) return false
       }
       return true
@@ -97,9 +159,24 @@ export function DatabaseView({ events, onOpen, onExportCsv }: DatabaseViewProps)
           (parseMs(b.start || b.reg_deadline || b.end) ?? Infinity))
       )
     })
-  }, [events, timeframe, search, sort, asc])
+  }, [events, timeframe, search, type, source, format, sort, asc])
 
-  const visibleCols = columns.filter(c => c.on)
+  // Mode and location share a cell but can still be hidden independently.
+  const combineLocation = columns.every(c => (c.key !== 'mode' && c.key !== 'where') || c.on)
+  const visibleCols = columns
+    .filter(c => c.on && !(combineLocation && c.key === 'where'))
+    .map(c => combineLocation && c.key === 'mode' ? { ...c, label: 'Mode / Location' } : c)
+
+  const nowMs = Date.now()
+  const pages = Math.ceil(rows.length / PAGE_SIZE)
+  const current = Math.min(page, pages || 1)
+  const offset = (current - 1) * PAGE_SIZE
+
+  // Bring the table top back into view when paging, since the page itself scrolls.
+  const goToPage = (next: number) => {
+    setPage(next)
+    tableScroll.current?.scrollIntoView({ block: 'start' })
+  }
 
   const calendarData = useMemo(() => {
     const year = calMonth.getFullYear()
@@ -135,383 +212,393 @@ export function DatabaseView({ events, onOpen, onExportCsv }: DatabaseViewProps)
   }, [calMonth, rows])
 
   const selectedDayEvents = selectedDayKey ? calendarData.byDay.get(selectedDayKey) || [] : []
+  const moveMonth = (step: number) => {
+    setCalMonth(new Date(calMonth.getFullYear(), calMonth.getMonth() + step, 1))
+    setSelectedDayKey(null)
+  }
 
-  const toggleColSort = (field: SortField) => {
-    if (sort === field) setAsc(prev => !prev)
-    else {
-      setSort(field)
-      setAsc(true)
+  function cellContent(key: ColumnConfig['key'], ev: EventItem) {
+    switch (key) {
+      case 'title': {
+        const description = ev.summary || ev.host || ev.org
+        return (
+          <div className="min-w-52 max-w-72">
+            <button
+              type="button"
+              className="block max-w-full truncate text-left text-[15px] font-semibold hover:text-accent"
+              title={ev.title}
+              onClick={e => {
+                e.stopPropagation()
+                onOpen(ev)
+              }}
+            >
+              {ev.title}
+            </button>
+            {description && <p className="truncate text-xs text-muted">{description}</p>}
+          </div>
+        )
+      }
+      case 'source':
+        return (
+          <>
+            <span className="inline-block rounded-full border border-accent/50 px-2 text-xs font-medium">
+              {TYPE_LABELS[eventType(ev)]}
+            </span>
+            <p className="mt-0.5 text-xs text-muted">{sourceText(ev)}</p>
+          </>
+        )
+      case 'start':
+        return (
+          <span className="whitespace-nowrap">{fmtDateShort(ev)}</span>
+        )
+      case 'deadline': {
+        const deadline = deadlineInfo(ev, nowMs, closingHours)
+        return deadline.text ? (
+          <span className={`whitespace-nowrap ${deadline.urgent ? 'font-semibold text-urgent' : ''}`}>
+            {deadline.text}
+          </span>
+        ) : '—'
+      }
+      case 'where':
+      case 'mode': {
+        const label = MODE_LABELS[ev.mode] || ev.mode
+        if (key === 'mode' && !combineLocation) return label || '—'
+        const place = whereText(ev)
+        const location = combineLocation && label && label !== place ? `${place} (${label})` : place
+        return (
+          <span className="flex max-w-40 items-center gap-1.5" title={location}>
+            <MapPin className="h-4 w-4 shrink-0 text-muted" aria-hidden />
+            <span className="truncate">{location}</span>
+          </span>
+        )
+      }
+      case 'team':
+        return fmtTeam(ev) || '—'
+      case 'prize': {
+        const reward = fmtInr(ev.prize_inr) || (ev.ppi ? 'Internship / PPO' : ev.perks?.split(' / ')[0].trim())
+        const perk = [reward, foodDrinkLabel(ev)].filter(Boolean).join(' + ')
+        return <p className="max-w-36 truncate" title={perk}>{perk || '—'}</p>
+      }
+      case 'topics':
+        return <p className="min-w-40 max-w-56 text-muted">{ev.topics?.join(', ') || '—'}</p>
     }
   }
 
   return (
-    <section className="space-y-4">
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200/80 bg-white p-3.5 dark:border-white/[0.08] dark:bg-[#111520]">
-        <div className="flex flex-wrap items-center gap-2.5">
-          <select
-            aria-label="Timeframe"
-            value={timeframe}
-            onChange={e => setTimeframe(e.target.value as Timeframe)}
-            className="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-sm text-slate-800 outline-none focus:border-teal-500 dark:border-white/[0.08] dark:bg-[#161b28] dark:text-slate-200"
-          >
-            <option value="active">Active &amp; Upcoming</option>
-            <option value="week">Upcoming (Next 7 days)</option>
-            <option value="ongoing">Ongoing Now</option>
-            <option value="past">Past (Last 90 days)</option>
-            <option value="all">All Tracked</option>
-          </select>
-
-          <div
-            className="inline-flex rounded-xl border border-slate-200 bg-slate-50 p-0.5 dark:border-white/[0.08] dark:bg-white/[0.03]"
-            role="group"
-            aria-label="Browse view"
-          >
-            <button
-              type="button"
-              onClick={() => setMode('table')}
-              className={`inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
-                mode === 'table'
-                  ? 'bg-teal-600 text-white dark:bg-teal-500/25 dark:text-teal-200'
-                  : 'text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-200'
-              }`}
-            >
-              <Table2 className="h-3.5 w-3.5" />
-              Table View
-            </button>
-            <button
-              type="button"
-              onClick={() => setMode('calendar')}
-              className={`inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors ${
-                mode === 'calendar'
-                  ? 'bg-teal-600 text-white dark:bg-teal-500/25 dark:text-teal-200'
-                  : 'text-slate-600 hover:text-slate-900 dark:text-slate-400 dark:hover:text-slate-200'
-              }`}
-            >
-              <CalendarDays className="h-3.5 w-3.5" />
-              Calendar View
-            </button>
-          </div>
-
-          <span className="text-xs font-medium tabular-nums text-slate-500 dark:text-slate-400">
-            {rows.length} events
-          </span>
+    <section className="space-y-6">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h1 className="text-[2rem] font-bold leading-tight tracking-tight">Event database</h1>
+          <p className="mt-1 text-base text-muted">
+            Browse dates, registration deadlines and opportunities across all sources.
+          </p>
         </div>
+        <button
+          type="button"
+          className="ctl"
+          onClick={() => {
+            downloadCsv(rows)
+            onExportCsv?.(rows.length)
+          }}
+        >
+          <Download className="h-4 w-4" aria-hidden />
+          Export CSV
+        </button>
+      </div>
 
-        <div className="flex flex-wrap items-center gap-2">
-          <div className="relative">
-            <Search className="pointer-events-none absolute top-1/2 left-2.5 h-3.5 w-3.5 -translate-y-1/2 text-slate-400" />
-            <input
-              type="search"
-              value={search}
-              onChange={e => setSearch(e.target.value)}
-              placeholder="Filter table…"
-              aria-label="Filter table"
-              className="w-44 rounded-xl border border-slate-200 bg-slate-50 py-1.5 pr-3 pl-8 text-sm text-slate-900 placeholder-slate-400 outline-none focus:border-teal-500 dark:border-white/[0.08] dark:bg-white/[0.04] dark:text-slate-100"
-            />
-          </div>
-
-          <select
-            aria-label="Sort by"
-            value={sort}
-            onChange={e => setSort(e.target.value as SortField)}
-            className="rounded-xl border border-slate-200 bg-slate-50 px-2.5 py-1.5 text-sm text-slate-800 outline-none focus:border-teal-500 dark:border-white/[0.08] dark:bg-[#161b28] dark:text-slate-200"
-          >
-            <option value="date">Start Date</option>
-            <option value="deadline">Reg Deadline</option>
-            <option value="prize">Prize Pool</option>
-            <option value="score">Radar Score</option>
-            <option value="title">Title</option>
-          </select>
-
+      <div className="flex flex-wrap items-center gap-2 [&_select]:[field-sizing:content]">
+        <SearchField
+          value={search}
+          onChange={search => update({ search })}
+          placeholder="Search events, companies, topics…"
+          ariaLabel="Search events, companies, topics"
+          onOpenPalette={onOpenPalette}
+          className="w-full grow sm:basis-80"
+        />
+        <div className="inline-flex rounded-lg bg-surface inset-ring inset-ring-line" role="group" aria-label="Timeframe">
+          {TIMEFRAMES.map(({ value, label }) => (
+            <button
+              key={value}
+              type="button"
+              aria-pressed={timeframe === value}
+              onClick={() => update({ timeframe: value })}
+              className={segment}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+        <FilterSelect
+          label="When"
+          value={timeframe === 'ongoing' || timeframe === 'week' ? timeframe : ''}
+          onChange={value => update({ timeframe: (value || 'active') as Timeframe })}
+          options={[
+            { value: 'ongoing', label: 'Happening now' },
+            { value: 'week', label: 'Next 7 days' },
+          ]}
+        />
+        <FilterSelect label="Type" value={type} options={typeOptions} onChange={type => update({ type })} />
+        <FilterSelect label="Source" value={source} options={sourceOptions} onChange={source => update({ source })} />
+        <FilterSelect label="Mode" value={format} options={modeOptions} onChange={format => update({ format })} />
+        <div className="flex items-center gap-1.5">
+          <FilterSelect
+            label="Sort by"
+            emptyLabel="Sort: Date"
+            value={sort === 'date' ? '' : sort}
+            onChange={value => update({ sort: (value || 'date') as SortField })}
+            options={[
+              { value: 'deadline', label: 'Sort: Deadline' },
+              { value: 'prize', label: 'Sort: Prize pool' },
+              { value: 'score', label: 'Sort: Radar score' },
+              { value: 'title', label: 'Sort: Title' },
+            ]}
+          />
           <button
             type="button"
-            onClick={() => setAsc(prev => !prev)}
+            className="ctl px-2"
+            aria-label={asc ? 'Sort descending' : 'Sort ascending'}
             title="Toggle sort direction"
-            className="inline-flex cursor-pointer items-center gap-1 rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 dark:border-white/10 dark:bg-white/[0.04] dark:text-slate-200 dark:hover:bg-white/[0.08]"
+            onClick={() => update({ asc: !asc })}
           >
-            {asc ? <ArrowUp className="h-3.5 w-3.5" /> : <ArrowDown className="h-3.5 w-3.5" />}
+            {asc ? <ArrowUp className="h-4 w-4" aria-hidden /> : <ArrowDown className="h-4 w-4" aria-hidden />}
             {asc ? 'Asc' : 'Desc'}
           </button>
-
-          <details className="relative">
-            <summary className="inline-flex cursor-pointer list-none items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 dark:border-white/10 dark:bg-white/[0.04] dark:text-slate-200 dark:hover:bg-white/[0.08]">
-              <Columns3 className="h-3.5 w-3.5" />
-              Columns
-            </summary>
-            <div className="absolute right-0 z-20 mt-2 w-44 space-y-1.5 rounded-xl border border-slate-200 bg-white p-3 text-xs shadow-xl dark:border-white/10 dark:bg-[#161b28]">
-              {columns.map(col => (
-                <label key={col.key} className="flex cursor-pointer items-center gap-2 text-slate-700 dark:text-slate-200">
-                  <input
-                    type="checkbox"
-                    checked={col.on}
-                    onChange={e =>
-                      setColumns(prev => prev.map(c => (c.key === col.key ? { ...c, on: e.target.checked } : c)))
-                    }
-                    className="accent-teal-500"
-                  />
-                  {col.label}
-                </label>
-              ))}
-            </div>
-          </details>
-
-          <button
-            type="button"
-            onClick={() => {
-              downloadCsv(rows)
-              onExportCsv?.(rows.length)
-            }}
-            className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl bg-teal-600 px-3 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-teal-500"
+        </div>
+        <div className="ml-auto flex flex-wrap items-center justify-end gap-2">
+          <div className="inline-flex rounded-lg bg-surface inset-ring inset-ring-line" role="group" aria-label="Browse view">
+            {VIEWS.map(({ value, label, icon: Icon }) => (
+              <button key={value} type="button" aria-pressed={mode === value} onClick={() => setMode(value)} className={segment}>
+                <Icon className="h-4 w-4" aria-hidden />
+                {label}
+              </button>
+            ))}
+          </div>
+          <Popover
+            label="Columns"
+            width="w-56"
+            renderTrigger={({ open, toggle }) => (
+              <button type="button" className="ctl" aria-expanded={open} onClick={toggle}>
+                <Columns3 className="h-4 w-4" aria-hidden />
+                Columns
+              </button>
+            )}
           >
-            <Download className="h-3.5 w-3.5" />
-            Export CSV
-          </button>
+            {columns.map(col => (
+              <label key={col.key} className="flex cursor-pointer items-center gap-2 py-1 text-sm">
+                <input
+                  type="checkbox"
+                  className="accent-accent"
+                  checked={col.on}
+                  onChange={() => setColumns(prev => prev.map(c => c.key === col.key ? { ...c, on: !c.on } : c))}
+                />
+                {col.label}
+              </label>
+            ))}
+          </Popover>
         </div>
       </div>
 
-      {mode === 'table' ? (
-        <div className="overflow-x-auto rounded-2xl border border-slate-200/80 bg-white dark:border-white/[0.08] dark:bg-[#111520]">
-          <table className="w-full border-collapse text-left text-sm">
-            <thead>
-              <tr className="border-b border-slate-200/80 bg-slate-50/70 text-xs font-semibold uppercase tracking-wider text-slate-500 dark:border-white/[0.08] dark:bg-white/[0.03] dark:text-slate-400">
-                {visibleCols.map(c => {
-                  const sortField = SORTABLE_COLUMN[c.key]
-                  const active = sortField === sort
-                  return (
-                    <th key={c.key} className="whitespace-nowrap px-4 py-3">
-                      {sortField ? (
-                        <button
-                          type="button"
-                          onClick={() => toggleColSort(sortField)}
-                          className="inline-flex cursor-pointer items-center gap-1 text-left uppercase transition-colors hover:text-slate-900 dark:hover:text-slate-100"
-                        >
-                          <span>{c.label}</span>
-                          {active ? (
-                            asc ? (
-                              <ArrowUp className="h-3 w-3 text-teal-500" />
-                            ) : (
-                              <ArrowDown className="h-3 w-3 text-teal-500" />
-                            )
-                          ) : (
-                            <ArrowUpDown className="h-3 w-3 opacity-45" />
-                          )}
-                        </button>
-                      ) : (
-                        c.label
-                      )}
-                    </th>
-                  )
-                })}
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-slate-100 dark:divide-white/[0.06]">
-              {rows.length === 0 ? (
-                <tr>
-                  <td colSpan={visibleCols.length} className="px-4 py-8 text-center text-slate-500 dark:text-slate-400">
-                    No matching events.
-                  </td>
+      {rows.length === 0 && (
+        <p className="rounded-xl border border-dashed border-line p-10 text-center text-sm text-muted">
+          No matching events.
+        </p>
+      )}
+
+      {mode === 'table' && rows.length > 0 && (
+        <div>
+          <div ref={tableScroll} className="relative overflow-x-auto border-y border-line">
+            <table className="w-full min-w-[64rem] border-collapse text-left text-[13px]">
+              <thead className="bg-canvas">
+                <tr className="border-b border-line whitespace-nowrap [&>th]:px-2 [&>th]:py-3 [&>th]:font-medium">
+                  {visibleCols.map(col => {
+                    const field = SORTABLE_COLUMN[col.key]
+                    const active = sort === field
+                    const Icon = active ? (asc ? ArrowUp : ArrowDown) : ArrowUpDown
+                    return (
+                      <th
+                        key={col.key}
+                        scope="col"
+                        aria-sort={active ? (asc ? 'ascending' : 'descending') : undefined}
+                      >
+                        {field ? (
+                          <button
+                            type="button"
+                            className="flex items-center gap-1 hover:text-accent"
+                            onClick={() => update({ sort: field, asc: active ? !asc : true })}
+                          >
+                            {col.label}
+                            <Icon className={`h-3.5 w-3.5 ${active ? 'text-accent' : 'text-muted'}`} aria-hidden />
+                          </button>
+                        ) : col.label}
+                      </th>
+                    )
+                  })}
+                  <th scope="col"><span className="sr-only">Bookmark</span></th>
+                  <th scope="col"><span className="sr-only">Listing</span></th>
                 </tr>
-              ) : (
-                rows.map(ev => {
-                  const sourceStyle = SOURCE_STYLE[ev.source] ?? SOURCE_STYLE.googlealerts
+              </thead>
+              <tbody>
+                {rows.slice(offset, offset + PAGE_SIZE).map(ev => {
+                  const bookmarked = saved.has(ev.id)
+                  const url = safeUrl(ev.url)
                   return (
                     <tr
                       key={ev.id}
+                      className="cursor-pointer border-b border-line transition-colors hover:bg-ink/[0.04] [&>td]:px-2 [&>td]:py-2.5"
                       onClick={() => onOpen(ev)}
-                      className="cursor-pointer transition-colors hover:bg-slate-50/80 dark:hover:bg-white/[0.03]"
                     >
-                      {visibleCols.map(col => {
-                        if (col.key === 'source') {
-                          return (
-                            <td key={col.key} className="whitespace-nowrap px-4 py-3">
-                              <span
-                                className={`inline-flex rounded-md px-2 py-0.5 text-[11px] font-semibold ring-1 ${sourceStyle.badge}`}
-                              >
-                                {SOURCE_LABELS[ev.source] || ev.source}
-                              </span>
-                            </td>
-                          )
-                        }
-                        if (col.key === 'title') {
-                          return (
-                            <td key={col.key} className="px-4 py-3 font-semibold text-slate-900 dark:text-slate-100">
-                              <div className="flex items-center gap-2">
-                                <span>{ev.title}</span>
-                                {ev.office && (
-                                  <span className="shrink-0 rounded-full bg-amber-500/15 px-2 py-0.5 text-[10px] font-semibold text-amber-700 dark:text-amber-300">
-                                    Office
-                                  </span>
-                                )}
-                              </div>
-                            </td>
-                          )
-                        }
-                        if (col.key === 'mode') {
-                          return (
-                            <td key={col.key} className="whitespace-nowrap px-4 py-3 text-xs text-slate-600 dark:text-slate-300">
-                              {MODE_LABELS[ev.mode] || ev.mode}
-                            </td>
-                          )
-                        }
-                        if (col.key === 'start') {
-                          return (
-                            <td key={col.key} className="whitespace-nowrap px-4 py-3 text-xs tabular-nums text-slate-600 dark:text-slate-300">
-                              {fmtWhen(ev)}
-                            </td>
-                          )
-                        }
-                        if (col.key === 'deadline') {
-                          const dl = parseMs(ev.reg_deadline)
-                          return (
-                            <td key={col.key} className="whitespace-nowrap px-4 py-3 text-xs tabular-nums text-slate-600 dark:text-slate-300">
-                              {dl ? istShortDate.format(dl) : '—'}
-                            </td>
-                          )
-                        }
-                        if (col.key === 'prize') {
-                          return (
-                            <td key={col.key} className="whitespace-nowrap px-4 py-3 text-xs font-semibold tabular-nums text-emerald-600 dark:text-emerald-300">
-                              {ev.prize_inr ? fmtInr(ev.prize_inr) : '—'}
-                            </td>
-                          )
-                        }
-                        if (col.key === 'team') {
-                          return (
-                            <td key={col.key} className="whitespace-nowrap px-4 py-3 text-xs text-slate-600 dark:text-slate-300">
-                              {fmtTeam(ev) || '—'}
-                            </td>
-                          )
-                        }
-                        if (col.key === 'where') {
-                          return (
-                            <td key={col.key} className="px-4 py-3 text-xs text-slate-600 dark:text-slate-400">
-                              {[ev.where, ev.host].filter(Boolean).join(' · ') || '—'}
-                            </td>
-                          )
-                        }
-                        return (
-                          <td key={col.key} className="px-4 py-3 text-xs text-slate-600 dark:text-slate-400">
-                            {(ev.topics || []).join(', ') || '—'}
-                          </td>
-                        )
-                      })}
-                    </tr>
-                  )
-                })
-              )}
-            </tbody>
-          </table>
-        </div>
-      ) : (
-        <div className="space-y-4">
-          <div className="rounded-2xl border border-slate-200/80 bg-white p-4 dark:border-white/[0.08] dark:bg-[#111520]">
-            <div className="mb-4 flex items-center justify-between">
-              <button
-                type="button"
-                onClick={() => {
-                  setCalMonth(new Date(calMonth.getFullYear(), calMonth.getMonth() - 1, 1))
-                  setSelectedDayKey(null)
-                }}
-                className="inline-flex cursor-pointer items-center gap-1 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 dark:border-white/10 dark:bg-white/[0.04] dark:text-slate-200 dark:hover:bg-white/[0.08]"
-              >
-                <ChevronLeft className="h-3.5 w-3.5" />
-                Prev
-              </button>
-              <h2 className="text-base font-bold text-slate-900 dark:text-slate-50">{calendarData.title}</h2>
-              <button
-                type="button"
-                onClick={() => {
-                  setCalMonth(new Date(calMonth.getFullYear(), calMonth.getMonth() + 1, 1))
-                  setSelectedDayKey(null)
-                }}
-                className="inline-flex cursor-pointer items-center gap-1 rounded-xl border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-slate-700 hover:bg-slate-50 dark:border-white/10 dark:bg-white/[0.04] dark:text-slate-200 dark:hover:bg-white/[0.08]"
-              >
-                Next
-                <ChevronRight className="h-3.5 w-3.5" />
-              </button>
-            </div>
-
-            <div className="grid grid-cols-2 gap-2 sm:grid-cols-7">
-              {['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map(day => (
-                <div
-                  key={day}
-                  className="hidden py-1 text-center text-xs font-semibold text-slate-500 dark:text-slate-400 sm:block"
-                >
-                  {day}
-                </div>
-              ))}
-
-              {calendarData.cells.map(cell => {
-                const isSelected = selectedDayKey === cell.key
-                return (
-                  <div
-                    key={cell.key}
-                    className={`flex min-h-[112px] flex-col gap-1 rounded-xl border p-2 transition-colors ${
-                      isSelected
-                        ? 'border-indigo-500 bg-indigo-500/[0.07] ring-1 ring-indigo-500/30 dark:border-indigo-400 dark:bg-indigo-500/[0.10]'
-                        : cell.isToday
-                          ? 'border-teal-500/70 bg-teal-500/[0.05] dark:border-teal-400/60 dark:bg-teal-500/[0.08]'
-                          : 'border-slate-200/80 bg-slate-50/40 dark:border-white/[0.07] dark:bg-white/[0.02]'
-                    } ${cell.inMonth ? '' : 'opacity-45'}`}
-                  >
-                    <div className="flex items-center justify-between">
-                      <span className="text-xs font-bold tabular-nums text-slate-500 dark:text-slate-400">
-                        {cell.day}
-                      </span>
-                      {cell.items.length > 0 && (
+                      {visibleCols.map(col => <td key={col.key}>{cellContent(col.key, ev)}</td>)}
+                      <td className="w-10">
                         <button
                           type="button"
-                          onClick={() => setSelectedDayKey(isSelected ? null : cell.key)}
-                          className="cursor-pointer rounded px-1 text-[10px] font-semibold tabular-nums text-slate-400 hover:bg-slate-200/70 hover:text-slate-700 dark:hover:bg-white/10 dark:hover:text-slate-200"
+                          aria-label={bookmarked ? `Remove ${ev.title} from Saved` : `Save ${ev.title}`}
+                          aria-pressed={bookmarked}
+                          className={`flex rounded-lg p-1.5 ${bookmarked ? 'text-accent' : 'text-muted hover:text-ink'}`}
+                          onClick={e => {
+                            e.stopPropagation()
+                            onToggleSave(ev.id)
+                          }}
                         >
-                          {cell.items.length}
+                          <Bookmark className={`h-[18px] w-[18px] ${bookmarked ? 'fill-current' : ''}`} aria-hidden />
                         </button>
-                      )}
-                    </div>
-                    {cell.items.slice(0, 3).map(ev => (
+                      </td>
+                      <td className="w-20 text-right">
+                        {url && (
+                          <a
+                            href={url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label={`Apply for ${ev.title} (opens in a new tab)`}
+                            className="ctl h-8 border-accent/50 bg-transparent px-2.5 text-accent hover:bg-accent/10"
+                            onClick={e => e.stopPropagation()}
+                          >
+                            Apply
+                            <ArrowRight className="h-3.5 w-3.5" aria-hidden />
+                          </a>
+                        )}
+                      </td>
+                    </tr>
+                  )
+                })}
+              </tbody>
+            </table>
+          </div>
+          <footer className="mt-4 flex flex-wrap items-center justify-between gap-3 text-sm">
+            <span aria-live="polite" className="text-muted">
+              Showing {offset + 1}–{Math.min(offset + PAGE_SIZE, rows.length)} of {rows.length} events
+            </span>
+            {pages > 1 && (
+              <nav aria-label="Event pages" className="flex items-center gap-2">
+                <button
+                  type="button"
+                  className="ctl disabled:opacity-50"
+                  disabled={current === 1}
+                  onClick={() => goToPage(current - 1)}
+                >
+                  <ChevronLeft className="h-4 w-4" aria-hidden />
+                  Prev
+                </button>
+                <button type="button" className="ctl ctl-primary" aria-current="page" disabled>{current}</button>
+                <button
+                  type="button"
+                  className="ctl disabled:opacity-50"
+                  disabled={current === pages}
+                  onClick={() => goToPage(current + 1)}
+                >
+                  Next
+                  <ChevronRight className="h-4 w-4" aria-hidden />
+                </button>
+              </nav>
+            )}
+          </footer>
+        </div>
+      )}
+
+      {mode === 'calendar' && (
+        <div className="space-y-4">
+          <div className="flex items-center justify-between gap-2">
+            <button type="button" className="ctl" onClick={() => moveMonth(-1)}>
+              <ChevronLeft className="h-4 w-4" aria-hidden />
+              Prev
+            </button>
+            <div className="text-center">
+              <h2 className="text-base font-semibold">{calendarData.title}</h2>
+              <p className="text-xs text-muted">{rows.length} events</p>
+            </div>
+            <button type="button" className="ctl" onClick={() => moveMonth(1)}>
+              Next
+              <ChevronRight className="h-4 w-4" aria-hidden />
+            </button>
+          </div>
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-7">
+            {['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map(day => (
+              <div key={day} className="hidden py-1 text-center text-xs font-semibold text-muted sm:block">
+                {day}
+              </div>
+            ))}
+            {calendarData.cells.map(cell => {
+              const isSelected = selectedDayKey === cell.key
+              return (
+                <div
+                  key={cell.key}
+                  className={`flex min-h-28 min-w-0 flex-col gap-1 rounded-lg border p-2 transition-colors ${
+                    cell.isToday ? 'border-accent' : 'border-line'
+                  } ${isSelected ? 'bg-accent/10' : 'bg-surface'} ${cell.inMonth ? 'text-ink' : 'text-muted'}`}
+                >
+                  <div className="flex items-center justify-between text-xs">
+                    <span aria-current={cell.isToday ? 'date' : undefined} className="font-semibold">
+                      {cell.day}
+                    </span>
+                    {cell.items.length > 0 && (
                       <button
-                        key={ev.id}
                         type="button"
-                        title={ev.title}
-                        onClick={() => onOpen(ev)}
-                        className={`w-full cursor-pointer truncate rounded-md px-1.5 py-0.5 text-left text-[11px] font-medium transition-opacity hover:opacity-85 ${
-                          ev.office
-                            ? 'bg-amber-500/15 text-amber-800 dark:text-amber-200'
-                            : ev.kind === 'hackathon'
-                              ? 'bg-sky-500/15 text-sky-800 dark:text-sky-200'
-                              : 'bg-teal-500/15 text-teal-800 dark:text-teal-200'
-                        }`}
+                        aria-label={`${cell.items.length} events on ${cell.key}`}
+                        aria-expanded={isSelected}
+                        onClick={() => setSelectedDayKey(isSelected ? null : cell.key)}
+                        className="rounded px-1.5 py-0.5 font-medium text-accent hover:bg-ink/5"
                       >
-                        {ev.title}
-                      </button>
-                    ))}
-                    {cell.items.length > 3 && (
-                      <button
-                        type="button"
-                        onClick={() => setSelectedDayKey(cell.key)}
-                        className="cursor-pointer px-1 text-left text-[11px] font-medium text-teal-600 hover:underline dark:text-teal-300"
-                      >
-                        +{cell.items.length - 3} more
+                        {cell.items.length}
                       </button>
                     )}
                   </div>
-                )
-              })}
-            </div>
+                  {cell.items.slice(0, 3).map(ev => (
+                    <button
+                      key={ev.id}
+                      type="button"
+                      title={ev.title}
+                      onClick={() => onOpen(ev)}
+                      className="w-full truncate rounded-md bg-accent/10 px-1.5 py-1 text-left text-xs text-ink hover:bg-accent/15"
+                    >
+                      {ev.title}
+                    </button>
+                  ))}
+                  {cell.items.length > 3 && (
+                    <button
+                      type="button"
+                      onClick={() => setSelectedDayKey(cell.key)}
+                      className="px-1 text-left text-xs font-medium text-accent hover:underline"
+                    >
+                      +{cell.items.length - 3} more
+                    </button>
+                  )}
+                </div>
+              )
+            })}
           </div>
 
           {selectedDayKey && selectedDayEvents.length > 0 && (
-            <div className="rounded-2xl border border-indigo-500/30 bg-white p-4 dark:border-indigo-400/25 dark:bg-[#111520]">
+            <div className="panel p-4">
               <div className="mb-3 flex items-center justify-between">
-                <h3 className="text-sm font-bold text-slate-900 dark:text-slate-50">
+                <h3 className="text-sm font-semibold">
                   Events on {selectedDayKey} ({selectedDayEvents.length})
                 </h3>
                 <button
                   type="button"
+                  aria-label="Close selected day"
                   onClick={() => setSelectedDayKey(null)}
-                  className="cursor-pointer rounded-lg p-1 text-slate-400 hover:bg-slate-100 dark:hover:bg-white/[0.06]"
+                  className="rounded-lg p-2 text-muted hover:bg-ink/5 hover:text-ink"
                 >
-                  <X className="h-4 w-4" />
+                  <X className="h-4 w-4" aria-hidden />
                 </button>
               </div>
               <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
@@ -520,12 +607,10 @@ export function DatabaseView({ events, onOpen, onExportCsv }: DatabaseViewProps)
                     key={ev.id}
                     type="button"
                     onClick={() => onOpen(ev)}
-                    className="cursor-pointer rounded-xl border border-slate-200/80 bg-slate-50 p-3 text-left transition-colors hover:border-teal-500/40 dark:border-white/[0.07] dark:bg-white/[0.03] dark:hover:border-teal-400/40"
+                    className="min-w-0 rounded-lg border border-line p-3 text-left hover:bg-ink/5"
                   >
-                    <div className="truncate text-sm font-semibold text-slate-900 dark:text-slate-100">{ev.title}</div>
-                    <div className="mt-1 truncate text-xs text-slate-500 dark:text-slate-400">
-                      {SOURCE_LABELS[ev.source] || ev.source} · {fmtWhen(ev)}
-                    </div>
+                    <span className="block truncate text-sm font-semibold">{ev.title}</span>
+                    <span className="mt-1 block text-xs text-muted">{sourceText(ev)} · {fmtWhen(ev)}</span>
                   </button>
                 ))}
               </div>

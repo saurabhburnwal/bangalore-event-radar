@@ -26,13 +26,36 @@ function loadSaved(): Set<string> {
   }
 }
 
-function loadTheme(): boolean {
+type ThemeChoice = 'dark' | 'light'
+
+/** Theme the visitor picked explicitly. Null means follow the system setting. */
+function loadThemeChoice(): ThemeChoice | null {
   try {
     const stored = localStorage.getItem(THEME_KEY)
-    return stored ? stored === 'dark' : true
+    return stored === 'dark' || stored === 'light' ? stored : null
   } catch {
-    return true
+    return null
   }
+}
+
+function systemPrefersDark(): boolean {
+  try {
+    return window.matchMedia('(prefers-color-scheme: dark)').matches
+  } catch {
+    return false
+  }
+}
+
+const EMPTY_FILTERS: DiscoverFilters = {
+  q: '',
+  mode: '',
+  type: '',
+  topic: '',
+  source: '',
+  team: '',
+  area: '',
+  deadline: '',
+  when: '',
 }
 
 const VALID_VIEWS = new Set<ViewTab>(['discover', 'database', 'saved', 'status'])
@@ -41,7 +64,7 @@ function readUrlState(): { view: ViewTab; filters: DiscoverFilters; eventId: str
   if (typeof window === 'undefined') {
     return {
       view: 'discover',
-      filters: { q: '', mode: '', type: '', topic: '', source: '', team: '', area: '' },
+      filters: { ...EMPTY_FILTERS },
       eventId: '',
     }
   }
@@ -57,6 +80,8 @@ function readUrlState(): { view: ViewTab; filters: DiscoverFilters; eventId: str
       source: params.get('source') || '',
       team: params.get('team') || '',
       area: params.get('area') || '',
+      deadline: params.get('deadline') || '',
+      when: params.get('when') || '',
     },
     eventId: params.get('event') || '',
   }
@@ -71,7 +96,9 @@ async function fetchJson<T>(url: string, headers?: Record<string, string>): Prom
 export function App() {
   const [initialUrl] = useState(readUrlState)
   const [view, setView] = useState<ViewTab>(initialUrl.view)
-  const [dark, setDark] = useState<boolean>(loadTheme)
+  const [themeChoice, setThemeChoice] = useState<ThemeChoice | null>(loadThemeChoice)
+  const [systemDark, setSystemDark] = useState<boolean>(systemPrefersDark)
+  const dark = themeChoice ? themeChoice === 'dark' : systemDark
   const [catalog, setCatalog] = useState<CatalogData>({ events: [], closing_soon_hours: 72 })
   const [status, setStatus] = useState<StatusData | null>(null)
   const [saved, setSaved] = useState<Set<string>>(loadSaved)
@@ -92,8 +119,21 @@ export function App() {
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', dark)
+  }, [dark])
+
+  useEffect(() => {
+    const query = window.matchMedia('(prefers-color-scheme: dark)')
+    const onChange = (e: MediaQueryListEvent) => setSystemDark(e.matches)
+    query.addEventListener('change', onChange)
+    return () => query.removeEventListener('change', onChange)
+  }, [])
+
+  // Persist only an explicit choice, so first-time visitors keep following the system setting.
+  const toggleTheme = useCallback(() => {
+    const next: ThemeChoice = dark ? 'light' : 'dark'
+    setThemeChoice(next)
     try {
-      localStorage.setItem(THEME_KEY, dark ? 'dark' : 'light')
+      localStorage.setItem(THEME_KEY, next)
     } catch {
       // ignore storage errors
     }
@@ -190,16 +230,16 @@ export function App() {
 
   const toggleSave = useCallback(
     (id: string) => {
+      const adding = !saved.has(id)
       setSaved(prev => {
         const next = new Set(prev)
-        const adding = !next.has(id)
         if (adding) next.add(id)
         else next.delete(id)
-        notify(adding ? 'Saved to bookmarks' : 'Removed from bookmarks')
         return next
       })
+      notify(adding ? 'Saved to bookmarks' : 'Removed from bookmarks')
     },
-    [notify],
+    [notify, saved],
   )
 
   const handleSelectTopic = useCallback((topic: string) => {
@@ -208,20 +248,21 @@ export function App() {
   }, [])
 
   return (
-    <div className="ambient-bg min-h-screen">
+    <div className="min-h-screen bg-canvas text-ink">
       <Navbar
         view={view}
         onSelectView={setView}
         savedCount={saved.size}
         status={status}
+        repository={repository}
         dark={dark}
-        onToggleTheme={() => setDark(d => !d)}
+        onToggleTheme={toggleTheme}
         onOpenPalette={() => setPaletteOpen(true)}
       />
 
-      <main className="mx-auto max-w-7xl px-4 py-6 pb-16 sm:px-6">
+      <main className="mx-auto max-w-[88rem] px-4 py-8 pb-16 sm:px-6">
         {loadError && (
-          <div className="mb-6 rounded-2xl border border-rose-500/30 bg-rose-500/10 p-4 text-sm text-rose-700 dark:text-rose-300">
+          <div className="mb-6 rounded-xl border border-urgent/40 bg-urgent/10 p-4 text-sm text-urgent">
             Unable to load event catalog. Try running <code>python -m radar web</code> to generate{' '}
             <code>data/catalog.json</code>.
           </div>
@@ -231,21 +272,23 @@ export function App() {
           <DiscoverView
             events={catalog.events}
             closingHours={catalog.closing_soon_hours ?? 72}
-            repository={repository}
             saved={saved}
             filters={filters}
             onChangeFilters={setFilters}
             onToggleSave={toggleSave}
             onOpen={setSelected}
-            onOpenDatabase={() => setView('database')}
-            onCopyLink={ev => notify(`Link copied for ${ev.title.slice(0, 36)}`)}
+            onOpenPalette={() => setPaletteOpen(true)}
           />
         )}
 
         {view === 'database' && (
           <DatabaseView
             events={catalog.events}
+            closingHours={catalog.closing_soon_hours ?? 72}
+            saved={saved}
+            onToggleSave={toggleSave}
             onOpen={setSelected}
+            onOpenPalette={() => setPaletteOpen(true)}
             onExportCsv={count => notify(`Exported ${count} events to CSV`)}
           />
         )}
@@ -261,7 +304,8 @@ export function App() {
               notify('Cleared saved events')
             }}
             onOpen={setSelected}
-            onCopyLink={ev => notify(`Link copied for ${ev.title.slice(0, 36)}`)}
+            onOpenPalette={() => setPaletteOpen(true)}
+            onExportCsv={count => notify(`Exported ${count} saved events to CSV`)}
           />
         )}
 
@@ -283,7 +327,7 @@ export function App() {
         onClose={() => setPaletteOpen(false)}
         events={catalog.events}
         dark={dark}
-        onToggleTheme={() => setDark(d => !d)}
+        onToggleTheme={toggleTheme}
         onSelectView={setView}
         onSelectEvent={setSelected}
       />

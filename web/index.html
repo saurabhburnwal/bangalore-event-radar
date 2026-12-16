@@ -1,8 +1,9 @@
 <!doctype html>
-<html lang="en" class="dark">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
   <title>Bangalore Event Radar · Hackathons &amp; Tech Events</title>
   <link rel="alternate" type="application/rss+xml" title="Bangalore Event Radar RSS" href="./feed.xml">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📡</text></svg>">
@@ -10,13 +11,13 @@
     (() => {
       try {
         const stored = localStorage.getItem('radar.theme')
-        const isDark = stored ? stored === 'dark' : true
+        const isDark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches
         document.documentElement.classList.toggle('dark', isDark)
       } catch {}
     })()
   </script>
 </head>
-<body class="bg-[#f4f6f9] text-slate-900 dark:bg-[#090b10] dark:text-[#e6edf6] antialiased selection:bg-teal-500/25 selection:text-teal-200">
+<body class="min-h-screen antialiased">
   <div id="root"></div>
   <script type="module" src="/src/main.tsx"></script>
 </body>

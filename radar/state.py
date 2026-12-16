@@ -10,6 +10,7 @@ import re
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
+from .food import food_drink
 from .models import Event
 from .util import IST, to_iso
 
@@ -165,6 +166,8 @@ def refresh(rec: dict, ev: Event, today: str, verdict=None) -> None:
         "sold_out": ev.sold_out,
         "last_seen": today,
     })
+    if ev.description or ev.perks or ev.rounds:
+        rec["food_drink"] = food_drink(ev.description, ev.rounds, perks=ev.perks)
     if verdict is not None:
         rec.update({
             "category": verdict.category,

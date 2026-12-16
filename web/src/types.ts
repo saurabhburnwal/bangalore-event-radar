@@ -2,6 +2,9 @@ export type ViewTab = 'discover' | 'database' | 'saved' | 'status'
 export type EventStatus = 'ongoing' | 'upcoming' | 'past'
 export type EventMode = 'offline' | 'hybrid' | 'online' | string
 
+/** "food", "drinks", "both", or "" when the listing says neither. */
+export type FoodDrink = 'food' | 'drinks' | 'both' | ''
+
 export interface EventItem {
   id: string
   title: string
@@ -27,6 +30,8 @@ export interface EventItem {
   prize_inr: number
   ppi: boolean
   perks: string
+  /** What the listing says it provides. Absent on catalogs built before this existed. */
+  food_drink?: FoodDrink
   team_min: number | null
   team_max: number | null
   rounds: string
@@ -81,6 +86,10 @@ export interface DiscoverFilters {
   source: string
   team: string
   area: string
+  /** '' | 'soon' (closing within the closing-soon window) | 'week' (closing within 7 days) */
+  deadline: string
+  /** '' | 'week' | 'month': event starts (or is running) within that window */
+  when: string
 }
 
 export type Timeframe = 'active' | 'week' | 'ongoing' | 'past' | 'all'
