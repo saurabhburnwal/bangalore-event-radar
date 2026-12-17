@@ -4172,7 +4172,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (6 spots left)"
+    "filling fast (3 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -6124,6 +6124,48 @@
    "title": "Build a software factory that one-shots a CRM | Hack Hour by Observal",
    "topics": [],
    "url": "https://luma.com/MBsummit-observal"
+  },
+  "luma:evt-Pqebmc8HxoDtQ6j": {
+   "alerted": false,
+   "category": "Big-tech & networking",
+   "end": "2026-12-18T15:30:00+00:00",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-17",
+   "host": "Buella Kavya J",
+   "kind": "",
+   "last_seen": "2026-12-17",
+   "listing_ids": [
+    "luma:evt-Pqebmc8HxoDtQ6j"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "HAL 2nd Stage"
+   },
+   "org": "Buella Kavya J, Sumanyu Madaan, Paras Mehta",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2026-12-18T13:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Leaders' Catch-Up at mylynk.ai, Bangalore",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/rdhqk7nz"
   },
   "luma:evt-RHfdCGQxrBUilIB": {
    "alerted": false,
@@ -8395,7 +8437,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (22 spots left)"
+    "filling fast (21 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -19202,7 +19244,7 @@
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "A free, completely online hackathon. You can participate in 1-4 member . All participants receive Free domain and $500 in Adaption platform credits and a verifiable digital participation certificate . The top three teams receive paid internship opportunities and ₹1,00,000 prize…",
+   "summary": "Join group to receive all info : https://chat.whatsapp.com/FjIeCx41X7u4ncdtg8HNGB?s=cl&p=i&iam=2 A completely online hackathon. You can participate in 1-4 member . All participants receive Free domain and $500 in Adaption platform credits and a verifiable digital participation…",
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
@@ -19678,6 +19720,7 @@
   "klymb ai hackathon 2026 one hackathon two ways to build|2026-12-18": "unstop:1851398",
   "ksug ai india 13 meetup hpe|2026-12-19": "meetup:316324557",
   "ksug ai india 13 meetup hpe|2027-01-16": "meetup:316324557",
+  "leaders catch up mylynk ai|2026-12-18": "luma:evt-Pqebmc8HxoDtQ6j",
   "learn ethical hacking|2026-12-12": "meetup:317534757",
   "learn ethical hacking|2026-12-13": "meetup:317547853",
   "learn ethical hacking|2026-12-19": "meetup:317625551",
@@ -19873,8 +19916,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-17T13:21:26+00:00",
-  "last_usable": "2026-12-17T13:21:26+00:00",
+  "last_attempt": "2026-12-17T13:31:45+00:00",
+  "last_usable": "2026-12-17T13:31:45+00:00",
   "polls": [
    "2026-12-09T13:32:44+00:00",
    "2026-12-09T17:13:43+00:00",
@@ -19905,87 +19948,88 @@
    "2026-12-17T12:51:09+00:00",
    "2026-12-17T13:01:45+00:00",
    "2026-12-17T13:10:54+00:00",
-   "2026-12-17T13:21:26+00:00"
+   "2026-12-17T13:21:26+00:00",
+   "2026-12-17T13:31:45+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-17T13:21:26+00:00",
+    "last_usable": "2026-12-17T13:31:45+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-17T13:10:54+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-17T13:31:45+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-17T13:21:26+00:00",
+    "last_usable": "2026-12-17T13:31:45+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-17T13:21:26+00:00",
+    "last_usable": "2026-12-17T13:31:45+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-17T13:21:26+00:00",
+    "last_usable": "2026-12-17T13:31:45+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-17T13:21:26+00:00",
+    "last_usable": "2026-12-17T13:31:45+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-17T13:21:26+00:00",
+    "last_usable": "2026-12-17T13:31:45+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-17T13:21:26+00:00",
+    "last_usable": "2026-12-17T13:31:45+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 2,
-    "last_usable": "2026-12-17T13:21:26+00:00",
+    "last_usable": "2026-12-17T13:31:45+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-17T13:21:26+00:00",
+    "last_usable": "2026-12-17T13:31:45+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-17T13:21:26+00:00",
+    "last_usable": "2026-12-17T13:31:45+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-17T13:21:26+00:00",
+    "last_usable": "2026-12-17T13:31:45+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-17T13:21:26+00:00",
+    "last_usable": "2026-12-17T13:31:45+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-17T13:21:26+00:00",
+    "last_usable": "2026-12-17T13:31:45+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-17T13:21:26+00:00",
+    "last_usable": "2026-12-17T13:31:45+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 243,
-    "last_usable": "2026-12-17T13:21:26+00:00",
+    "last_usable": "2026-12-17T13:31:45+00:00",
     "outcome": "complete"
    }
   },
@@ -23694,6 +23738,21 @@
    "when": "2027-02-07T16:15:00+05:30",
    "when_label": "apply by Sat 6 Feb · 00:00 IST",
    "where": "Online"
+  },
+  {
+   "category": "Big-tech & networking",
+   "id": "luma:evt-Pqebmc8HxoDtQ6j",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "Leaders' Catch-Up at mylynk.ai, Bangalore",
+   "url": "https://luma.com/rdhqk7nz",
+   "when": "2026-12-18T13:30:00+00:00",
+   "when_label": "Fri 18 Dec · 19:00 IST",
+   "where": "HAL 2nd Stage, Bengaluru"
   }
  ],
  "reminders": {},
@@ -23703,8 +23762,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
