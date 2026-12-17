@@ -12966,7 +12966,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (2 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -18353,6 +18353,50 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-09T17:38:39+05:30",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "WeCodeCoders",
+   "id": "unstop:1868247",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "WeCodeCoders",
+   "perks": "2000$ Prize Pool | Paid Internship Opportunity | Incubation Opportunity / 2000$ Prize Pool | Paid Internships Opportunity | Incubation Opportunity / 2000$ Prize Pool |Paid Internships Opportunity | Incubation Opportunity / .xyz Domain | Verified Certificate | 700$ credits",
+   "ppi": true,
+   "prize_inr": 0,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-01-07T00:00:28+05:30",
+   "rounds": "Join the group for more info : https://chat.whatsapp.com/EzhUdLVpu9p0jj6mXDqURN About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Hackathon: 8th January 2027 - 18th Janua",
+   "score": 110.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Join the group for more info : https://chat.whatsapp.com/EzhUdLVpu9p0jj6mXDqURN About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "HackBeyondBorders Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/hackbeyondborders-hackathon-wecodecoders-1868247",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": null,
@@ -20834,14 +20878,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-17T13:01:45+00:00",
+ "last_usable": "2026-12-17T13:10:54+00:00",
  "stats": {
-  "active_events": 267,
+  "active_events": 268,
   "avg_prize_inr": 318713,
-  "hackathons": 191,
+  "hackathons": 192,
   "office_visits": 5,
   "organizers": 198,
-  "total_events": 487,
+  "total_events": 488,
   "total_prize_inr": 31552672
  },
  "usd_inr": 88,
