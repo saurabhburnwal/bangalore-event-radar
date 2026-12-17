@@ -90,6 +90,15 @@ test('events with food, a prize pool or an internship come first within a day', 
     ['office-both', 'food', 'online-prize', 'online-ppo', 'office-plain', 'drinks-only', 'online-plain'])
 })
 
+test('within the reward group, two highlights outrank a larger prize alone and a fee adds no highlight', () => {
+  const start = '2026-12-20T10:00:00+05:30'
+  const items = [
+    ev({ id: 'prize', start, prize_inr: 10000, fee: '₹500' }),
+    ev({ id: 'prize-and-ppi', start, mode: 'online', prize_inr: 5000, ppi: true }),
+  ]
+  assert.deepEqual(groupDiscoverByDay(items)[0].items.map(i => i.id), ['prize-and-ppi', 'prize'])
+})
+
 test('a fee is mentioned only when the listing has one', () => {
   assert.equal(feeLabel({}), '')
   assert.equal(feeLabel({ fee: '' }), '')

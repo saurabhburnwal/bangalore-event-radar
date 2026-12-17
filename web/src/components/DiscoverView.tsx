@@ -1,11 +1,12 @@
-import { useMemo, useState } from 'react'
-import { ArrowRight, Circle, CircleCheck, LayoutGrid, List, MoreHorizontal, RotateCcw } from 'lucide-react'
-import { SOURCE_LABELS, compareDiscover, eventStatus, groupDiscoverByDay, isClosingSoon, parseMs } from '../lib/format'
+import { useMemo, useState, type ReactNode } from 'react'
+import { ArrowRight, Circle, CircleCheck, LayoutGrid, List, RotateCcw } from 'lucide-react'
+import { compareDiscover, eventStatus, groupDiscoverByDay, isClosingSoon, parseMs, type DiscoverGroup } from '../lib/format'
 import type { DiscoverFilters, EventItem, GigLead } from '../types'
+import { DateRail } from './DateRail'
 import { EventCard } from './EventCard'
 import { GigLeads } from './GigLeads'
 import { InsightsPanel } from './InsightsPanel'
-import { FilterSelect, Popover, SearchField } from './ui'
+import { FilterSelect, SearchField } from './ui'
 
 interface DiscoverViewProps {
   events: EventItem[]
@@ -32,6 +33,7 @@ const INITIAL_FILTERS: DiscoverFilters = {
 }
 
 const DAY_MS = 86400000
+const LIVE_PREVIEW = 10
 const PAST_PREVIEW = 12
 
 const CATEGORIES: { id: string; label: string; matches: (ev: EventItem) => boolean }[] = [
@@ -96,6 +98,31 @@ const TOOLBAR_SELECT =
 
 const GRID = 'grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3'
 
+function heading(text: string, count: number) {
+  return (
+    <h2 className="mb-3 flex items-baseline gap-2 border-b border-line pb-2 text-sm font-semibold">
+      {text}
+      <span className="font-normal text-muted">{count}</span>
+    </h2>
+  )
+}
+
+function EventBlock({ group, renderCards }: { group: DiscoverGroup; renderCards: (items: EventItem[]) => ReactNode }) {
+  const [expanded, setExpanded] = useState(false)
+  const { label, items } = group
+  return (
+    <section id={`discover-${group.key}`} aria-label={label} className="scroll-mt-[var(--block-offset)]">
+      {heading(label, items.length)}
+      {renderCards(expanded ? items : items.slice(0, LIVE_PREVIEW))}
+      {items.length > LIVE_PREVIEW && (
+        <button type="button" className="ctl mt-3" aria-expanded={expanded} onClick={() => setExpanded(v => !v)}>
+          {expanded ? 'Show fewer' : `Show ${items.length - LIVE_PREVIEW} more`}
+        </button>
+      )}
+    </section>
+  )
+}
+
 export function DiscoverView({
   events,
   gigs = [],
@@ -154,7 +181,7 @@ export function DiscoverView({
 
   const category = CATEGORIES.find(c => c.id === filters.type) ?? CATEGORIES[0]
   const mode = MODES.find(m => m.id === filters.mode)
-  const { counts, ongoing, upcomingGroups, upcomingTotal, pastGroups, pastTotal, liveCount } = useMemo(() => {
+  const { counts, blocks, pastGroups, pastTotal, liveCount } = useMemo(() => {
     const counts: Record<string, number> = {}
     for (const c of CATEGORIES) counts[c.id] = 0
     const ong: EventItem[] = []
@@ -163,6 +190,9 @@ export function DiscoverView({
     for (const ev of events) {
       if (!matchesFilter(ev, filters, nowMs, closingHours)) continue
       const st = eventStatus(ev, nowMs)
+      // A running event nobody can register for any more is left out of the list and the counts.
+      const deadline = parseMs(ev.reg_deadline)
+      if (st === 'ongoing' && deadline !== null && deadline <= nowMs) continue
       // Count live matches before applying the selected category.
       if (st !== 'past') {
         for (const c of CATEGORIES) if (c.matches(ev)) counts[c.id]++
@@ -172,15 +202,14 @@ export function DiscoverView({
       else if (st === 'upcoming') up.push(ev)
       else pst.push(ev)
     }
-    ong.sort(compareDiscover)
+    const blocks = groupDiscoverByDay(up)
+    if (ong.length) blocks.unshift({ key: 'now', label: 'Happening now', items: ong.sort(compareDiscover) })
     const sortedPast = pst
       .slice()
       .sort((a, b) => (parseMs(b.end || b.start) || 0) - (parseMs(a.end || a.start) || 0))
     return {
       counts,
-      ongoing: ong,
-      upcomingGroups: groupDiscoverByDay(up, false),
-      upcomingTotal: up.length,
+      blocks,
       pastGroups: groupDiscoverByDay(showAllPast ? sortedPast : sortedPast.slice(0, PAST_PREVIEW), true),
       pastTotal: pst.length,
       liveCount: ong.length + up.length,
@@ -190,8 +219,8 @@ export function DiscoverView({
   const hasActiveFilter = Object.values(filters).some(Boolean)
   const query = filters.q.trim().toLowerCase()
   // In-person leads have only a title, so they cannot match the other metadata filters.
-  const moreActive = [filters.source, filters.area, filters.team, filters.topic].filter(Boolean).length
-  const hideLeads = filters.mode === 'online' || moreActive > 0 || filters.deadline || filters.when
+  const metadataFiltered = [filters.source, filters.area, filters.team, filters.topic].some(Boolean)
+  const hideLeads = filters.mode === 'online' || metadataFiltered || filters.deadline || filters.when
   const matchingGigs = hideLeads ? [] : gigs.filter(gig => gig.title.toLowerCase().includes(query))
   const showPaidGigs = gigs.length > 0 || insights.hasVolunteers
 
@@ -210,13 +239,6 @@ export function DiscoverView({
         />
       ))}
     </div>
-  )
-
-  const heading = (text: string, count: number) => (
-    <h2 className="mb-3 flex items-baseline gap-2 border-b border-line pb-2 text-sm font-semibold">
-      {text}
-      <span className="font-normal text-muted">{count}</span>
-    </h2>
   )
 
   return (
@@ -304,7 +326,7 @@ export function DiscoverView({
               )
             })}
           </div>
-          <div className="ml-auto grid w-80 max-w-full grid-cols-[1.25fr_1fr_auto] items-center gap-1 sm:w-[24.5rem] sm:gap-2">
+          <div className="ml-auto grid w-full grid-cols-2 items-center gap-2 sm:grid-cols-3 lg:w-auto lg:grid-cols-[repeat(5,9.5rem)]">
             <FilterSelect
               label="Deadline"
               className={TOOLBAR_SELECT}
@@ -325,75 +347,31 @@ export function DiscoverView({
                 { value: 'month', label: 'Next 30 days' },
               ]}
             />
-            <Popover
-              label="More filters"
-              renderTrigger={({ open, toggle }) => (
-                <button type="button" onClick={toggle} aria-expanded={open} className="ctl max-sm:gap-1 max-sm:px-1.5 max-sm:text-xs">
-                  More
-                  {moreActive > 0 ? (
-                    <span className="grid size-4 place-items-center rounded-full bg-accent text-[10px] font-semibold leading-none text-on-accent">
-                      {moreActive}
-                    </span>
-                  ) : (
-                    <MoreHorizontal className="h-4 w-4" aria-hidden />
-                  )}
-                </button>
-              )}
-              width="w-[22rem]"
-            >
-              <div className="space-y-4">
-                <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
-                  <FilterSelect
-                    label="Source"
-                    emptyLabel="All sources"
-                    value={filters.source}
-                    onChange={source => set({ source })}
-                    options={insights.sourceList.map(s => ({ value: s, label: SOURCE_LABELS[s] || s }))}
-                    className="[&>select]:w-full"
-                  />
-                  {insights.areaList.length > 0 && (
-                    <FilterSelect
-                      label="Area"
-                      emptyLabel="All areas"
-                      value={filters.area}
-                      onChange={area => set({ area })}
-                      options={insights.areaList.map(a => ({ value: a, label: a }))}
-                      className="[&>select]:w-full"
-                    />
-                  )}
-                  <FilterSelect
-                    label="Team size"
-                    emptyLabel="Any team size"
-                    value={filters.team}
-                    onChange={team => set({ team })}
-                    options={[
-                      { value: '1', label: 'Solo allowed (1)' },
-                      { value: '2', label: 'Team up to 2' },
-                      { value: '4', label: 'Team up to 4' },
-                    ]}
-                    className="[&>select]:w-full"
-                  />
-                </div>
-                {insights.topicList.length > 0 && (
-                  <div>
-                    <p className="eyebrow mb-2">Topics</p>
-                    <div className="flex max-h-44 flex-wrap gap-1.5 overflow-y-auto" role="group" aria-label="Topics">
-                      {insights.topicList.map(topic => (
-                        <button
-                          key={topic}
-                          type="button"
-                          aria-pressed={filters.topic === topic}
-                          onClick={() => set({ topic: filters.topic === topic ? '' : topic })}
-                          className="chip h-7 border-line text-xs"
-                        >
-                          {topic}
-                        </button>
-                      ))}
-                    </div>
-                  </div>
-                )}
-              </div>
-            </Popover>
+            <FilterSelect
+              label="Location"
+              className={TOOLBAR_SELECT}
+              value={filters.area}
+              onChange={area => set({ area })}
+              options={insights.areaList.map(a => ({ value: a, label: a }))}
+            />
+            <FilterSelect
+              label="Team size"
+              className={TOOLBAR_SELECT}
+              value={filters.team}
+              onChange={team => set({ team })}
+              options={[
+                { value: '1', label: 'Solo allowed (1)' },
+                { value: '2', label: 'Team up to 2' },
+                { value: '4', label: 'Team up to 4' },
+              ]}
+            />
+            <FilterSelect
+              label="Topic"
+              className={TOOLBAR_SELECT}
+              value={filters.topic}
+              onChange={topic => set({ topic })}
+              options={insights.topicList.map(t => ({ value: t, label: t }))}
+            />
           </div>
         </div>
         <div className="flex flex-wrap items-center gap-2 border-t border-line pt-4 text-sm text-muted">
@@ -457,22 +435,15 @@ export function DiscoverView({
         </div>
       ) : (
         <div className="space-y-10">
-          {ongoing.length > 0 && (
-            <section aria-label="Happening now">
-              {heading('Happening now', ongoing.length)}
-              {renderCards(ongoing)}
-            </section>
-          )}
-
-          {upcomingTotal > 0 && (
-            <section aria-label="Upcoming" className="space-y-8">
-              {upcomingGroups.map(group => (
-                <div key={group.key}>
-                  {heading(group.label, group.items.length)}
-                  {renderCards(group.items)}
-                </div>
-              ))}
-            </section>
+          {blocks.length > 0 && (
+            <div className="flex flex-col gap-4 xl:flex-row xl:gap-6">
+              <DateRail blocks={blocks} />
+              <div className="min-w-0 flex-1 space-y-8">
+                {blocks.map(group => (
+                  <EventBlock key={group.key} group={group} renderCards={renderCards} />
+                ))}
+              </div>
+            </div>
           )}
 
           {showPast && pastTotal > 0 && (

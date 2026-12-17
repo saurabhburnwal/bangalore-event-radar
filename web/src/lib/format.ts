@@ -364,16 +364,31 @@ function modeRank(ev: EventItem): number {
   return ev.mode === 'online' ? 2 : 1
 }
 
-/** Order within a group: events with a reward first, then office visits, in-person, online. */
+function highlights(ev: EventItem): number {
+  return [ev.prize_inr > 0, ev.ppi, ev.food_drink === 'food' || ev.food_drink === 'both', ev.office, ev.filling]
+    .filter(Boolean).length
+}
+
 export function compareDiscover(a: EventItem, b: EventItem): number {
+  return Number(hasReward(b)) - Number(hasReward(a))
+    || highlights(b) - highlights(a)
+    || modeRank(a) - modeRank(b)
+    || (b.prize_inr || 0) - (a.prize_inr || 0)
+    || (b.score || 0) - (a.score || 0)
+}
+
+function comparePast(a: EventItem, b: EventItem): number {
   return Number(hasReward(b)) - Number(hasReward(a)) || modeRank(a) - modeRank(b)
 }
 
-export function groupDiscoverByDay(
-  items: EventItem[],
-  desc = false,
-): Array<{ key: string; label: string; items: EventItem[] }> {
-  const groups = new Map<string, { key: string; label: string; items: EventItem[] }>()
+export interface DiscoverGroup {
+  key: string
+  label: string
+  items: EventItem[]
+}
+
+export function groupDiscoverByDay(items: EventItem[], past = false): DiscoverGroup[] {
+  const groups = new Map<string, DiscoverGroup>()
   for (const ev of items) {
     const ms = parseMs(ev.start || ev.reg_deadline || ev.end)
     const key = ms !== null ? istDayKey.format(ms) : 'tba'
@@ -382,11 +397,11 @@ export function groupDiscoverByDay(
     groups.get(key)!.items.push(ev)
   }
   for (const group of groups.values()) {
-    group.items.sort(compareDiscover)
+    group.items.sort(past ? comparePast : compareDiscover)
   }
   return [...groups.values()].sort((a, b) => {
     if (a.key === 'tba') return 1
     if (b.key === 'tba') return -1
-    return desc ? b.key.localeCompare(a.key) : a.key.localeCompare(b.key)
+    return past ? b.key.localeCompare(a.key) : a.key.localeCompare(b.key)
   })
 }
