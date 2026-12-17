@@ -1046,6 +1046,12 @@
     "screen": true,
     "u": "2026-12-17T09:36:24+05:30",
     "version": 1
+   },
+   "1870235": {
+    "rounds": "Submission through Unstop (online)",
+    "screen": true,
+    "u": "2026-12-17T21:29:27+05:30",
+    "version": 1
    }
   }
  },
@@ -6312,7 +6318,7 @@
     }
    },
    "end": "2026-12-19T09:30:00+00:00",
-   "filling": true,
+   "filling": false,
    "filling_alerted": true,
    "first_seen": "2026-12-13",
    "host": "OSCode",
@@ -6333,12 +6339,12 @@
    "queued": false,
    "reasons": [
     "Gemini",
-    "filling fast (11 spots left)"
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
    "score": 110.0,
-   "sold_out": false,
+   "sold_out": true,
    "source": "luma",
    "start": "2026-12-19T05:30:00+00:00",
    "summary": "",
@@ -19302,9 +19308,9 @@
     "unstop:1870235"
    ],
    "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
+    "city": "Mathura",
+    "mode": "hybrid",
+    "venue": "To Be Announced"
    },
    "org": "ELLUSION THE TECHNICAL SOCIETY",
    "perks": "Software Licences / AI Credits , Swags & Goodies",
@@ -19317,7 +19323,7 @@
     "swag"
    ],
    "reg_deadline": "2027-02-06T00:00:00+05:30",
-   "rounds": "Event Timeline Round 1: PPT Submission & Evaluation Round 1 Problem statements : https://drive.google.com/file/d/1-oAgUlhZ3ZhkL8EyRVhybNgBD5od406T/view?usp=drive_link Submission Period: 1 January – 7 February 2027 Submit your innovative idea through a PPT. Shortlisted teams will advance to the final round. Round 2: Grand Finale – 24-Hour Hackathon Dates: 26–27 February 2027 (Tentative) 24-hour intensive development and innovation challenge. Compete with shortlisted teams across 5 innovation trac",
+   "rounds": "Submission through Unstop (online)",
    "score": 140,
    "sold_out": false,
    "source": "unstop",
@@ -19903,8 +19909,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-17T15:51:22+00:00",
-  "last_usable": "2026-12-17T15:51:22+00:00",
+  "last_attempt": "2026-12-17T16:01:45+00:00",
+  "last_usable": "2026-12-17T16:01:45+00:00",
   "polls": [
    "2026-12-09T17:13:43+00:00",
    "2026-12-10T04:31:36+00:00",
@@ -19950,87 +19956,88 @@
    "2026-12-17T15:31:34+00:00",
    "2026-12-17T15:41:08+00:00",
    "2026-12-17T15:44:02+00:00",
-   "2026-12-17T15:51:22+00:00"
+   "2026-12-17T15:51:22+00:00",
+   "2026-12-17T16:01:45+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-17T15:51:22+00:00",
+    "last_usable": "2026-12-17T16:01:45+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-17T15:44:02+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-17T16:01:45+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-17T15:51:22+00:00",
+    "last_usable": "2026-12-17T16:01:45+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-17T15:51:22+00:00",
+    "last_usable": "2026-12-17T16:01:45+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-17T15:51:22+00:00",
+    "last_usable": "2026-12-17T16:01:45+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-17T15:51:22+00:00",
+    "last_usable": "2026-12-17T16:01:45+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-17T15:51:22+00:00",
+    "last_usable": "2026-12-17T16:01:45+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-17T15:51:22+00:00",
+    "last_usable": "2026-12-17T16:01:45+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-17T15:51:22+00:00",
+    "last_usable": "2026-12-17T16:01:45+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-17T15:51:22+00:00",
+    "last_usable": "2026-12-17T16:01:45+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-17T15:51:22+00:00",
+    "last_usable": "2026-12-17T16:01:45+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-17T15:51:22+00:00",
+    "last_usable": "2026-12-17T16:01:45+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-17T15:51:22+00:00",
+    "last_usable": "2026-12-17T16:01:45+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-17T15:51:22+00:00",
+    "last_usable": "2026-12-17T16:01:45+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-17T15:51:22+00:00",
+    "last_usable": "2026-12-17T16:01:45+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-17T15:51:22+00:00",
+    "last_usable": "2026-12-17T16:01:45+00:00",
     "outcome": "complete"
    }
   },
@@ -23986,8 +23993,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {

@@ -13724,7 +13724,7 @@
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-19T09:30:00+00:00",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-13",
    "food_drink": "",
    "host": "OSCode",
@@ -13738,12 +13738,12 @@
    "prize_inr": 0,
    "reasons": [
     "Gemini",
-    "filling fast (11 spots left)"
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
    "score": 110.0,
-   "sold_out": false,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -20484,51 +20484,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2027-02-07T16:15:00+05:30",
-   "filling": false,
-   "first_seen": "2026-12-17",
-   "food_drink": "",
-   "host": "ELLUSION THE TECHNICAL SOCIETY",
-   "id": "unstop:1870235",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "ELLUSION THE TECHNICAL SOCIETY",
-   "perks": "Software Licences / AI Credits , Swags & Goodies",
-   "ppi": false,
-   "prize_inr": 6250000,
-   "reasons": [
-    "₹62,50,000 prize pool",
-    "team 2–4",
-    "swag"
-   ],
-   "reg_deadline": "2027-02-06T00:00:00+05:30",
-   "rounds": "Event Timeline Round 1: PPT Submission & Evaluation Round 1 Problem statements : https://drive.google.com/file/d/1-oAgUlhZ3ZhkL8EyRVhybNgBD5od406T/view?usp=drive_link Submission Period: 1 January – 7 February 2027 Submit your innovative idea through a PPT. Shortlisted teams will advance to the final round. Round 2: Grand Finale – 24-Hour Hackathon Dates: 26–27 February 2027 (Tentative) 24-hour intensive development and innovation challenge. Compete with shortlisted teams across 5 innovation trac",
-   "score": 140,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "HackAstra 1.0 – Where Innovation Meets Execution HackAstra 1.0 is a 24-hour hackathon organized by Ellusion – The Technical Society , bringing together innovators, developers, and problem-solvers to build impactful solutions to real-world challenges. Event Timeline Round 1: PPT…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "HIGH",
-   "title": "HACKASTRA1.0",
-   "topics": [
-    "AI & Agents",
-    "Cloud & DevOps"
-   ],
-   "url": "https://unstop.com/hackathons/hackastra10-ellusion-the-technical-society-1870235",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2027-02-06T14:30:00+00:00",
@@ -21099,15 +21054,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-17T15:51:22+00:00",
+ "last_usable": "2026-12-17T16:01:45+00:00",
  "stats": {
-  "active_events": 269,
-  "avg_prize_inr": 378026,
-  "hackathons": 195,
+  "active_events": 268,
+  "avg_prize_inr": 318713,
+  "hackathons": 194,
   "office_visits": 5,
-  "organizers": 199,
-  "total_events": 493,
-  "total_prize_inr": 37802672
+  "organizers": 198,
+  "total_events": 492,
+  "total_prize_inr": 31552672
  },
  "usd_inr": 88,
  "version": 1
