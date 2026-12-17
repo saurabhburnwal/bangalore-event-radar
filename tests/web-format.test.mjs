@@ -87,16 +87,24 @@ test('events with food, a prize pool or an internship come first within a day', 
     ev({ id: 'online-plain', mode: 'online', start, prize_inr: 0 }),
   ]
   assert.deepEqual(groupDiscoverByDay(items)[0].items.map(i => i.id),
-    ['office-both', 'food', 'online-prize', 'online-ppo', 'office-plain', 'drinks-only', 'online-plain'])
+    ['online-ppo', 'online-prize', 'office-both', 'food', 'office-plain', 'drinks-only', 'online-plain'])
 })
 
-test('within the reward group, two highlights outrank a larger prize alone and a fee adds no highlight', () => {
+test('internship/PPO outranks prize pool, which outranks food, alone or combined', () => {
   const start = '2026-12-20T10:00:00+05:30'
+  const it = (id, patch) => ev({ id, start, prize_inr: 0, ...patch })
   const items = [
-    ev({ id: 'prize', start, prize_inr: 10000, fee: '₹500' }),
-    ev({ id: 'prize-and-ppi', start, mode: 'online', prize_inr: 5000, ppi: true }),
+    it('none', { office: true, fee: '₹500' }),
+    it('food', { food_drink: 'food', office: true }),
+    it('prize', { prize_inr: 900000 }),
+    it('prize-food', { prize_inr: 100, food_drink: 'both' }),
+    it('ppo', { ppi: true, mode: 'online' }),
+    it('ppo-food', { ppi: true, food_drink: 'food', mode: 'online' }),
+    it('perk-offer-prize', { perks: 'Internship Offers from Acme', prize_inr: 100, mode: 'online' }),
+    it('all', { ppi: true, prize_inr: 100, food_drink: 'food', mode: 'online' }),
   ]
-  assert.deepEqual(groupDiscoverByDay(items)[0].items.map(i => i.id), ['prize-and-ppi', 'prize'])
+  assert.deepEqual(groupDiscoverByDay(items)[0].items.map(i => i.id),
+    ['all', 'perk-offer-prize', 'ppo-food', 'ppo', 'prize-food', 'prize', 'food', 'none'])
 })
 
 test('a fee is mentioned only when the listing has one', () => {

@@ -91,3 +91,24 @@ def test_rollout_and_dry_run(cycle, monkeypatch):
     assert run("poll", "--dry-run") == 0
     assert not path.exists() and not path.with_name("status.json").exists()
     assert run("poll") == 0 and st.load(path)["last_digest_day"] == "2026-11-25"
+
+
+def test_only_live_cycles_check_and_save_missing_events(cycle, monkeypatch):
+    run, path, now, outcomes, _ = cycle
+    saved = st.empty()
+    event = Event("luma", "old", "Rust", "https://luma.com/old", city="Bangalore")
+    saved["events"][event.id] = st.new_record(event, "2026-11-23")
+    st.save(path, saved)
+    outcomes["luma"] = [Event("luma", "other", "Go", "https://luma.com/other", city="Delhi")]
+    checked = []
+
+    def gone(rid, rec):
+        checked.append(rid)
+        return True
+
+    monkeypatch.setattr(runner.missing, "check", gone)
+    assert run("poll", "--dry-run") == 0 and not checked
+    assert run("poll") == 0 and checked == [event.id]
+    now[0] += timedelta(hours=6)
+    assert run("poll") == 0
+    assert st.load(path)["events"][event.id]["gone"]

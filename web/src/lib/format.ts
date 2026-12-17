@@ -354,31 +354,30 @@ export function deadlineInfo(ev: EventItem, nowMs: number, closingHours: number)
   return { text: starts, urgent: false }
 }
 
-/** Food, a prize pool or an internship/PPO offer. Drinks alone do not count. */
-export function hasReward(ev: EventItem): boolean {
-  return ev.prize_inr > 0 || ev.ppi || ev.food_drink === 'food' || ev.food_drink === 'both'
-}
-
 function modeRank(ev: EventItem): number {
   if (ev.office) return 0
   return ev.mode === 'online' ? 2 : 1
 }
 
-function highlights(ev: EventItem): number {
-  return [ev.prize_inr > 0, ev.ppi, ev.food_drink === 'food' || ev.food_drink === 'both', ev.office, ev.filling]
-    .filter(Boolean).length
+// Internship and PPO offers are sometimes written only in the perks text.
+const OFFER_PERK = /\bintern(s|ships?)?\b|\bpp[oi]s?\b|pre[- ]placement|\bjob offer/i
+
+/**
+ * The priority list: internship/PPO, then prize pool, then food. Each one outranks
+ * everything below it put together. A fee or drinks alone count for nothing.
+ */
+function rewardRank(ev: EventItem): number {
+  const offer = ev.ppi || OFFER_PERK.test(ev.perks || '')
+  const food = ev.food_drink === 'food' || ev.food_drink === 'both'
+  return (offer ? 4 : 0) + (ev.prize_inr > 0 ? 2 : 0) + (food ? 1 : 0)
 }
 
+/** Order within a group: the priority list, then office visits, in-person, online. */
 export function compareDiscover(a: EventItem, b: EventItem): number {
-  return Number(hasReward(b)) - Number(hasReward(a))
-    || highlights(b) - highlights(a)
+  return rewardRank(b) - rewardRank(a)
     || modeRank(a) - modeRank(b)
     || (b.prize_inr || 0) - (a.prize_inr || 0)
     || (b.score || 0) - (a.score || 0)
-}
-
-function comparePast(a: EventItem, b: EventItem): number {
-  return Number(hasReward(b)) - Number(hasReward(a)) || modeRank(a) - modeRank(b)
 }
 
 export interface DiscoverGroup {
@@ -397,7 +396,7 @@ export function groupDiscoverByDay(items: EventItem[], past = false): DiscoverGr
     groups.get(key)!.items.push(ev)
   }
   for (const group of groups.values()) {
-    group.items.sort(past ? comparePast : compareDiscover)
+    group.items.sort(compareDiscover)
   }
   return [...groups.values()].sort((a, b) => {
     if (a.key === 'tba') return 1

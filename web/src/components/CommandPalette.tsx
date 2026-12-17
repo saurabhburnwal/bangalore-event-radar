@@ -197,7 +197,7 @@ export function CommandPalette({
                   >
                     <CalendarDays className={iconClass} aria-hidden />
                     <span className="min-w-0">
-                      <span className="block truncate font-medium">{ev.title}</span>
+                      <span className="block truncate font-medium" title={ev.title}>{ev.title}</span>
                       <span className="block text-xs text-muted">
                         {TYPE_LABELS[eventType(ev)]} · {sourceText(ev)} · {MODE_LABELS[ev.mode] || ev.mode} · {fmtWhen(ev)}
                       </span>

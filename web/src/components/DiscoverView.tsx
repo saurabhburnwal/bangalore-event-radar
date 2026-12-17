@@ -111,8 +111,18 @@ function EventBlock({ group, renderCards }: { group: DiscoverGroup; renderCards:
   const [expanded, setExpanded] = useState(false)
   const { label, items } = group
   return (
-    <section id={`discover-${group.key}`} aria-label={label} className="scroll-mt-[var(--block-offset)]">
-      {heading(label, items.length)}
+    <section id={`discover-${group.key}`} aria-label={label} className="group/day scroll-mt-[var(--block-offset)]">
+      <h2 className="relative mb-3 flex items-baseline gap-2 text-sm font-semibold">
+        {/* This day's knot on the thread; "Happening now" pulses. */}
+        <span aria-hidden className="absolute top-1/2 -left-[21.5px] size-2.5 -translate-y-1/2 xl:-left-[29.5px]">
+          {group.key === 'now' && <span className="absolute inset-0 rounded-full bg-accent opacity-60 motion-safe:animate-ping" />}
+          <span
+            className={`absolute inset-0 rounded-full ring-4 ring-canvas group-data-[current]/day:bg-accent ${group.key === 'now' ? 'bg-accent' : 'bg-muted'}`}
+          />
+        </span>
+        {label}
+        <span className="font-normal text-muted">{items.length}</span>
+      </h2>
       {renderCards(expanded ? items : items.slice(0, LIVE_PREVIEW))}
       {items.length > LIVE_PREVIEW && (
         <button type="button" className="ctl mt-3" aria-expanded={expanded} onClick={() => setExpanded(v => !v)}>
@@ -436,9 +446,9 @@ export function DiscoverView({
       ) : (
         <div className="space-y-10">
           {blocks.length > 0 && (
-            <div className="flex flex-col gap-4 xl:flex-row xl:gap-6">
+            <div className="flex flex-col xl:flex-row">
               <DateRail blocks={blocks} />
-              <div className="min-w-0 flex-1 space-y-8">
+              <div className="min-w-0 flex-1 space-y-8 border-l border-line pt-4 pl-4 xl:ml-3 xl:pt-0 xl:pl-6">
                 {blocks.map(group => (
                   <EventBlock key={group.key} group={group} renderCards={renderCards} />
                 ))}

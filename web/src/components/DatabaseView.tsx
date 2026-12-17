@@ -237,7 +237,11 @@ export function DatabaseView({
               {ev.title}
             </button>
             {ev.fee && <p className="text-xs font-medium text-amber-800 dark:text-amber-300">{feeLabel(ev)}</p>}
-            {description && <p className="truncate text-xs text-muted">{description}</p>}
+            {description && (
+              <p className="truncate text-xs text-muted" title={description}>
+                {description}
+              </p>
+            )}
           </div>
         )
       }
@@ -612,7 +616,7 @@ export function DatabaseView({
                     onClick={() => onOpen(ev)}
                     className="min-w-0 rounded-lg border border-line p-3 text-left hover:bg-ink/5"
                   >
-                    <span className="block truncate text-sm font-semibold">{ev.title}</span>
+                    <span className="block truncate text-sm font-semibold" title={ev.title}>{ev.title}</span>
                     <span className="mt-1 block text-xs text-muted">{sourceText(ev)} · {fmtWhen(ev)}</span>
                   </button>
                 ))}

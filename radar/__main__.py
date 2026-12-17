@@ -70,7 +70,7 @@ def cmd_run(args) -> int:
     if trigger != "digest" or not usable:
         results = sources.collect(cfg, state["cache"])
         now = datetime.now(timezone.utc)
-        report = runner.poll(results, state, cfg, notifier, now, checkpoint)
+        report = runner.poll(results, state, cfg, notifier, now, checkpoint, dry_run=args.dry_run)
         errors.extend(report.errors)
         usable = report.usable
         if args.dry_run:

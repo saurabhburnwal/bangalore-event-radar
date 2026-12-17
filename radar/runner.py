@@ -5,7 +5,7 @@ from dataclasses import dataclass, field, replace
 from datetime import date, datetime, timedelta
 from itertools import chain
 
-from . import corrections, health, messages
+from . import corrections, health, messages, missing
 from . import state as st
 from .models import Event
 from .score import DIGEST, HIGH, IGNORE, Scorer, Verdict
@@ -210,7 +210,8 @@ def _send_alert_leads(leads: list[Event], state: dict, cfg: dict, notifier, repo
             checkpoint()
 
 
-def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpoint=None) -> PollReport:
+def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpoint=None, *,
+         dry_run: bool = False) -> PollReport:
     report = PollReport(first_run=not state.get("initialized"))
     scorer = Scorer(cfg)
     today = now.astimezone(IST).date().isoformat()
@@ -241,6 +242,9 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
         fp = st.fingerprint(ev)
         rid = _known(state, ev, fp, scorer)
         rec = state["events"].get(rid)
+        if rec is not None:
+            missing.restore(rec)
+            rec.pop("missing_checked", None)
         v = scorer(ev)
         if not scorer.location_allowed(ev):
             report.scored.append((ev, v))
@@ -309,6 +313,8 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
         elif v.tier == DIGEST and rid in pending:
             pending[rid] = _entry(ev, v, rid)
 
+    if not dry_run:
+        missing.recheck(state, pending, now)
     for rid in list(pending):
         rec = state["events"].get(rid, {})
         if not scorer.matches_location(**rec.get("location", {})):

@@ -49,7 +49,7 @@ function Bars({
                 active === key ? 'bg-accent/10' : ''
               }`}
             >
-              <span className="w-36 shrink-0 truncate">{labelOf(key)}</span>
+              <span className="w-36 shrink-0 truncate" title={labelOf(key)}>{labelOf(key)}</span>
               <span className="h-1.5 flex-1 overflow-hidden rounded-full bg-ink/10">
                 <span
                   className="block h-full rounded-full bg-accent"

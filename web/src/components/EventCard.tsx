@@ -135,7 +135,7 @@ export function EventCard({ ev, nowMs, closingHours, saved, compact = false, onT
             <span className={typeColor}>{TYPE_LABELS[type]}</span> · <span className={sourceColor(ev)}>{sourceText(ev)}</span>
           </p>
           <h3 className="truncate text-[15px] font-semibold leading-snug">
-            <button type="button" onClick={open} className="block max-w-full truncate text-left">
+            <button type="button" onClick={open} title={ev.title} className="block max-w-full truncate text-left">
               {ev.title}
             </button>
           </h3>
@@ -146,7 +146,9 @@ export function EventCard({ ev, nowMs, closingHours, saved, compact = false, onT
         </span>
         <span className="inline-flex max-w-[16rem] items-center gap-1.5 text-sm text-muted">
           <MapPin className="h-4 w-4 shrink-0" aria-hidden />
-          <span className="truncate">{location(ev)}</span>
+          <span className="truncate" title={location(ev)}>
+            {location(ev)}
+          </span>
         </span>
         {feeTag}
         <span className="min-w-[9rem]">{deadlineText}</span>
@@ -168,12 +170,16 @@ export function EventCard({ ev, nowMs, closingHours, saved, compact = false, onT
       </div>
 
       <h3 className="mt-2 text-[17px] font-semibold leading-snug tracking-tight">
-        <button type="button" onClick={open} className="line-clamp-2 text-left">
+        <button type="button" onClick={open} title={ev.title} className="line-clamp-2 text-left">
           {ev.title}
         </button>
       </h3>
 
-      {desc && <p className="mt-1 line-clamp-1 text-sm text-muted">{desc}</p>}
+      {desc && (
+        <p className="mt-1 line-clamp-1 text-sm text-muted" title={desc}>
+          {desc}
+        </p>
+      )}
 
       <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-sm">
         <span className="inline-flex items-center gap-1.5">
@@ -182,7 +188,9 @@ export function EventCard({ ev, nowMs, closingHours, saved, compact = false, onT
         </span>
         <span className="inline-flex min-w-0 max-w-full items-center gap-1.5">
           <MapPin className="h-4 w-4 shrink-0 text-muted" aria-hidden />
-          <span className="truncate">{location(ev)}</span>
+          <span className="truncate" title={location(ev)}>
+            {location(ev)}
+          </span>
         </span>
         {team && (
           <span className="inline-flex items-center gap-1.5">
@@ -196,7 +204,7 @@ export function EventCard({ ev, nowMs, closingHours, saved, compact = false, onT
         <div className="mt-3 flex flex-wrap gap-2">
           {feeTag}
           {tags.slice(0, 3).map(({ key, icon: Icon, text }) => (
-            <span key={key} className={`tag max-w-full ${TAG_COLORS[key] ?? ''}`}>
+            <span key={key} title={key === 'perks' ? ev.perks : text} className={`tag max-w-full ${TAG_COLORS[key] ?? ''}`}>
               <Icon className="h-3.5 w-3.5 shrink-0" aria-hidden />
               <span className="truncate">{text}</span>
             </span>

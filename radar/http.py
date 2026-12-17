@@ -17,6 +17,10 @@ UA = (
 class SourceError(RuntimeError):
     """A source failure safe to persist and show to the subscriber."""
 
+    def __init__(self, message: str, status_code: int | None = None):
+        super().__init__(message)
+        self.status_code = status_code
+
 
 class _Retryable(SourceError):
     pass
@@ -72,9 +76,9 @@ class Http:
                     continue
                 status = response.status_code
                 if status >= 500 or status in (408, 429):
-                    raise _Retryable(f"HTTP {status}")
+                    raise _Retryable(f"HTTP {status}", status)
                 if not 200 <= status < 300:
-                    raise SourceError(f"HTTP {status}")
+                    raise SourceError(f"HTTP {status}", status)
                 body = bytearray()
                 for chunk in response.iter_content(16 * 1024):
                     self._remaining()
@@ -89,11 +93,11 @@ class Http:
             try:
                 return self._read(url)
             except _Retryable as exc:
-                error = str(exc)
+                error = SourceError(str(exc), exc.status_code)
             except requests.RequestException as exc:
-                error = f"source transport failure ({type(exc).__name__})"
+                error = SourceError(f"source transport failure ({type(exc).__name__})")
             if attempt == self.retries:
-                raise SourceError(error)
+                raise error
             time.sleep(min(2, self._remaining()))
         raise AssertionError("unreachable")
 
