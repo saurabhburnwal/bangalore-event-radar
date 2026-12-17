@@ -13476,6 +13476,50 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-19T12:30:00+00:00",
+   "fee": "",
+   "filling": true,
+   "first_seen": "2026-12-16",
+   "food_drink": "",
+   "host": "Airtribe",
+   "id": "luma:evt-cDqgCBOa8hlKCak",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Airtribe, Airtribe, QUAD AI",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (25 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T03:30:00+00:00",
+   "summary": "Ship Day by Airtribe: Build a company in a day 🚀 🗓️ December 19 (Saturday) | 🕘 9:00 AM – 6:00 PM 🤝 Ecosystem Partner: Quad AI School of Technology & Business One day. One product or AI agent. Your first 5 paying customers or 20 users. We're bringing builders together in…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Ship Day : Build a Company in a Day - Airtribe",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://luma.com/p6twbphi",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "Bellandur",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -13518,50 +13562,6 @@
    "url": "https://www.meetup.com/azure-sql-bangalore-user-group-meetup/events/317510607/",
    "venue": "Prestige Ferns Galaxy, 18, Bellandur Gate Rd",
    "where": "Prestige Ferns Galaxy, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-19T12:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-16",
-   "food_drink": "",
-   "host": "Airtribe",
-   "id": "luma:evt-cDqgCBOa8hlKCak",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Airtribe, Airtribe, QUAD AI",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T03:30:00+00:00",
-   "summary": "Ship Day by Airtribe: Build a company in a day 🚀 🗓️ December 19 (Saturday) | 🕘 9:00 AM – 6:00 PM 🤝 Ecosystem Partner: Quad AI School of Technology & Business One day. One product or AI agent. Your first 5 paying customers or 20 users. We're bringing builders together in…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Ship Day : Build a Company in a Day - Airtribe",
-   "topics": [
-    "AI & Agents",
-    "Design & Product"
-   ],
-   "url": "https://luma.com/p6twbphi",
-   "venue": "1st Sector",
-   "where": "1st Sector, Bengaluru"
   },
   {
    "archived": false,
@@ -21734,7 +21734,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-17T20:31:29+00:00",
+ "last_usable": "2026-12-17T21:01:39+00:00",
  "stats": {
   "active_events": 272,
   "avg_prize_inr": 321246,

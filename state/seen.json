@@ -1082,7 +1082,7 @@
    "1829233": {
     "rounds": "Submission through Unstop (online)",
     "screen": false,
-    "u": "2026-12-15T14:38:00+05:30",
+    "u": "2026-12-18T02:20:17+05:30",
     "version": 1
    },
    "1829321": {
@@ -7452,12 +7452,19 @@
    "url": "https://luma.com/19d2o6r9"
   },
   "luma:evt-cDqgCBOa8hlKCak": {
-   "alerted": false,
+   "alerted": true,
    "category": "Other events",
+   "correction_baseline": {
+    "listing": "luma:evt-cDqgCBOa8hlKCak",
+    "venue": {
+     "listing": "luma:evt-cDqgCBOa8hlKCak",
+     "value": "1st Sector"
+    }
+   },
    "end": "2026-12-19T12:30:00+00:00",
    "fee": "",
-   "filling": false,
-   "filling_alerted": false,
+   "filling": true,
+   "filling_alerted": true,
    "first_seen": "2026-12-16",
    "food_drink": "",
    "host": "Airtribe",
@@ -7477,18 +7484,18 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "tech event in Bangalore"
+    "filling fast (25 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 105.0,
    "sold_out": false,
    "source": "luma",
    "start": "2026-12-19T03:30:00+00:00",
    "summary": "Ship Day by Airtribe: Build a company in a day 🚀 🗓️ December 19 (Saturday) | 🕘 9:00 AM – 6:00 PM 🤝 Ecosystem Partner: Quad AI School of Technology & Business One day. One product or AI agent. Your first 5 paying customers or 20 users. We're bringing builders together in…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "Ship Day : Build a Company in a Day - Airtribe",
    "topics": [],
    "url": "https://luma.com/p6twbphi"
@@ -11930,6 +11937,7 @@
    "listing_ids": [
     "unstop:1772496"
    ],
+   "missing_checked": "2026-12-17T21:01:39.030631+00:00",
    "queued": true,
    "reg_deadline": "2026-11-27T23:59:00+05:30",
    "source": "unstop",
@@ -11962,6 +11970,7 @@
     "mode": "online",
     "venue": "SRI VENKATESHWARA HI-TECH ENGINEERING COLLEGE"
    },
+   "missing_checked": "2026-12-17T21:01:39.030631+00:00",
    "org": "Decodep Community",
    "perks": "Cash Prize (TBA) + 6 month Internship + Certificate / Cash Prize (TBA) + Winner Certificate +  Official Decodep Recognition / Cash Prize (TBA) + Winner Certificate + Official Decodep Recognition / Certificate of EXCELLENCE+ Official Decodep Recognition / Certificate of Achivement +  Official Decodep Recognition / Certificate of Participation for every valid project submission that meets the event ",
    "ppi": false,
@@ -12050,6 +12059,7 @@
     "mode": "online",
     "venue": ""
    },
+   "missing_checked": "2026-12-17T21:01:39.030631+00:00",
    "org": "College of Engineering (CEG), Guindy, Anna University",
    "perks": "Rs.3000 per track",
    "ppi": false,
@@ -12096,6 +12106,7 @@
     "mode": "online",
     "venue": ""
    },
+   "missing_checked": "2026-12-17T21:01:39.030631+00:00",
    "org": "Karma Enterprises",
    "perks": "Perks worth $2,150+ per member: winner certificates + exclusive Unstop goodies + $100 Fueler Premium + 2 months of OxCode Pro + $800 Fueler Digital Bundle + $1,250 Adaption credits + free .xyz domain + the biggest Rack'Em server discount + a feature on our site and socials / Winner certificates + 1 month of OxCode Pro + free .xyz domain + bigger Rack'Em server discount + $800 Fueler Digital Bundle",
    "ppi": false,
@@ -12138,6 +12149,7 @@
     "mode": "online",
     "venue": ""
    },
+   "missing_checked": "2026-12-17T21:01:39.030631+00:00",
    "queued": true,
    "reg_deadline": "2026-12-03T00:00:00+05:30",
    "source": "unstop",
@@ -20603,8 +20615,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-17T20:31:29+00:00",
-  "last_usable": "2026-12-17T20:31:29+00:00",
+  "last_attempt": "2026-12-17T21:01:39+00:00",
+  "last_usable": "2026-12-17T21:01:39+00:00",
   "polls": [
    "2026-12-10T04:31:36+00:00",
    "2026-12-10T18:47:14+00:00",
@@ -20673,87 +20685,88 @@
    "2026-12-17T19:21:14+00:00",
    "2026-12-17T19:31:23+00:00",
    "2026-12-17T20:01:49+00:00",
-   "2026-12-17T20:31:29+00:00"
+   "2026-12-17T20:31:29+00:00",
+   "2026-12-17T21:01:39+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-17T20:31:29+00:00",
+    "last_usable": "2026-12-17T21:01:39+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-17T20:31:29+00:00",
+    "last_usable": "2026-12-17T21:01:39+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-17T20:31:29+00:00",
+    "last_usable": "2026-12-17T21:01:39+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-17T20:31:29+00:00",
+    "last_usable": "2026-12-17T21:01:39+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-17T20:31:29+00:00",
+    "last_usable": "2026-12-17T21:01:39+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-17T20:31:29+00:00",
+    "last_usable": "2026-12-17T21:01:39+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-17T20:31:29+00:00",
+    "last_usable": "2026-12-17T21:01:39+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-17T20:31:29+00:00",
+    "last_usable": "2026-12-17T21:01:39+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-17T20:31:29+00:00",
+    "last_usable": "2026-12-17T21:01:39+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-17T20:31:29+00:00",
+    "last_usable": "2026-12-17T21:01:39+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-17T20:31:29+00:00",
+    "last_usable": "2026-12-17T21:01:39+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-17T20:31:29+00:00",
+    "last_usable": "2026-12-17T21:01:39+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-17T20:31:29+00:00",
+    "last_usable": "2026-12-17T21:01:39+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-17T20:31:29+00:00",
+    "last_usable": "2026-12-17T21:01:39+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-17T20:31:29+00:00",
+    "last_usable": "2026-12-17T21:01:39+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 243,
-    "last_usable": "2026-12-17T20:31:29+00:00",
+    "last_usable": "2026-12-17T21:01:39+00:00",
     "outcome": "complete"
    }
   },
