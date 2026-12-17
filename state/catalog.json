@@ -13724,7 +13724,7 @@
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-19T09:30:00+00:00",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-13",
    "food_drink": "",
    "host": "OSCode",
@@ -13738,12 +13738,12 @@
    "prize_inr": 0,
    "reasons": [
     "Gemini",
-    "full — waitlist only"
+    "filling fast (11 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
    "score": 110.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -21099,7 +21099,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-17T15:44:02+00:00",
+ "last_usable": "2026-12-17T15:51:22+00:00",
  "stats": {
   "active_events": 269,
   "avg_prize_inr": 378026,
