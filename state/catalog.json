@@ -12217,49 +12217,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2027-01-08T02:24:07+05:30",
-   "filling": false,
-   "first_seen": "2026-12-16",
-   "food_drink": "",
-   "host": "Indian Institute of Technology (IIT), Hyderabad",
-   "id": "unstop:1845918",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Indian Institute of Technology (IIT), Hyderabad",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 20000,
-   "reasons": [
-    "hackathon, ₹20,000 prizes",
-    "team 1–5"
-   ],
-   "reg_deadline": "2026-12-17T14:24:41+05:30",
-   "rounds": "Competitions Structure: Online Round: Each team has to write a report describing their game.",
-   "score": 11.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Game Jam is a competitive event where participants design and develop innovative games from concept to prototype. It tests creativity, programming skills, design thinking, and storytelling. Contestants can work solo or in teams to build engaging, functional games that showcase…",
-   "team_max": 5,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Game Jam",
-   "topics": [
-    "Design & Product"
-   ],
-   "url": "https://unstop.com/hackathons/game-jam-elan-nvision-2027-iit-hyderabad-1845918",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-17T14:30:00+00:00",
@@ -15901,6 +15858,49 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-21T23:59:07+05:30",
+   "filling": false,
+   "first_seen": "2026-12-16",
+   "food_drink": "",
+   "host": "Indian Institute of Technology (IIT), Hyderabad",
+   "id": "unstop:1845918",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Indian Institute of Technology (IIT), Hyderabad",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 20000,
+   "reasons": [
+    "hackathon, ₹20,000 prizes",
+    "team 1–5"
+   ],
+   "reg_deadline": "2026-12-24T18:21:48+05:30",
+   "rounds": "Competitions Structure: Online Round: Each team has to write a report describing their game.",
+   "score": 11.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Game Jam is a competitive event where participants design and develop innovative games from concept to prototype. It tests creativity, programming skills, design thinking, and storytelling. Contestants can work solo or in teams to build engaging, functional games that showcase…",
+   "team_max": 5,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Game Jam",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/game-jam-elan-nvision-2027-iit-hyderabad-1845918",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Hackathons",
    "city": "Bangalore",
    "end": "2027-02-20T20:00:00+05:30",
@@ -16963,7 +16963,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-28T18:00:00+05:30",
+   "end": "2027-01-04T19:00:00+05:30",
    "filling": false,
    "first_seen": "2026-12-17",
    "food_drink": "",
@@ -18357,7 +18357,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-01-05T23:53:34+05:30",
+   "end": "2027-12-24T01:59:34+05:30",
    "filling": false,
    "first_seen": "2026-12-16",
    "food_drink": "",
@@ -21053,7 +21053,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-17T15:02:17+00:00",
+ "last_usable": "2026-12-17T15:11:06+00:00",
  "stats": {
   "active_events": 268,
   "avg_prize_inr": 318713,
