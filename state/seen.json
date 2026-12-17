@@ -544,9 +544,9 @@
     "version": 1
    },
    "1799092": {
-    "rounds": "Round 1: Online Evaluation (online) → Round 2: AI VIBEATHON – Offline Finale (in person)",
+    "rounds": "Round 1: Online Evaluation (online)",
     "screen": true,
-    "u": "2026-12-16T22:59:27+05:30",
+    "u": "2026-12-17T20:10:00+05:30",
     "version": 1
    },
    "1799758": {
@@ -660,7 +660,7 @@
    "1828118": {
     "rounds": "Mandatory Task 1 (online) → Team Formation (online) → Mandatory Task 2 (online) → PPT Submission (online) → Offline Round (in person)",
     "screen": true,
-    "u": "2026-12-17T01:36:10+05:30",
+    "u": "2026-12-17T20:06:55+05:30",
     "version": 1
    },
    "1829233": {
@@ -798,7 +798,7 @@
    "1843198": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-15T11:33:53+05:30",
+    "u": "2026-12-17T20:02:30+05:30",
     "version": 1
    },
    "1843390": {
@@ -19137,6 +19137,52 @@
    ],
    "url": "https://unstop.com/hackathons/buildoff-2026-autonomous-garbage-collecting-robot-challenge-centre-of-excellence-on-biologically-inspired-rob-1869836"
   },
+  "unstop:1870094": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-01-01T19:43:00+05:30",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "EkamApps",
+   "kind": "hackathon",
+   "last_seen": "2026-12-17",
+   "listing_ids": [
+    "unstop:1870094"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "EkamApps",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-28T18:00:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "Build a chatbot that can be plugged into any business's database and answer customers correctly. The best builders get internship offers at Ekam Apps. About us: Ekam Apps is an AI product studio in India. We build ComWise, an omni-channel conversational AI platform for…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Ekam AI Build Sprint: Chatbot Accuracy Challenge",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-ekamapps-1870094"
+  },
   "unstop:1870113": {
    "alerted": true,
    "category": "Online events",
@@ -19434,6 +19480,7 @@
   "ebhigna 2k27 bug2gold|2027-01-08": "unstop:1856112",
   "echai s startup open house|2026-12-13": "luma:evt-qxoYXqHIxc0n11Y",
   "echai s startup open house|2026-12-20": "luma:evt-7wiSAXAheAv9LAD",
+  "ekam ai build sprint chatbot accuracy challenge|2027-01-01": "unstop:1870094",
   "elu build|2026-12-25": "unstop:1811493",
   "engineering leaders mixer notes from on agents production|2026-12-17": "luma:evt-CnRccv6O4iUTQAf",
   "enigma ctf|2027-01-05": "unstop:1845849",
@@ -19750,8 +19797,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-17T14:31:44+00:00",
-  "last_usable": "2026-12-17T14:31:44+00:00",
+  "last_attempt": "2026-12-17T14:41:21+00:00",
+  "last_usable": "2026-12-17T14:41:21+00:00",
   "polls": [
    "2026-12-09T17:13:43+00:00",
    "2026-12-10T04:31:36+00:00",
@@ -19788,12 +19835,13 @@
    "2026-12-17T14:01:36+00:00",
    "2026-12-17T14:11:00+00:00",
    "2026-12-17T14:21:10+00:00",
-   "2026-12-17T14:31:44+00:00"
+   "2026-12-17T14:31:44+00:00",
+   "2026-12-17T14:41:21+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-17T14:31:44+00:00",
+    "last_usable": "2026-12-17T14:41:21+00:00",
     "outcome": "complete"
    },
    "devfolio": {
@@ -19803,72 +19851,72 @@
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-17T14:31:44+00:00",
+    "last_usable": "2026-12-17T14:41:21+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-17T14:31:44+00:00",
+    "last_usable": "2026-12-17T14:41:21+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-17T14:31:44+00:00",
+    "last_usable": "2026-12-17T14:41:21+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-17T14:31:44+00:00",
+    "last_usable": "2026-12-17T14:41:21+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-17T14:31:44+00:00",
+    "last_usable": "2026-12-17T14:41:21+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-17T14:31:44+00:00",
+    "last_usable": "2026-12-17T14:41:21+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-17T14:31:44+00:00",
+    "last_usable": "2026-12-17T14:41:21+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-17T14:31:44+00:00",
+    "last_usable": "2026-12-17T14:41:21+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-17T14:31:44+00:00",
+    "last_usable": "2026-12-17T14:41:21+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-17T14:31:44+00:00",
+    "last_usable": "2026-12-17T14:41:21+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-17T14:31:44+00:00",
+    "last_usable": "2026-12-17T14:41:21+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-17T14:31:44+00:00",
+    "last_usable": "2026-12-17T14:41:21+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-17T14:31:44+00:00",
+    "last_usable": "2026-12-17T14:41:21+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 246,
-    "last_usable": "2026-12-17T14:31:44+00:00",
+    "events": 247,
+    "last_usable": "2026-12-17T14:41:21+00:00",
     "outcome": "complete"
    }
   },
@@ -23800,6 +23848,22 @@
    "when": "2026-12-29T00:00:00+05:30",
    "when_label": "apply by Tue 29 Dec · 00:00 IST",
    "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "unstop:1870094",
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-28T18:00:00+05:30",
+   "score": 10.0,
+   "source": "unstop",
+   "title": "Ekam AI Build Sprint: Chatbot Accuracy Challenge",
+   "url": "https://unstop.com/hackathons/ekam-ai-build-sprint-chatbot-accuracy-challenge-ekamapps-1870094",
+   "when": "2027-01-01T19:43:00+05:30",
+   "when_label": "apply by Mon 28 Dec · 18:00 IST",
+   "where": "Online"
   }
  ],
  "reminders": {},
@@ -23809,7 +23873,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "HTTP 403",
    "warned": false
   },
