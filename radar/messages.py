@@ -6,8 +6,9 @@ from datetime import date, datetime
 from html import escape
 
 from .models import Event
+from .sources.googlealerts import site_label
 from .score import CAT_HACK, CAT_NET, CAT_OFFICE, CAT_ONLINE, CAT_OTHER, CAT_VOLUNTEER, Verdict
-from .util import fmt_dt, https_url, parse_dt
+from .util import event_url, fmt_dt, parse_dt
 
 LABEL = {
     "luma": "Luma", "meetup": "Meetup", "unstop": "Unstop", "devfolio": "Devfolio",
@@ -15,6 +16,7 @@ LABEL = {
     "fossunited": "FOSS United", "reliefweb": "ReliefWeb",
     "gdg": "GDG", "hasgeek": "Hasgeek", "hackbriven": "Hackbriven",
     "googlealerts": "Google Alerts",
+    "devevents": "dev.events", "mlh": "MLH", "reskilll": "Reskilll", "hack2skill": "Hack2skill",
 }
 CAT_ICON = {CAT_OFFICE: "🏢", CAT_HACK: "🏆", CAT_VOLUNTEER: "💼", CAT_NET: "🤝", CAT_OTHER: "📌", CAT_ONLINE: "🌐"}
 CAT_ORDER = (CAT_HACK, CAT_VOLUNTEER, CAT_NET, CAT_OTHER, CAT_ONLINE)  # office visits get their own section on top
@@ -92,7 +94,7 @@ def filling(ev: Event) -> str:
 
 
 def _line(title: str, url: str, when: str, extra: str = "", source: str | None = None) -> str:
-    safe_url = escape(https_url(url, source), quote=True)
+    safe_url = escape(event_url(url, source), quote=True)
     label = _text(title, 200)
     s = f"• <a href=\"{safe_url}\">{label}</a>" if safe_url and len(safe_url) <= 1000 else f"• {label}"
     if when:
@@ -130,8 +132,7 @@ def source_up(name: str) -> str:
 def alert_leads(leads: list[tuple[Event, list[str]]]) -> list[Page]:
     lines = [("🔎 <b>New Google Alerts matches</b>\nCheck availability and details on the listing.", "")]
     for event, reasons in leads:
-        site = "My Event Mitra" if event.kind == "volunteer" else "Devpost"
-        detail = " · ".join([site, *reasons])
+        detail = " · ".join([site_label(event.url), *reasons])
         lines.append((_line(event.title, event.url, "", detail), event.native_id))
     return _pages(lines)
 

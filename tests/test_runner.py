@@ -467,3 +467,23 @@ def test_online_and_bangalore_editions_stay_separate_in_digest(cfg, seeded):
     sent = "\n".join(runner.digest(seeded, cfg, Spy(), NOW))
     assert "Online events" in sent and "Bengaluru" in sent
     assert "Pune" not in sent and "Hyderabad" not in sent
+
+
+def test_instant_alerts_send_in_person_before_online_then_by_score(cfg, seeded):
+    cfg = {**cfg, "alerts": {**cfg["alerts"], "max_instant_per_run": 10}}
+    online = Event(source="unstop", native_id="on", title="Mega Online Hack", url="https://unstop.com/on",
+                   end=SOON, mode="online", kind="hackathon", prize_inr=500000, prize_data=True, ppi=True,
+                   tech_source=True, team_min=1, team_max=4)
+    hybrid = Event(source="unstop", native_id="hy", title="Hybrid Hack", url="https://unstop.com/hy",
+                   end=SOON, city="Bengaluru", mode="hybrid", kind="hackathon", prize_inr=400000, prize_data=True,
+                   ppi=True, tech_source=True, team_min=1, team_max=4)
+    offline = Event(source="unstop", native_id="off", title="Bengaluru Hack", url="https://unstop.com/off",
+                    end=SOON, city="Bengaluru", mode="offline", kind="hackathon", prize_inr=160000, prize_data=True,
+                    tech_source=True, team_min=1, team_max=4)
+    office = google()
+    spy = Spy()
+    report = runner.poll(results(unstop=[online, offline, hybrid], gdg=[office]), seeded, cfg, spy, NOW)
+    assert report.alerted == ["Hybrid Hack", "DevFest Bengaluru 2026", "Bengaluru Hack", "Mega Online Hack"]
+    assert ["Hybrid Hack", "DevFest Bengaluru 2026", "Bengaluru Hack", "Mega Online Hack"] == [
+        next(t for t in report.alerted if t in msg) for msg in spy.sent
+    ]

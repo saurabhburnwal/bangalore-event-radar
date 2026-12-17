@@ -1,0 +1,115 @@
+{
+  "success": true,
+  "message": "Event listing",
+  "data": {
+    "flagshipEvents": [
+      {
+        "_id": "6acdd86333dcbd6a9ae92b88",
+        "eventUrl": "nest3",
+        "title": "NEST 3.0",
+        "tags": {
+          "mode": {"value": "HYBRID", "isHidden": false},
+          "ticket": {"value": "FREE", "isHidden": false},
+          "teamSize": {"min": 1, "max": 1, "isHidden": true}
+        },
+        "status": "APPROVED",
+        "flag": "FLAGSHIP",
+        "registrationStart": "2026-12-15T12:00:00.000Z",
+        "registrationEnd": "2027-01-24T18:29:00.000Z",
+        "customEventUrl": ""
+      },
+      {
+        "_id": "6b058af431468ea8315334fb",
+        "eventUrl": "agentic-architect-accelerator-in",
+        "title": "Agentic Architect Accelerator India",
+        "tags": {
+          "mode": {"value": "VIRTUAL", "isHidden": false},
+          "ticket": {"value": "FREE", "isHidden": false},
+          "teamSize": {"min": 1, "max": 1, "isHidden": false}
+        },
+        "status": "APPROVED",
+        "flag": "FLAGSHIP",
+        "registrationStart": "2026-12-07T18:30:00.000Z",
+        "registrationEnd": "2027-01-31T13:02:00.000Z",
+        "customEventUrl": ""
+      },
+      {
+        "_id": "6aed817f31468ea8310e45e5",
+        "eventUrl": "irys_hackathon",
+        "title": "IRYS Presents Prove & Build",
+        "tags": {
+          "mode": {"value": "HYBRID", "isHidden": true},
+          "ticket": {"value": "FREE", "isHidden": false},
+          "teamSize": {"min": 1, "max": 1, "isHidden": true}
+        },
+        "status": "APPROVED",
+        "flag": "FLAGSHIP",
+        "registrationStart": "2026-11-17T23:27:00.000Z",
+        "registrationEnd": "2027-01-01T07:27:00.000Z",
+        "customEventUrl": "https://hack2skill.com/event/irys_hackathon/?utm_source=hack2skill&utm_medium=homepage"
+      },
+      {
+        "_id": "6aeb0aafdffa09e0829f7797",
+        "eventUrl": "innodata",
+        "title": "Innodata AI Hackathon",
+        "tags": {
+          "mode": {"value": "HYBRID", "isHidden": false},
+          "ticket": {"value": "FREE", "isHidden": false},
+          "teamSize": {"min": 1, "max": 4, "isHidden": false}
+        },
+        "status": "APPROVED",
+        "flag": "FLAGSHIP",
+        "registrationStart": "2026-11-10T10:36:00.000Z",
+        "registrationEnd": "2026-12-06T18:29:00.000Z",
+        "customEventUrl": "https://hack2skill.com/event/innodata?utm_source=hack2skill&utm_medium=homepage&sectionid=6aeb0aaf6808a5c6d6557fbe"
+      },
+      {
+        "_id": "6aaa2929ed627e91ce54e73d",
+        "eventUrl": "builderpopup",
+        "title": "Builder Pop-Up",
+        "tags": {
+          "mode": {"value": "IN_PERSON", "isHidden": false},
+          "ticket": {"value": "FREE", "isHidden": false},
+          "teamSize": {"min": 1, "max": 1, "isHidden": false}
+        },
+        "status": "APPROVED",
+        "flag": "FLAGSHIP",
+        "registrationStart": "2026-09-16T05:29:00.000Z",
+        "registrationEnd": "2026-11-28T18:29:00.000Z",
+        "customEventUrl": "https://hack2skill.com/event/builderpopup/"
+      }
+    ],
+    "communityEvents": [
+      {
+        "_id": "6a896f891ebecc4981476412",
+        "eventUrl": "fit_fest-hackathon-2026",
+        "title": "FIT-FEST 2026 HACKATHON",
+        "tags": {
+          "mode": {"value": "IN_PERSON", "isHidden": false},
+          "ticket": {"value": "FREE", "isHidden": false},
+          "teamSize": {"min": 1, "max": 1, "isHidden": false}
+        },
+        "status": "APPROVED",
+        "flag": "COMMUNITY",
+        "registrationStart": "2026-08-25T09:44:00.000Z",
+        "registrationEnd": "2026-09-25T14:29:00.000Z",
+        "customEventUrl": ""
+      },
+      {
+        "_id": "69357905dbb1e81135db897e",
+        "eventUrl": "gdgoc-25-techsprint-vviet2025-26",
+        "title": "TechSprint -Leveraging the Power of AI",
+        "tags": {
+          "mode": {"value": "HYBRID", "isHidden": false},
+          "ticket": {"value": "FREE", "isHidden": false},
+          "teamSize": {"min": 1, "max": 4, "isHidden": false}
+        },
+        "status": "APPROVED",
+        "flag": "COMMUNITY",
+        "registrationStart": "2025-12-05T00:00:00.000Z",
+        "registrationEnd": "2026-01-15T18:29:00.000Z",
+        "customEventUrl": ""
+      }
+    ]
+  }
+}

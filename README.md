@@ -1,6 +1,6 @@
 # Bangalore Event Radar
 
-Schedules checks of Luma, Meetup, Unstop, Devfolio, Devpost, HackerEarth, Google Developer Groups, Hasgeek, Hackbriven, FOSS United and ReliefWeb every 10 minutes
+Schedules checks of Luma, Meetup, Unstop, Devfolio, Devpost, HackerEarth, Google Developer Groups, Hasgeek, Hackbriven, FOSS United, ReliefWeb, dev.events, MLH, Reskilll and Hack2skill every 10 minutes
 for online tech events and tech events with an in-person location in Bangalore, including hybrid events. The radar sends these Telegram updates and publishes a GitHub Pages discovery & database web UI.
 
 - **🏢 Office visits, right away** — anything that gets you inside a tech giant's office (Google, Microsoft,
@@ -58,17 +58,34 @@ Useful switches:
 | Follow a Luma community | add its `cal-…` id under `sources.luma.calendars` |
 | Silence a kind of event | add a word to `deny_keywords` |
 
-## Google Alerts for Devpost and My Event Mitra
+## Google Alerts for sites that forbid automated reading
 
-1. Edit each alert at [Google Alerts](https://www.google.com/alerts). Under **Deliver to**, select **RSS feed** and save.
-2. Copy the addresses from the RSS icons next to the alerts. Run `gh secret set GOOGLE_ALERT_FEEDS` in this repository
-   and paste both addresses, separated by a space, at the prompt.
+Internshala, Indeed, Apna, GrowthX, DoraHacks, HackQuest, lablab.ai and My Event Mitra forbid scraping, so the radar
+reads only the links Google Alerts finds. Create one alert per query below, with **How many** set to *All results* and
+**Deliver to** set to *RSS feed*:
+
+| Site | Alert query |
+| --- | --- |
+| My Event Mitra | `site:myeventmitra.co.in/events Bengaluru "Daily Pay"` |
+| Internshala | `site:internshala.com/competitions (Bengaluru OR Bangalore) hackathon` |
+| Indeed | `site:in.indeed.com (Bengaluru OR Bangalore) (event OR promoter OR usher OR exhibition) ("per day" OR "per hour")` |
+| Apna | `site:apna.co/job (Bengaluru OR Bangalore) (event OR promoter OR usher OR exhibition)` |
+| GrowthX | `site:growthx.club/events (Bengaluru OR Bangalore)` |
+| DoraHacks | `site:dorahacks.io/hackathon (Bengaluru OR Bangalore OR India)` |
+| HackQuest | `site:hackquest.io/hackathons (Bengaluru OR Bangalore OR India)` |
+| lablab.ai | `site:lablab.ai/event (Bengaluru OR Bangalore OR India)` |
+
+Add a `site:devpost.com` alert the same way if you want Devpost hackathons reached through alerts too.
+
+1. Copy the addresses from the RSS icons next to the alerts at [Google Alerts](https://www.google.com/alerts).
+2. Run `gh secret set GOOGLE_ALERT_FEEDS` in this repository and paste all the addresses, separated by a space, at the prompt.
 3. Run `gh workflow run poll.yml --ref main` for the first check. Subsequent polls check the feeds on the regular schedule.
 
 The radar sends new matches as Telegram leads to verify. Search snippets must mention Bengaluru or an online hackathon,
-and Bengaluru volunteer listings must show an explicit pay offer. Hackathons with a stated minimum above your configured
+and My Event Mitra listings (event-staff jobs or volunteering) must show Bengaluru and a pay offer such as "Daily Pay: ₹750". Hackathons with a stated minimum above your configured
 team size are skipped. Lead messages ask you to check availability and the remaining details on the event page.
-The feed URLs stay in the GitHub secret. The public state stores delivery hashes and dates for these leads.
+The feed URLs stay in the GitHub secret. Alongside delivery hashes and dates, the public state also stores each
+paid gig's title, link, pay line and first-seen date for 7 days. The site shows these details as unverified leads.
 
 ## Commands
 
@@ -83,8 +100,8 @@ python -m pytest -q
 
 ## How it works
 
-- `radar/sources/` — one reader per site. Luma, Unstop and Hackbriven have JSON APIs; Meetup, Devfolio and
-  GDG embed their data in the page; Hasgeek is read from its HTML. Devfolio's city and team size, GDG's venue
+- `radar/sources/` — one reader per site. Luma, Unstop, Hackbriven and Hack2skill have JSON APIs; Meetup, Devfolio,
+  GDG and MLH embed their data in the page; Hasgeek, dev.events and Reskilll are read from their HTML or JSON-LD. Devfolio's city and team size, GDG's venue
   and the round list of each in-person Unstop hackathon come from the event's own page. Devfolio and GDG
   refresh their cached details every six hours. Unstop refreshes details when an event is edited, up to 40
   per poll. Failed detail reads are eligible for retry.

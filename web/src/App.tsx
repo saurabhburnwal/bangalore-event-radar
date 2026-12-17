@@ -271,6 +271,7 @@ export function App() {
         {view === 'discover' && (
           <DiscoverView
             events={catalog.events}
+            gigs={catalog.gigs}
             closingHours={catalog.closing_soon_hours ?? 72}
             saved={saved}
             filters={filters}

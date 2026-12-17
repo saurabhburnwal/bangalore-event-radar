@@ -1,6 +1,6 @@
 import {metrics, stale} from './metrics.mjs'
 
-const names = {luma:'Luma', unstop:'Unstop', devfolio:'Devfolio', meetup:'Meetup', gdg:'GDG', hackbriven:'Hackbriven', hasgeek:'Hasgeek', fossunited:'FOSS United', reliefweb:'ReliefWeb', googlealerts:'Google Alerts'}
+const names = {luma:'Luma', unstop:'Unstop', devfolio:'Devfolio', devpost:'Devpost', hackerearth:'HackerEarth', meetup:'Meetup', gdg:'GDG', hackbriven:'Hackbriven', hasgeek:'Hasgeek', fossunited:'FOSS United', reliefweb:'ReliefWeb', googlealerts:'Google Alerts', devevents:'dev.events', mlh:'MLH', reskilll:'Reskilll', hack2skill:'Hack2skill'}
 const format = new Intl.DateTimeFormat('en-IN', {dateStyle:'medium', timeStyle:'short', timeZone:'Asia/Kolkata'})
 const element = id => document.getElementById(id)
 const repository = location.hostname.endsWith('.github.io')

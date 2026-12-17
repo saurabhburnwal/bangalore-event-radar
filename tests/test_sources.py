@@ -1,9 +1,13 @@
 """Parsers against real responses saved on 2026-11-11."""
+from datetime import datetime, timezone
+
 import pytest
 
 from conftest import data, text
 
-from radar.sources import devfolio, gdg, hackbriven, hasgeek, luma, meetup, unstop
+from radar.http import SourceError
+from radar.sources import MAY_BE_EMPTY, SOURCES, devevents, devfolio, gdg, hack2skill, hackbriven, hasgeek, luma, meetup, mlh, reskilll, unstop
+from radar.util import event_url, https_url
 
 
 def by_title(events, prefix):
@@ -72,6 +76,8 @@ class FakeHttp:
         if isinstance(response, Exception):
             raise response
         return response
+
+    text = json
 
 
 def test_unstop_fetches_round_lists_for_in_person_events_once_until_they_change():
@@ -352,3 +358,170 @@ def test_unstop_caps_open_listings_at_ten_pages(cfg):
     batch = unstop.fetch(http, cfg["sources"]["unstop"], {})
     assert len(batch) == 10 and http.calls == list(pages)[:10]
     assert not batch.failures
+
+
+def test_devevents_keeps_in_person_events_and_marks_hackathons():
+    hacks = devevents.parse(text("devevents_hackathons.html"))
+    inc, = hacks  # the online masterclass in the fixture is a promoted slot
+    assert inc.title.startswith("Inceptrix") and inc.kind == "hackathon"
+    assert inc.mode == "offline" and inc.city == "Bengaluru" and inc.venue == ""
+
+    meets = devevents.parse(text("devevents_meetups.html"))
+    assert len(meets) == 4 and all(e.kind == "" for e in meets)
+    plat = by_title(meets, "Platform Engineering")
+    assert plat.mode == "offline" and plat.city == "Bengaluru"
+    assert plat.start.date().isoformat() == "2026-12-19" and plat.end.date().isoformat() == "2026-12-20"
+
+    http = FakeHttp({
+        devevents.URLS[0]: text("devevents_hackathons.html"),
+        devevents.URLS[1]: text("devevents_meetups.html"),
+    })
+    batch = devevents.fetch(http, {}, {})
+    assert not batch.failures and http.calls == list(devevents.URLS)
+    assert len(batch) == 4  # the fixture lists "The Builders' Day Out" twice under different ids
+    assert sum(1 for e in batch if e.title.startswith("The Builders' Day Out")) == 1
+    assert all(e.tech_source and e.mode != "online" for e in batch)
+
+
+def test_mlh_filters_india_and_digital_events_with_url_fallback():
+    import json
+
+    evs = mlh.parse(text("mlh.html"))
+    assert [e.title for e in evs] == ["DeFy'27", "Techacks 5.0", "Makeathon 9.0"]
+    defy = by_title(evs, "DeFy'27")
+    assert defy.url == "https://defy.daocommunity.in" and defy.city == "Chennai"
+    assert defy.mode == "offline" and defy.kind == "hackathon" and defy.tech_source
+
+    payload = {
+        "props": {
+            "upcomingEvents": [
+                {
+                    "id": "1",
+                    "slug": "global-hack",
+                    "name": "Global Online Hack",
+                    "startsAt": "2027-02-01T10:00:00Z",
+                    "endsAt": "2027-02-02T10:00:00Z",
+                    "url": "/events/global-hack/prizes",
+                    "formatType": "digital",
+                    "websiteUrl": None,
+                    "venueAddress": {"city": "Boston", "country": "US"},
+                    "organizationName": "MLH Org",
+                },
+                {
+                    "id": "2",
+                    "slug": "christ-hack",
+                    "name": "Christ Hybrid Hack",
+                    "startsAt": "2027-02-10T04:00:00Z",
+                    "endsAt": "2027-02-11T12:00:00Z",
+                    "url": "/events/christ-hack/prizes",
+                    "formatType": "hybrid_physical",
+                    "websiteUrl": "https://christ.example.in",
+                    "venueAddress": {"city": "Bengaluru", "country": "IN", "venue": "Christ University"},
+                    "organizationName": "Christ Dev",
+                },
+                {
+                    "id": "3",
+                    "slug": "austin-hybrid",
+                    "name": "Austin Hybrid Hack",
+                    "url": "/events/austin-hybrid/prizes",
+                    "formatType": "hybrid_physical",
+                    "websiteUrl": "https://austin.example.com",
+                    "venueAddress": {"city": "Austin", "country": "US"},
+                },
+            ]
+        }
+    }
+    inline = mlh.parse(f'<script data-page="app" type="application/json">{json.dumps(payload)}</script>')
+    assert len(inline) == 2
+    online = by_title(inline, "Global Online")
+    assert online.mode == "online" and online.city == "" and online.venue == ""
+    assert online.url == "https://www.mlh.com/events/global-hack/prizes" and online.org == "MLH Org"
+    hybrid = by_title(inline, "Christ Hybrid")
+    assert hybrid.mode == "hybrid" and hybrid.city == "Bengaluru" and hybrid.venue == "Christ University"
+    assert hybrid.org == "Christ Dev" and hybrid.kind == "hackathon"
+    with pytest.raises(SourceError):
+        mlh.parse("<html></html>")
+
+
+def test_reskilll_keeps_only_bengaluru_items_as_offline_hackathons():
+    import json
+
+    evs = reskilll.parse(text("reskilll.html"))
+    assert [e.title for e in evs] == ["iQOO Hackathon 2026 - Bengaluru", "Buildathon - Bengaluru Tech Week 2026"]
+    iqoo = by_title(evs, "iQOO")
+    assert iqoo.mode == "offline" and iqoo.city == "Bengaluru" and iqoo.kind == "hackathon" and iqoo.tech_source
+    assert iqoo.org == "iQOO" and iqoo.url == "https://iqoo-blr.reskilll.com/"
+    assert iqoo.start.date().isoformat() == "2026-06-13" and iqoo.end.date().isoformat() == "2026-06-15"
+    btw = by_title(evs, "Buildathon")
+    assert btw.org == "Bengaluru Tech Week" and btw.url == "https://btw.mastryhub.com/"
+
+    doc = {
+        "@type": "CollectionPage",
+        "mainEntity": {
+            "itemListElement": [
+                {
+                    "name": "Future Builders",
+                    "url": "https://reskilll.com/hack/bangalore-2027",
+                    "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+                    "startDate": "2027-02-01",
+                    "endDate": "2027-02-01",
+                },
+                {
+                    "name": "Mumbai Summit",
+                    "url": "https://reskilll.com/hack/mumbai-2027",
+                    "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode",
+                },
+            ]
+        },
+    }
+    matched, = reskilll.parse(f'<script type="application/ld+json">{json.dumps(doc)}</script>')
+    assert matched.title == "Future Builders" and matched.mode == "offline" and matched.city == "Bengaluru"
+    assert matched.kind == "hackathon"
+
+
+def test_hack2skill_reads_both_lists_filters_expired_and_team_visibility():
+    now = datetime(2026, 12, 16, 15, 0, tzinfo=timezone.utc)
+    evs = hack2skill.parse(data("hack2skill.json"), now=now)
+    assert [e.native_id for e in evs] == ["nest3", "agentic-architect-accelerator-in", "irys_hackathon"]
+
+    nest = by_title(evs, "NEST 3.0")
+    assert nest.mode == "hybrid" and nest.city == "" and nest.kind == "hackathon" and nest.tech_source
+    assert nest.team_min is None and nest.team_max is None
+    assert nest.url == "https://hack2skill.com/event/nest3"
+    assert nest.reg_deadline.astimezone(timezone.utc) == datetime(2027, 1, 24, 18, 29, tzinfo=timezone.utc)
+
+    agentic = by_title(evs, "Agentic")
+    assert agentic.mode == "online" and (agentic.team_min, agentic.team_max) == (1, 1)
+
+    payload = {
+        "data": {
+            "flagshipEvents": [],
+            "communityEvents": [
+                {
+                    "eventUrl": "blr-ai",
+                    "title": "Bengaluru AI Summit",
+                    "registrationEnd": "2099-03-01T18:30:00.000Z",
+                    "tags": {
+                        "mode": {"value": "IN_PERSON", "isHidden": False},
+                        "teamSize": {"min": 2, "max": 4, "isHidden": False},
+                    },
+                }
+            ],
+        }
+    }
+    http = FakeHttp({hack2skill.API: payload})
+    fetched = hack2skill.fetch(http, {}, {})
+    assert http.calls == [hack2skill.API]
+    assert len(fetched) == 1 and fetched[0].mode == "offline" and fetched[0].city == "Bengaluru"
+    assert (fetched[0].team_min, fetched[0].team_max) == (2, 4)
+    assert fetched[0].url == "https://hack2skill.com/event/blr-ai" and fetched[0].kind == "hackathon"
+
+
+def test_new_sources_registration_order_and_url_safety():
+    names = ["devevents", "mlh", "reskilll", "hack2skill"]
+    assert list(SOURCES)[-4:] == names
+    assert set(names) <= MAY_BE_EMPTY
+    assert event_url("https://defy.daocommunity.in", "mlh") == "https://defy.daocommunity.in"
+    assert event_url("https://btw.mastryhub.com/", "reskilll") == "https://btw.mastryhub.com/"
+    assert https_url("https://defy.daocommunity.in", "mlh") == ""
+    assert https_url("https://www.mlh.com/seasons/2027/events", "mlh") == "https://www.mlh.com/seasons/2027/events"

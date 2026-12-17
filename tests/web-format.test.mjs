@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import {deadlineInfo, eventType, fmtDateShort, foodDrinkLabel, sourceText} from '../web/src/lib/format.ts'
+import {deadlineInfo, eventType, fmtDateShort, foodDrinkLabel, groupDiscoverByDay, sourceText} from '../web/src/lib/format.ts'
 
 const NOW = Date.parse('2026-12-15T10:00:00+05:30')
 const base = {id: 'x', title: 'T', url: '', source: 'devfolio', start: null, end: null, reg_deadline: null,
@@ -49,4 +49,28 @@ test('foodDrinkLabel names the three categories and hides the rest', () => {
   assert.equal(foodDrinkLabel({ food_drink: 'both' }), 'Food / Drinks')
   assert.equal(foodDrinkLabel({ food_drink: '' }), '')
   assert.equal(foodDrinkLabel({}), '')
+})
+
+test('groupDiscoverByDay orders office visits, then in-person, then online within each day', () => {
+  const day1 = '2026-12-20T10:00:00+05:30'
+  const day2 = '2026-12-21T10:00:00+05:30'
+  const items = [
+    ev({ id: 'on1', mode: 'online', start: day1 }),
+    ev({ id: 'hy1', mode: 'hybrid', start: day1 }),
+    ev({ id: 'off1', mode: 'offline', start: day1 }),
+    ev({ id: 'go1', mode: 'offline', office: true, start: day1 }),
+    ev({ id: 'on2', mode: 'online', start: day2 }),
+    ev({ id: 'go2', mode: 'offline', office: true, start: day2 }),
+    ev({ id: 'on-tba', mode: 'online', start: null }),
+    ev({ id: 'off-tba', mode: 'offline', start: null }),
+  ]
+  const groups = groupDiscoverByDay(items, false)
+  assert.deepEqual(
+    groups.map(g => [g.key, g.items.map(i => i.id)]),
+    [
+      ['2026-12-20', ['go1', 'hy1', 'off1', 'on1']],
+      ['2026-12-21', ['go2', 'on2']],
+      ['tba', ['off-tba', 'on-tba']],
+    ],
+  )
 })

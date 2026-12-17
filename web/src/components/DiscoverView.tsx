@@ -1,13 +1,15 @@
 import { useMemo, useState } from 'react'
 import { ArrowRight, LayoutGrid, List, MoreHorizontal, RotateCcw } from 'lucide-react'
-import { SOURCE_LABELS, eventStatus, isClosingSoon, istDayHeading, istDayKey, parseMs } from '../lib/format'
-import type { DiscoverFilters, EventItem } from '../types'
+import { SOURCE_LABELS, eventStatus, groupDiscoverByDay, isClosingSoon, parseMs } from '../lib/format'
+import type { DiscoverFilters, EventItem, GigLead } from '../types'
 import { EventCard } from './EventCard'
+import { GigLeads } from './GigLeads'
 import { InsightsPanel } from './InsightsPanel'
 import { FilterSelect, Popover, SearchField } from './ui'
 
 interface DiscoverViewProps {
   events: EventItem[]
+  gigs?: GigLead[]
   closingHours: number
   saved: Set<string>
   filters: DiscoverFilters
@@ -79,26 +81,11 @@ function matchesFilter(ev: EventItem, f: DiscoverFilters, nowMs: number, closing
   return true
 }
 
-function groupByDay(items: EventItem[], desc = false): Array<{ key: string; label: string; items: EventItem[] }> {
-  const groups = new Map<string, { key: string; label: string; items: EventItem[] }>()
-  for (const ev of items) {
-    const ms = parseMs(ev.start || ev.reg_deadline || ev.end)
-    const key = ms !== null ? istDayKey.format(ms) : 'tba'
-    const label = ms !== null ? istDayHeading.format(ms) : 'Date TBA'
-    if (!groups.has(key)) groups.set(key, { key, label, items: [] })
-    groups.get(key)!.items.push(ev)
-  }
-  return [...groups.values()].sort((a, b) => {
-    if (a.key === 'tba') return 1
-    if (b.key === 'tba') return -1
-    return desc ? b.key.localeCompare(a.key) : a.key.localeCompare(b.key)
-  })
-}
-
 const GRID = 'grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3'
 
 export function DiscoverView({
   events,
+  gigs = [],
   closingHours,
   saved,
   filters,
@@ -187,15 +174,19 @@ export function DiscoverView({
       .sort((a, b) => (parseMs(b.end || b.start) || 0) - (parseMs(a.end || a.start) || 0))
     return {
       ongoing: ong,
-      upcomingGroups: groupByDay(up, false),
+      upcomingGroups: groupDiscoverByDay(up, false),
       upcomingTotal: up.length,
-      pastGroups: groupByDay(showAllPast ? sortedPast : sortedPast.slice(0, PAST_PREVIEW), true),
+      pastGroups: groupDiscoverByDay(showAllPast ? sortedPast : sortedPast.slice(0, PAST_PREVIEW), true),
       pastTotal: pst.length,
       liveCount: ong.length + up.length,
     }
   }, [events, filters, nowMs, closingHours, showAllPast])
 
   const hasActiveFilter = Object.values(filters).some(Boolean)
+  const query = filters.q.trim().toLowerCase()
+  // A gig lead has only a title, so any other filter would be a guess: hide the leads instead.
+  const narrowed = [filters.mode, filters.topic, filters.source, filters.team, filters.area, filters.deadline, filters.when].some(Boolean)
+  const matchingGigs = narrowed ? [] : gigs.filter(gig => gig.title.toLowerCase().includes(query))
   const moreActive = [filters.source, filters.area, filters.team, filters.topic].filter(Boolean).length
 
   const chips: Array<{ id: string; label: string; count: number; pressed: boolean; run: () => void }> = [
@@ -203,7 +194,7 @@ export function DiscoverView({
     { id: 'hackathon', label: 'Hackathons', count: chipCounts.hackathon, pressed: filters.type === 'hackathon', run: () => set({ type: filters.type === 'hackathon' ? '' : 'hackathon' }) },
     { id: 'meetup', label: 'Meetups', count: chipCounts.meetup, pressed: filters.type === 'meetup', run: () => set({ type: filters.type === 'meetup' ? '' : 'meetup' }) },
     { id: 'office', label: 'Office visits', count: chipCounts.office, pressed: filters.type === 'office', run: () => set({ type: filters.type === 'office' ? '' : 'office' }) },
-    { id: 'volunteer', label: 'Volunteering', count: chipCounts.volunteer, pressed: filters.type === 'volunteer', run: () => set({ type: filters.type === 'volunteer' ? '' : 'volunteer' }) },
+    { id: 'volunteer', label: 'Paid gigs', count: chipCounts.volunteer + matchingGigs.length, pressed: filters.type === 'volunteer', run: () => set({ type: filters.type === 'volunteer' ? '' : 'volunteer' }) },
     { id: 'online', label: 'Online', count: chipCounts.online, pressed: filters.mode === 'online', run: () => set({ mode: filters.mode === 'online' ? '' : 'online' }) },
   ].filter(c => c.id === 'all' || c.count > 0 || c.pressed)
 
@@ -237,7 +228,7 @@ export function DiscoverView({
         <div>
           <h1 className="text-[2rem] font-bold leading-tight tracking-tight">Upcoming events</h1>
           <p className="mt-1 text-base text-muted">
-            Hackathons, office visits, meetups, volunteering and more in Bengaluru.
+            Hackathons, office visits, meetups, paid gigs and more in Bengaluru.
           </p>
         </div>
         <button
@@ -389,6 +380,10 @@ export function DiscoverView({
         </div>
       </section>
 
+      {(!filters.type || filters.type === 'volunteer') && matchingGigs.length > 0 && (
+        <GigLeads gigs={matchingGigs} />
+      )}
+
       <div className="flex items-center justify-between text-sm text-muted">
         <span className="tabular-nums">
           {liveCount} {liveCount === 1 ? 'event' : 'events'}
@@ -425,7 +420,7 @@ export function DiscoverView({
         </div>
       </div>
 
-      {liveCount === 0 && !(showPast && pastTotal > 0) ? (
+      {liveCount === 0 && !(showPast && pastTotal > 0) && !(filters.type === 'volunteer' && matchingGigs.length > 0) ? (
         <div className="rounded-xl border border-dashed border-line p-12 text-center text-sm text-muted">
           No events match these filters.{' '}
           {hasActiveFilter && (

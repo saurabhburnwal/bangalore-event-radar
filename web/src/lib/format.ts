@@ -13,6 +13,10 @@ export const SOURCE_LABELS: Record<string, string> = {
   fossunited: 'FOSS United',
   reliefweb: 'ReliefWeb',
   googlealerts: 'Google Alerts',
+  devevents: 'dev.events',
+  mlh: 'MLH',
+  reskilll: 'Reskilll',
+  hack2skill: 'Hack2skill',
 }
 
 export function fmtCountdown(iso: string | null | undefined, nowMs: number, prefix: string): string {
@@ -207,7 +211,7 @@ export const TYPE_LABELS: Record<EventType, string> = {
   hackathon: 'Hackathon',
   meetup: 'Meetup',
   office: 'Office visit',
-  volunteer: 'Volunteering',
+  volunteer: 'Paid gig',
 }
 
 /** Primary type of an event. Office visits and volunteering outrank hackathon; everything else is a meetup. */
@@ -320,4 +324,31 @@ export function deadlineInfo(ev: EventItem, nowMs: number, closingHours: number)
   if (status === 'ongoing') return { text: 'Happening now', urgent: false }
   const starts = fmtCountdown(ev.start, nowMs, 'Starts in')
   return { text: starts, urgent: false }
+}
+
+export function discoverDayPriority(ev: EventItem): number {
+  if (ev.office) return 0
+  return ev.mode === 'online' ? 2 : 1
+}
+
+export function groupDiscoverByDay(
+  items: EventItem[],
+  desc = false,
+): Array<{ key: string; label: string; items: EventItem[] }> {
+  const groups = new Map<string, { key: string; label: string; items: EventItem[] }>()
+  for (const ev of items) {
+    const ms = parseMs(ev.start || ev.reg_deadline || ev.end)
+    const key = ms !== null ? istDayKey.format(ms) : 'tba'
+    const label = ms !== null ? istDayHeading.format(ms) : 'Date TBA'
+    if (!groups.has(key)) groups.set(key, { key, label, items: [] })
+    groups.get(key)!.items.push(ev)
+  }
+  for (const group of groups.values()) {
+    group.items.sort((a, b) => discoverDayPriority(a) - discoverDayPriority(b))
+  }
+  return [...groups.values()].sort((a, b) => {
+    if (a.key === 'tba') return 1
+    if (b.key === 'tba') return -1
+    return desc ? b.key.localeCompare(a.key) : a.key.localeCompare(b.key)
+  })
 }

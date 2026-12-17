@@ -53,6 +53,13 @@ export interface CatalogStats {
   organizers?: number
 }
 
+export interface GigLead {
+  title: string
+  url: string
+  pay: string
+  first_seen: string
+}
+
 export interface CatalogData {
   version?: number
   usd_inr?: number
@@ -61,6 +68,7 @@ export interface CatalogData {
   areas?: string[]
   stats?: CatalogStats
   events: EventItem[]
+  gigs?: GigLead[]
   annual_programs?: Array<{ name: string; opens: string; url: string; note?: string }>
 }
 

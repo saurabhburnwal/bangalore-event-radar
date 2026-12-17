@@ -7,6 +7,7 @@ from __future__ import annotations
 import json
 import os
 import re
+from datetime import datetime, timedelta
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
@@ -22,6 +23,7 @@ def empty() -> dict:
         "version": 1,
         "initialized": False,
         "events": {},     # id -> record
+        "gigs": {},       # Google Alerts listing hash -> paid gig lead
         "past": {},       # id -> archived record for recently ended events
         "fps": {},        # fingerprint -> id, to spot the same event listed on two sites
         "queue": [],      # digest entries waiting for the next digest
@@ -41,6 +43,11 @@ def load(path: Path) -> dict:
     base = empty()
     base.update(data)
     return base
+
+
+def recent_gigs(gigs: dict, now: datetime) -> dict:
+    cutoff = (now.astimezone(IST).date() - timedelta(days=7)).isoformat()
+    return {key: gig for key, gig in gigs.items() if gig["first_seen"] >= cutoff}
 
 
 def dumps(state: dict) -> str:

@@ -285,6 +285,14 @@ sources:
   hackbriven:
     enabled: true
     max_pages: 1       # per phase, 50 events per page
+  devevents:
+    enabled: true
+  mlh:
+    enabled: true
+  reskilll:
+    enabled: true
+  hack2skill:
+    enabled: true
 
 alerts:
   max_instant_per_run: 8   # more than this in one run are bundled into a single message

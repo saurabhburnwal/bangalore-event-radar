@@ -203,6 +203,7 @@ def build_catalog(state: dict, cfg: dict, now: datetime | None = None) -> dict:
     prizes = [it["prize_inr"] for it in active if it["prize_inr"] > 0]
     orgs = {it["host"] or it["org"] for it in active if it["host"] or it["org"]}
     areas = sorted({it["area"] for it in items if it.get("area")})
+    gigs = st.recent_gigs(state.get("gigs", {}), now)
     return {
         "version": 1,
         "usd_inr": (cfg.get("scoring") or {}).get("usd_inr", 88),
@@ -219,6 +220,10 @@ def build_catalog(state: dict, cfg: dict, now: datetime | None = None) -> dict:
             "organizers": len(orgs),
         },
         "events": items,
+        "gigs": [
+            {key: gig[key] for key in ("title", "url", "pay", "first_seen")}
+            for gig in sorted(gigs.values(), key=lambda g: g["first_seen"], reverse=True)
+        ],
         "annual_programs": cfg.get("annual_programs") or [],
     }
 

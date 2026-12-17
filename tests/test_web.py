@@ -112,6 +112,19 @@ def test_build_catalog_handles_legacy_and_enriched_records(cfg):
     assert catalog["stats"]["hackathons"] == 1
 
 
+def test_catalog_keeps_recent_gigs_separate_from_events(cfg):
+    legacy = web.build_catalog({}, cfg, NOW)
+    assert legacy["gigs"] == []
+    fresh = {"title": "Event staff", "url": "https://myeventmitra.co.in/events/EVT1",
+             "pay": "Daily Pay: ₹750", "first_seen": "2026-12-04"}
+    week = dict(fresh, first_seen="2026-11-27", url="https://myeventmitra.co.in/events/EVT2")
+    gigs = {"week": week, "old": dict(fresh, first_seen="2026-11-26"), "new": fresh}
+    catalog = web.build_catalog({"gigs": gigs}, cfg, NOW)
+    assert catalog["gigs"] == [fresh, week]
+    assert catalog["events"] == [] and catalog["stats"] == legacy["stats"]
+    assert fresh["url"] not in web.build_rss(catalog, NOW)
+
+
 def test_cli_web_builds_static_bundle(tmp_path):
     state_path = tmp_path / "seen.json"
     out_dir = tmp_path / "_site"
@@ -121,7 +134,8 @@ def test_cli_web_builds_static_bundle(tmp_path):
             "title": "Bengaluru AI Agents Hack",
             "url": "https://luma.com/e1",
             "source": "luma",
-            "start": (NOW + timedelta(days=1)).isoformat(),
+            # The CLI reads the real clock, so a date based on NOW would fall into the past.
+            "start": (datetime.now(timezone.utc) + timedelta(days=1)).isoformat(),
             "location": {"city": "Bengaluru", "venue": "HSR Layout", "mode": "offline"},
             "kind": "hackathon",
             "topics": ["AI & Agents"],

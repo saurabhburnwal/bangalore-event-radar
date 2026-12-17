@@ -24,7 +24,12 @@ _DOMAINS = {
     "gdg": {"gdg.community.dev"},
     "hackbriven": {"hackbriven.com", "www.hackbriven.com"},
     "hasgeek": {"hasgeek.com", "www.hasgeek.com"},
+    "devevents": {"dev.events", "www.dev.events"},
+    "mlh": {"mlh.io", "www.mlh.io", "mlh.com", "www.mlh.com"},
+    "reskilll": {"reskilll.com", "www.reskilll.com"},
+    "hack2skill": {"hack2skill.com", "www.hack2skill.com"},
 }
+_EXTERNAL_LINKS = {"mlh", "reskilll"}
 
 
 def https_url(url: str, source: str | None = None) -> str:
@@ -45,6 +50,11 @@ def https_url(url: str, source: str | None = None) -> str:
             return url
         return ""
     return url
+
+
+def event_url(url: str, source: str | None = None) -> str:
+    """Return an HTTPS URL safe to display as an event link."""
+    return https_url(url, None if source in _EXTERNAL_LINKS else source)
 
 
 def next_data(page: str) -> dict:

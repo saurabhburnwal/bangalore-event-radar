@@ -10,7 +10,7 @@ from . import state as st
 from .models import Event
 from .score import DIGEST, HIGH, IGNORE, Scorer, Verdict
 from .sources import SOURCES, googlealerts
-from .util import IST, https_url, parse_dt, to_iso
+from .util import IST, event_url, parse_dt, to_iso
 
 
 @dataclass
@@ -179,8 +179,25 @@ def _send_alert_leads(leads: list[Event], state: dict, cfg: dict, notifier, repo
     delivered = {key: seen for key, seen in cache.items() if seen >= cutoff}
     state["cache"]["googlealerts"] = delivered
     max_team = (cfg.get("scoring") or {}).get("my_team_size", 4)
-    pending = [(lead, reasons) for lead in leads if lead.native_id not in delivered
-               and (reasons := googlealerts.evidence(lead, max_team))]
+    gigs = state.get("gigs", {}).copy()
+    today = now.astimezone(IST).date().isoformat()
+    pending = []
+    for lead in leads:
+        reasons = googlealerts.evidence(lead, max_team)
+        if not reasons:
+            continue
+        if lead.kind in ("volunteer", "job"):
+            gigs[lead.native_id] = {
+                "title": lead.title[:140], "url": lead.url, "pay": reasons[1],
+                "first_seen": gigs.get(lead.native_id, {}).get("first_seen", today),
+            }
+        if lead.native_id not in delivered:
+            pending.append((lead, reasons))
+    gigs = st.recent_gigs(gigs, now)
+    if gigs != state.get("gigs"):
+        state["gigs"] = gigs
+        if checkpoint:
+            checkpoint()
     if not pending:
         return
     titles = {lead.native_id: lead.title for lead, _ in pending}
@@ -299,7 +316,7 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
             if rec:
                 rec["queued"] = False
     state["queue"] = list(pending.values())
-    new_high.sort(key=lambda x: -x[1].score)
+    new_high.sort(key=lambda x: (x[0].mode == "online", -x[1].score))
 
     def mark_alerted(ev, verdict, rid):
         state["events"][rid].update(alerted=True, filling_alerted=verdict.filling)
@@ -331,7 +348,7 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
             save_deliveries()
     else:
         for ev, v, rid in new_high:
-            if _send(notifier, report, messages.alert(ev, v), https_url(ev.url, ev.source)):
+            if _send(notifier, report, messages.alert(ev, v), event_url(ev.url, ev.source)):
                 mark_alerted(ev, v, rid)
                 save_deliveries()
 
@@ -339,13 +356,13 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
         if not scorer.matches_location(**rec.get("location", {})):
             rec.pop("pending_correction", None)
         if rec.get("pending_correction") and rec.get("alerted"):
-            if _send(notifier, report, messages.correction(rec), https_url(rec["url"], rec["source"])):
+            if _send(notifier, report, messages.correction(rec), event_url(rec["url"], rec["source"])):
                 corrections.delivered(rec)
                 report.corrected.append(rec["title"])
                 save_deliveries()
 
     for ev, rid in newly_filling:
-        if _send(notifier, report, messages.filling(ev), https_url(ev.url, ev.source)):
+        if _send(notifier, report, messages.filling(ev), event_url(ev.url, ev.source)):
             state["events"][rid]["filling_alerted"] = True
             report.filling.append(ev.title)
             save_deliveries()
@@ -355,8 +372,8 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
     past_days = (cfg.get("web") or {}).get("past_retention_days", 90)
     _prune(state, now, past_days=past_days)
     leads = results.get("googlealerts")
-    if isinstance(leads, list):
-        _send_alert_leads(leads, state, cfg, notifier, report, now, checkpoint)
+    if isinstance(leads, list) or state.get("gigs"):
+        _send_alert_leads(leads if isinstance(leads, list) else [], state, cfg, notifier, report, now, checkpoint)
     return report
 
 
