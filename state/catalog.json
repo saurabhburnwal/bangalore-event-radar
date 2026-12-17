@@ -7070,7 +7070,7 @@
    "where": "BHIVE Premium Bellandur Campus, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Bellandur",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -7094,7 +7094,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "meetup",
    "sources": [
     "meetup"
@@ -12400,7 +12400,7 @@
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "Jyoti Prabha, Ravi, Armature AI Labs, Kamal Solanki",
+   "org": "Jyoti Prabha, Ravi, Armature AI Labs, Kamal Solanki, Arun",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -12710,7 +12710,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (19 spots left)"
+    "filling fast (18 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13589,6 +13589,50 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-19T09:00:00+00:00",
+   "filling": true,
+   "first_seen": "2026-12-13",
+   "food_drink": "",
+   "host": "Khushi Trivedi",
+   "id": "luma:evt-tmlWNJoyzyZF2mT",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Khushi Trivedi, Ram Iyengar, CleanStart",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (22 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T05:00:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Future Of Open Source Security In An AI-dominated World",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity",
+    "Open Source"
+   ],
+   "url": "https://luma.com/vby9eesg",
+   "venue": "",
+   "where": "Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "HSR Layout",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -13674,50 +13718,6 @@
    "url": "https://luma.com/browse-h1l9",
    "venue": "UrbanVault HSR Layout 477",
    "where": "UrbanVault HSR Layout 477, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-19T09:00:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-13",
-   "food_drink": "",
-   "host": "Khushi Trivedi",
-   "id": "luma:evt-tmlWNJoyzyZF2mT",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Khushi Trivedi, Ram Iyengar, CleanStart",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T05:00:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Future Of Open Source Security In An AI-dominated World",
-   "topics": [
-    "AI & Agents",
-    "Cybersecurity",
-    "Open Source"
-   ],
-   "url": "https://luma.com/vby9eesg",
-   "venue": "",
-   "where": "Bengaluru"
   },
   {
    "archived": false,
@@ -13908,7 +13908,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (2 spots left)"
+    "filling fast (8 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -14353,6 +14353,48 @@
    "url": "https://luma.com/wkfpjbpy",
    "venue": "Founder Startup House Bangalore",
    "where": "Founder Startup House Bangalore, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-19T17:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "Ajinkya",
+   "id": "luma:evt-gFAaW5kAMXhtQo8",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Ajinkya",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Founder’s Meetup",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/2a1s3ns5",
+   "venue": "Spatium Southpark",
+   "where": "Spatium Southpark, Bengaluru"
   },
   {
    "archived": false,
@@ -16000,7 +16042,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-29T10:00:51+05:30",
+   "end": "2027-01-06T10:01:00+05:30",
    "filling": false,
    "first_seen": "2026-11-25",
    "food_drink": "",
@@ -16311,45 +16353,45 @@
   {
    "archived": false,
    "area": "",
-   "category": "Office visits",
+   "category": "Big-tech & networking",
    "city": "Bengaluru",
-   "end": "2026-12-26T05:00:00+00:00",
+   "end": null,
    "filling": false,
    "first_seen": "2026-12-13",
    "food_drink": "",
-   "host": "AWS UG BLR meet-ups",
+   "host": "AWS User Group-Bengaluru",
    "id": "meetup:317809375",
    "kind": "event",
    "mode": "offline",
-   "office": true,
-   "org": "AWS UG BLR meet-ups, Avinash Shashikant Dalvi, Omshree Butani, Smile Gupta, Jones Zachariah Noel 🥑, Ayyanar Jeyakrishnan, Bhuvaneswari Subramani",
+   "office": false,
+   "org": "",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "organised by AWS"
+    "tech event in Bangalore"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 125.0,
+   "score": 5.0,
    "sold_out": false,
-   "source": "luma",
+   "source": "meetup",
    "sources": [
     "devevents",
     "luma",
     "meetup"
    ],
-   "start": "2026-12-26T02:30:00+00:00",
+   "start": "2026-12-26T08:00:00+05:30",
    "summary": "Let's take a break from our screens and spend a fun morning outdoors! 🌿 As we get ready to welcome 2027, **AWS User Group Bangalore** and **JS Lovers Bangalore** are coming together for a different kind of community meetup - **The Builders' Day Out!** This time, we're swapping…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "The Builders' Day Out 🍃",
    "topics": [
     "Cloud & DevOps"
    ],
-   "url": "https://luma.com/6bm9qxrq",
-   "venue": "Cubbon Park Gate 1",
+   "url": "https://www.meetup.com/awsugblr/events/317821749/",
+   "venue": "Cubbon Park Gate 1, XH9Q+8G7, Dr Ambedkar Rd, Nunegundlapalli, Sampangi Rama Nagara, Bengaluru, Karnataka 560001, India",
    "where": "Cubbon Park Gate 1, Bengaluru"
   },
   {
@@ -19531,46 +19573,6 @@
    "city": "Bengaluru",
    "end": "2027-01-24T00:00:00+05:30",
    "filling": false,
-   "first_seen": "2026-12-16",
-   "food_drink": "",
-   "host": "rustbangalore",
-   "id": "hasgeek:rustbangalore/january-2027-rustacean-meetup",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "hasgeek",
-   "sources": [
-    "hasgeek"
-   ],
-   "start": "2027-01-23T00:00:00+05:30",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "January 2027 Rustacean meetup: January 2027 Rustacean meetup",
-   "topics": [],
-   "url": "https://hasgeek.com/rustbangalore/january-2027-rustacean-meetup/",
-   "venue": "Bengaluru",
-   "where": "Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2027-01-24T00:00:00+05:30",
-   "filling": false,
    "first_seen": "2026-12-17",
    "food_drink": "",
    "host": "",
@@ -19602,6 +19604,46 @@
    "topics": [],
    "url": "https://dev.events/conferences/zero-to-rust-a-practical-kickoff-for-developers-317773395",
    "venue": "",
+   "where": "Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2027-01-24T00:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-16",
+   "food_drink": "",
+   "host": "rustbangalore",
+   "id": "hasgeek:rustbangalore/january-2027-rustacean-meetup",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "hasgeek",
+   "sources": [
+    "hasgeek"
+   ],
+   "start": "2027-01-23T00:00:00+05:30",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "January 2027 Rustacean meetup: January 2027 Rustacean meetup",
+   "topics": [],
+   "url": "https://hasgeek.com/rustbangalore/january-2027-rustacean-meetup/",
+   "venue": "Bengaluru",
    "where": "Bengaluru"
   },
   {
@@ -20707,14 +20749,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-17T11:11:00+00:00",
+ "last_usable": "2026-12-17T12:40:59+00:00",
  "stats": {
   "active_events": 266,
   "avg_prize_inr": 318713,
   "hackathons": 191,
-  "office_visits": 6,
+  "office_visits": 5,
   "organizers": 197,
-  "total_events": 484,
+  "total_events": 485,
   "total_prize_inr": 31552672
  },
  "usd_inr": 88,

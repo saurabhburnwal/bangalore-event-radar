@@ -156,17 +156,6 @@
     "team_min": 2,
     "v": 2
    },
-   "hacktu-8": {
-    "city": "Patiala",
-    "desc": "North India's Biggest Hackathon HackTU 8.0 is the flagship hackathon organized by the Creative Computing Society of Thapar Institute of Engineering and Technology, Patiala, in partnership with Major League Hacking (MLH). Scheduled to be held on 6–7 February 2027, this edition builds upon the success of its previous editions, continuing its commitment to fostering innovation, collaboration, and technical excellence among aspiring developers, innovators, and entrepreneurs. As an official MLH hackathon, HackTU provides a platform for students from across the country to come together, leverage their technical skills, and develop innovative solutions to real-world challenges. Working in teams, participants conceptualize, design, and build functional prototypes addressing diverse problem statements across domains such as Artificial Intelligence, Machine Learning, Cybersecurity, Web3, Sustainability, Smart Cities, and more. Marking its third consecutive edition in partnership with MLH, HackTU 8.0 aims to deliver an enriching hackathon experience aligned with global hackathon standards, fostering a culture of innovation, inclusivity, learning, and collaboration. Participants will have oppo",
-    "expires": 1797519517,
-    "location": "Thapar Institute of Engineering & Technology, Bhadson Road, Patiala, Punjab, India",
-    "prize_inr": 180000,
-    "rounds": "",
-    "team_max": 5,
-    "team_min": 4,
-    "v": 2
-   },
    "haxfinity": {
     "city": "Myladi",
     "desc": "HAXFINITY — Hack the Infinite The 24-hour hackathon of XTHRON ’27 3 February – 10:30 AM to 4 February Amal College of Advanced Studies (Autonomous), Nilambur, Kerala Prizes:Exciting prizes — details to be announced Team size:2–4 participants Participation: Free Build real solutions, solve meaningful problems, and create something that works. HAXFINITY is a 24-hour hackathon conducted as part of XTHRON ’27, the annual IT fest of the Department of Computer Science, Amal College of Advanced Studies (Autonomous), Nilambur. Students from different colleges and backgrounds will identify problems, build software prototypes, and present their work to judges. The event includes the opening ceremony, a 21-hour project-building window, demonstrations, judging, and awards. There is no compulsory theme. Teams may choose any problem and build a software solution using any suitable technology. Tracks Open Innovation Build a product, tool, or prototype that solves a real problem or explores an idea. AI / ML Build an application using machine learning, generative AI, NLP, computer vision, data analysis, or another AI-related technology. Social Good Build technology that improves people’s lives — fo",
@@ -239,6 +228,17 @@
     "expires": 1797519505,
     "location": "",
     "prize_inr": 100000,
+    "rounds": "",
+    "team_max": 4,
+    "team_min": 2,
+    "v": 2
+   },
+   "startup-sengal-2026": {
+    "city": "Chennai",
+    "desc": "SRM SEAD Ramapuram's biggest hackathon yet **🚀 Calling All Innovators of SRMIST SEAD, Chennai Ramapuram!** *Have an idea? Turn it into reality! Take your first step into the startup ecosystem! 🌟* **Presenting Startup Sengal 2027; A 24-Hour Idea-Level Startup Hackathon!** *Open exclusively to students of SRM IST SEAD (1st to 5th Year), organised by SRM Chennai Ramapuram e-Cell.* *** **Startup Sengal 2027** is a 24-hour design and innovation hackathon organised by SRM Ramapuram e-Cell, exclusively for students of SRM IST SEAD (School of Environment, Architecture and Design), across all five years (1st–5th year). Focused on architecture, spatial design, and creative problem-solving, the hackathon aims to encourage students to explore innovative ideas and transform design concepts into practical, impactful solutions. The event will begin with a bootcamp and workshop, followed by 24 hours of continuous ideation, designing, development, and prototyping. Participants will work in teams of four to develop and present a Proof of Concept (PoC) or Minimum Viable Product (MVP), with guidance and mentorship from industry experts and faculty. **Participation is completely free of charge.** The w",
+    "expires": 1797532858,
+    "location": "SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India",
+    "prize_inr": 32500,
     "rounds": "",
     "team_max": 4,
     "team_min": 2,
@@ -600,7 +600,7 @@
    "1809486": {
     "rounds": "Demo Day (Date and time: To be announced) (online)",
     "screen": true,
-    "u": "2026-12-17T13:50:09+05:30",
+    "u": "2026-12-17T16:45:26+05:30",
     "version": 1
    },
    "1810554": {
@@ -1009,6 +1009,12 @@
     "rounds": "Level 1: Detection and Root Cause diagnosis (online) → Level 2: Complete Solution(Final Stage) (in person) → Final round (in person)",
     "screen": true,
     "u": "2026-12-16T22:47:43+05:30",
+    "version": 1
+   },
+   "1866770": {
+    "rounds": "Round 1 — One-Page Idea Submission (Online via Unstop) (online) → Round 2 — Stage 1: BUILD (Offline at IIT Roorkee) (in person) → Round 3 — Stage 2: BREAK (Offline at IIT Roorkee) (in person) → Round 4 — Stage 3: FINALE (Offline at IIT Roorkee) (in person)",
+    "screen": true,
+    "u": "2026-12-17T17:53:44+05:30",
     "version": 1
    },
    "1866812": {
@@ -4482,7 +4488,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (2 spots left)"
+    "filling fast (8 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -5318,7 +5324,7 @@
     "mode": "offline",
     "venue": "XP Robotics"
    },
-   "org": "Jyoti Prabha, Ravi, Armature AI Labs, Kamal Solanki",
+   "org": "Jyoti Prabha, Ravi, Armature AI Labs, Kamal Solanki, Arun",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -7306,6 +7312,48 @@
    ],
    "url": "https://luma.com/gcawftnm"
   },
+  "luma:evt-gFAaW5kAMXhtQo8": {
+   "alerted": false,
+   "category": "Big-tech & networking",
+   "end": "2026-12-19T17:30:00+00:00",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-17",
+   "host": "Ajinkya",
+   "kind": "",
+   "last_seen": "2026-12-17",
+   "listing_ids": [
+    "luma:evt-gFAaW5kAMXhtQo8"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Spatium Southpark"
+   },
+   "org": "Ajinkya",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2026-12-19T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Founder’s Meetup",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/2a1s3ns5"
+  },
   "luma:evt-h09lGbsuy9cv9BQ": {
    "alerted": false,
    "category": "Hackathons",
@@ -7585,7 +7633,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (19 spots left)"
+    "filling fast (18 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -8343,7 +8391,7 @@
     "listing": "luma:evt-tmlWNJoyzyZF2mT"
    },
    "end": "2026-12-19T09:00:00+00:00",
-   "filling": false,
+   "filling": true,
    "filling_alerted": true,
    "first_seen": "2026-12-13",
    "host": "Khushi Trivedi",
@@ -8363,18 +8411,18 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "tech event in Bangalore"
+    "filling fast (22 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 105.0,
    "sold_out": false,
    "source": "luma",
    "start": "2026-12-19T05:00:00+00:00",
    "summary": "",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "Future Of Open Source Security In An AI-dominated World",
    "topics": [
     "AI & Agents",
@@ -9027,51 +9075,6 @@
     "Data & Analytics"
    ],
    "url": "https://www.meetup.com/platform-resilience-engineering-meetup-group/events/317302507/"
-  },
-  "meetup:317351717": {
-   "alerted": false,
-   "category": "Big-tech & networking",
-   "end": null,
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-05",
-   "host": "Bangalore dbt Meetup",
-   "kind": "",
-   "last_seen": "2026-12-10",
-   "listing_ids": [
-    "meetup:317351717"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Fivetran, Redbrick Offices, 4th Floor, Campus 31, RMZ Ecoworld Rd, Bellandur, Bengaluru, Karnataka 560103, India"
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "meetup",
-   "start": "2026-12-10T17:30:00+05:30",
-   "summary": "**🟠 The first-ever dbt Meetup in India is coming to Bengaluru!** We’re bringing India’s dbt community together in person for the first time. Join us for practitioner talks, a chance to meet some of the developers building dbt’s open-source project and hear from them directly…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Bangalore dbt Meetup – December 2026",
-   "topics": [
-    "Climate & Health",
-    "Data & Analytics",
-    "Open Source"
-   ],
-   "url": "https://www.meetup.com/bangalore-dbt-meetup/events/317351717/"
   },
   "meetup:317352878": {
    "alerted": false,
@@ -10376,7 +10379,7 @@
   },
   "meetup:317809375": {
    "alerted": true,
-   "category": "Office visits",
+   "category": "Big-tech & networking",
    "correction_baseline": {
     "listing": "luma:evt-PhNwqnPA8UrRrS9",
     "venue": {
@@ -10384,12 +10387,12 @@
      "value": "Cubbon Park Gate 1"
     }
    },
-   "end": "2026-12-26T05:00:00+00:00",
+   "end": null,
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-13",
    "food_drink": "",
-   "host": "AWS UG BLR meet-ups",
+   "host": "AWS User Group-Bengaluru",
    "kind": "",
    "last_seen": "2026-12-17",
    "listing_ids": [
@@ -10401,36 +10404,31 @@
    "location": {
     "city": "Bengaluru",
     "mode": "offline",
-    "venue": "Cubbon Park Gate 1"
+    "venue": "Cubbon Park Gate 1, XH9Q+8G7, Dr Ambedkar Rd, Nunegundlapalli, Sampangi Rama Nagara, Bengaluru, Karnataka 560001, India"
    },
-   "office": {
-    "when_label": "Sat 26 Dec · 08:00 IST",
-    "where": "Cubbon Park Gate 1, Bengaluru",
-    "why": "organised by AWS"
-   },
-   "org": "AWS UG BLR meet-ups, Avinash Shashikant Dalvi, Omshree Butani, Smile Gupta, Jones Zachariah Noel 🥑, Ayyanar Jeyakrishnan, Bhuvaneswari Subramani",
+   "org": "",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "organised by AWS"
+    "tech event in Bangalore"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 125.0,
+   "score": 5.0,
    "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-26T02:30:00+00:00",
+   "source": "meetup",
+   "start": "2026-12-26T08:00:00+05:30",
    "summary": "Let's take a break from our screens and spend a fun morning outdoors! 🌿 As we get ready to welcome 2027, **AWS User Group Bangalore** and **JS Lovers Bangalore** are coming together for a different kind of community meetup - **The Builders' Day Out!** This time, we're swapping…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "The Builders' Day Out 🍃",
    "topics": [
     "Cloud & DevOps"
    ],
-   "url": "https://luma.com/6bm9qxrq"
+   "url": "https://www.meetup.com/awsugblr/events/317821749/"
   },
   "meetup:317820228": {
    "alerted": false,
@@ -14165,7 +14163,7 @@
     },
     "listing": "unstop:1827866"
    },
-   "end": "2026-12-29T10:00:51+05:30",
+   "end": "2027-01-06T10:01:00+05:30",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-11-25",
@@ -15197,9 +15195,9 @@
     "venue": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus"
    },
    "org": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
-   "perks": "",
+   "perks": "Includes Vouchers",
    "ppi": false,
-   "prize_inr": 0,
+   "prize_inr": 50000,
    "queued": true,
    "reasons": [
     "hackathon",
@@ -19411,6 +19409,7 @@
   "codeofduty hackathon|2027-01-06": "unstop:1845013",
   "codeofduty hackathon|2027-01-26": "unstop:1845013",
   "codepulse 48 national hackathon|2026-12-29": "unstop:1827866",
+  "codepulse 48 national hackathon|2027-01-06": "unstop:1827866",
   "codesolstice|2026-12-30": "unstop:1866438",
   "codestorm|2027-01-20": "unstop:1854921",
   "codeunited india national hackathon|2026-12-13": "unstop:1817749",
@@ -19458,7 +19457,6 @@
   "cyberswaraj privacy small business owners|2026-12-20": "luma:evt-3mjgy1ikcZRSy7U",
   "cyberswaraj they warned us|2026-12-12": "luma:evt-E1niRm6Pkz57Qo8",
   "data blitz 2026|2027-01-11": "unstop:1865172",
-  "dbt meetup december 2026|2026-12-10": "meetup:317351717",
   "december 2026 rustacean meetup december 2026 rustacean meetup|2026-12-12": "hasgeek:rustbangalore/december-2026-rustacean-meetup",
   "deep tech fridays by java capital|2026-12-11": "luma:evt-VQKNZ2XHEkbbY6y",
   "deep tech fridays by java capital|2026-12-18": "luma:evt-10pJiChS6fyS0sZ",
@@ -19496,7 +19494,7 @@
   "forge 2027|2026-12-14": "hackerearth:forge-2027-2",
   "forge|2027-01-12": "unstop:1787722",
   "founder poker night|2026-12-11": "luma:evt-2fFkyEGH37fOEA5",
-  "founder s meetup|2026-12-19": "luma:evt-VDAtKkyRb2HzFBf",
+  "founder s meetup|2026-12-19": "luma:evt-gFAaW5kAMXhtQo8",
   "founders day|2026-12-19": "luma:evt-uNz78DPtI4jBBe8",
   "founders day|2027-01-30": "luma:evt-uNz78DPtI4jBBe8",
   "founders night off|2026-12-18": "luma:evt-RHfdCGQxrBUilIB",
@@ -19791,8 +19789,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-17T11:11:00+00:00",
-  "last_usable": "2026-12-17T11:11:00+00:00",
+  "last_attempt": "2026-12-17T12:40:59+00:00",
+  "last_usable": "2026-12-17T12:40:59+00:00",
   "polls": [
    "2026-12-09T13:32:44+00:00",
    "2026-12-09T17:13:43+00:00",
@@ -19818,87 +19816,88 @@
    "2026-12-17T02:50:21+00:00",
    "2026-12-17T08:58:44+00:00",
    "2026-12-17T10:22:08+00:00",
-   "2026-12-17T11:11:00+00:00"
+   "2026-12-17T11:11:00+00:00",
+   "2026-12-17T12:40:59+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-17T11:11:00+00:00",
+    "last_usable": "2026-12-17T12:40:59+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-17T08:58:44+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-17T12:40:59+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-17T11:11:00+00:00",
+    "last_usable": "2026-12-17T12:40:59+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-17T11:11:00+00:00",
+    "last_usable": "2026-12-17T12:40:59+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-17T11:11:00+00:00",
+    "last_usable": "2026-12-17T12:40:59+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-17T11:11:00+00:00",
+    "last_usable": "2026-12-17T12:40:59+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-17T11:11:00+00:00",
+    "last_usable": "2026-12-17T12:40:59+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-17T11:11:00+00:00",
+    "last_usable": "2026-12-17T12:40:59+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 2,
-    "last_usable": "2026-12-17T11:11:00+00:00",
+    "last_usable": "2026-12-17T12:40:59+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-17T11:11:00+00:00",
+    "last_usable": "2026-12-17T12:40:59+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-17T11:11:00+00:00",
+    "last_usable": "2026-12-17T12:40:59+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-17T11:11:00+00:00",
+    "last_usable": "2026-12-17T12:40:59+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-17T11:11:00+00:00",
+    "last_usable": "2026-12-17T12:40:59+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-17T11:11:00+00:00",
+    "last_usable": "2026-12-17T12:40:59+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-17T11:11:00+00:00",
+    "last_usable": "2026-12-17T12:40:59+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 241,
-    "last_usable": "2026-12-17T11:11:00+00:00",
+    "events": 242,
+    "last_usable": "2026-12-17T12:40:59+00:00",
     "outcome": "complete"
    }
   },
@@ -22055,6 +22054,46 @@
    "title": "AnalyticsCLUB JobExpo Virtual Business, Data & Technology Job Expo",
    "url": "https://www.meetup.com/ai-hyd/events/317186641/"
   },
+  "meetup:317351717": {
+   "category": "Big-tech & networking",
+   "end": null,
+   "first_seen": "2026-12-05",
+   "host": "Bangalore dbt Meetup",
+   "kind": "",
+   "last_seen": "2026-12-10",
+   "listing_ids": [
+    "meetup:317351717"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Fivetran, Redbrick Offices, 4th Floor, Campus 31, RMZ Ecoworld Rd, Bellandur, Bengaluru, Karnataka 560103, India"
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "meetup",
+   "start": "2026-12-10T17:30:00+05:30",
+   "summary": "**🟠 The first-ever dbt Meetup in India is coming to Bengaluru!** We’re bringing India’s dbt community together in person for the first time. Join us for practitioner talks, a chance to meet some of the developers building dbt’s open-source project and hear from them directly…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Bangalore dbt Meetup – December 2026",
+   "topics": [
+    "Climate & Health",
+    "Data & Analytics",
+    "Open Source"
+   ],
+   "url": "https://www.meetup.com/bangalore-dbt-meetup/events/317351717/"
+  },
   "meetup:317379467": {
    "category": "Online events",
    "end": null,
@@ -23482,6 +23521,21 @@
    "when": null,
    "when_label": "apply by Sun 31 Jan · 18:32 IST",
    "where": "Online"
+  },
+  {
+   "category": "Big-tech & networking",
+   "id": "luma:evt-gFAaW5kAMXhtQo8",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "Founder’s Meetup",
+   "url": "https://luma.com/2a1s3ns5",
+   "when": "2026-12-19T12:30:00+00:00",
+   "when_label": "Sat 19 Dec · 18:00 IST",
+   "where": "Spatium Southpark, Bengaluru"
   }
  ],
  "reminders": {},
@@ -23491,8 +23545,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 2,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
