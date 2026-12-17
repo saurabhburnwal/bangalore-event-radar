@@ -888,7 +888,7 @@
    "1850696": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-09T00:41:36+05:30",
+    "u": "2026-12-17T19:59:51+05:30",
     "version": 1
    },
    "1851287": {
@@ -1366,50 +1366,6 @@
    "team_min": 2,
    "title": "Makeathon 9.0",
    "url": "https://makeathon-9.devfolio.co/"
-  },
-  "devfolio:promptwaves": {
-   "alerted": false,
-   "category": "Online events",
-   "end": "2026-12-10T14:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-11-30",
-   "host": "",
-   "kind": "hackathon",
-   "last_seen": "2026-12-09",
-   "listing_ids": [
-    "devfolio:promptwaves"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 40000,
-   "queued": true,
-   "reasons": [
-    "hackathon, ₹40,000 prizes",
-    "team 1–5",
-    "swag"
-   ],
-   "reg_deadline": "2026-12-09T18:29:00+00:00",
-   "rounds": "",
-   "score": 17.0,
-   "sold_out": false,
-   "source": "devfolio",
-   "start": "2026-12-09T12:30:00+00:00",
-   "summary": "24 hours. one challenge! # **promptwaves** **an online 24-hour hackathon sprint.** No pre-released problem statements. No days spent preparing for a challenge you already know. Just one announcement, 24 hours on the clock, and a whole lot of building. Welcome to…",
-   "team_max": 5,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "promptwaves",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://promptwaves.devfolio.co/"
   },
   "devfolio:skyvex": {
    "alerted": true,
@@ -3977,56 +3933,6 @@
    "topics": [],
    "url": "https://luma.com/buzot6mz"
   },
-  "luma:evt-17Jp4qFHC7CFfuo": {
-   "alerted": true,
-   "category": "Other events",
-   "correction_baseline": {
-    "listing": "luma:evt-17Jp4qFHC7CFfuo",
-    "venue": {
-     "listing": "luma:evt-17Jp4qFHC7CFfuo",
-     "value": "Murugeshpalya"
-    }
-   },
-   "end": "2026-12-10T14:30:00+00:00",
-   "filling": false,
-   "filling_alerted": true,
-   "first_seen": "2026-12-04",
-   "host": "AIBoomi",
-   "kind": "",
-   "last_seen": "2026-12-10",
-   "listing_ids": [
-    "luma:evt-17Jp4qFHC7CFfuo"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Murugeshpalya"
-   },
-   "org": "AIBoomi, AIBoomi, Sulochana Lalitha",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": false,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "luma",
-   "start": "2026-12-10T11:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "AI GTM 101: run your whole go-to-market engine with AI",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/aigtm101"
-  },
   "luma:evt-1J5sVzP9ZLKuQ0C": {
    "alerted": false,
    "category": "Big-tech & networking",
@@ -4294,48 +4200,6 @@
     "Cybersecurity"
    ],
    "url": "https://luma.com/kas19tvr"
-  },
-  "luma:evt-5HAsv9vMVUAlfCK": {
-   "alerted": false,
-   "category": "Other events",
-   "end": "2026-12-10T14:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-07",
-   "host": "Jyoti Prabha",
-   "kind": "",
-   "last_seen": "2026-12-10",
-   "listing_ids": [
-    "luma:evt-5HAsv9vMVUAlfCK"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "1st Sector"
-   },
-   "org": "Jyoti Prabha, Ravi, Armature AI Labs",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-10T13:00:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "The Robotic Colloquium",
-   "topics": [
-    "Robotics & IoT"
-   ],
-   "url": "https://luma.com/yzjov3lh"
   },
   "luma:evt-5rISWxkSBr2h1bC": {
    "alerted": false,
@@ -6064,7 +5928,7 @@
    "first_seen": "2026-12-13",
    "host": "JOIN WITH FOUNDERS",
    "kind": "",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "listing_ids": [
     "luma:evt-Ofj6TotOJYnhk1G"
    ],
@@ -7731,50 +7595,6 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/MBsummit-ren"
-  },
-  "luma:evt-kKUkLomtSEx8UVc": {
-   "alerted": false,
-   "category": "Hackathons",
-   "end": "2026-12-10T14:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-04",
-   "host": "Hackmamba",
-   "kind": "",
-   "last_seen": "2026-12-10",
-   "listing_ids": [
-    "luma:evt-kKUkLomtSEx8UVc"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Quad AI School of Technology and Business | Bengaluru"
-   },
-   "org": "Hackmamba, Mohd Kafeel Khan, Abdullah Shahid, QUAD AI, KNOTiC",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "hackathon",
-    "team size not listed",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 15.0,
-   "sold_out": true,
-   "source": "luma",
-   "start": "2026-12-10T04:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Bangalore Hackathon: Beyond tool calling with MCP",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/bangalore-hackathon"
   },
   "luma:evt-kpJ95M8remQw5DE": {
    "alerted": false,
@@ -17061,50 +16881,6 @@
    ],
    "url": "https://unstop.com/hackathons/klymb-ai-hackathon-2026-one-hackathon-two-ways-to-build-klymb-ai-1851398"
   },
-  "unstop:1852459": {
-   "alerted": false,
-   "category": "Online events",
-   "end": "2026-12-10T20:00:00+05:30",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-10",
-   "host": "MKSSS's Cummins College of Engineering for Women (CCOEW), Pune",
-   "kind": "hackathon",
-   "last_seen": "2026-12-10",
-   "listing_ids": [
-    "unstop:1852459"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "MKSSS's Cummins College of Engineering for Women (CCOEW), Pune",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "hackathon",
-    "solo only"
-   ],
-   "reg_deadline": "2026-12-10T20:00:00+05:30",
-   "rounds": "Tailored specifically for FY students, this fast-paced challenge mirrors real-world tech hiring rounds with curated aptitude, logic, and DSA questions. Multiple tab switches may trigger auto-submission. Plagiarism checks will be run on all final submissions. Tie-Breaker: In case of a tie in scores, the participant with the faster submission time and fewer wrong-submission penalties will rank higher. Submission: Make sure to click Submit (not just Run) before the deadline.",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "unstop",
-   "start": null,
-   "summary": "Put your problem-solving and coding skills to the test in Code Club’s exclusive Online Assessment! Tailored specifically for FY students, this fast-paced challenge mirrors real-world tech hiring rounds with curated aptitude, logic, and DSA questions. Benchmark your speed…",
-   "team_max": 1,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Code Club Online Assessment- For First Year Students",
-   "topics": [
-    "AI & Agents",
-    "Web & Mobile"
-   ],
-   "url": "https://unstop.com/hackathons/code-club-online-assessment-for-first-year-students-mkssss-cummins-college-of-engineering-for-women-ccoew-pun-1852459"
-  },
   "unstop:1852528": {
    "alerted": false,
    "category": "Online events",
@@ -19491,7 +19267,6 @@
   "ai finance investing financial decisions|2026-12-10": "devpost:32343",
   "ai founders demo night sherlock sh|2026-12-17": "luma:evt-AxUEJFF2zftivoQ",
   "ai function calling tool calling build ai that takes action|2026-12-15": "meetup:317745169",
-  "ai gtm 101 run your whole go to market engine ai|2026-12-10": "luma:evt-17Jp4qFHC7CFfuo",
   "ai hour go girl google developers|2026-12-12": "luma:evt-J7fogbjmtfTnghm",
   "ai hour go girl|2026-12-12": "luma:evt-J7fogbjmtfTnghm",
   "ai humanity|2026-12-05": "devpost:32285",
@@ -19575,7 +19350,6 @@
   "codathon 1 global coding contest|2027-01-09": "unstop:1811016",
   "codathon 1 global coding contest|2027-01-23": "unstop:1811016",
   "code clash|2027-01-07": "unstop:1845850",
-  "code club online assessment first year students|2026-12-10": "unstop:1852459",
   "code compassion winter edition|2026-12-12": "meetup:317639892",
   "code craft|2026-12-17": "unstop:1866404",
   "code guerra 2026|2027-01-08": "unstop:1863695",
@@ -19721,7 +19495,6 @@
   "hack uttar pradesh 2026|2027-01-17": "unstop:1817499",
   "hack4service acesshack|2026-12-07": "devpost:32318",
   "hackastra1 0|2027-02-07": "unstop:1870235",
-  "hackathon beyond tool calling mcp|2026-12-10": "luma:evt-kKUkLomtSEx8UVc",
   "hackathon codechallenges|2026-12-23": "unstop:1850693",
   "hackbeyondborders hackathon|2027-01-09": "unstop:1868247",
   "hackday 2 0|2026-12-20": "unstop:1773120",
@@ -19849,7 +19622,6 @@
   "project zero 2027 international 36 hour online hackathon from zero to startup|2027-01-10": "unstop:1846518",
   "project zero 2027 international 36 hour online hackathon from zero to startup|2027-02-15": "unstop:1846518",
   "promptwars nexora|2026-12-12": "unstop:1817824",
-  "promptwaves|2026-12-09": "devfolio:promptwaves",
   "protect your dev machine ai agent repo from supply chain attacks hack hour by safedep|2026-12-12": "luma:evt-SDYZGejB8o0GMd1",
   "protocol 03 national level hackathon|2026-12-19": "unstop:1836910",
   "protocol 03|2026-12-19": "unstop:1836910",
@@ -19870,7 +19642,6 @@
   "road safety hackathon 2027|2026-12-20": "unstop:1849206",
   "roar rise agentic retail|2026-12-16": "luma:evt-iFTAlG2e9XENn6j",
   "robotic colloquium 2|2026-12-17": "luma:evt-DmHNoB257GXDAxE",
-  "robotic colloquium|2026-12-10": "luma:evt-5HAsv9vMVUAlfCK",
   "robotrix ieee hackathon|2026-12-24": "unstop:1861419",
   "rootconf 2026 annual conference platforms ai ai platforms|2026-11-20": "hasgeek:rootconf/2026",
   "saas marketing leaders roundtable edition xv|2026-12-11": "luma:evt-tgaMDIoCIWHmDwQ",
@@ -19979,8 +19750,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-17T14:21:10+00:00",
-  "last_usable": "2026-12-17T14:21:10+00:00",
+  "last_attempt": "2026-12-17T14:31:44+00:00",
+  "last_usable": "2026-12-17T14:31:44+00:00",
   "polls": [
    "2026-12-09T17:13:43+00:00",
    "2026-12-10T04:31:36+00:00",
@@ -20016,87 +19787,88 @@
    "2026-12-17T13:51:16+00:00",
    "2026-12-17T14:01:36+00:00",
    "2026-12-17T14:11:00+00:00",
-   "2026-12-17T14:21:10+00:00"
+   "2026-12-17T14:21:10+00:00",
+   "2026-12-17T14:31:44+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-17T14:21:10+00:00",
+    "last_usable": "2026-12-17T14:31:44+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-17T14:21:10+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-17T14:21:10+00:00",
+    "last_usable": "2026-12-17T14:31:44+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-17T14:21:10+00:00",
+    "last_usable": "2026-12-17T14:31:44+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-17T14:21:10+00:00",
+    "last_usable": "2026-12-17T14:31:44+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-17T14:21:10+00:00",
+    "last_usable": "2026-12-17T14:31:44+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-17T14:21:10+00:00",
+    "last_usable": "2026-12-17T14:31:44+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-17T14:21:10+00:00",
+    "last_usable": "2026-12-17T14:31:44+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-17T14:21:10+00:00",
+    "last_usable": "2026-12-17T14:31:44+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-17T14:21:10+00:00",
+    "last_usable": "2026-12-17T14:31:44+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 63,
-    "last_usable": "2026-12-17T14:21:10+00:00",
+    "events": 61,
+    "last_usable": "2026-12-17T14:31:44+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-17T14:21:10+00:00",
+    "last_usable": "2026-12-17T14:31:44+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-17T14:21:10+00:00",
+    "last_usable": "2026-12-17T14:31:44+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-17T14:21:10+00:00",
+    "last_usable": "2026-12-17T14:31:44+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-17T14:21:10+00:00",
+    "last_usable": "2026-12-17T14:31:44+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 246,
-    "last_usable": "2026-12-17T14:21:10+00:00",
+    "last_usable": "2026-12-17T14:31:44+00:00",
     "outcome": "complete"
    }
   },
@@ -20105,6 +19877,45 @@
  "initialized": true,
  "last_digest_day": "2026-12-17",
  "past": {
+  "devfolio:promptwaves": {
+   "category": "Online events",
+   "end": "2026-12-10T14:30:00+00:00",
+   "first_seen": "2026-11-30",
+   "host": "",
+   "kind": "hackathon",
+   "last_seen": "2026-12-09",
+   "listing_ids": [
+    "devfolio:promptwaves"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 40000,
+   "reasons": [
+    "hackathon, ₹40,000 prizes",
+    "team 1–5",
+    "swag"
+   ],
+   "reg_deadline": "2026-12-09T18:29:00+00:00",
+   "rounds": "",
+   "score": 17.0,
+   "source": "devfolio",
+   "start": "2026-12-09T12:30:00+00:00",
+   "summary": "24 hours. one challenge! # **promptwaves** **an online 24-hour hackathon sprint.** No pre-released problem statements. No days spent preparing for a challenge you already know. Just one announcement, 24 hours on the clock, and a whole lot of building. Welcome to…",
+   "team_max": 5,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "promptwaves",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://promptwaves.devfolio.co/"
+  },
   "devfolio:udaya-2-o": {
    "end": "2026-12-04T14:15:00+00:00",
    "first_seen": "2026-11-25",
@@ -20641,6 +20452,44 @@
    "title": "Bengaluru Meetup: AI in B2B Marketing & FIRE Goals for Founders",
    "url": "https://luma.com/hfhadvy1"
   },
+  "luma:evt-17Jp4qFHC7CFfuo": {
+   "category": "Other events",
+   "end": "2026-12-10T14:30:00+00:00",
+   "first_seen": "2026-12-04",
+   "host": "AIBoomi",
+   "kind": "",
+   "last_seen": "2026-12-10",
+   "listing_ids": [
+    "luma:evt-17Jp4qFHC7CFfuo"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Murugeshpalya"
+   },
+   "org": "AIBoomi, AIBoomi, Sulochana Lalitha",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "luma",
+   "start": "2026-12-10T11:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI GTM 101: run your whole go-to-market engine with AI",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/aigtm101"
+  },
   "luma:evt-3WHWxQobnm083uE": {
    "end": "2026-11-30T12:30:00+00:00",
    "first_seen": "2026-11-30",
@@ -20696,6 +20545,43 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/tdjx9hdi"
+  },
+  "luma:evt-5HAsv9vMVUAlfCK": {
+   "category": "Other events",
+   "end": "2026-12-10T14:30:00+00:00",
+   "first_seen": "2026-12-07",
+   "host": "Jyoti Prabha",
+   "kind": "",
+   "last_seen": "2026-12-10",
+   "listing_ids": [
+    "luma:evt-5HAsv9vMVUAlfCK"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "1st Sector"
+   },
+   "org": "Jyoti Prabha, Ravi, Armature AI Labs",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "luma",
+   "start": "2026-12-10T13:00:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "The Robotic Colloquium",
+   "topics": [
+    "Robotics & IoT"
+   ],
+   "url": "https://luma.com/yzjov3lh"
   },
   "luma:evt-6AgD8sIZmDs3MEa": {
    "end": "2026-11-28T13:30:00+00:00",
@@ -21420,6 +21306,45 @@
    "start": "2026-12-01T07:00:00+00:00",
    "title": "Computer Conversations Buildathon",
    "url": "https://luma.com/devrev-uuot"
+  },
+  "luma:evt-kKUkLomtSEx8UVc": {
+   "category": "Hackathons",
+   "end": "2026-12-10T14:30:00+00:00",
+   "first_seen": "2026-12-04",
+   "host": "Hackmamba",
+   "kind": "",
+   "last_seen": "2026-12-10",
+   "listing_ids": [
+    "luma:evt-kKUkLomtSEx8UVc"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Quad AI School of Technology and Business | Bengaluru"
+   },
+   "org": "Hackmamba, Mohd Kafeel Khan, Abdullah Shahid, QUAD AI, KNOTiC",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 15.0,
+   "source": "luma",
+   "start": "2026-12-10T04:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Bangalore Hackathon: Beyond tool calling with MCP",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/bangalore-hackathon"
   },
   "luma:evt-kT21iAbcL84nxkD": {
    "end": "2026-12-04T15:15:00+00:00",
@@ -23693,6 +23618,45 @@
     "AI & Agents"
    ],
    "url": "https://unstop.com/hackathons/promptwar-hack2skill-lovely-professional-university-lpu-punjab-1848639"
+  },
+  "unstop:1852459": {
+   "category": "Online events",
+   "end": "2026-12-10T20:00:00+05:30",
+   "first_seen": "2026-12-10",
+   "host": "MKSSS's Cummins College of Engineering for Women (CCOEW), Pune",
+   "kind": "hackathon",
+   "last_seen": "2026-12-10",
+   "listing_ids": [
+    "unstop:1852459"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "MKSSS's Cummins College of Engineering for Women (CCOEW), Pune",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-10T20:00:00+05:30",
+   "rounds": "Tailored specifically for FY students, this fast-paced challenge mirrors real-world tech hiring rounds with curated aptitude, logic, and DSA questions. Multiple tab switches may trigger auto-submission. Plagiarism checks will be run on all final submissions. Tie-Breaker: In case of a tie in scores, the participant with the faster submission time and fewer wrong-submission penalties will rank higher. Submission: Make sure to click Submit (not just Run) before the deadline.",
+   "score": 10.0,
+   "source": "unstop",
+   "start": null,
+   "summary": "Put your problem-solving and coding skills to the test in Code Club’s exclusive Online Assessment! Tailored specifically for FY students, this fast-paced challenge mirrors real-world tech hiring rounds with curated aptitude, logic, and DSA questions. Benchmark your speed…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Code Club Online Assessment- For First Year Students",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/code-club-online-assessment-for-first-year-students-mkssss-cummins-college-of-engineering-for-women-ccoew-pun-1852459"
   }
  },
  "queue": [
@@ -23845,7 +23809,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {

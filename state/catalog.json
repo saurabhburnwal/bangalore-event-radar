@@ -6381,7 +6381,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -6854,7 +6854,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
@@ -6879,7 +6879,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 15.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -6984,7 +6984,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -7008,7 +7008,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -7115,7 +7115,7 @@
    "where": "Fivetran, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -7242,7 +7242,7 @@
    "where": "Devarabeesanahalli Marathalli, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -20966,13 +20966,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-17T14:21:10+00:00",
+ "last_usable": "2026-12-17T14:31:44+00:00",
  "stats": {
-  "active_events": 270,
+  "active_events": 266,
   "avg_prize_inr": 318713,
   "hackathons": 193,
   "office_visits": 5,
-  "organizers": 200,
+  "organizers": 197,
   "total_events": 490,
   "total_prize_inr": 31552672
  },
