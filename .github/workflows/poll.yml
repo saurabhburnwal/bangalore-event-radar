@@ -2,7 +2,7 @@ name: poll
 
 on:
   schedule:
-    - cron: "4-59/30 * * * *"   # every 30 minutes (best effort)
+    - cron: "17 */3 * * *"   # backup for the outside timer, every 3 hours (best effort)
   workflow_dispatch:
 
 permissions:

@@ -91,7 +91,8 @@ paid gig's title, link, pay line and first-seen date for 7 days. The site shows 
 
 GitHub treats the `cron` in `poll.yml` as best effort and starts far fewer runs than asked (about 2 a day when
 asked for 144 in December 2026). Runs started with `workflow_dispatch` are not throttled that way, so an outside timer starts the poll
-every 30 minutes. The built-in schedule stays as a backup, and runs queue in the `radar` group, so two never overlap.
+every 30 minutes. The built-in schedule stays as a backup, every 3 hours, and runs queue in the `radar` group, so two never overlap.
+Every poll commits to `main` and Vercel deploys each commit, so keep the total well under its 100 deployments a day.
 The first poll after 09:00 IST also sends the daily digest. The site loads the newest `state/catalog.json` from this repository on
 every visit, so it needs no rebuild after a poll.
 
