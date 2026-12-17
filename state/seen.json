@@ -5763,6 +5763,48 @@
    ],
    "url": "https://luma.com/MBsummit-memro"
   },
+  "luma:evt-Mchbb6fBOCnWgZe": {
+   "alerted": false,
+   "category": "Big-tech & networking",
+   "end": "2026-12-24T14:30:00+00:00",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-17",
+   "host": "Sherlock",
+   "kind": "",
+   "last_seen": "2026-12-17",
+   "listing_ids": [
+    "luma:evt-Mchbb6fBOCnWgZe"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Sherlock.sh India HQ"
+   },
+   "org": "Sherlock, Abhishek Kaushik",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2026-12-24T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Bangalore Founders Raising in San Francisco",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/luzk43ru"
+  },
   "luma:evt-NcbDvM5lCnHnKxm": {
    "alerted": true,
    "category": "Big-tech & networking",
@@ -19094,6 +19136,7 @@
   "founders day|2026-12-19": "luma:evt-uNz78DPtI4jBBe8",
   "founders day|2027-01-30": "luma:evt-uNz78DPtI4jBBe8",
   "founders night off|2026-12-18": "luma:evt-RHfdCGQxrBUilIB",
+  "founders raising san francisco|2026-12-24": "luma:evt-Mchbb6fBOCnWgZe",
   "founders running club|2026-12-06": "luma:evt-CP2qNvoFNU5p61V",
   "founders running club|2026-12-12": "luma:evt-CP2qNvoFNU5p61V",
   "founders running club|2026-12-13": "luma:evt-CP2qNvoFNU5p61V",
@@ -19376,10 +19419,9 @@
   "zyrelyx global ai hackathon|2026-12-01": "devpost:32231"
  },
  "health": {
-  "last_attempt": "2026-12-16T22:35:20+00:00",
-  "last_usable": "2026-12-16T22:35:20+00:00",
+  "last_attempt": "2026-12-17T02:50:21+00:00",
+  "last_usable": "2026-12-17T02:50:21+00:00",
   "polls": [
-   "2026-12-09T01:28:25+00:00",
    "2026-12-09T13:32:44+00:00",
    "2026-12-09T17:13:43+00:00",
    "2026-12-10T04:31:36+00:00",
@@ -19400,67 +19442,68 @@
    "2026-12-16T03:43:35+00:00",
    "2026-12-16T14:45:44+00:00",
    "2026-12-16T14:55:32+00:00",
-   "2026-12-16T22:35:20+00:00"
+   "2026-12-16T22:35:20+00:00",
+   "2026-12-17T02:50:21+00:00"
   ],
   "sources": {
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-16T22:35:20+00:00",
+    "last_usable": "2026-12-17T02:50:21+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-16T22:35:20+00:00",
+    "last_usable": "2026-12-17T02:50:21+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 10,
-    "last_usable": "2026-12-16T22:35:20+00:00",
+    "last_usable": "2026-12-17T02:50:21+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-16T22:35:20+00:00",
+    "last_usable": "2026-12-17T02:50:21+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-16T22:35:20+00:00",
+    "last_usable": "2026-12-17T02:50:21+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-16T22:35:20+00:00",
+    "last_usable": "2026-12-17T02:50:21+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 2,
-    "last_usable": "2026-12-16T22:35:20+00:00",
+    "last_usable": "2026-12-17T02:50:21+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-16T22:35:20+00:00",
+    "last_usable": "2026-12-17T02:50:21+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 64,
-    "last_usable": "2026-12-16T22:35:20+00:00",
+    "last_usable": "2026-12-17T02:50:21+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-16T22:35:20+00:00",
+    "last_usable": "2026-12-17T02:50:21+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-16T22:35:20+00:00",
+    "last_usable": "2026-12-17T02:50:21+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 237,
-    "last_usable": "2026-12-16T22:35:20+00:00",
+    "events": 236,
+    "last_usable": "2026-12-17T02:50:21+00:00",
     "outcome": "complete"
    }
   },
@@ -23126,6 +23169,21 @@
    "when": "2026-12-17T14:00:00+05:30",
    "when_label": "Thu 17 Dec · 14:00 IST",
    "where": "Online"
+  },
+  {
+   "category": "Big-tech & networking",
+   "id": "luma:evt-Mchbb6fBOCnWgZe",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "Bangalore Founders Raising in San Francisco",
+   "url": "https://luma.com/luzk43ru",
+   "when": "2026-12-24T12:30:00+00:00",
+   "when_label": "Thu 24 Dec · 18:00 IST",
+   "where": "Sherlock.sh India HQ, Bengaluru"
   }
  ],
  "reminders": {},
