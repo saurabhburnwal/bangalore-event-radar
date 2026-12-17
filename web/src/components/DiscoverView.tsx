@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { ArrowRight, LayoutGrid, List, MoreHorizontal, RotateCcw } from 'lucide-react'
-import { SOURCE_LABELS, eventStatus, groupDiscoverByDay, isClosingSoon, parseMs } from '../lib/format'
+import { SOURCE_LABELS, discoverDayPriority, eventStatus, groupDiscoverByDay, isClosingSoon, parseMs } from '../lib/format'
 import type { DiscoverFilters, EventItem, GigLead } from '../types'
 import { EventCard } from './EventCard'
 import { GigLeads } from './GigLeads'
@@ -169,6 +169,7 @@ export function DiscoverView({
       else if (st === 'upcoming') up.push(ev)
       else pst.push(ev)
     }
+    ong.sort((a, b) => discoverDayPriority(a) - discoverDayPriority(b))
     const sortedPast = pst
       .slice()
       .sort((a, b) => (parseMs(b.end || b.start) || 0) - (parseMs(a.end || a.start) || 0))
