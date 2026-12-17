@@ -4,35 +4,38 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /*
- * Design tokens. Five semantic colours per theme (canvas, ink, line, accent, urgent).
- * Everything else (surface, muted, tints) is derived from those five.
- *   Paperback (default light): canvas #F5F1E8, ink #252722, line #D8D1C4, accent #52634C, urgent #A34C38
- *   Dark Noir (.dark):         canvas #111111, ink #E5E0D8, line #303030, accent #B6A07B, urgent #C16C59
+ * Design tokens. Slate neutrals with a teal accent and amber for urgency.
+ *   Light:          canvas #F4F6F9, ink #0F172A, line #E2E8F0, accent #0F766E, urgent #B45309
+ *   Dark (.dark):   canvas #090B10, ink #E6EDF6, line #222733, accent #2DD4BF, urgent #FCD34D
  */
 :root {
   color-scheme: light;
-  --canvas: #f5f1e8;
-  --ink: #252722;
-  --line: #d8d1c4;
-  --accent: #52634c;
-  --urgent: #a34c38;
-  --surface: color-mix(in srgb, var(--canvas) 55%, #fff);
-  --muted: color-mix(in srgb, var(--ink) 68%, var(--canvas));
-  --on-accent: var(--canvas);
-  --scrim: color-mix(in srgb, var(--ink) 45%, transparent);
+  --canvas: #f4f6f9;
+  --ink: #0f172a;
+  --line: #e2e8f0;
+  --accent: #0f766e;
+  --urgent: #b45309;
+  --surface: #ffffff;
+  --muted: #475569;
+  --on-accent: #ffffff;
+  --scrim: rgb(2 6 23 / 0.6);
+  --glow-a: rgb(13 148 136 / 0.08);
+  --glow-b: rgb(79 70 229 / 0.06);
 }
 
 :root.dark {
   color-scheme: dark;
-  --canvas: #111111;
-  --ink: #e5e0d8;
-  --line: #303030;
-  --accent: #b6a07b;
-  --urgent: #c16c59;
-  --surface: color-mix(in srgb, var(--canvas) 93%, #fff);
-  --muted: color-mix(in srgb, var(--ink) 68%, var(--canvas));
-  --on-accent: var(--canvas);
-  --scrim: rgb(0 0 0 / 0.6);
+  --canvas: #090b10;
+  --ink: #e6edf6;
+  --line: #222733;
+  --accent: #2dd4bf;
+  --urgent: #fcd34d;
+  --surface: #111520;
+  --muted: #94a3b8;
+  --on-accent: #042f2e;
+  --scrim: rgb(2 6 23 / 0.7);
+  --glow-a: rgb(20 184 166 / 0.11);
+  --glow-b: rgb(99 102 241 / 0.09);
 }
 
 @theme inline {
@@ -51,13 +54,18 @@
 @layer base {
   html {
     font-family: var(--font-sans);
-    background: var(--canvas);
+    background:
+      radial-gradient(ellipse 75% 45% at 15% -5%, var(--glow-a), transparent 65%),
+      radial-gradient(ellipse 60% 40% at 88% 2%, var(--glow-b), transparent 60%),
+      var(--canvas);
+    background-size: 100% 100vh;
+    background-repeat: no-repeat;
+    background-color: var(--canvas);
     color: var(--ink);
     -webkit-text-size-adjust: 100%;
   }
 
   body {
-    background: var(--canvas);
     color: var(--ink);
     font-feature-settings: "tnum" 0, "cv11";
     -webkit-font-smoothing: antialiased;

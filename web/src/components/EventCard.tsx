@@ -9,6 +9,7 @@ import {
   fmtTeam,
   foodDrinkLabel,
   safeUrl,
+  sourceColor,
   sourceText,
   whereText,
 } from '../lib/format'
@@ -38,6 +39,13 @@ function location(ev: EventItem): string {
   return where
 }
 
+const TAG_COLORS: Record<string, string> = {
+  prize: 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300',
+  food: 'bg-orange-500/15 text-orange-700 dark:text-orange-300',
+  ppi: 'bg-violet-500/15 text-violet-700 dark:text-violet-300',
+  perks: 'bg-sky-500/15 text-sky-700 dark:text-sky-300',
+}
+
 function perkTag(perks: string): string {
   const first = perks.split(/\s\/\s|\n/)[0].trim()
   return first.length > 34 ? `${first.slice(0, 33).trimEnd()}…` : first
@@ -50,6 +58,7 @@ export function EventCard({ ev, nowMs, closingHours, saved, compact = false, onT
   const deadline = deadlineInfo(ev, nowMs, closingHours)
   const desc = describe(ev)
   const action = type === 'hackathon' || type === 'meetup' ? 'Register' : 'Apply'
+  const typeColor = type === 'office' ? 'text-amber-700 dark:text-amber-300' : ''
 
   const tags: Array<{ key: string; icon: typeof Trophy; text: string }> = []
   if (ev.prize_inr > 0) tags.push({ key: 'prize', icon: Trophy, text: `${fmtInr(ev.prize_inr)} prize pool` })
@@ -97,7 +106,17 @@ export function EventCard({ ev, nowMs, closingHours, saved, compact = false, onT
   ) : null
 
   const deadlineText = deadline.text ? (
-    <span className={`text-sm ${deadline.urgent ? 'font-semibold text-urgent' : 'text-muted'}`}>{deadline.text}</span>
+    <span
+      className={`text-sm ${
+        deadline.urgent
+          ? 'font-semibold text-urgent'
+          : deadline.text === 'Happening now'
+            ? 'font-medium text-emerald-700 dark:text-emerald-300'
+            : 'text-muted'
+      }`}
+    >
+      {deadline.text}
+    </span>
   ) : (
     <span />
   )
@@ -110,7 +129,7 @@ export function EventCard({ ev, nowMs, closingHours, saved, compact = false, onT
       >
         <div className="min-w-0 flex-1 basis-64">
           <p className="eyebrow truncate">
-            {TYPE_LABELS[type]} · {sourceText(ev)}
+            <span className={typeColor}>{TYPE_LABELS[type]}</span> · <span className={sourceColor(ev)}>{sourceText(ev)}</span>
           </p>
           <h3 className="truncate text-[15px] font-semibold leading-snug">
             <button type="button" onClick={open} className="block max-w-full truncate text-left">
@@ -139,7 +158,7 @@ export function EventCard({ ev, nowMs, closingHours, saved, compact = false, onT
     <article onClick={() => onOpen(ev)} className="event-card flex cursor-pointer flex-col p-5">
       <div className="flex items-start justify-between gap-3">
         <p className="eyebrow min-w-0 truncate">
-          {TYPE_LABELS[type]} · {sourceText(ev)}
+          <span className={typeColor}>{TYPE_LABELS[type]}</span> · <span className={sourceColor(ev)}>{sourceText(ev)}</span>
         </p>
         {bookmark}
       </div>
@@ -172,8 +191,8 @@ export function EventCard({ ev, nowMs, closingHours, saved, compact = false, onT
       {tags.length > 0 && (
         <div className="mt-3 flex flex-wrap gap-2">
           {tags.slice(0, 3).map(({ key, icon: Icon, text }) => (
-            <span key={key} className="tag max-w-full">
-              <Icon className="h-3.5 w-3.5 shrink-0 text-accent" aria-hidden />
+            <span key={key} className={`tag max-w-full ${TAG_COLORS[key] ?? ''}`}>
+              <Icon className="h-3.5 w-3.5 shrink-0" aria-hidden />
               <span className="truncate">{text}</span>
             </span>
           ))}

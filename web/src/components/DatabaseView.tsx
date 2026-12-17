@@ -30,6 +30,7 @@ import {
   istDayKey,
   parseMs,
   safeUrl,
+  sourceColor,
   sourceText,
   whereText,
 } from '../lib/format'
@@ -244,7 +245,7 @@ export function DatabaseView({
             <span className="inline-block rounded-full border border-accent/50 px-2 text-xs font-medium">
               {TYPE_LABELS[eventType(ev)]}
             </span>
-            <p className="mt-0.5 text-xs text-muted">{sourceText(ev)}</p>
+            <p className={`mt-0.5 text-xs ${sourceColor(ev) || 'text-muted'}`}>{sourceText(ev)}</p>
           </>
         )
       case 'start':

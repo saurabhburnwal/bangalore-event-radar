@@ -222,6 +222,29 @@ export function eventType(ev: EventItem): EventType {
   return 'meetup'
 }
 
+/** A colour per source, so the site name can be told apart at a glance. */
+const SOURCE_COLORS: Record<string, string> = {
+  luma: 'text-pink-700 dark:text-pink-300',
+  unstop: 'text-blue-700 dark:text-blue-300',
+  devfolio: 'text-indigo-700 dark:text-indigo-300',
+  devpost: 'text-cyan-700 dark:text-cyan-300',
+  hackerearth: 'text-violet-700 dark:text-violet-300',
+  meetup: 'text-rose-700 dark:text-rose-300',
+  gdg: 'text-sky-700 dark:text-sky-300',
+  hasgeek: 'text-orange-700 dark:text-orange-300',
+  hackbriven: 'text-amber-700 dark:text-amber-300',
+  fossunited: 'text-emerald-700 dark:text-emerald-300',
+  reliefweb: 'text-teal-700 dark:text-teal-300',
+  devevents: 'text-fuchsia-700 dark:text-fuchsia-300',
+  mlh: 'text-red-700 dark:text-red-300',
+  reskilll: 'text-lime-700 dark:text-lime-300',
+  hack2skill: 'text-purple-700 dark:text-purple-300',
+}
+
+export function sourceColor(ev: EventItem): string {
+  return SOURCE_COLORS[ev.sources?.[0] || ev.source] || ''
+}
+
 /** "Luma" for one source, "Luma +1" when the event is listed on several. */
 export function sourceText(ev: EventItem): string {
   const list = ev.sources?.length ? ev.sources : [ev.source]
