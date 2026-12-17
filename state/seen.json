@@ -6447,15 +6447,22 @@
    "url": "https://luma.com/xgwkct7n"
   },
   "luma:evt-VDAtKkyRb2HzFBf": {
-   "alerted": false,
+   "alerted": true,
    "category": "Big-tech & networking",
+   "correction_baseline": {
+    "listing": "luma:evt-VDAtKkyRb2HzFBf",
+    "venue": {
+     "listing": "luma:evt-VDAtKkyRb2HzFBf",
+     "value": "Hanto - Tranquil Centre"
+    }
+   },
    "end": "2026-12-19T12:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
+   "filling": true,
+   "filling_alerted": true,
    "first_seen": "2026-12-15",
    "host": "eCafe Community Bangalore Chapter",
    "kind": "",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-17",
    "listing_ids": [
     "luma:evt-VDAtKkyRb2HzFBf"
    ],
@@ -6464,25 +6471,24 @@
     "mode": "offline",
     "venue": "Hanto - Tranquil Centre"
    },
-   "org": "eCafe Community Bangalore Chapter, Jitu Tiwary, Anitha, Himani",
+   "org": "eCafe Community Bangalore Chapter, Jitu Tiwary, Anitha, Himani Vishwakarma",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
+    "filling fast (14 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
+   "score": 105.0,
+   "sold_out": false,
    "source": "luma",
    "start": "2026-12-19T10:30:00+00:00",
    "summary": "",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "Founder's Meetup | Bengaluru",
    "topics": [
     "Startups & Founders"
@@ -10279,7 +10285,7 @@
   },
   "meetup:317809375": {
    "alerted": true,
-   "category": "Office visits",
+   "category": "Big-tech & networking",
    "correction_baseline": {
     "listing": "luma:evt-PhNwqnPA8UrRrS9",
     "venue": {
@@ -10287,12 +10293,12 @@
      "value": "Cubbon Park Gate 1"
     }
    },
-   "end": "2026-12-26T05:00:00+00:00",
+   "end": null,
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-13",
    "food_drink": "",
-   "host": "AWS UG BLR meet-ups",
+   "host": "AWS User Group-Bengaluru",
    "kind": "",
    "last_seen": "2026-12-17",
    "listing_ids": [
@@ -10304,36 +10310,31 @@
    "location": {
     "city": "Bengaluru",
     "mode": "offline",
-    "venue": "Cubbon Park Gate 1"
+    "venue": "Cubbon Park Gate 1, XH9Q+8G7, Dr Ambedkar Rd, Nunegundlapalli, Sampangi Rama Nagara, Bengaluru, Karnataka 560001, India"
    },
-   "office": {
-    "when_label": "Sat 26 Dec · 08:00 IST",
-    "where": "Cubbon Park Gate 1, Bengaluru",
-    "why": "organised by AWS"
-   },
-   "org": "AWS UG BLR meet-ups, Avinash Shashikant Dalvi, Omshree Butani, Smile Gupta, Jones Zachariah Noel 🥑, Ayyanar Jeyakrishnan, Bhuvaneswari Subramani",
+   "org": "",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "organised by AWS"
+    "tech event in Bangalore"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 125.0,
+   "score": 5.0,
    "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-26T02:30:00+00:00",
+   "source": "meetup",
+   "start": "2026-12-26T08:00:00+05:30",
    "summary": "Let's take a break from our screens and spend a fun morning outdoors! 🌿 As we get ready to welcome 2027, **AWS User Group Bangalore** and **JS Lovers Bangalore** are coming together for a different kind of community meetup - **The Builders' Day Out!** This time, we're swapping…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "The Builders' Day Out 🍃",
    "topics": [
     "Cloud & DevOps"
    ],
-   "url": "https://luma.com/6bm9qxrq"
+   "url": "https://www.meetup.com/awsugblr/events/317821749/"
   },
   "meetup:317820228": {
    "alerted": false,
@@ -19903,8 +19904,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-17T18:01:46+00:00",
-  "last_usable": "2026-12-17T18:01:46+00:00",
+  "last_attempt": "2026-12-17T18:11:34+00:00",
+  "last_usable": "2026-12-17T18:11:34+00:00",
   "polls": [
    "2026-12-10T04:31:36+00:00",
    "2026-12-10T18:47:14+00:00",
@@ -19962,87 +19963,88 @@
    "2026-12-17T17:31:34+00:00",
    "2026-12-17T17:41:03+00:00",
    "2026-12-17T17:51:08+00:00",
-   "2026-12-17T18:01:46+00:00"
+   "2026-12-17T18:01:46+00:00",
+   "2026-12-17T18:11:34+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-17T18:01:46+00:00",
+    "last_usable": "2026-12-17T18:11:34+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-17T18:01:46+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-17T18:01:46+00:00",
+    "last_usable": "2026-12-17T18:11:34+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-17T18:01:46+00:00",
+    "last_usable": "2026-12-17T18:11:34+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-17T18:01:46+00:00",
+    "last_usable": "2026-12-17T18:11:34+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-17T18:01:46+00:00",
+    "last_usable": "2026-12-17T18:11:34+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-17T18:01:46+00:00",
+    "last_usable": "2026-12-17T18:11:34+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-17T18:01:46+00:00",
+    "last_usable": "2026-12-17T18:11:34+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-17T18:01:46+00:00",
+    "last_usable": "2026-12-17T18:11:34+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-17T18:01:46+00:00",
+    "last_usable": "2026-12-17T18:11:34+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-17T18:01:46+00:00",
+    "last_usable": "2026-12-17T18:11:34+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-17T18:01:46+00:00",
+    "last_usable": "2026-12-17T18:11:34+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-17T18:01:46+00:00",
+    "last_usable": "2026-12-17T18:11:34+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-17T18:01:46+00:00",
+    "last_usable": "2026-12-17T18:11:34+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-17T18:01:46+00:00",
+    "last_usable": "2026-12-17T18:11:34+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-17T18:01:46+00:00",
+    "last_usable": "2026-12-17T18:11:34+00:00",
     "outcome": "complete"
    }
   },
@@ -24103,7 +24105,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
