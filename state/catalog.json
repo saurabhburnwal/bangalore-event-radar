@@ -14776,6 +14776,48 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-20T12:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "Yajas Sardana",
+   "id": "luma:evt-dsXRhP74k7wi4kj",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Yajas Sardana, Rohan Mukherjee, Himanshu Dubey, Arjun Jayakrishnan, Devansh Swarup",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-20T10:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Data & RL Meetup - Bangalore",
+   "topics": [
+    "Data & Analytics"
+   ],
+   "url": "https://luma.com/uwszaqi8",
+   "venue": "HAL 2nd Stage",
+   "where": "HAL 2nd Stage, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "Koramangala",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -21092,14 +21134,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-17T17:31:34+00:00",
+ "last_usable": "2026-12-17T17:41:03+00:00",
  "stats": {
-  "active_events": 269,
+  "active_events": 270,
   "avg_prize_inr": 318713,
   "hackathons": 194,
   "office_visits": 6,
-  "organizers": 199,
-  "total_events": 493,
+  "organizers": 200,
+  "total_events": 494,
   "total_prize_inr": 31552672
  },
  "usd_inr": 88,

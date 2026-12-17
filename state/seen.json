@@ -7095,6 +7095,48 @@
    ],
    "url": "https://luma.com/MBsummit-noveum"
   },
+  "luma:evt-dsXRhP74k7wi4kj": {
+   "alerted": false,
+   "category": "Big-tech & networking",
+   "end": "2026-12-20T12:30:00+00:00",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-17",
+   "host": "Yajas Sardana",
+   "kind": "",
+   "last_seen": "2026-12-17",
+   "listing_ids": [
+    "luma:evt-dsXRhP74k7wi4kj"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "HAL 2nd Stage"
+   },
+   "org": "Yajas Sardana, Rohan Mukherjee, Himanshu Dubey, Arjun Jayakrishnan, Devansh Swarup",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2026-12-20T10:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Data & RL Meetup - Bangalore",
+   "topics": [
+    "Data & Analytics"
+   ],
+   "url": "https://luma.com/uwszaqi8"
+  },
   "luma:evt-duJGgixeFSB6S2P": {
    "alerted": false,
    "category": "Other events",
@@ -19522,6 +19564,7 @@
   "cyberswaraj privacy small business owners|2026-12-20": "luma:evt-3mjgy1ikcZRSy7U",
   "cyberswaraj they warned us|2026-12-12": "luma:evt-E1niRm6Pkz57Qo8",
   "data blitz 2026|2027-01-11": "unstop:1865172",
+  "data rl meetup|2026-12-20": "luma:evt-dsXRhP74k7wi4kj",
   "december 2026 rustacean meetup december 2026 rustacean meetup|2026-12-12": "hasgeek:rustbangalore/december-2026-rustacean-meetup",
   "deep tech fridays by java capital|2026-12-11": "luma:evt-VQKNZ2XHEkbbY6y",
   "deep tech fridays by java capital|2026-12-18": "luma:evt-10pJiChS6fyS0sZ",
@@ -19860,8 +19903,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-17T17:31:34+00:00",
-  "last_usable": "2026-12-17T17:31:34+00:00",
+  "last_attempt": "2026-12-17T17:41:03+00:00",
+  "last_usable": "2026-12-17T17:41:03+00:00",
   "polls": [
    "2026-12-10T04:31:36+00:00",
    "2026-12-10T18:47:14+00:00",
@@ -19916,87 +19959,88 @@
    "2026-12-17T17:01:39+00:00",
    "2026-12-17T17:11:33+00:00",
    "2026-12-17T17:21:17+00:00",
-   "2026-12-17T17:31:34+00:00"
+   "2026-12-17T17:31:34+00:00",
+   "2026-12-17T17:41:03+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-17T17:31:34+00:00",
+    "last_usable": "2026-12-17T17:41:03+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-17T17:31:34+00:00",
+    "last_usable": "2026-12-17T17:41:03+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-17T17:31:34+00:00",
+    "last_usable": "2026-12-17T17:41:03+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-17T17:31:34+00:00",
+    "last_usable": "2026-12-17T17:41:03+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-17T17:31:34+00:00",
+    "last_usable": "2026-12-17T17:41:03+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-17T17:31:34+00:00",
+    "last_usable": "2026-12-17T17:41:03+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-17T17:31:34+00:00",
+    "last_usable": "2026-12-17T17:41:03+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-17T17:31:34+00:00",
+    "last_usable": "2026-12-17T17:41:03+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-17T17:31:34+00:00",
+    "last_usable": "2026-12-17T17:41:03+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-17T17:31:34+00:00",
+    "last_usable": "2026-12-17T17:41:03+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-17T17:31:34+00:00",
+    "last_usable": "2026-12-17T17:41:03+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 17,
-    "last_usable": "2026-12-17T17:31:34+00:00",
+    "events": 18,
+    "last_usable": "2026-12-17T17:41:03+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-17T17:31:34+00:00",
+    "last_usable": "2026-12-17T17:41:03+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-17T17:31:34+00:00",
+    "last_usable": "2026-12-17T17:41:03+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-17T17:31:34+00:00",
+    "last_usable": "2026-12-17T17:41:03+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-17T17:31:34+00:00",
+    "last_usable": "2026-12-17T17:41:03+00:00",
     "outcome": "complete"
    }
   },
@@ -24033,6 +24077,21 @@
    "when": "2026-12-19T10:30:00+00:00",
    "when_label": "Sat 19 Dec · 16:00 IST",
    "where": "Doopanahalli, Bengaluru"
+  },
+  {
+   "category": "Big-tech & networking",
+   "id": "luma:evt-dsXRhP74k7wi4kj",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "Data & RL Meetup - Bangalore",
+   "url": "https://luma.com/uwszaqi8",
+   "when": "2026-12-20T10:30:00+00:00",
+   "when_label": "Sun 20 Dec · 16:00 IST",
+   "where": "HAL 2nd Stage, Bengaluru"
   }
  ],
  "reminders": {},
