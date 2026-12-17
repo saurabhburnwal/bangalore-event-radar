@@ -4338,7 +4338,7 @@
    "first_seen": "2026-12-13",
    "host": "openhour",
    "kind": "",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "listing_ids": [
     "luma:evt-5rISWxkSBr2h1bC"
    ],
@@ -4545,56 +4545,6 @@
     "Cybersecurity"
    ],
    "url": "https://luma.com/fgndo8ks"
-  },
-  "luma:evt-7m09hLebjBnFjQd": {
-   "alerted": true,
-   "category": "Big-tech & networking",
-   "correction_baseline": {
-    "listing": "luma:evt-7m09hLebjBnFjQd",
-    "venue": {
-     "listing": "luma:evt-7m09hLebjBnFjQd",
-     "value": "BHIVE Premium Bellandur Campus"
-    }
-   },
-   "end": "2026-12-10T13:00:00+00:00",
-   "filling": true,
-   "filling_alerted": true,
-   "first_seen": "2026-12-04",
-   "host": "BHIVE STARTUP LABS",
-   "kind": "",
-   "last_seen": "2026-12-10",
-   "listing_ids": [
-    "luma:evt-7m09hLebjBnFjQd"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "BHIVE Premium Bellandur Campus"
-   },
-   "org": "BHIVE STARTUP LABS, Sakshi, Ravindra M.K",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "filling fast (1 spots left)"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-10T12:00:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "HIGH",
-   "title": "AI Founders Mixer",
-   "topics": [
-    "AI & Agents",
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/bhive-9a07"
   },
   "luma:evt-7wiSAXAheAv9LAD": {
    "alerted": false,
@@ -5389,6 +5339,46 @@
     "Cybersecurity"
    ],
    "url": "https://luma.com/b0vusjr0"
+  },
+  "luma:evt-EGIBFPe5fclq1Py": {
+   "alerted": false,
+   "category": "Other events",
+   "end": "2026-12-19T15:00:00+00:00",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-17",
+   "host": "Sridipto Ghosh",
+   "kind": "",
+   "last_seen": "2026-12-17",
+   "listing_ids": [
+    "luma:evt-EGIBFPe5fclq1Py"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Srirampuram"
+   },
+   "org": "Sridipto Ghosh, Sirsho Chakraborty",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2026-12-19T12:00:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "building inside YC - hosted by antimattr [YC F26]",
+   "topics": [],
+   "url": "https://luma.com/sq8pgj9o"
   },
   "luma:evt-EIcpPs9wHEDkNCh": {
    "alerted": false,
@@ -19211,7 +19201,7 @@
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "Participate here : https://www.devengers.org/r/DEV-F34121 ready for 12 hours of innovation, creativity, and coding! Inspired by the legendary Avengers universe, Hack Devengers 3.0 brings together developers, students, designers, and tech enthusiasts to turn their ideas into…",
+   "summary": "Participate here : https://www.devengers.org/r/DEV-F34121 This above link is mandatory to join!! ready for 12 hours of innovation, creativity, and coding! Inspired by the legendary Avengers universe, Hack Devengers 3.0 brings together developers, students, designers, and tech…",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -19274,6 +19264,52 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/buildwithprompts-hackathon-buildx-1870113"
+  },
+  "unstop:1870235": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-02-07T16:15:00+05:30",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "ELLUSION THE TECHNICAL SOCIETY",
+   "kind": "hackathon",
+   "last_seen": "2026-12-17",
+   "listing_ids": [
+    "unstop:1870235"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "ELLUSION THE TECHNICAL SOCIETY",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team 2–4",
+    "swag"
+   ],
+   "reg_deadline": "2027-02-06T00:00:00+05:30",
+   "rounds": "Event Timeline Round 1: PPT Submission & Evaluation Round 1 Problem statements : https://drive.google.com/file/d/1-oAgUlhZ3ZhkL8EyRVhybNgBD5od406T/view?usp=drive_link Submission Period: 1 January – 7 February 2027 Submit your innovative idea through a PPT. Shortlisted teams will advance to the final round. Round 2: Grand Finale – 24-Hour Hackathon Dates: 26–27 February 2027 (Tentative) 24-hour intensive development and innovation challenge. Compete with shortlisted teams across 5 innovation trac",
+   "score": 15.0,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "HackAstra 1.0 – Where Innovation Meets Execution HackAstra 1.0 is a 24-hour hackathon organized by Ellusion – The Technical Society , bringing together innovators, developers, and problem-solvers to build impactful solutions to real-world challenges. Event Timeline Round 1: PPT…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "DIGEST",
+   "title": "HACKASTRA1.0",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps"
+   ],
+   "url": "https://unstop.com/hackathons/hackastra10-ellusion-the-technical-society-1870235"
   }
  },
  "fps": {
@@ -19305,7 +19341,6 @@
   "ai coding software factory|2027-01-09": "meetup:317574640",
   "ai finance investing financial decisions|2026-12-10": "devpost:32343",
   "ai founders demo night sherlock sh|2026-12-17": "luma:evt-AxUEJFF2zftivoQ",
-  "ai founders mixer|2026-12-10": "luma:evt-7m09hLebjBnFjQd",
   "ai function calling tool calling build ai that takes action|2026-12-15": "meetup:317745169",
   "ai gtm 101 run your whole go to market engine ai|2026-12-10": "luma:evt-17Jp4qFHC7CFfuo",
   "ai hour go girl google developers|2026-12-12": "luma:evt-J7fogbjmtfTnghm",
@@ -19372,6 +19407,7 @@
   "builders day out|2026-12-26": "meetup:317809375",
   "buildfest 2026 national student hackathon|2026-12-28": "unstop:1814814",
   "building global healthcare company roundtable rapidclaims spry confido|2026-12-11": "luma:evt-rlj4E8D9GhrBzJQ",
+  "building inside yc hosted by antimattr yc f26|2026-12-19": "luma:evt-EGIBFPe5fclq1Py",
   "buildwithbold india 2026 national hackathon|2027-01-07": "unstop:1832178",
   "buildwithprompts hackathon|2027-01-27": "unstop:1870113",
   "bulls bears finance game theory competition|2027-02-14": "unstop:1837310",
@@ -19533,6 +19569,7 @@
   "hack uttar pradesh 2026|2027-01-11": "unstop:1817499",
   "hack uttar pradesh 2026|2027-01-17": "unstop:1817499",
   "hack4service acesshack|2026-12-07": "devpost:32318",
+  "hackastra1 0|2027-02-07": "unstop:1870235",
   "hackathon beyond tool calling mcp|2026-12-10": "luma:evt-kKUkLomtSEx8UVc",
   "hackathon codechallenges|2026-12-23": "unstop:1850693",
   "hackday 2 0|2026-12-20": "unstop:1773120",
@@ -19789,8 +19826,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-17T12:51:09+00:00",
-  "last_usable": "2026-12-17T12:51:09+00:00",
+  "last_attempt": "2026-12-17T13:01:45+00:00",
+  "last_usable": "2026-12-17T13:01:45+00:00",
   "polls": [
    "2026-12-09T13:32:44+00:00",
    "2026-12-09T17:13:43+00:00",
@@ -19818,87 +19855,88 @@
    "2026-12-17T10:22:08+00:00",
    "2026-12-17T11:11:00+00:00",
    "2026-12-17T12:40:59+00:00",
-   "2026-12-17T12:51:09+00:00"
+   "2026-12-17T12:51:09+00:00",
+   "2026-12-17T13:01:45+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-17T12:51:09+00:00",
+    "last_usable": "2026-12-17T13:01:45+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-17T12:51:09+00:00",
+    "last_usable": "2026-12-17T13:01:45+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-17T12:51:09+00:00",
+    "last_usable": "2026-12-17T13:01:45+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-17T12:51:09+00:00",
+    "last_usable": "2026-12-17T13:01:45+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-17T12:51:09+00:00",
+    "last_usable": "2026-12-17T13:01:45+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-17T12:51:09+00:00",
+    "last_usable": "2026-12-17T13:01:45+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-17T12:51:09+00:00",
+    "last_usable": "2026-12-17T13:01:45+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-17T12:51:09+00:00",
+    "last_usable": "2026-12-17T13:01:45+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 2,
-    "last_usable": "2026-12-17T12:51:09+00:00",
+    "last_usable": "2026-12-17T13:01:45+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-17T12:51:09+00:00",
+    "last_usable": "2026-12-17T13:01:45+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-17T12:51:09+00:00",
+    "last_usable": "2026-12-17T13:01:45+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 19,
-    "last_usable": "2026-12-17T12:51:09+00:00",
+    "events": 18,
+    "last_usable": "2026-12-17T13:01:45+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-17T12:51:09+00:00",
+    "last_usable": "2026-12-17T13:01:45+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-17T12:51:09+00:00",
+    "last_usable": "2026-12-17T13:01:45+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-17T12:51:09+00:00",
+    "last_usable": "2026-12-17T13:01:45+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 242,
-    "last_usable": "2026-12-17T12:51:09+00:00",
+    "events": 243,
+    "last_usable": "2026-12-17T13:01:45+00:00",
     "outcome": "complete"
    }
   },
@@ -20511,6 +20549,44 @@
    "start": "2026-11-28T08:30:00+00:00",
    "title": "Manus Fellow Event | Build with Manus AI @ Quad Bangalore",
    "url": "https://luma.com/0d2dgzm6"
+  },
+  "luma:evt-7m09hLebjBnFjQd": {
+   "category": "Big-tech & networking",
+   "end": "2026-12-10T13:00:00+00:00",
+   "first_seen": "2026-12-04",
+   "host": "BHIVE STARTUP LABS",
+   "kind": "",
+   "last_seen": "2026-12-10",
+   "listing_ids": [
+    "luma:evt-7m09hLebjBnFjQd"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "BHIVE Premium Bellandur Campus"
+   },
+   "org": "BHIVE STARTUP LABS, Sakshi, Ravindra M.K",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (1 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "source": "luma",
+   "start": "2026-12-10T12:00:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "AI Founders Mixer",
+   "topics": [
+    "AI & Agents",
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/bhive-9a07"
   },
   "luma:evt-8X28BWtmOZh1eCB": {
    "category": "Other events",
@@ -23537,6 +23613,38 @@
    "when": "2026-12-19T12:30:00+00:00",
    "when_label": "Sat 19 Dec · 18:00 IST",
    "where": "Spatium Southpark, Bengaluru"
+  },
+  {
+   "category": "Other events",
+   "id": "luma:evt-EGIBFPe5fclq1Py",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "building inside YC - hosted by antimattr [YC F26]",
+   "url": "https://luma.com/sq8pgj9o",
+   "when": "2026-12-19T12:00:00+00:00",
+   "when_label": "Sat 19 Dec · 17:30 IST",
+   "where": "Srirampuram, Bengaluru"
+  },
+  {
+   "category": "Online events",
+   "id": "unstop:1870235",
+   "reasons": [
+    "hackathon",
+    "team 2–4",
+    "swag"
+   ],
+   "reg_deadline": "2027-02-06T00:00:00+05:30",
+   "score": 15.0,
+   "source": "unstop",
+   "title": "HACKASTRA1.0",
+   "url": "https://unstop.com/hackathons/hackastra10-ellusion-the-technical-society-1870235",
+   "when": "2027-02-07T16:15:00+05:30",
+   "when_label": "apply by Sat 6 Feb · 00:00 IST",
+   "where": "Online"
   }
  ],
  "reminders": {},
