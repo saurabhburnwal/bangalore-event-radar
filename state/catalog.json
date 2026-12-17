@@ -6857,7 +6857,7 @@
    "where": "Quad AI School of Technology and Business | Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -10694,7 +10694,7 @@
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
-   "title": "FORGE 2027 - dec",
+   "title": "FORGE 2027",
    "topics": [],
    "url": "https://www.hackerearth.com/challenges/hackathon/forge-2027-2/",
    "venue": "",
@@ -11228,7 +11228,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-28T18:30:00+00:00",
+   "end": "2027-01-09T18:30:00+00:00",
    "filling": false,
    "first_seen": "2026-12-16",
    "food_drink": "",
@@ -11240,14 +11240,14 @@
    "org": "",
    "perks": "",
    "ppi": false,
-   "prize_inr": 0,
+   "prize_inr": 100000,
    "reasons": [
-    "hackathon",
-    "team 2–3"
+    "₹1,00,000 prize pool",
+    "team 2–4"
    ],
-   "reg_deadline": "2026-12-28T18:29:00+00:00",
+   "reg_deadline": "2027-01-09T18:29:00+00:00",
    "rounds": "",
-   "score": 10.0,
+   "score": 115.0,
    "sold_out": false,
    "source": "devfolio",
    "sources": [
@@ -11255,9 +11255,9 @@
    ],
    "start": "2026-12-15T13:00:00+00:00",
    "summary": "- SKYVEX'26 is an online hackathon organized by student council TIT (Technocrats Institute of Technology). It brings teams together for an online coding challenge. - As a team participant, you can put your coding and problem-solving skills into action. Take the next step with a…",
-   "team_max": 3,
+   "team_max": 4,
    "team_min": 2,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "SKYVEX'27",
    "topics": [
     "AI & Agents"
@@ -11964,49 +11964,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-02-21T00:54:00+05:30",
-   "filling": false,
-   "first_seen": "2026-12-04",
-   "food_drink": "",
-   "host": "Pune Institute Of Computer Technology (PICT) Pune",
-   "id": "unstop:1842625",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Pune Institute Of Computer Technology (PICT) Pune",
-   "perks": "total prize pool",
-   "ppi": false,
-   "prize_inr": 350000,
-   "reasons": [
-    "₹3,50,000 prize pool",
-    "team 1–6"
-   ],
-   "reg_deadline": "2026-12-16T23:59:00+05:30",
-   "rounds": "Exciting Competition Format: With ₹3.5+ lakh in prizes and three high-energy stages — from idea submission to a 24-hour on-site grand finale — TechFiesta '27 is more than just a hackathon.",
-   "score": 127.5,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Note: Only registrations completed through our official website will be considered valid for TechFiesta’27. Official website : TechFiesta 2027 | Annual Hackathon by PICT College TechFiesta is the flagship international hackathon of Pune Institute of Computer Technology (PICT)…",
-   "team_max": 6,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "TechFiesta'27",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://unstop.com/hackathons/techfiesta27-pune-institute-of-computer-technology-pict-pune-1842625",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-19T11:01:00+05:30",
    "filling": false,
    "first_seen": "2026-12-03",
@@ -12092,7 +12049,7 @@
    "category": "Hackathons",
    "city": "Bengaluru",
    "end": "2026-12-17T13:00:00+00:00",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-16",
    "food_drink": "",
    "host": "Daksh",
@@ -12106,11 +12063,12 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
+    "filling fast (24 spots left)",
     "team size not listed"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
+   "score": 115.0,
    "sold_out": false,
    "source": "luma",
    "sources": [
@@ -12120,7 +12078,7 @@
    "summary": "",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "Voice Agent Hackathon",
    "topics": [
     "AI & Agents"
@@ -12310,12 +12268,12 @@
    "filling": false,
    "first_seen": "2026-12-16",
    "food_drink": "",
-   "host": "Sherlock",
+   "host": "Sherlock.sh",
    "id": "luma:evt-AxUEJFF2zftivoQ",
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "Sherlock, Abhishek Kaushik, Ishan, Athul Suresh",
+   "org": "Sherlock.sh, Abhishek Kaushik, Ishan, Athul Suresh",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -12359,7 +12317,7 @@
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "Sarvam Guild, Arnav Singla, Ansh Satwani",
+   "org": "Sarvam Guild, Arnav Singla, Ansh Satwani, Neha Kalani",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -12479,51 +12437,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-20T10:00:00+05:30",
-   "filling": false,
-   "first_seen": "2026-12-17",
-   "food_drink": "",
-   "host": "superkreatives",
-   "id": "unstop:1867890",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "superkreatives",
-   "perks": "Full-time remote job offer as AI-First Software Engineer at SuperKreatives + Certificate of Excellence / Certifications will be provided",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "internship/PPO offer",
-    "solo only"
-   ],
-   "reg_deadline": "2026-12-18T00:00:00+05:30",
-   "rounds": "What You'll Do: During the buildathon, you will: Understand a client brief from the mortgage and finance space and identify the real problem Design the system architecture Build a working web product with AI features (websites, AI chatbots, agents) Integrate APIs, a backend and a database Deploy it and show it working live Who Should Participate: People who can take an idea from 0 to 1 and ship it Builders comfortable with AI-assisted coding (Cursor, Copilot, Claude, ChatGPT, etc.) Familiarity w",
-   "score": 110.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "This is a hands-on, build-first hackathon for people who want to ship real products, not just present ideas or mockups. SuperKreatives is a marketing agency that helps mortgage professionals build a strong online presence through social media, content and the digital tools that…",
-   "team_max": 1,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "SuperKreatives Buildathon",
-   "topics": [
-    "AI & Agents",
-    "Web & Mobile",
-    "Design & Product"
-   ],
-   "url": "https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-22T09:45:00+05:30",
    "filling": false,
    "first_seen": "2026-12-15",
@@ -12613,6 +12526,49 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-02-21T00:54:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-04",
+   "food_drink": "",
+   "host": "Pune Institute Of Computer Technology (PICT) Pune",
+   "id": "unstop:1842625",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Pune Institute Of Computer Technology (PICT) Pune",
+   "perks": "total prize pool",
+   "ppi": false,
+   "prize_inr": 350000,
+   "reasons": [
+    "₹3,50,000 prize pool",
+    "team 1–6"
+   ],
+   "reg_deadline": "2026-12-18T11:05:48+05:30",
+   "rounds": "Exciting Competition Format: With ₹3.5+ lakh in prizes and three high-energy stages — from idea submission to a 24-hour on-site grand finale — TechFiesta '27 is more than just a hackathon.",
+   "score": 127.5,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Note: Only registrations completed through our official website will be considered valid for TechFiesta’27. Official website : TechFiesta 2027 | Annual Hackathon by PICT College TechFiesta is the flagship international hackathon of Pune Institute of Computer Technology (PICT)…",
+   "team_max": 6,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "TechFiesta'27",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://unstop.com/hackathons/techfiesta27-pune-institute-of-computer-technology-pict-pune-1842625",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-18T14:30:00+00:00",
@@ -12629,7 +12585,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (1 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12713,7 +12669,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (21 spots left)"
+    "filling fast (19 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12868,7 +12824,7 @@
   },
   {
    "archived": false,
-   "area": "",
+   "area": "Koramangala",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-18T13:30:00+00:00",
@@ -12905,8 +12861,8 @@
     "Cybersecurity"
    ],
    "url": "https://luma.com/fgndo8ks",
-   "venue": "Bengaluru",
-   "where": "Bengaluru"
+   "venue": "Koramangala",
+   "where": "Koramangala, Bengaluru"
   },
   {
    "archived": false,
@@ -12969,7 +12925,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (3 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13853,7 +13809,7 @@
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-19T15:00:00+00:00",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-14",
    "food_drink": "",
    "host": "Natasha",
@@ -13866,11 +13822,11 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 105.0,
    "sold_out": false,
    "source": "luma",
    "sources": [
@@ -13880,7 +13836,7 @@
    "summary": "",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "The hirist techground",
    "topics": [],
    "url": "https://luma.com/5a5y0igr",
@@ -14102,7 +14058,7 @@
   },
   {
    "archived": false,
-   "area": "HSR Layout",
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-19T16:00:00+00:00",
@@ -14114,12 +14070,12 @@
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "Breakathon, Raaga",
+   "org": "Breakathon, Ragesh Nair, Abhishek Dutta",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (15 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -14134,13 +14090,13 @@
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
-   "title": "Breakathon by BotGauge: Bring your agent. Lets break it.",
+   "title": "Breakathon by BotGauge and Nitrostack: Bring your agent. Lets break it.",
    "topics": [
     "AI & Agents"
    ],
    "url": "https://luma.com/xgwkct7n",
-   "venue": "HSR Layout",
-   "where": "HSR Layout, Bengaluru"
+   "venue": "ITI Layout",
+   "where": "ITI Layout, Bengaluru"
   },
   {
    "archived": false,
@@ -14394,6 +14350,51 @@
    "title": "Collzap College Fest'26 (Hackathon)",
    "topics": [],
    "url": "https://unstop.com/hackathons/collzap-college-fest26-hackathon-collzap-college-fest26-collzap-1821495",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-20T10:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "superkreatives",
+   "id": "unstop:1867890",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "superkreatives",
+   "perks": "Full-time remote job offer as AI-First Software Engineer at SuperKreatives + Certificate of Excellence / Certifications will be provided",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "internship/PPO offer",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-20T10:00:00+05:30",
+   "rounds": "What You'll Do: During the buildathon, you will: Understand a client brief from the mortgage and finance space and identify the real problem Design the system architecture Build a working web product with AI features (websites, AI chatbots, agents) Integrate APIs, a backend and a database Deploy it and show it working live Who Should Participate: People who can take an idea from 0 to 1 and ship it Builders comfortable with AI-assisted coding (Cursor, Copilot, Claude, ChatGPT, etc.) Familiarity w",
+   "score": 110.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "This is a hands-on, build-first hackathon for people who want to ship real products, not just present ideas or mockups. SuperKreatives is a marketing agency that helps mortgage professionals build a strong online presence through social media, content and the digital tools that…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "SuperKreatives Buildathon",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890",
    "venue": "",
    "where": "Online"
   },
@@ -15654,12 +15655,12 @@
    "filling": false,
    "first_seen": "2026-12-17",
    "food_drink": "",
-   "host": "Sherlock",
+   "host": "Sherlock.sh",
    "id": "luma:evt-Mchbb6fBOCnWgZe",
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "Sherlock, Abhishek Kaushik",
+   "org": "Sherlock.sh, Abhishek Kaushik",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -16391,49 +16392,6 @@
    ],
    "url": "https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053",
    "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "Cochin",
-   "end": "2027-02-14T23:59:00+05:30",
-   "filling": false,
-   "first_seen": "2026-12-08",
-   "food_drink": "",
-   "host": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
-   "id": "unstop:1837310",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team 1–4"
-   ],
-   "reg_deadline": "2026-12-26T23:59:34+05:30",
-   "rounds": "Round 1 – National Online Quiz The competition begins with a team-based online quiz. The quiz will test participants across the following areas: AI Strategy Game Theory Quantitative Aptitude Financial Markets Risk Management Shortlisted teams will advance to the on-campus rounds at IIM Kozhikode, Kochi Campus. The organisers' decision will be final and binding.",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Bulls and Bears: The Finance X Game Theory Competition | STACK Organised by STACK of IIM Kozhikode, Kochi Campus , as part of Kaivalya 2027 , the BMS Flagship Fest, Bulls and Bears is a team-based competition that brings together AI strategy, game theory, quantitative reasoning…",
-   "team_max": 4,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Bulls and Bears: The Finance X Game Theory Competition",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://unstop.com/hackathons/bot-folio-indian-institute-of-management-iim-kozhikode-kochi-campus-1837310",
-   "venue": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
    "where": "Online"
   },
   {
@@ -18702,6 +18660,48 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-04-10T00:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "FOSS Event Grants",
+   "id": "fossunited:https://www.winter-of-code-6.tech/",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "fossunited",
+   "sources": [
+    "fossunited"
+   ],
+   "start": "2027-01-10T00:00:00+05:30",
+   "summary": "Type: Event Chapter: FOSS Event Grants Location: Online Start: 10 January 2027, 12:00 AM End: 10 April 2027, 12:00 AM Winter of Code 6.0 is a three-month open-source initiative organised by GDG on Campus, IIIT Kalyani, aimed at bringing together developers, experienced mentors…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Winter Of Code 6.0",
+   "topics": [
+    "Open Source"
+   ],
+   "url": "https://fossunited.org/events/timeline",
+   "venue": "Online",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-01-16T13:42:00+05:30",
    "filling": false,
    "first_seen": "2026-11-30",
@@ -19009,7 +19009,7 @@
    "end": null,
    "filling": false,
    "first_seen": "2026-12-02",
-   "food_drink": "",
+   "food_drink": "food",
    "host": "KSUG.AI India",
    "id": "meetup:316324557",
    "kind": "event",
@@ -19031,7 +19031,7 @@
     "meetup"
    ],
    "start": "2027-01-16T09:00:00+05:30",
-   "summary": "**One-Click to register now =>** [KSUG.AI/in-13](https://KSUG.AI/in-13) **<=** We're excited to invite you to [KSUG.AI](https://KSUG.AI) India #13 meetup **@ [HPE](https://www.hpe.com/)**. We're actively seeking more awesome Cloud Native, Kubernetes and AI topic speakers! 👉…",
+   "summary": "**One-Click to register now =>** [KSUG.AI/in-13](https://KSUG.AI/in-13) **<=** **Note:** we’re moving from Meetup to [KSUG.AI events](https://ksug.ai/events) and [Luma](https://lu.ma/ksug). 📣 Exclusive code **GLIDE26AI** to [Get 40% OFF LF Sitewide](https://dec.ksug.ai/)! We're…",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -19302,6 +19302,51 @@
    "url": "https://hasgeek.com/fifthelephant/winter-2027/",
    "venue": "The Energy Resources Institute (TERI), Bengaluru",
    "where": "The Energy Resources Institute (TERI), Bangalore & hybrid (hybrid)"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-23T00:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "Dr.Virendra Swarup Institute of Computer Studies",
+   "id": "unstop:1869532",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Dr.Virendra Swarup Institute of Computer Studies",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–4",
+    "swag"
+   ],
+   "reg_deadline": "2027-01-23T00:00:00+05:30",
+   "rounds": "Event Details: Date: 24 January 2027 Mode: Fully virtual Duration: 12 hours Submission window: 10:00 AM – 10:00 PM IST Theme: Avengers Format: Open innovation Prize Pool – ₹70,000: 1st prize: ₹40,000 2nd prize: ₹20,000 3rd prize: ₹10,000 Additional Rewards: Top 3: Exclusive goodies, trophy and medal from Devengers. Jury decisions will be final. All important announcements, updates, and submission instructions will be shared there.",
+   "score": 15.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Participate here : https://www.devengers.org/r/DEV-F34121 ready for 12 hours of innovation, creativity, and coding! Inspired by the legendary Avengers universe, Hack Devengers 3.0 brings together developers, students, designers, and tech enthusiasts to turn their ideas into…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "HACK DEVENGERS 3.0",
+   "topics": [
+    "AI & Agents",
+    "Open Source"
+   ],
+   "url": "https://unstop.com/hackathons/hack-devengers-30-drvirendra-swarup-institute-of-computer-studies-1869532",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -19965,6 +20010,50 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-03-24T21:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "Next Bharat Ventures",
+   "id": "unstop:1853486",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Next Bharat Ventures",
+   "perks": "The award comprises a ₹2 lakh Hackathon Cash Prize to team members and a ₹3 lakh Milestone-Based Grant in your startup.",
+   "ppi": false,
+   "prize_inr": 500000,
+   "reasons": [
+    "₹5,00,000 prize pool",
+    "team 2–4"
+   ],
+   "reg_deadline": "2027-02-17T23:59:22+05:30",
+   "rounds": "​ List of eligible institutes along with their timeline Institute Submission deadline Apply here Talk date Hackathon day BITS Hyderabad 12-Jan-27 Apply here 09-Jan-27 23-Jan-27 IIM Lucknow 16-Jan-27 Apply here 26-Nov-26 30-Jan-27 IIT Madras 24-Jan-27 Apply here 24-Jan-27 06-Feb-27 TISS Mumbai 16-Jan-27 Apply here 22-Jan-27 09-Feb-27 IIT Bombay 31-Jan-27 Apply here 23-Jan-27 13-Feb-27 AIIMS Delhi 20-Jan-27 Apply here 17-Jan-27 16-Feb-27 IIT Gandhinagar 17-Feb-27 Apply here 11-Feb-27 27-Feb-27 Bui",
+   "score": 135.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Build Your Bharat is a pan-India initiative by Next Bharat Ventures . It encourages students to identify real-world challenges faced by communities across India and build innovative, scalable solutions through impact entrepreneurship. ​ List of eligible institutes along with…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "HIGH",
+   "title": "Build Your Bharat",
+   "topics": [
+    "Climate & Health",
+    "Startups & Founders"
+   ],
+   "url": "https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-02-20T23:59:00+05:30",
    "filling": false,
    "first_seen": "2026-12-11",
@@ -20358,15 +20447,15 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-17T02:50:21+00:00",
+ "last_usable": "2026-12-17T08:58:44+00:00",
  "stats": {
-  "active_events": 259,
-  "avg_prize_inr": 322408,
-  "hackathons": 185,
+  "active_events": 260,
+  "avg_prize_inr": 321950,
+  "hackathons": 186,
   "office_visits": 6,
-  "organizers": 195,
-  "total_events": 476,
-  "total_prize_inr": 30951175
+  "organizers": 196,
+  "total_events": 478,
+  "total_prize_inr": 31551175
  },
  "usd_inr": 88,
  "version": 1
