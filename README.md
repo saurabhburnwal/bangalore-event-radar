@@ -1,7 +1,7 @@
 # Bangalore Event Radar
 
-Schedules checks of Luma, Meetup, Unstop, Devfolio, Devpost, HackerEarth, Google Developer Groups, Hasgeek, Hackbriven, FOSS United, ReliefWeb, dev.events, MLH, Reskilll and Hack2skill every 10 minutes
-for online tech events and tech events with an in-person location in Bangalore, including hybrid events. The radar sends these Telegram updates and publishes a GitHub Pages discovery & database web UI.
+Schedules checks of Luma, Meetup, Unstop, Devfolio, Devpost, HackerEarth, Google Developer Groups, Hasgeek, Hackbriven, FOSS United, ReliefWeb, dev.events, MLH, Reskilll and Hack2skill every 30 minutes
+for online tech events and tech events with an in-person location in Bangalore, including hybrid events. The radar sends these Telegram updates and publishes a discovery & database website at https://bangalore-event-radar.vercel.app (Vercel deploys it on every commit to `main`).
 
 - **🏢 Office visits, right away** — anything that gets you inside a tech giant's office (Google, Microsoft,
   Atlassian, IBM…): held there, a hackathon finale there, an office visit as the prize,

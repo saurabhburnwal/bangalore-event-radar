@@ -1,4 +1,4 @@
-"""Static catalog export, RSS feed, and web bundle builder for the GitHub Pages discovery UI."""
+"""Static catalog export, RSS feed, and web bundle builder for the discovery UI."""
 from __future__ import annotations
 
 import functools
