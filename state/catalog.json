@@ -13431,51 +13431,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-20T08:00:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-17",
-   "food_drink": "",
-   "host": "ACM Student Chapter, XIM University",
-   "id": "unstop:1861107",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "ACM Student Chapter, XIM University",
-   "perks": "Amazon Gift Voucher worth ₹699 + Winner Certificate + Featured Social Media Shoutout on ACM XIM University handles / Amazon Gift Voucher worth ₹499 + Runner-Up Certificate + Featured Social Media Shoutout on ACM XIM University handles / Amazon Gift Voucher worth ₹299 + Runner-Up Certificate + Featured Social Media Shoutout on ACM XIM University handles",
-   "ppi": false,
-   "prize_inr": 1497,
-   "reasons": [
-    "hackathon, ₹1,497 prizes",
-    "solo only"
-   ],
-   "reg_deadline": "2026-12-19T00:00:00+05:30",
-   "rounds": "Event Format & Process: Mode: 100% Online Mini-Hackathon Duration: 15 Hours (Single-Round Sprint) Step 1 – Brief Reveal: The problem statement (client brief) is released at the start of the 15-hour window. Step 3 – Final Submission: Submit a single Word document (max 2–3 pages) before the deadline containing: Your Live Prototype URL & Public GitHub Repository Link A 90-second (1.5 min) demo video link showing the core flow and live stress-tests A brief summary of your assumptions, system workflo",
-   "score": 10.1,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Welcome to ShipFast: What the Client Forgot to Mention — organized by ACM Student Chapter, XIM University! One incomplete brief. 15 hours on the clock. Zero hand-holding. About the Opportunity: ShipFast is an online mini-hackathon where speed meets real-world problem-solving.…",
-   "team_max": 1,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "ShipFast",
-   "topics": [
-    "AI & Agents",
-    "Web & Mobile"
-   ],
-   "url": "https://unstop.com/hackathons/shipfast-acm-student-chapter-xim-university-1861107",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-19T00:00:05+05:30",
    "fee": "",
    "filling": false,
@@ -14525,6 +14480,51 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-20T08:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "ACM Student Chapter, XIM University",
+   "id": "unstop:1861107",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "ACM Student Chapter, XIM University",
+   "perks": "Amazon Gift Voucher worth ₹699 + Winner Certificate + Featured Social Media Shoutout on ACM XIM University handles / Amazon Gift Voucher worth ₹499 + Runner-Up Certificate + Featured Social Media Shoutout on ACM XIM University handles / Amazon Gift Voucher worth ₹299 + Runner-Up Certificate + Featured Social Media Shoutout on ACM XIM University handles",
+   "ppi": false,
+   "prize_inr": 1497,
+   "reasons": [
+    "hackathon, ₹1,497 prizes",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-19T16:30:00+05:30",
+   "rounds": "Event Format & Process: Mode: 100% Online Mini-Hackathon Duration: 15 Hours (Single-Round Sprint) Step 1 – Brief Reveal: The problem statement (client brief) is released at the start of the 15-hour window. Step 3 – Final Submission: Submit a single Word document (max 2–3 pages) before the deadline containing: Your Live Prototype URL & Public GitHub Repository Link A 90-second (1.5 min) demo video link showing the core flow and live stress-tests A brief summary of your assumptions, system workflo",
+   "score": 10.1,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Welcome to ShipFast: What the Client Forgot to Mention — organized by ACM Student Chapter, XIM University! One incomplete brief. 15 hours on the clock. Zero hand-holding. About the Opportunity: ShipFast is an online mini-hackathon where speed meets real-world problem-solving.…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "ShipFast",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/shipfast-acm-student-chapter-xim-university-1861107",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-19T16:00:00+00:00",
@@ -14989,7 +14989,7 @@
     "luma"
    ],
    "start": "2026-12-20T05:30:00+00:00",
-   "summary": "",
+   "summary": "Join us for eChai's Startup Open House in Bengaluru. An easy, informal gathering with founders and startup folks from across the city. Walk in, meet people building interesting things, and join the conversations. Whether you are starting up, scaling, or simply curious about the…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -15075,7 +15075,7 @@
     "luma"
    ],
    "start": "2026-12-20T06:30:00+00:00",
-   "summary": "",
+   "summary": "Small business owners wear every hat — but privacy doesn't have to be one you fumble. This hands-on workshop helps you implement privacy-respecting practices in your operations, without enterprise budgets or a legal team on retainer. What you'll learn GDPR / CCPA / DPDP…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -15140,7 +15140,7 @@
    "fee": "",
    "filling": false,
    "first_seen": "2026-12-17",
-   "food_drink": "",
+   "food_drink": "both",
    "host": "Yajas Sardana",
    "id": "luma:evt-dsXRhP74k7wi4kj",
    "kind": "event",
@@ -15162,7 +15162,7 @@
     "luma"
    ],
    "start": "2026-12-20T10:30:00+00:00",
-   "summary": "",
+   "summary": "We're partnering with Proximal to bring together Bangalore's builders and researchers in data and RL under one roof. This industry runs on network effects, yet most of us have been building in silos. We hope this event is a starting point for closing that gap. Who should come…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -15648,7 +15648,7 @@
     "luma"
    ],
    "start": "2026-12-21T11:30:00+00:00",
-   "summary": "",
+   "summary": "The alerts are fixed and the year is shipped. Come celebrate with the failproof ai team in Bengaluru. All Systems: Festive is our Christmas party for people who build with AI agents: cake, and engineering conversations. No talks, no slides. What to expect Cake. We cut it at…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -15932,7 +15932,7 @@
    "fee": "",
    "filling": false,
    "first_seen": "2026-12-13",
-   "food_drink": "",
+   "food_drink": "food",
    "host": "Morning Pitch Asia",
    "id": "luma:evt-SHH6UmrBQfslaWM",
    "kind": "event",
@@ -15954,7 +15954,7 @@
     "luma"
    ],
    "start": "2026-12-23T05:00:00+00:00",
-   "summary": "",
+   "summary": "We are excited to invite you to this edition of Morning Pitch Asia @India on 23rd December on Infrastructure and Environment impact Deep tech This edition has 7 promising companies from the various sectors impacting Infrastructure and Environment presepting thier solutions.…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -16288,7 +16288,7 @@
    "fee": "",
    "filling": false,
    "first_seen": "2026-12-17",
-   "food_drink": "",
+   "food_drink": "both",
    "host": "Sherlock.sh",
    "id": "luma:evt-Mchbb6fBOCnWgZe",
    "kind": "event",
@@ -16310,7 +16310,7 @@
     "luma"
    ],
    "start": "2026-12-24T12:30:00+00:00",
-   "summary": "",
+   "summary": "Hey fellow founders! A bunch of SF x Bangalore based founders building for global markets and raising in SF are getting together at Sherlock.sh HQ in HSR. If you're planning to raise from US investors, actively fundraising, or have raised in Silicon Valley before, come hang…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -19954,7 +19954,7 @@
    "fee": "",
    "filling": false,
    "first_seen": "2026-12-13",
-   "food_drink": "",
+   "food_drink": "both",
    "host": "NVIDIA",
    "id": "luma:evt-hMFxPIMzgex30WE",
    "kind": "event",
@@ -19977,12 +19977,14 @@
     "luma"
    ],
    "start": "2027-01-13T03:00:00+00:00",
-   "summary": "",
+   "summary": "The age of autonomous agents is here and Bangalore is already building it. Join NVIDIA for a hands-on walkthrough of what autonomous agents can do today, from software agents that work while you sleep to physical AI systems that reason and act in the real world. At this session…",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
    "title": "Build-A-Claw: Bangalore",
-   "topics": [],
+   "topics": [
+    "AI & Agents"
+   ],
    "url": "https://luma.com/mysa6bo6",
    "venue": "",
    "where": "Bengaluru"
@@ -20724,7 +20726,7 @@
     "luma"
    ],
    "start": "2027-01-30T08:30:00+00:00",
-   "summary": "",
+   "summary": "16VC Founders Day is bringing together ambitious founders, builders, investors, and startup operators in Bengaluru for a day of pitching, networking, collaboration, and opportunities. More than just a meetup, this is a platform for founders to showcase what they're building…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -21085,7 +21087,7 @@
     "luma"
    ],
    "start": "2027-02-06T12:30:00+00:00",
-   "summary": "",
+   "summary": "Product Managers Connect is a relaxed, high value networking meetup created exclusively for product managers. The goal is simple: connect, exchange experiences, and build professional relationships with peers in the product community. What to expect A casual, conversation…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -21640,7 +21642,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-17T18:41:12+00:00",
+ "last_usable": "2026-12-17T18:51:12+00:00",
  "stats": {
   "active_events": 270,
   "avg_prize_inr": 321246,
