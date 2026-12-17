@@ -1026,7 +1026,7 @@
    "1866770": {
     "rounds": "Round 1 — One-Page Idea Submission (Online via Unstop) (online) → Round 2 — Stage 1: BUILD (Offline at IIT Roorkee) (in person) → Round 3 — Stage 2: BREAK (Offline at IIT Roorkee) (in person) → Round 4 — Stage 3: FINALE (Offline at IIT Roorkee) (in person)",
     "screen": true,
-    "u": "2026-12-17T17:53:44+05:30",
+    "u": "2026-12-17T19:46:58+05:30",
     "version": 1
    },
    "1866812": {
@@ -2272,9 +2272,10 @@
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-04",
+   "food_drink": "",
    "host": "VidOpt LLC",
    "kind": "hackathon",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "listing_ids": [
     "devpost:32141"
    ],
@@ -19036,7 +19037,7 @@
   "unstop:1868053": {
    "alerted": false,
    "category": "Online events",
-   "end": "2026-12-26T12:00:32+05:30",
+   "end": "2026-12-27T20:00:00+05:30",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-16",
@@ -19604,6 +19605,7 @@
   "codewarriors india 2026 national hackathon|2026-12-28": "unstop:1817737",
   "codex buildathon 2026|2027-12-01": "unstop:1839978",
   "coding christmas|2026-12-26": "unstop:1868053",
+  "coding christmas|2026-12-27": "unstop:1868053",
   "coffee clarity|2026-12-31": "meetup:317847755",
   "collzap college fest 26 hackathon|2026-12-20": "unstop:1821495",
   "comemor contributor challenge|2026-12-15": "unstop:1825938",
@@ -19977,8 +19979,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-17T14:11:00+00:00",
-  "last_usable": "2026-12-17T14:11:00+00:00",
+  "last_attempt": "2026-12-17T14:21:10+00:00",
+  "last_usable": "2026-12-17T14:21:10+00:00",
   "polls": [
    "2026-12-09T17:13:43+00:00",
    "2026-12-10T04:31:36+00:00",
@@ -20013,87 +20015,88 @@
    "2026-12-17T13:41:14+00:00",
    "2026-12-17T13:51:16+00:00",
    "2026-12-17T14:01:36+00:00",
-   "2026-12-17T14:11:00+00:00"
+   "2026-12-17T14:11:00+00:00",
+   "2026-12-17T14:21:10+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-17T14:11:00+00:00",
+    "last_usable": "2026-12-17T14:21:10+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-17T14:11:00+00:00",
+    "last_usable": "2026-12-17T14:21:10+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-17T14:11:00+00:00",
+    "last_usable": "2026-12-17T14:21:10+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-17T14:11:00+00:00",
+    "last_usable": "2026-12-17T14:21:10+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-17T14:11:00+00:00",
+    "last_usable": "2026-12-17T14:21:10+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-17T14:11:00+00:00",
+    "last_usable": "2026-12-17T14:21:10+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-17T14:11:00+00:00",
+    "last_usable": "2026-12-17T14:21:10+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-17T14:11:00+00:00",
+    "last_usable": "2026-12-17T14:21:10+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-17T14:11:00+00:00",
+    "last_usable": "2026-12-17T14:21:10+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-17T14:11:00+00:00",
+    "last_usable": "2026-12-17T14:21:10+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-17T14:11:00+00:00",
+    "last_usable": "2026-12-17T14:21:10+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-17T14:11:00+00:00",
+    "last_usable": "2026-12-17T14:21:10+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-17T14:11:00+00:00",
+    "last_usable": "2026-12-17T14:21:10+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-17T14:11:00+00:00",
+    "last_usable": "2026-12-17T14:21:10+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-17T14:11:00+00:00",
+    "last_usable": "2026-12-17T14:21:10+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 246,
-    "last_usable": "2026-12-17T14:11:00+00:00",
+    "last_usable": "2026-12-17T14:21:10+00:00",
     "outcome": "complete"
    }
   },
