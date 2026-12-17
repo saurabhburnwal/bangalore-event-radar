@@ -2,7 +2,7 @@ name: poll
 
 on:
   schedule:
-    - cron: "4-59/10 * * * *"   # every 10 minutes (best effort)
+    - cron: "4-59/30 * * * *"   # every 30 minutes (best effort)
   workflow_dispatch:
 
 permissions:

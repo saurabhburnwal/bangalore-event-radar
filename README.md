@@ -89,9 +89,9 @@ paid gig's title, link, pay line and first-seen date for 7 days. The site shows 
 
 ## Reliable schedule
 
-GitHub treats the `cron` in `poll.yml` as best effort and starts far fewer runs than asked (about 2 a day instead
-of 144 in December 2026). Runs started with `workflow_dispatch` are not throttled that way, so an outside timer starts the poll
-every 10 minutes. The built-in schedule stays as a backup, and runs queue in the `radar` group, so two never overlap.
+GitHub treats the `cron` in `poll.yml` as best effort and starts far fewer runs than asked (about 2 a day when
+asked for 144 in December 2026). Runs started with `workflow_dispatch` are not throttled that way, so an outside timer starts the poll
+every 30 minutes. The built-in schedule stays as a backup, and runs queue in the `radar` group, so two never overlap.
 The first poll after 09:00 IST also sends the daily digest. The site loads the newest `state/catalog.json` from this repository on
 every visit, so it needs no rebuild after a poll.
 
@@ -100,7 +100,7 @@ every visit, so it needs no rebuild after a poll.
    Note the expiry date, because the timer stops working after it.
 2. Create a free account at [cron-job.org](https://cron-job.org) and add a cron job:
    - URL: `https://api.github.com/repos/saurabhburnwal/bangalore-event-radar/actions/workflows/poll.yml/dispatches`
-   - Schedule: every 10 minutes
+   - Schedule: every 30 minutes
    - Request method: `POST`, request body: `{"ref":"main"}`
    - Headers: `Authorization: Bearer <your token>`, `Accept: application/vnd.github+json`,
      `X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`

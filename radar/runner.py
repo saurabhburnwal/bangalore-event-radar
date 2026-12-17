@@ -1,4 +1,4 @@
-"""The two jobs: poll (every 10 minutes) and digest (daily)."""
+"""The two jobs: poll (every 30 minutes) and digest (daily)."""
 from __future__ import annotations
 
 from dataclasses import dataclass, field, replace

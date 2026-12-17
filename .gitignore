@@ -7,3 +7,4 @@ _site/
 web/node_modules/
 web/dist/
 *.tsbuildinfo
+.vercel

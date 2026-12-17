@@ -181,7 +181,7 @@ export function App() {
         if (!cancelled) setLoadError(true)
       }
 
-      if (window.location.protocol === 'https:' && window.location.hostname.endsWith('.github.io')) {
+      if (window.location.protocol === 'https:' && /\.(github\.io|vercel\.app)$/.test(window.location.hostname)) {
         try {
           const hdrs = { Accept: 'application/vnd.github.raw+json' }
           const [liveCat, liveSt] = await Promise.all([
