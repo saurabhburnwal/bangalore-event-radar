@@ -254,6 +254,7 @@ sources:
     enabled: true
   luma:
     enabled: true
+    details: true      # cache event descriptions for food, prizes, offers and venues
     max_pages: 5       # per discovery feed or community calendar
     place_id: discplace-G0tGUVYwl7T17Sb   # Luma's Bengaluru city page
     bengaluru_categories: [ai, tech]

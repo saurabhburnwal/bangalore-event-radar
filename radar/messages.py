@@ -53,6 +53,10 @@ def when_label(ev: Event) -> str:
     return "ends " + fmt_dt(ev.end, False) if ev.end else ""
 
 
+def _fee(ev: Event) -> str:
+    return "Paid entry" if ev.fee == "paid" else f"Fee {ev.fee}"
+
+
 def alert(ev: Event, v: Verdict) -> str:
     if v.office:
         lines = [f"🏢 <b>OFFICE VISIT · {_text(v.office, 100)}</b>", f"<b>{_text(ev.title, 200)}</b>"]
@@ -63,6 +67,8 @@ def alert(ev: Event, v: Verdict) -> str:
         info.append(f"🗓 {fmt_dt(ev.start) or 'ends ' + fmt_dt(ev.end, False)}")
     if where(ev):
         info.append(f"📍 {_text(where(ev), 200)}")
+    if ev.fee:
+        info.append(f"🎟 {_text(_fee(ev), 60)}")
     if info:
         lines.append("   ".join(info))
     if ev.reg_deadline:
@@ -116,6 +122,8 @@ def bundle(items: list[tuple[Event, Verdict]], header: str) -> list[Page]:
             lines.append((title, ""))
         for ev, v in group:
             extra = " · ".join(v.reasons + [where(ev), LABEL.get(ev.source, ev.source)])
+            if ev.fee:
+                extra = f"{_fee(ev)} · {extra}"
             lines.append((_line(ev.title, ev.url, when_label(ev), extra.replace(" ·  ·", " ·"), ev.source), ev.id))
     return _pages(lines)
 

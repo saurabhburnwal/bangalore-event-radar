@@ -95,3 +95,7 @@ def test_perks_list_counts_a_bare_food_word():
 def test_kinds_combine_across_texts():
     assert food_drink("Build something in 24 hours.", "Round 1 online", "Free snacks at the finale") == "food"
     assert food_drink("Lunch served on day one.", "Free coffee all night") == "both"
+
+
+def test_bringing_your_own_snack_is_not_food():
+    assert food_drink("What to bring?\n- A small snack for yourself or to share, if you'd like.") == ""

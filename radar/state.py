@@ -122,7 +122,7 @@ def absorb(primary: Event, dup: Event) -> None:
     primary.ppi = primary.ppi or dup.ppi
     if dup.perks and dup.perks not in primary.perks:
         primary.perks = " / ".join(x for x in [primary.perks, dup.perks] if x)
-    for f in ("reg_deadline", "spots_left", "venue", "city", "org", "description", "rounds"):
+    for f in ("reg_deadline", "spots_left", "venue", "city", "org", "description", "detail_text", "rounds", "fee"):
         if not getattr(primary, f) and getattr(dup, f):
             setattr(primary, f, getattr(dup, f))
     if primary.team_min is None and dup.team_min is not None:
@@ -166,15 +166,16 @@ def refresh(rec: dict, ev: Event, today: str, verdict=None) -> None:
         "prize_inr": ev.prize_inr,
         "ppi": ev.ppi,
         "perks": ev.perks,
+        "fee": ev.fee,
         "team_min": ev.team_min,
         "team_max": ev.team_max,
         "rounds": ev.rounds,
-        "summary": _clip_summary(ev.description) or rec.get("summary", ""),
+        "summary": _clip_summary(ev.description or ev.detail_text) or rec.get("summary", ""),
         "sold_out": ev.sold_out,
         "last_seen": today,
     })
-    if ev.description or ev.perks or ev.rounds:
-        rec["food_drink"] = food_drink(ev.description, ev.rounds, perks=ev.perks)
+    if ev.description or ev.detail_text or ev.perks or ev.rounds:
+        rec["food_drink"] = food_drink(ev.description, ev.detail_text, ev.rounds, perks=ev.perks)
     if verdict is not None:
         rec.update({
             "category": verdict.category,

@@ -22,6 +22,7 @@ import {
   downloadCsv,
   eventStatus,
   eventType,
+  feeLabel,
   fmtDateShort,
   fmtInr,
   fmtTeam,
@@ -235,6 +236,7 @@ export function DatabaseView({
             >
               {ev.title}
             </button>
+            {ev.fee && <p className="text-xs font-medium text-amber-800 dark:text-amber-300">{feeLabel(ev)}</p>}
             {description && <p className="truncate text-xs text-muted">{description}</p>}
           </div>
         )

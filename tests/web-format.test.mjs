@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
-import {deadlineInfo, eventType, fmtDateShort, foodDrinkLabel, groupDiscoverByDay, sourceText} from '../web/src/lib/format.ts'
+import {deadlineInfo, eventType, feeLabel, fmtDateShort, foodDrinkLabel, groupDiscoverByDay, sourceText} from '../web/src/lib/format.ts'
 
 const NOW = Date.parse('2026-12-15T10:00:00+05:30')
 const base = {id: 'x', title: 'T', url: '', source: 'devfolio', start: null, end: null, reg_deadline: null,
@@ -73,4 +73,27 @@ test('groupDiscoverByDay orders office visits, then in-person, then online withi
       ['tba', ['off-tba', 'on-tba']],
     ],
   )
+})
+
+test('events with food, a prize pool or an internship come first within a day', () => {
+  const start = '2026-12-20T10:00:00+05:30'
+  const items = [
+    ev({ id: 'office-plain', office: true, start, prize_inr: 0 }),
+    ev({ id: 'drinks-only', start, prize_inr: 0, food_drink: 'drinks' }),
+    ev({ id: 'online-prize', mode: 'online', start, prize_inr: 5000 }),
+    ev({ id: 'food', start, prize_inr: 0, food_drink: 'food' }),
+    ev({ id: 'online-ppo', mode: 'online', start, prize_inr: 0, ppi: true }),
+    ev({ id: 'office-both', office: true, start, prize_inr: 0, food_drink: 'both' }),
+    ev({ id: 'online-plain', mode: 'online', start, prize_inr: 0 }),
+  ]
+  assert.deepEqual(groupDiscoverByDay(items)[0].items.map(i => i.id),
+    ['office-both', 'food', 'online-prize', 'online-ppo', 'office-plain', 'drinks-only', 'online-plain'])
+})
+
+test('a fee is mentioned only when the listing has one', () => {
+  assert.equal(feeLabel({}), '')
+  assert.equal(feeLabel({ fee: '' }), '')
+  assert.equal(feeLabel({ fee: '₹500' }), 'Fee ₹500')
+  assert.equal(feeLabel({ fee: 'from ₹300' }), 'Fee from ₹300')
+  assert.equal(feeLabel({ fee: 'paid' }), 'Paid entry')
 })

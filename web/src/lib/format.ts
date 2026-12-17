@@ -111,6 +111,11 @@ export function foodDrinkLabel(ev: { food_drink?: string }): string {
   return FOOD_DRINK_LABELS[ev.food_drink as keyof typeof FOOD_DRINK_LABELS] ?? ''
 }
 
+export function feeLabel(ev: { fee?: string }): string {
+  if (!ev.fee) return ''
+  return ev.fee === 'paid' ? 'Paid entry' : `Fee ${ev.fee}`
+}
+
 export function fmtInr(n: number): string {
   const num = Math.round(Number(n) || 0)
   if (!num) return ''
@@ -349,9 +354,19 @@ export function deadlineInfo(ev: EventItem, nowMs: number, closingHours: number)
   return { text: starts, urgent: false }
 }
 
-export function discoverDayPriority(ev: EventItem): number {
+/** Food, a prize pool or an internship/PPO offer. Drinks alone do not count. */
+export function hasReward(ev: EventItem): boolean {
+  return ev.prize_inr > 0 || ev.ppi || ev.food_drink === 'food' || ev.food_drink === 'both'
+}
+
+function modeRank(ev: EventItem): number {
   if (ev.office) return 0
   return ev.mode === 'online' ? 2 : 1
+}
+
+/** Order within a group: events with a reward first, then office visits, in-person, online. */
+export function compareDiscover(a: EventItem, b: EventItem): number {
+  return Number(hasReward(b)) - Number(hasReward(a)) || modeRank(a) - modeRank(b)
 }
 
 export function groupDiscoverByDay(
@@ -367,7 +382,7 @@ export function groupDiscoverByDay(
     groups.get(key)!.items.push(ev)
   }
   for (const group of groups.values()) {
-    group.items.sort((a, b) => discoverDayPriority(a) - discoverDayPriority(b))
+    group.items.sort(compareDiscover)
   }
   return [...groups.values()].sort((a, b) => {
     if (a.key === 'tba') return 1

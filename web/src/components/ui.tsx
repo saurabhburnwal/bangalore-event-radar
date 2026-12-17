@@ -114,7 +114,7 @@ export function SearchField({ value, onChange, placeholder, ariaLabel, onOpenPal
           title="Quick search & commands (⌘K or /)"
           className="absolute top-1/2 right-2 -translate-y-1/2 rounded-md"
         >
-          <span className="kbd">⌘ K</span>
+          <span className="kbd">{/Mac|iP(hone|ad)/.test(navigator.platform) ? '⌘ K' : 'Ctrl K'}</span>
         </button>
       )}
     </div>

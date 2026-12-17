@@ -22,6 +22,7 @@ class Event:
     host: str = ""            # display name: group, community or organiser
     org: str = ""             # organiser names used for big-tech matching (not community groups)
     description: str = ""     # plain text, truncated
+    detail_text: str = ""     # from the event's own page: for tags and the summary, never for deciding relevance
     kind: str = ""            # "hackathon" when the source says so
     tech_source: bool = False # source only lists tech events, so no tech keyword is required
     prize_inr: int = 0
@@ -38,13 +39,14 @@ class Event:
     rounds: str = ""              # short round summary, e.g. "Idea Submission (online) → Grand Finale (offline)"
     extra: dict = field(default_factory=dict)
     cancelled: bool = False
+    fee: str = ""             # empty for free or unknown, "paid" when the amount is unknown
 
     def __post_init__(self) -> None:
-        for field_name in ("title", "city", "venue", "host", "org"):
+        for field_name in ("title", "city", "venue", "host", "org", "fee"):
             value = getattr(self, field_name)
             clean = "".join(c for c in value if c.isprintable() or c.isspace()) if isinstance(value, str) else ""
             setattr(self, field_name, " ".join(clean.split())[:1000])
-        for field_name in ("description", "perks", "rounds"):
+        for field_name in ("description", "detail_text", "perks", "rounds"):
             value = getattr(self, field_name)
             setattr(self, field_name, value[:20000] if isinstance(value, str) else "")
         self.prize_inr = max(0, parse_int(self.prize_inr) or 0)

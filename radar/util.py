@@ -108,6 +108,17 @@ def to_iso(dt: datetime | None) -> str | None:
     return dt.isoformat() if dt else None
 
 
+def format_fee(amount: object, currency: object, *, starting_at: bool = False) -> str:
+    if type(amount) not in (int, float) or not 0 < amount < 2**63:
+        return ""
+    if not isinstance(currency, str) or not re.fullmatch(r"[a-zA-Z]{3}", currency):
+        return ""
+    code = currency.upper()
+    prefix = {"INR": "₹", "USD": "$"}.get(code, code + " ")
+    value = f"{amount:,.2f}".removesuffix(".00")
+    return ("from " if starting_at else "") + prefix + value
+
+
 def inr(n: int) -> str:
     """Format rupees the Indian way: 250000 -> ₹2,50,000."""
     s = str(int(n))

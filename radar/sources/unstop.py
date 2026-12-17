@@ -7,7 +7,7 @@ from ..eligibility import Round, has_screening, round_sentences, summary
 from ..corrections import confirmed_cancellation
 from ..models import Event
 from .batch import ListingBatch, listing_rows
-from ..util import html_to_text, parse_dt, parse_int
+from ..util import format_fee, html_to_text, parse_dt, parse_int
 
 API = "https://unstop.com/api/public/opportunity/search-result?opportunity=hackathons&oppstatus=open&per_page=30&page={page}"
 DETAIL = "https://unstop.com/api/public/competition/{id}"
@@ -35,6 +35,21 @@ def _prize(prizes: list, usd_inr: float) -> tuple[int, bool, str]:
         if p.get("others"):
             perks.append(str(p["others"]).strip())
     return total, ppi, " / ".join(dict.fromkeys(perks))[:400]
+
+
+def _fee(item: dict) -> str:
+    services = item.get("payment_services")
+    if services is None or services == []:
+        return "paid" if item.get("isPaid") is True else ""
+    if not isinstance(services, list):
+        return ""
+    amounts = set()
+    for service in services:
+        if isinstance(service, dict) and service.get("required"):
+            amount = parse_int(service.get("amount"))
+            if amount and amount > 0:
+                amounts.add(amount)
+    return format_fee(min(amounts), "INR", starting_at=len(amounts) > 1) if amounts else ""
 
 
 def parse(data: dict, usd_inr: float = 88) -> tuple[list[Event], int]:
@@ -71,6 +86,7 @@ def parse(data: dict, usd_inr: float = 88) -> tuple[list[Event], int]:
             ppi=ppi,
             prize_data=True,
             perks=perks,
+            fee=_fee(o),
             reg_deadline=parse_dt(regn.get("end_regn_dt")),
             team_min=parse_int(regn.get("min_team_size")),
             team_max=parse_int(regn.get("max_team_size")),

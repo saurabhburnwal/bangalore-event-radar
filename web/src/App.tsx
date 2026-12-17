@@ -69,12 +69,13 @@ function readUrlState(): { view: ViewTab; filters: DiscoverFilters; eventId: str
     }
   }
   const params = new URLSearchParams(window.location.search)
+  const mode = params.get('mode')
   const rawView = params.get('view') as ViewTab | null
   return {
     view: rawView && VALID_VIEWS.has(rawView) ? rawView : 'discover',
     filters: {
       q: params.get('q') || '',
-      mode: params.get('mode') || '',
+      mode: mode === 'offline' || mode === 'online' ? mode : '',
       type: params.get('type') || '',
       topic: params.get('topic') || '',
       source: params.get('source') || '',

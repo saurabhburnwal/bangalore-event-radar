@@ -155,7 +155,7 @@ def _prune(state: dict, now: datetime, past_days: int = 90) -> None:
                     k: rec[k] for k in (
                         "title", "url", "source", "listing_ids", "start", "end", "reg_deadline",
                         "location", "host", "org", "kind", "category", "tier", "score",
-                        "reasons", "topics", "prize_inr", "ppi", "perks", "team_min", "team_max",
+                        "reasons", "topics", "prize_inr", "ppi", "perks", "fee", "team_min", "team_max",
                         "rounds", "summary", "food_drink", "office", "first_seen", "last_seen",
                     ) if k in rec
                 }

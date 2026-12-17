@@ -4,6 +4,7 @@ import {
   TYPE_LABELS,
   deadlineInfo,
   eventType,
+  feeLabel,
   fmtDateShort,
   fmtInr,
   fmtTeam,
@@ -59,6 +60,8 @@ export function EventCard({ ev, nowMs, closingHours, saved, compact = false, onT
   const desc = describe(ev)
   const action = type === 'hackathon' || type === 'meetup' ? 'Register' : 'Apply'
   const typeColor = type === 'office' ? 'text-amber-700 dark:text-amber-300' : ''
+  const fee = feeLabel(ev)
+  const feeTag = fee && <span className="tag bg-amber-500/15 text-amber-800 dark:text-amber-300">{fee}</span>
 
   const tags: Array<{ key: string; icon: typeof Trophy; text: string }> = []
   if (ev.prize_inr > 0) tags.push({ key: 'prize', icon: Trophy, text: `${fmtInr(ev.prize_inr)} prize pool` })
@@ -145,6 +148,7 @@ export function EventCard({ ev, nowMs, closingHours, saved, compact = false, onT
           <MapPin className="h-4 w-4 shrink-0" aria-hidden />
           <span className="truncate">{location(ev)}</span>
         </span>
+        {feeTag}
         <span className="min-w-[9rem]">{deadlineText}</span>
         <div className="ml-auto flex items-center gap-4">
           {register}
@@ -188,8 +192,9 @@ export function EventCard({ ev, nowMs, closingHours, saved, compact = false, onT
         )}
       </div>
 
-      {tags.length > 0 && (
+      {(fee || tags.length > 0) && (
         <div className="mt-3 flex flex-wrap gap-2">
+          {feeTag}
           {tags.slice(0, 3).map(({ key, icon: Icon, text }) => (
             <span key={key} className={`tag max-w-full ${TAG_COLORS[key] ?? ''}`}>
               <Icon className="h-3.5 w-3.5 shrink-0" aria-hidden />

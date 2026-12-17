@@ -4,13 +4,15 @@ from __future__ import annotations
 from ..corrections import confirmed_cancellation
 from ..models import Event
 from .batch import ListingBatch
-from ..util import next_data, parse_dt, parse_int
+from ..util import format_fee, next_data, parse_dt, parse_int
 
 DEFAULT_URLS = [
     "https://www.meetup.com/find/?location=in--Bengaluru&source=EVENTS&categoryId=546",
     "https://www.meetup.com/find/?keywords=hackathon&location=in--Bengaluru&source=EVENTS",
 ]
 MODES = {"ONLINE": "online", "PHYSICAL": "offline", "HYBRID": "hybrid"}
+# Search pages carry up to about 5,000 characters. Food and office details often sit near the end.
+MAX_DESCRIPTION = 5000
 
 
 def parse(page: str) -> list[Event]:
@@ -25,6 +27,7 @@ def parse(page: str) -> list[Event]:
             continue
         group = ref(e.get("group"))
         venue = ref(e.get("venue"))
+        fee = e.get("feeSettings")
         going = parse_int((e.get("rsvps") or {}).get("totalCount"))
         cap = parse_int(e.get("maxTickets")) or 0
         spots = max(cap - going, 0) if cap and going is not None else None
@@ -42,7 +45,8 @@ def parse(page: str) -> list[Event]:
             venue=", ".join(x for x in [venue_name, venue.get("address") or ""] if x),
             mode=MODES.get(e.get("eventType", ""), "offline"),
             host=group.get("name") or "",
-            description=(e.get("description") or "")[:1500],
+            description=(e.get("description") or "")[:MAX_DESCRIPTION],
+            fee=format_fee(fee.get("amount"), fee.get("currency")) if isinstance(fee, dict) else "",
             spots_left=spots,
             sold_out=spots == 0,
             extra={"going": going, "capacity": cap or None},

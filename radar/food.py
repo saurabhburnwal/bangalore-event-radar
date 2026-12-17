@@ -45,7 +45,7 @@ _PAIR_BEFORE = re.compile(rf"\b{_COMPANION}\s*(?:,|and|&|\+|/)\s*$", re.I)
 _NEGATED_BEFORE = re.compile(r"\b(?:no|not|without|own|byo)\W+(?:\w+\W+){0,2}$", re.I)
 _NEGATED_AFTER = re.compile(
     r"^\W*(?:\w+\W+){0,3}?(?:not\s+(?:be\s+)?(?:provided|included|served|available)|at\s+(?:your|own)|own\s+cost"
-    r"|extra|paid|chargeable)\b",
+    r"|extra|paid|chargeable|for\s+yourself)\b",
     re.I,
 )
 _SEGMENTS = re.compile(r"[.;!?\n\r•|]+| / ")

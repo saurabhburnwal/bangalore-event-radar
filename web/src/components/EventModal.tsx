@@ -163,6 +163,12 @@ export function EventModal({
             <dt>Format</dt>
             <dd>{MODE_LABELS[ev.mode] || ev.mode || '—'}</dd>
           </div>
+          {ev.fee && (
+            <div>
+              <dt>Registration fee</dt>
+              <dd>{ev.fee === 'paid' ? 'Paid entry' : ev.fee}</dd>
+            </div>
+          )}
           {team && (
             <div>
               <dt>Team size</dt>

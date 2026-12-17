@@ -30,6 +30,7 @@ export interface EventItem {
   prize_inr: number
   ppi: boolean
   perks: string
+  fee?: string
   /** What the listing says it provides. Absent on catalogs built before this existed. */
   food_drink?: FoodDrink
   team_min: number | null
