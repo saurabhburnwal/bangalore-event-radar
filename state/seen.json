@@ -5558,12 +5558,13 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "tech event in Bangalore"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "start": "2026-12-19T07:30:00+00:00",
    "summary": "Bhishmaraj and I ran an AI safety meetup at the EA Summit recently and some really interesting discussions came out of it. We're running a version of that meetup again this Saturday. We'll split into smaller groups based on what people are interested in discussing, with a few…",
@@ -9262,16 +9263,65 @@
    ],
    "url": "https://www.meetup.com/ksug-in/events/316324557/"
   },
+  "meetup:316428283": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "Chennai Artificial Intelligence Meetup Group",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "meetup:316428283"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-22T12:30:00+05:30",
+   "summary": "Join us for a hands-on workshop to elevate your software development practice using Spec Coding & Agentic Engineering. **Please note that only those who complete the payment through Luma would be considered as confirmed registrations.** **Link to the Luma page…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Beyond Vibe Coding: Hands-on Workshop on Spec Coding & Agentic Engineering",
+   "topics": [
+    "AI & Agents",
+    "Fintech",
+    "Web & Mobile",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/chennai-artificial-intelligence-meetup-group/events/316428283/"
+  },
   "meetup:316455880": {
    "alerted": false,
    "category": "Online events",
    "end": null,
+   "fee": "",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-14",
+   "food_drink": "",
    "host": "Indo-Japan Kai",
    "kind": "",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-18",
    "listing_ids": [
     "meetup:316455880"
    ],
@@ -9280,7 +9330,6 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-17T20:01:49.985743+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -9513,6 +9562,7 @@
     "mode": "offline",
     "venue": "Zieers Systems Pvt Ltd, KLP Arcade, 5BC-938, 2nd Cross Rd, Babusabpalya, Hennur Gardens, Bengaluru, Karnataka 560113, India"
    },
+   "missing_checked": "2026-12-17T20:31:29.302465+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -9555,6 +9605,7 @@
     "mode": "offline",
     "venue": "DevOn Software, 2A, Embassy Tech Village Rd, Devarabisanahalli, Bengaluru, Karnataka 560103, India"
    },
+   "missing_checked": "2026-12-17T20:31:29.302465+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -9681,6 +9732,7 @@
     "mode": "offline",
     "venue": "Prestige Ferns Galaxy, 18, Bellandur Gate Rd"
    },
+   "missing_checked": "2026-12-17T20:31:29.302465+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -10448,6 +10500,52 @@
     "Design & Product"
    ],
    "url": "https://www.meetup.com/data-ai-forum/events/317669016/"
+  },
+  "meetup:317699470": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "Manifold AI Learning Meetup Group",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "meetup:317699470"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-23T20:00:00+05:30",
+   "summary": "Claude Code Skills, Hooks & CLAUDE.md: Build Repeatable Workflows, Live Free live workshop · Wednesday, 23 December 2026 · 8–9:30 PM IST Reserve your free place and receive the right session access…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Claude Code Skills, Hooks & CLAUDE.md: Build Repeatable Workflows, Live",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/manifold-ai-learning-meetup-group/events/317699470/"
   },
   "meetup:317733077": {
    "alerted": false,
@@ -11556,6 +11654,7 @@
     "mode": "online",
     "venue": ""
    },
+   "missing_checked": "2026-12-17T20:31:29.302465+00:00",
    "queued": true,
    "reg_deadline": "2026-12-01T00:01:00+05:30",
    "source": "unstop",
@@ -11658,6 +11757,7 @@
     "mode": "hybrid",
     "venue": "Parul University"
    },
+   "missing_checked": "2026-12-17T20:31:29.302465+00:00",
    "org": "Parul University (PU), Vadodara",
    "perks": "Trophy + Certificate of Appreciation",
    "ppi": false,
@@ -20040,6 +20140,7 @@
   "beyond limits 2027|2027-02-01": "unstop:1844080",
   "beyond limits 2027|2027-04-24": "unstop:1844080",
   "beyond vibe checks hands on workshop on evaluating llm apps rag agents|2026-12-12": "meetup:317510480",
+  "beyond vibe coding hands on workshop on spec coding agentic engineering|2026-12-22": "meetup:316428283",
   "bharat academix global innovatex 2027|2027-01-03": "unstop:1826250",
   "big o battle|2027-02-25": "unstop:1854313",
   "bio ai field building meetup 1|2026-12-12": "luma:evt-GlWfbHy8VIlG0UD",
@@ -20086,6 +20187,7 @@
   "chaiandcode hackathon|2027-01-19": "unstop:1849847",
   "circuitx|2026-12-20": "unstop:1811526",
   "claude build challenge 2026|2026-12-25": "unstop:1821912",
+  "claude code skills hooks claude md build repeatable workflows live|2026-12-23": "meetup:317699470",
   "claude everyone|2026-12-19": "luma:evt-UAuXgaptoqYGH8G",
   "clone hackathon|2027-01-06": "unstop:1838869",
   "cloud kickoff|2026-12-14": "meetup:317802901",
@@ -20501,8 +20603,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-17T20:01:49+00:00",
-  "last_usable": "2026-12-17T20:01:49+00:00",
+  "last_attempt": "2026-12-17T20:31:29+00:00",
+  "last_usable": "2026-12-17T20:31:29+00:00",
   "polls": [
    "2026-12-10T04:31:36+00:00",
    "2026-12-10T18:47:14+00:00",
@@ -20570,87 +20672,88 @@
    "2026-12-17T19:11:04+00:00",
    "2026-12-17T19:21:14+00:00",
    "2026-12-17T19:31:23+00:00",
-   "2026-12-17T20:01:49+00:00"
+   "2026-12-17T20:01:49+00:00",
+   "2026-12-17T20:31:29+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-17T20:01:49+00:00",
+    "last_usable": "2026-12-17T20:31:29+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-17T20:01:49+00:00",
+    "last_usable": "2026-12-17T20:31:29+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-17T20:01:49+00:00",
+    "last_usable": "2026-12-17T20:31:29+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-17T20:01:49+00:00",
+    "last_usable": "2026-12-17T20:31:29+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-17T20:01:49+00:00",
+    "last_usable": "2026-12-17T20:31:29+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-17T20:01:49+00:00",
+    "last_usable": "2026-12-17T20:31:29+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-17T20:01:49+00:00",
+    "last_usable": "2026-12-17T20:31:29+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-17T20:01:49+00:00",
+    "last_usable": "2026-12-17T20:31:29+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-17T20:01:49+00:00",
+    "last_usable": "2026-12-17T20:31:29+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-17T20:01:49+00:00",
+    "last_usable": "2026-12-17T20:31:29+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-17T20:01:49+00:00",
+    "last_usable": "2026-12-17T20:31:29+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 18,
-    "last_usable": "2026-12-17T20:01:49+00:00",
+    "events": 20,
+    "last_usable": "2026-12-17T20:31:29+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-17T20:01:49+00:00",
+    "last_usable": "2026-12-17T20:31:29+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-17T20:01:49+00:00",
+    "last_usable": "2026-12-17T20:31:29+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-17T20:01:49+00:00",
+    "last_usable": "2026-12-17T20:31:29+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 243,
-    "last_usable": "2026-12-17T20:01:49+00:00",
+    "last_usable": "2026-12-17T20:31:29+00:00",
     "outcome": "complete"
    }
   },
@@ -24793,6 +24896,36 @@
    "when": "2026-12-20T10:30:00+00:00",
    "when_label": "Sun 20 Dec · 16:00 IST",
    "where": "HAL 2nd Stage, Bengaluru"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:316428283",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "Beyond Vibe Coding: Hands-on Workshop on Spec Coding & Agentic Engineering",
+   "url": "https://www.meetup.com/chennai-artificial-intelligence-meetup-group/events/316428283/",
+   "when": "2026-12-22T12:30:00+05:30",
+   "when_label": "Tue 22 Dec · 12:30 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317699470",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "Claude Code Skills, Hooks & CLAUDE.md: Build Repeatable Workflows, Live",
+   "url": "https://www.meetup.com/manifold-ai-learning-meetup-group/events/317699470/",
+   "when": "2026-12-23T20:00:00+05:30",
+   "when_label": "Wed 23 Dec · 20:00 IST",
+   "where": "Online"
   }
  ],
  "reminders": {},

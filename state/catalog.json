@@ -14237,12 +14237,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -15748,6 +15749,52 @@
    "archived": false,
    "area": "",
    "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "Chennai Artificial Intelligence Meetup Group",
+   "id": "meetup:316428283",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-22T12:30:00+05:30",
+   "summary": "Join us for a hands-on workshop to elevate your software development practice using Spec Coding & Agentic Engineering. **Please note that only those who complete the payment through Luma would be considered as confirmed registrations.** **Link to the Luma page…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Beyond Vibe Coding: Hands-on Workshop on Spec Coding & Agentic Engineering",
+   "topics": [
+    "AI & Agents",
+    "Fintech",
+    "Web & Mobile",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/chennai-artificial-intelligence-meetup-group/events/316428283/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
    "city": "Bhilai",
    "end": "2027-02-06T16:00:00+05:30",
    "fee": "₹299",
@@ -16096,6 +16143,51 @@
    "url": "https://www.meetup.com/unite-build-xplore-u-b-x/events/317352878/",
    "venue": "Zieers Systems Pvt Ltd, KLP Arcade, 5BC-938, 2nd Cross Rd, Babusabpalya, Hennur Gardens, Bengaluru, Karnataka 560113, India",
    "where": "Zieers Systems Pvt Ltd, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "Manifold AI Learning Meetup Group",
+   "id": "meetup:317699470",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-23T20:00:00+05:30",
+   "summary": "Claude Code Skills, Hooks & CLAUDE.md: Build Repeatable Workflows, Live Free live workshop · Wednesday, 23 December 2026 · 8–9:30 PM IST Reserve your free place and receive the right session access…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Claude Code Skills, Hooks & CLAUDE.md: Build Repeatable Workflows, Live",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/manifold-ai-learning-meetup-group/events/317699470/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -21642,14 +21734,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-17T20:01:49+00:00",
+ "last_usable": "2026-12-17T20:31:29+00:00",
  "stats": {
-  "active_events": 270,
+  "active_events": 272,
   "avg_prize_inr": 321246,
   "hackathons": 194,
   "office_visits": 5,
-  "organizers": 200,
-  "total_events": 494,
+  "organizers": 202,
+  "total_events": 496,
   "total_prize_inr": 32124672
  },
  "usd_inr": 88,
