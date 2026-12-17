@@ -1,5 +1,6 @@
 {
  "cache": {
+  "devevents": {},
   "devfolio": {
    "chiangmai": {
     "city": "",
@@ -280,12 +281,15 @@
   "fossunited": {},
   "gdg": {},
   "googlealerts": {},
+  "hack2skill": {},
   "hackbriven": {},
   "hackerearth": {},
   "hasgeek": {},
   "luma": {},
   "meetup": {},
+  "mlh": {},
   "reliefweb": {},
+  "reskilll": {},
   "unstop": {
    "1742226": {
     "rounds": "Online Prelims (online) → Finale (in person)",
@@ -1070,6 +1074,89 @@
   ]
  },
  "events": {
+  "devevents:inceptrix-3-0-qfewxceh": {
+   "alerted": false,
+   "category": "Hackathons",
+   "end": "2026-12-25T00:00:00+05:30",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "",
+   "kind": "hackathon",
+   "last_seen": "2026-12-17",
+   "listing_ids": [
+    "devevents:inceptrix-3-0-qfewxceh"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devevents",
+   "start": "2026-11-06T00:00:00+05:30",
+   "summary": "Tech hackathon in Bengaluru, India",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Inceptrix 3.0",
+   "topics": [],
+   "url": "https://dev.events/conferences/inceptrix-3-0-qfewxceh"
+  },
+  "devevents:zero-to-rust-a-practical-kickoff-for-developers-317773395": {
+   "alerted": false,
+   "category": "Big-tech & networking",
+   "end": "2027-01-24T00:00:00+05:30",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "",
+   "kind": "",
+   "last_seen": "2026-12-17",
+   "listing_ids": [
+    "devevents:zero-to-rust-a-practical-kickoff-for-developers-317773395"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "devevents",
+   "start": "2027-01-23T00:00:00+05:30",
+   "summary": "Rust meetup in Bengaluru, India",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Zero to Rust: A Practical Kickoff for Developers",
+   "topics": [],
+   "url": "https://dev.events/conferences/zero-to-rust-a-practical-kickoff-for-developers-317773395"
+  },
   "devfolio:hackerzember": {
    "alerted": false,
    "category": "Online events",
@@ -3411,6 +3498,49 @@
    ],
    "url": "https://fossunited.org/events/timeline"
   },
+  "hack2skill:agentic-architect-accelerator-in": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-17",
+   "host": "",
+   "kind": "hackathon",
+   "last_seen": "2026-12-17",
+   "listing_ids": [
+    "hack2skill:agentic-architect-accelerator-in"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2027-01-31T13:02:00+00:00",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "hack2skill",
+   "start": null,
+   "summary": "",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Agentic Architect Accelerator India",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://hack2skill.com/event/agentic-architect-accelerator-in"
+  },
   "hackbriven:cyber-security-workshop7c7cf445": {
    "alerted": false,
    "category": "Online events",
@@ -4042,7 +4172,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -4352,7 +4482,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (4 spots left)"
+    "filling fast (2 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7252,12 +7382,13 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "organised by NVIDIA"
+    "organised by NVIDIA",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 125.0,
-   "sold_out": false,
+   "score": 130.0,
+   "sold_out": true,
    "source": "luma",
    "start": "2027-01-13T03:00:00+00:00",
    "summary": "",
@@ -8858,6 +8989,7 @@
    "kind": "",
    "last_seen": "2026-12-17",
    "listing_ids": [
+    "devevents:platform-engineering-and-ai-infrastructures-317302507",
     "meetup:317302507"
    ],
    "location": {
@@ -10261,6 +10393,7 @@
    "kind": "",
    "last_seen": "2026-12-17",
    "listing_ids": [
+    "devevents:the-builders-day-out-317809375",
     "luma:evt-PhNwqnPA8UrRrS9",
     "meetup:317809375",
     "meetup:317821749"
@@ -19090,6 +19223,59 @@
     "Open Source"
    ],
    "url": "https://unstop.com/hackathons/hack-devengers-30-drvirendra-swarup-institute-of-computer-studies-1869532"
+  },
+  "unstop:1870113": {
+   "alerted": true,
+   "category": "Online events",
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1870113",
+     "value": "2027-01-17T04:30:39+00:00"
+    },
+    "listing": "unstop:1870113"
+   },
+   "end": "2027-01-27T10:21:30+05:30",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "BuildX",
+   "kind": "hackathon",
+   "last_seen": "2026-12-17",
+   "listing_ids": [
+    "unstop:1870113"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "BuildX",
+   "perks": "10,000 Rs Prize Pool | Paid Internship opportunities / 5,000Rs Prize Pool | Paid Internship opportunities / Domain | Verified Certificate | 700$ credits / 15,000 Rs Prize Pool | Paid Internship opportunities",
+   "ppi": true,
+   "prize_inr": 0,
+   "queued": false,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-01-17T10:00:39+05:30",
+   "rounds": "Process Register for the event, join the official communication group and complete every announced round. Qualified participants will receive the instructions and submission details for the next stage.",
+   "score": 110.0,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "Benefits and Opportunities: Top three teams: Paid internship opportunities Top three teams : Incubation Opportunity Top three teams Prize Pool: 30,000 Rs Every participant: One complimentary omain Every eligible participant: Verifiable digital certificate Every participant…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "BuildWithPrompts Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/buildwithprompts-hackathon-buildx-1870113"
   }
  },
  "fps": {
@@ -19102,6 +19288,7 @@
   "adaption dataset challenge|2026-12-15": "unstop:1799281",
   "aethos day zero|2027-02-04": "unstop:1730263",
   "agentic ai hackathon|2026-12-27": "unstop:1867330",
+  "agentic architect accelerator india|": "hack2skill:agentic-architect-accelerator-in",
   "agentic product hackathon|2026-12-27": "unstop:1867451",
   "agentra 2k26|2026-12-04": "devpost:31641",
   "agents after hours exclusive dinner ai leaders|2026-12-16": "luma:evt-qi69ewSERIoEnqi",
@@ -19188,6 +19375,7 @@
   "buildfest 2026 national student hackathon|2026-12-28": "unstop:1814814",
   "building global healthcare company roundtable rapidclaims spry confido|2026-12-11": "luma:evt-rlj4E8D9GhrBzJQ",
   "buildwithbold india 2026 national hackathon|2027-01-07": "unstop:1832178",
+  "buildwithprompts hackathon|2027-01-27": "unstop:1870113",
   "bulls bears finance game theory competition|2027-02-14": "unstop:1837310",
   "bytebound ai mystery coding challenge|2026-12-14": "luma:evt-fEdSIIgQNy6fqWB",
   "caelora gathering|2026-12-22": "meetup:317771810",
@@ -19378,6 +19566,7 @@
   "iit bombay founders mixer|2026-12-16": "luma:evt-8uhJfmyLvtqb6SL",
   "ijk person meet dec 2026 indo japan kai|2026-12-13": "meetup:317283095",
   "inceptrix 3 0|2026-11-05": "devpost:32017",
+  "inceptrix 3 0|2026-11-06": "devevents:inceptrix-3-0-qfewxceh",
   "inceptrix 3 0|2027-02-20": "unstop:1794479",
   "incursion 2027 24 hour national level hackathon|2027-01-31": "unstop:1806016",
   "india ai open 2026 free ai talent contest students engineers|2026-12-26": "unstop:1820502",
@@ -19597,11 +19786,13 @@
   "z kei jam|2026-12-24": "unstop:1865177",
   "zenith 2k26|2026-12-13": "unstop:1826211",
   "zero g hacks free 72 hour online 3d cad slicer hackathon|2026-12-15": "unstop:1837449",
+  "zero to rust practical kickoff developers|2027-01-23": "devevents:zero-to-rust-a-practical-kickoff-for-developers-317773395",
   "zyrelyx global ai hackathon|2026-12-01": "devpost:32231"
  },
+ "gigs": {},
  "health": {
-  "last_attempt": "2026-12-17T10:22:08+00:00",
-  "last_usable": "2026-12-17T10:22:08+00:00",
+  "last_attempt": "2026-12-17T11:11:00+00:00",
+  "last_usable": "2026-12-17T11:11:00+00:00",
   "polls": [
    "2026-12-09T13:32:44+00:00",
    "2026-12-09T17:13:43+00:00",
@@ -19626,9 +19817,15 @@
    "2026-12-16T22:35:20+00:00",
    "2026-12-17T02:50:21+00:00",
    "2026-12-17T08:58:44+00:00",
-   "2026-12-17T10:22:08+00:00"
+   "2026-12-17T10:22:08+00:00",
+   "2026-12-17T11:11:00+00:00"
   ],
   "sources": {
+   "devevents": {
+    "events": 4,
+    "last_usable": "2026-12-17T11:11:00+00:00",
+    "outcome": "complete"
+   },
    "devfolio": {
     "events": 0,
     "last_usable": "2026-12-17T08:58:44+00:00",
@@ -19636,57 +19833,72 @@
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-17T10:22:08+00:00",
+    "last_usable": "2026-12-17T11:11:00+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-17T10:22:08+00:00",
+    "last_usable": "2026-12-17T11:11:00+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-17T10:22:08+00:00",
+    "last_usable": "2026-12-17T11:11:00+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
-    "events": 0,
-    "last_usable": "2026-12-17T10:22:08+00:00",
+    "events": 1,
+    "last_usable": "2026-12-17T11:11:00+00:00",
+    "outcome": "complete"
+   },
+   "hack2skill": {
+    "events": 4,
+    "last_usable": "2026-12-17T11:11:00+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-17T10:22:08+00:00",
+    "last_usable": "2026-12-17T11:11:00+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 2,
-    "last_usable": "2026-12-17T10:22:08+00:00",
+    "last_usable": "2026-12-17T11:11:00+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-17T10:22:08+00:00",
+    "last_usable": "2026-12-17T11:11:00+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-17T10:22:08+00:00",
+    "last_usable": "2026-12-17T11:11:00+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-17T10:22:08+00:00",
+    "last_usable": "2026-12-17T11:11:00+00:00",
+    "outcome": "complete"
+   },
+   "mlh": {
+    "events": 3,
+    "last_usable": "2026-12-17T11:11:00+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-17T10:22:08+00:00",
+    "last_usable": "2026-12-17T11:11:00+00:00",
+    "outcome": "complete"
+   },
+   "reskilll": {
+    "events": 2,
+    "last_usable": "2026-12-17T11:11:00+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 240,
-    "last_usable": "2026-12-17T10:22:08+00:00",
+    "events": 241,
+    "last_usable": "2026-12-17T11:11:00+00:00",
     "outcome": "complete"
    }
   },
@@ -23223,12 +23435,63 @@
    "when": "2026-12-20T08:00:00+05:30",
    "when_label": "apply by Sat 19 Dec · 00:00 IST",
    "where": "Online"
+  },
+  {
+   "category": "Hackathons",
+   "id": "devevents:inceptrix-3-0-qfewxceh",
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "score": 10.0,
+   "source": "devevents",
+   "title": "Inceptrix 3.0",
+   "url": "https://dev.events/conferences/inceptrix-3-0-qfewxceh",
+   "when": "2026-11-06T00:00:00+05:30",
+   "when_label": "Fri 6 Nov",
+   "where": "Bengaluru"
+  },
+  {
+   "category": "Big-tech & networking",
+   "id": "devevents:zero-to-rust-a-practical-kickoff-for-developers-317773395",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "devevents",
+   "title": "Zero to Rust: A Practical Kickoff for Developers",
+   "url": "https://dev.events/conferences/zero-to-rust-a-practical-kickoff-for-developers-317773395",
+   "when": "2027-01-23T00:00:00+05:30",
+   "when_label": "Sat 23 Jan",
+   "where": "Bengaluru"
+  },
+  {
+   "category": "Online events",
+   "id": "hack2skill:agentic-architect-accelerator-in",
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2027-01-31T13:02:00+00:00",
+   "score": 10.0,
+   "source": "hack2skill",
+   "title": "Agentic Architect Accelerator India",
+   "url": "https://hack2skill.com/event/agentic-architect-accelerator-in",
+   "when": null,
+   "when_label": "apply by Sun 31 Jan · 18:32 IST",
+   "where": "Online"
   }
  ],
  "reminders": {},
  "sources": {
+  "devevents": {
+   "fails": 0,
+   "warned": false
+  },
   "devfolio": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "HTTP 403",
    "warned": false
   },
@@ -23245,6 +23508,10 @@
    "warned": false
   },
   "googlealerts": {
+   "fails": 0,
+   "warned": false
+  },
+  "hack2skill": {
    "fails": 0,
    "warned": false
   },
@@ -23268,7 +23535,15 @@
    "fails": 0,
    "warned": false
   },
+  "mlh": {
+   "fails": 0,
+   "warned": false
+  },
   "reliefweb": {
+   "fails": 0,
+   "warned": false
+  },
+  "reskilll": {
    "fails": 0,
    "warned": false
   },

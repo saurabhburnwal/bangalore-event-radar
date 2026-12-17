@@ -150,6 +150,47 @@
   {
    "archived": false,
    "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-25T00:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "",
+   "id": "devevents:inceptrix-3-0-qfewxceh",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devevents",
+   "sources": [
+    "devevents"
+   ],
+   "start": "2026-11-06T00:00:00+05:30",
+   "summary": "Tech hackathon in Bengaluru, India",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Inceptrix 3.0",
+   "topics": [],
+   "url": "https://dev.events/conferences/inceptrix-3-0-qfewxceh",
+   "venue": "",
+   "where": "Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-17T17:30:00+00:00",
@@ -12585,7 +12626,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13321,6 +13362,7 @@
    "sold_out": false,
    "source": "meetup",
    "sources": [
+    "devevents",
     "meetup"
    ],
    "start": "2026-12-19T10:00:00+05:30",
@@ -13866,7 +13908,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (4 spots left)"
+    "filling fast (2 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -16293,6 +16335,7 @@
    "sold_out": false,
    "source": "luma",
    "sources": [
+    "devevents",
     "luma",
     "meetup"
    ],
@@ -19027,12 +19070,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "organised by NVIDIA"
+    "organised by NVIDIA",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 125.0,
-   "sold_out": false,
+   "score": 130.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -19216,6 +19260,51 @@
     "Web & Mobile"
    ],
    "url": "https://unstop.com/hackathons/opencode-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1811349",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-27T10:21:30+05:30",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "BuildX",
+   "id": "unstop:1870113",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "BuildX",
+   "perks": "10,000 Rs Prize Pool | Paid Internship opportunities / 5,000Rs Prize Pool | Paid Internship opportunities / Domain | Verified Certificate | 700$ credits / 15,000 Rs Prize Pool | Paid Internship opportunities",
+   "ppi": true,
+   "prize_inr": 0,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-01-17T10:00:39+05:30",
+   "rounds": "Process Register for the event, join the official communication group and complete every announced round. Qualified participants will receive the instructions and submission details for the next stage.",
+   "score": 110.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Benefits and Opportunities: Top three teams: Paid internship opportunities Top three teams : Incubation Opportunity Top three teams Prize Pool: 30,000 Rs Every participant: One complimentary omain Every eligible participant: Verifiable digital certificate Every participant…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "BuildWithPrompts Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/buildwithprompts-hackathon-buildx-1870113",
    "venue": "",
    "where": "Online"
   },
@@ -19473,6 +19562,46 @@
    "topics": [],
    "url": "https://hasgeek.com/rustbangalore/january-2027-rustacean-meetup/",
    "venue": "Bengaluru",
+   "where": "Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2027-01-24T00:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "",
+   "id": "devevents:zero-to-rust-a-practical-kickoff-for-developers-317773395",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "devevents",
+   "sources": [
+    "devevents"
+   ],
+   "start": "2027-01-23T00:00:00+05:30",
+   "summary": "Rust meetup in Bengaluru, India",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Zero to Rust: A Practical Kickoff for Developers",
+   "topics": [],
+   "url": "https://dev.events/conferences/zero-to-rust-a-practical-kickoff-for-developers-317773395",
+   "venue": "",
    "where": "Bengaluru"
   },
   {
@@ -19870,6 +19999,49 @@
     "Startups & Founders"
    ],
    "url": "https://unstop.com/hackathons/nurn-2026-national-innovation-technology-challenge-pranveer-singh-institute-of-technology-psit-kanpur-1817757",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "",
+   "id": "hack2skill:agentic-architect-accelerator-in",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2027-01-31T13:02:00+00:00",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "hack2skill",
+   "sources": [
+    "hack2skill"
+   ],
+   "start": null,
+   "summary": "",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Agentic Architect Accelerator India",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://hack2skill.com/event/agentic-architect-accelerator-in",
    "venue": "",
    "where": "Online"
   },
@@ -20534,14 +20706,15 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-17T10:22:08+00:00",
+ "gigs": [],
+ "last_usable": "2026-12-17T11:11:00+00:00",
  "stats": {
-  "active_events": 262,
+  "active_events": 266,
   "avg_prize_inr": 318713,
-  "hackathons": 188,
+  "hackathons": 191,
   "office_visits": 6,
   "organizers": 197,
-  "total_events": 480,
+  "total_events": 484,
   "total_prize_inr": 31552672
  },
  "usd_inr": 88,
