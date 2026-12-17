@@ -12966,7 +12966,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (6 spots left)"
+    "filling fast (1 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -16700,6 +16700,49 @@
    "archived": false,
    "area": "",
    "category": "Online events",
+   "city": "Bhubaneswar",
+   "end": "2027-02-06T16:00:13+05:30",
+   "filling": false,
+   "first_seen": "2026-11-30",
+   "food_drink": "",
+   "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
+   "id": "unstop:1831394",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 50000,
+   "reasons": [
+    "hackathon, ₹50,000 prizes",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-27T23:59:17+05:30",
+   "rounds": "Craft N Code – Punjab State Qualifier This State Round is exclusively for students studying in colleges across Punjab. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Punjab State Qualifier , organized by IIIT Bhubaneswar in collaboration with NIT Jalandhar . This qualifier provides an opportunity for Punjab's talented student innovators to showcase their skills and compete for a chance to advance to the Craft N Code National Hackathon , hosted by IIIT Bh",
+   "score": 12.5,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Craft N Code – Punjab State Qualifier This State Round is exclusively for students studying in colleges across Punjab. Please register only if your institution is located in Punjab. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Punjab…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "DIGEST",
+   "title": "Craft N Code (Punjab)",
+   "topics": [
+    "Climate & Health"
+   ],
+   "url": "https://unstop.com/hackathons/craft-n-code-punjab-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1831394",
+   "venue": "IIIT Bhubaneswar",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
    "city": "",
    "end": "2026-12-27T23:59:55+05:30",
    "filling": false,
@@ -16874,49 +16917,6 @@
    ],
    "url": "https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178",
    "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "Bhubaneswar",
-   "end": "2027-02-06T16:00:13+05:30",
-   "filling": false,
-   "first_seen": "2026-11-30",
-   "food_drink": "",
-   "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
-   "id": "unstop:1831394",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 50000,
-   "reasons": [
-    "hackathon, ₹50,000 prizes",
-    "team 2–4"
-   ],
-   "reg_deadline": "2026-12-28T23:59:17+05:30",
-   "rounds": "Craft N Code – Punjab State Qualifier This State Round is exclusively for students studying in colleges across Punjab. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Punjab State Qualifier , organized by IIIT Bhubaneswar in collaboration with NIT Jalandhar . This qualifier provides an opportunity for Punjab's talented student innovators to showcase their skills and compete for a chance to advance to the Craft N Code National Hackathon , hosted by IIIT Bh",
-   "score": 12.5,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Craft N Code – Punjab State Qualifier This State Round is exclusively for students studying in colleges across Punjab. Please register only if your institution is located in Punjab. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Punjab…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "DIGEST",
-   "title": "Craft N Code (Punjab)",
-   "topics": [
-    "Climate & Health"
-   ],
-   "url": "https://unstop.com/hackathons/craft-n-code-punjab-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1831394",
-   "venue": "IIIT Bhubaneswar",
    "where": "Online"
   },
   {
@@ -19420,7 +19420,7 @@
     "unstop"
    ],
    "start": null,
-   "summary": "Benefits and Opportunities: Top three teams: Paid internship opportunities Top three teams : Incubation Opportunity Top three teams Prize Pool: 30,000 Rs Every participant: One complimentary omain Every eligible participant: Verifiable digital certificate Every participant…",
+   "summary": "Join group to receive all information : https://chat.whatsapp.com/EzhUdLVpu9p0jj6mXDqURN Benefits and Opportunities: Top three teams: Paid internship opportunities Top three teams : Incubation Opportunity Top three teams Prize Pool: 30,000 Rs Every participant: One…",
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
@@ -20878,7 +20878,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-17T13:10:54+00:00",
+ "last_usable": "2026-12-17T13:21:26+00:00",
  "stats": {
   "active_events": 268,
   "avg_prize_inr": 318713,
