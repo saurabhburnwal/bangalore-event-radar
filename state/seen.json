@@ -10237,7 +10237,7 @@
   },
   "meetup:317809375": {
    "alerted": true,
-   "category": "Big-tech & networking",
+   "category": "Office visits",
    "correction_baseline": {
     "listing": "luma:evt-PhNwqnPA8UrRrS9",
     "venue": {
@@ -10245,12 +10245,12 @@
      "value": "Cubbon Park Gate 1"
     }
    },
-   "end": null,
+   "end": "2026-12-26T05:00:00+00:00",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-13",
    "food_drink": "",
-   "host": "AWS User Group-Bengaluru",
+   "host": "AWS UG BLR meet-ups",
    "kind": "",
    "last_seen": "2026-12-17",
    "listing_ids": [
@@ -10262,31 +10262,36 @@
    "location": {
     "city": "Bengaluru",
     "mode": "offline",
-    "venue": "Cubbon Park Gate 1, XH9Q+8G7, Dr Ambedkar Rd, Nunegundlapalli, Sampangi Rama Nagara, Bengaluru, Karnataka 560001, India"
+    "venue": "Cubbon Park Gate 1"
    },
-   "org": "",
+   "office": {
+    "when_label": "Sat 26 Dec · 08:00 IST",
+    "where": "Cubbon Park Gate 1, Bengaluru",
+    "why": "organised by AWS"
+   },
+   "org": "AWS UG BLR meet-ups, Avinash Shashikant Dalvi, Omshree Butani, Smile Gupta, Jones Zachariah Noel 🥑, Ayyanar Jeyakrishnan, Bhuvaneswari Subramani",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "tech event in Bangalore"
+    "organised by AWS"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 125.0,
    "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-26T08:00:00+05:30",
+   "source": "luma",
+   "start": "2026-12-26T02:30:00+00:00",
    "summary": "Let's take a break from our screens and spend a fun morning outdoors! 🌿 As we get ready to welcome 2027, **AWS User Group Bangalore** and **JS Lovers Bangalore** are coming together for a different kind of community meetup - **The Builders' Day Out!** This time, we're swapping…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "The Builders' Day Out 🍃",
    "topics": [
     "Cloud & DevOps"
    ],
-   "url": "https://www.meetup.com/awsugblr/events/317821749/"
+   "url": "https://luma.com/6bm9qxrq"
   },
   "meetup:317820228": {
    "alerted": false,
@@ -14707,7 +14712,7 @@
     "team 2–4"
    ],
    "reg_deadline": "2026-12-27T23:59:17+05:30",
-   "rounds": "Craft N Code – Punjab State Qualifier This State Round is exclusively for students studying in colleges across Punjab. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Punjab State Qualifier , organized by IIIT Bhubaneswar in collaboration with NIT Jalandhar . This qualifier provides an opportunity for Punjab's talented student innovators to showcase their skills and compete for a chance to advance to the Craft N Code National Hackathon , hosted by IIIT Bh",
+   "rounds": "Craft N Code – Punjab State Qualifier This State Round is exclusively for students studying in colleges across Punjab. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Punjab State Qualifier , organized by IIIT Bhubaneswar in collaboration with NIT Jalandhar . This qualifier gives Punjab's student innovators a chance to compete and advance to the Craft N Code National Hackathon , hosted at IIIT Bhubaneswar. During the qualifier, problem statements will be ",
    "score": 12.5,
    "sold_out": false,
    "source": "unstop",
@@ -14717,9 +14722,7 @@
    "team_min": 2,
    "tier": "DIGEST",
    "title": "Craft N Code (Punjab)",
-   "topics": [
-    "Climate & Health"
-   ],
+   "topics": [],
    "url": "https://unstop.com/hackathons/craft-n-code-punjab-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1831394"
   },
   "unstop:1831784": {
@@ -19857,8 +19860,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-17T17:21:17+00:00",
-  "last_usable": "2026-12-17T17:21:17+00:00",
+  "last_attempt": "2026-12-17T17:31:34+00:00",
+  "last_usable": "2026-12-17T17:31:34+00:00",
   "polls": [
    "2026-12-10T04:31:36+00:00",
    "2026-12-10T18:47:14+00:00",
@@ -19912,87 +19915,88 @@
    "2026-12-17T16:51:13+00:00",
    "2026-12-17T17:01:39+00:00",
    "2026-12-17T17:11:33+00:00",
-   "2026-12-17T17:21:17+00:00"
+   "2026-12-17T17:21:17+00:00",
+   "2026-12-17T17:31:34+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-17T17:21:17+00:00",
+    "last_usable": "2026-12-17T17:31:34+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-17T17:21:17+00:00",
+    "last_usable": "2026-12-17T17:31:34+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-17T17:21:17+00:00",
+    "last_usable": "2026-12-17T17:31:34+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-17T17:21:17+00:00",
+    "last_usable": "2026-12-17T17:31:34+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-17T17:21:17+00:00",
+    "last_usable": "2026-12-17T17:31:34+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-17T17:21:17+00:00",
+    "last_usable": "2026-12-17T17:31:34+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-17T17:21:17+00:00",
+    "last_usable": "2026-12-17T17:31:34+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-17T17:21:17+00:00",
+    "last_usable": "2026-12-17T17:31:34+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-17T17:21:17+00:00",
+    "last_usable": "2026-12-17T17:31:34+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-17T17:21:17+00:00",
+    "last_usable": "2026-12-17T17:31:34+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-17T17:21:17+00:00",
+    "last_usable": "2026-12-17T17:31:34+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 18,
-    "last_usable": "2026-12-17T17:21:17+00:00",
+    "events": 17,
+    "last_usable": "2026-12-17T17:31:34+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-17T17:21:17+00:00",
+    "last_usable": "2026-12-17T17:31:34+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-17T17:21:17+00:00",
+    "last_usable": "2026-12-17T17:31:34+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-17T17:21:17+00:00",
+    "last_usable": "2026-12-17T17:31:34+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-17T17:21:17+00:00",
+    "last_usable": "2026-12-17T17:31:34+00:00",
     "outcome": "complete"
    }
   },

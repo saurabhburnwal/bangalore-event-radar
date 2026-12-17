@@ -16475,45 +16475,45 @@
   {
    "archived": false,
    "area": "",
-   "category": "Big-tech & networking",
+   "category": "Office visits",
    "city": "Bengaluru",
-   "end": null,
+   "end": "2026-12-26T05:00:00+00:00",
    "filling": false,
    "first_seen": "2026-12-13",
    "food_drink": "",
-   "host": "AWS User Group-Bengaluru",
+   "host": "AWS UG BLR meet-ups",
    "id": "meetup:317809375",
    "kind": "event",
    "mode": "offline",
-   "office": false,
-   "org": "",
+   "office": true,
+   "org": "AWS UG BLR meet-ups, Avinash Shashikant Dalvi, Omshree Butani, Smile Gupta, Jones Zachariah Noel 🥑, Ayyanar Jeyakrishnan, Bhuvaneswari Subramani",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore"
+    "organised by AWS"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 125.0,
    "sold_out": false,
-   "source": "meetup",
+   "source": "luma",
    "sources": [
     "devevents",
     "luma",
     "meetup"
    ],
-   "start": "2026-12-26T08:00:00+05:30",
+   "start": "2026-12-26T02:30:00+00:00",
    "summary": "Let's take a break from our screens and spend a fun morning outdoors! 🌿 As we get ready to welcome 2027, **AWS User Group Bangalore** and **JS Lovers Bangalore** are coming together for a different kind of community meetup - **The Builders' Day Out!** This time, we're swapping…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "The Builders' Day Out 🍃",
    "topics": [
     "Cloud & DevOps"
    ],
-   "url": "https://www.meetup.com/awsugblr/events/317821749/",
-   "venue": "Cubbon Park Gate 1, XH9Q+8G7, Dr Ambedkar Rd, Nunegundlapalli, Sampangi Rama Nagara, Bengaluru, Karnataka 560001, India",
+   "url": "https://luma.com/6bm9qxrq",
+   "venue": "Cubbon Park Gate 1",
    "where": "Cubbon Park Gate 1, Bengaluru"
   },
   {
@@ -16843,7 +16843,7 @@
     "team 2–4"
    ],
    "reg_deadline": "2026-12-27T23:59:17+05:30",
-   "rounds": "Craft N Code – Punjab State Qualifier This State Round is exclusively for students studying in colleges across Punjab. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Punjab State Qualifier , organized by IIIT Bhubaneswar in collaboration with NIT Jalandhar . This qualifier provides an opportunity for Punjab's talented student innovators to showcase their skills and compete for a chance to advance to the Craft N Code National Hackathon , hosted by IIIT Bh",
+   "rounds": "Craft N Code – Punjab State Qualifier This State Round is exclusively for students studying in colleges across Punjab. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Punjab State Qualifier , organized by IIIT Bhubaneswar in collaboration with NIT Jalandhar . This qualifier gives Punjab's student innovators a chance to compete and advance to the Craft N Code National Hackathon , hosted at IIIT Bhubaneswar. During the qualifier, problem statements will be ",
    "score": 12.5,
    "sold_out": false,
    "source": "unstop",
@@ -16856,9 +16856,7 @@
    "team_min": 2,
    "tier": "DIGEST",
    "title": "Craft N Code (Punjab)",
-   "topics": [
-    "Climate & Health"
-   ],
+   "topics": [],
    "url": "https://unstop.com/hackathons/craft-n-code-punjab-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1831394",
    "venue": "IIIT Bhubaneswar",
    "where": "Online"
@@ -21094,12 +21092,12 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-17T17:21:17+00:00",
+ "last_usable": "2026-12-17T17:31:34+00:00",
  "stats": {
   "active_events": 269,
   "avg_prize_inr": 318713,
   "hackathons": 194,
-  "office_visits": 5,
+  "office_visits": 6,
   "organizers": 199,
   "total_events": 493,
   "total_prize_inr": 31552672
