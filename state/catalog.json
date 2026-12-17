@@ -19054,51 +19054,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2027-01-09T17:38:39+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-17",
-   "food_drink": "",
-   "host": "WeCodeCoders",
-   "id": "unstop:1868247",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "WeCodeCoders",
-   "perks": "2000$ Prize Pool | Paid Internship Opportunity | Incubation Opportunity / 2000$ Prize Pool | Paid Internships Opportunity | Incubation Opportunity / 2000$ Prize Pool |Paid Internships Opportunity | Incubation Opportunity / .xyz Domain | Verified Certificate | 700$ credits",
-   "ppi": true,
-   "prize_inr": 0,
-   "reasons": [
-    "internship/PPO offer",
-    "team 1–4"
-   ],
-   "reg_deadline": "2027-01-07T00:00:28+05:30",
-   "rounds": "Join the group to receive information: https://chat.whatsapp.com/B6ImddJLA7L3PARlBLCbEV About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Hackathon: 8th January 2027 - 18",
-   "score": 110.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Join the group to receive information: https://chat.whatsapp.com/B6ImddJLA7L3PARlBLCbEV About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital…",
-   "team_max": 4,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "HackBeyondBorders Hackathon",
-   "topics": [
-    "AI & Agents",
-    "Design & Product"
-   ],
-   "url": "https://unstop.com/hackathons/hackbeyondborders-hackathon-wecodecoders-1868247",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": null,
@@ -20162,6 +20117,51 @@
     "Web & Mobile"
    ],
    "url": "https://unstop.com/hackathons/opencode-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1811349",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-28T09:38:28+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "WeCodeCoders",
+   "id": "unstop:1868247",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "WeCodeCoders",
+   "perks": "2000$ Prize Pool | Paid Internship Opportunity | Incubation Opportunity / 2000$ Prize Pool | Paid Internships Opportunity | Incubation Opportunity / 2000$ Prize Pool |Paid Internships Opportunity | Incubation Opportunity / .xyz Domain | Verified Certificate | 700$ credits",
+   "ppi": true,
+   "prize_inr": 0,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-01-17T00:00:28+05:30",
+   "rounds": "Join the group to receive information: https://chat.whatsapp.com/B6ImddJLA7L3PARlBLCbEV About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Mode: Completely online Team siz",
+   "score": 110.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Join the group to receive information: https://chat.whatsapp.com/B6ImddJLA7L3PARlBLCbEV About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "HackBeyondBorders Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/hackbeyondborders-hackathon-wecodecoders-1868247",
    "venue": "",
    "where": "Online"
   },
@@ -21642,7 +21642,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-17T19:31:23+00:00",
+ "last_usable": "2026-12-17T20:01:49+00:00",
  "stats": {
   "active_events": 270,
   "avg_prize_inr": 321246,

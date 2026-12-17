@@ -7344,6 +7344,7 @@
     "mode": "offline",
     "venue": "1st Block Koramangala"
    },
+   "missing_checked": "2026-12-17T20:01:49.985743+00:00",
    "org": "Tech Coach Circle, Tech Coach Circle, Vivek Ganesan, Kiran Kashyap, Kamal Raj Sekar",
    "perks": "",
    "ppi": false,
@@ -8030,6 +8031,8 @@
     "mode": "offline",
     "venue": "BHIVE Workspace MG Road"
    },
+   "missing_checked": "2026-12-17T20:01:49.985743+00:00",
+   "missing_count": 1,
    "queued": true,
    "reg_deadline": null,
    "source": "luma",
@@ -8233,6 +8236,7 @@
     "mode": "offline",
     "venue": "HSR Layout"
    },
+   "missing_checked": "2026-12-17T20:01:49.985743+00:00",
    "org": "AI Garage 🇮🇳, AI Garage, Shubham Mittal, Shipraa Shreyaa",
    "perks": "",
    "ppi": false,
@@ -8362,6 +8366,7 @@
     "mode": "offline",
     "venue": "Shanthala Nagar"
    },
+   "missing_checked": "2026-12-17T20:01:49.985743+00:00",
    "org": "staaake, staaake",
    "perks": "",
    "ppi": false,
@@ -9275,6 +9280,7 @@
     "mode": "online",
     "venue": ""
    },
+   "missing_checked": "2026-12-17T20:01:49.985743+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -19487,11 +19493,11 @@
    "correction_baseline": {
     "deadline": {
      "listing": "unstop:1868247",
-     "value": "2027-01-06T18:30:28+00:00"
+     "value": "2027-01-16T18:30:28+00:00"
     },
     "listing": "unstop:1868247"
    },
-   "end": "2027-01-09T17:38:39+05:30",
+   "end": "2027-01-28T09:38:28+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -19517,8 +19523,8 @@
     "internship/PPO offer",
     "team 1–4"
    ],
-   "reg_deadline": "2027-01-07T00:00:28+05:30",
-   "rounds": "Join the group to receive information: https://chat.whatsapp.com/B6ImddJLA7L3PARlBLCbEV About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Hackathon: 8th January 2027 - 18",
+   "reg_deadline": "2027-01-17T00:00:28+05:30",
+   "rounds": "Join the group to receive information: https://chat.whatsapp.com/B6ImddJLA7L3PARlBLCbEV About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Mode: Completely online Team siz",
    "score": 110.0,
    "sold_out": false,
    "source": "unstop",
@@ -20240,6 +20246,7 @@
   "hackastra1 0|2027-02-07": "unstop:1870235",
   "hackathon codechallenges|2026-12-23": "unstop:1850693",
   "hackbeyondborders hackathon|2027-01-09": "unstop:1868247",
+  "hackbeyondborders hackathon|2027-01-28": "unstop:1868247",
   "hackday 2 0|2026-12-20": "unstop:1773120",
   "hackday dec|2026-12-12": "unstop:1828678",
   "hackerz ember|2026-12-15": "devfolio:hackerzember",
@@ -20494,8 +20501,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-17T19:31:23+00:00",
-  "last_usable": "2026-12-17T19:31:23+00:00",
+  "last_attempt": "2026-12-17T20:01:49+00:00",
+  "last_usable": "2026-12-17T20:01:49+00:00",
   "polls": [
    "2026-12-10T04:31:36+00:00",
    "2026-12-10T18:47:14+00:00",
@@ -20562,87 +20569,88 @@
    "2026-12-17T19:01:44+00:00",
    "2026-12-17T19:11:04+00:00",
    "2026-12-17T19:21:14+00:00",
-   "2026-12-17T19:31:23+00:00"
+   "2026-12-17T19:31:23+00:00",
+   "2026-12-17T20:01:49+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-17T19:31:23+00:00",
+    "last_usable": "2026-12-17T20:01:49+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-17T19:31:23+00:00",
+    "last_usable": "2026-12-17T20:01:49+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-17T19:31:23+00:00",
+    "last_usable": "2026-12-17T20:01:49+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-17T19:31:23+00:00",
+    "last_usable": "2026-12-17T20:01:49+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-17T19:31:23+00:00",
+    "last_usable": "2026-12-17T20:01:49+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-17T19:31:23+00:00",
+    "last_usable": "2026-12-17T20:01:49+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-17T19:31:23+00:00",
+    "last_usable": "2026-12-17T20:01:49+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-17T19:31:23+00:00",
+    "last_usable": "2026-12-17T20:01:49+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-17T19:31:23+00:00",
+    "last_usable": "2026-12-17T20:01:49+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-17T19:31:23+00:00",
+    "last_usable": "2026-12-17T20:01:49+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-17T19:31:23+00:00",
+    "last_usable": "2026-12-17T20:01:49+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-17T19:31:23+00:00",
+    "last_usable": "2026-12-17T20:01:49+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-17T19:31:23+00:00",
+    "last_usable": "2026-12-17T20:01:49+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-17T19:31:23+00:00",
+    "last_usable": "2026-12-17T20:01:49+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-17T19:31:23+00:00",
+    "last_usable": "2026-12-17T20:01:49+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 243,
-    "last_usable": "2026-12-17T19:31:23+00:00",
+    "last_usable": "2026-12-17T20:01:49+00:00",
     "outcome": "complete"
    }
   },
