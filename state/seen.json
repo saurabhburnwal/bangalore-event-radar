@@ -2,6 +2,17 @@
  "cache": {
   "devevents": {},
   "devfolio": {
+   "astrathon": {
+    "city": "Hamirpur",
+    "desc": "**Beyond the Bounds of Possibility** Astrathon is a 24-hour physics-based hackathon at NIT Hamirpur, organised by Team Abraxas under Nimbus 2027. Pick a real-world problem rooted in physics and build something that works before the clock runs out. It could be a quantum simulator, a low-cost sensor, an earthquake alert system or a tool that discovers planets in telescope data. Code it, solder it, train it or simulate it. Any technology goes, as long as the physics is real. Explore four tracks: Quantum and Emerging Technologies, Cosmos: Space and Astrophysics, Energy and Earth Systems, and Open Innovation in Physics. You'll have mentors to guide you, a jury of experts to impress and a targeted prize pool of ₹1,00,000. You don't have to be a physics student to participate, and first-time hackers are more than welcome. Registration is free and open to undergraduate and postgraduate students from any institution. **See you in Hamirpur on 30–31 January 2027.**",
+    "expires": 1797556864,
+    "location": "NIT Hamirpur, NIT, Hamirpur, Himachal Pradesh, India",
+    "prize_inr": 0,
+    "rounds": "",
+    "team_max": 3,
+    "team_min": 2,
+    "v": 2
+   },
    "chiangmai": {
     "city": "",
     "desc": "ETHChiangmai & Longevity Hackathon 2026 brings together builders from Web3, AI and Longevity in Chiang Mai on December 26–27. Over two days, teams of 1–4 will build real products for real people, from stablecoin payments used by local merchants to tools that help people sleep, move and live better. Total Prize Pool: 10,000 USDT across four tracks PayFi & RWA (3,000 USDT): bring stablecoins and onchain assets into everyday life: payments, crypto cards, merchant acceptance, remittances, real-world assets, and agentic payments. Longevity (3,000 USDT): an open, product-focused track with no Web3 requirement. Build around movement, sleep, biohacking and peptides, including AI health companions. Privacy & Data Sovereignty (3,000 USDT): give people real ownership of their data through ZK, FHE, private identity, health data sovereignty and private AI. Cosmo-Localism (Bonus, 1,000 USDT): build for real users in Southeast Asia. It can be combined with any other track. AI is welcome in every track, and any tech stack is welcome. Whether you’re a developer, designer, researcher or health enthusiast, come build with a global community in one of the world’s favourite cities for digital nomads. h",
@@ -196,17 +207,6 @@
     "location": "Kolkata, West Bengal, India",
     "prize_inr": 0,
     "rounds": "The final venue details will be announced soon.",
-    "team_max": 4,
-    "team_min": 1,
-    "v": 2
-   },
-   "off-the-way": {
-    "city": "Mumbai",
-    "desc": "A two hackathon + Workshop event for youth aged 13-20 A two day workshop + Hackathon event for youth aged 13-20.The event is for beginners and newcomers to tech and loves to make stuff. Event is divided into two parts workshop and hackathon. Workshop will be conducted on the first day and the hackathon on the second.",
-    "expires": 1797541335,
-    "location": "Mumbai, Maharashtra, India",
-    "prize_inr": 0,
-    "rounds": "",
     "team_max": 4,
     "team_min": 1,
     "v": 2
@@ -1642,6 +1642,7 @@
     "mode": "online",
     "venue": ""
    },
+   "missing_checked": "2026-12-17T19:21:14.213334+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -1893,6 +1894,7 @@
     "mode": "online",
     "venue": ""
    },
+   "missing_checked": "2026-12-17T19:21:14.213334+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -2226,6 +2228,7 @@
     "mode": "online",
     "venue": ""
    },
+   "missing_checked": "2026-12-17T19:21:14.213334+00:00",
    "org": "Binnovative",
    "perks": "",
    "ppi": false,
@@ -2364,6 +2367,7 @@
     "mode": "online",
     "venue": ""
    },
+   "missing_checked": "2026-12-17T19:21:14.213334+00:00",
    "org": "Cognizant",
    "perks": "",
    "ppi": false,
@@ -2490,6 +2494,7 @@
     "mode": "online",
     "venue": ""
    },
+   "missing_checked": "2026-12-17T19:21:14.213334+00:00",
    "org": "LoveHack",
    "perks": "",
    "ppi": false,
@@ -8804,7 +8809,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (20 spots left)"
+    "filling fast (19 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20483,8 +20488,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-17T19:11:04+00:00",
-  "last_usable": "2026-12-17T19:11:04+00:00",
+  "last_attempt": "2026-12-17T19:21:14+00:00",
+  "last_usable": "2026-12-17T19:21:14+00:00",
   "polls": [
    "2026-12-10T04:31:36+00:00",
    "2026-12-10T18:47:14+00:00",
@@ -20549,87 +20554,88 @@
    "2026-12-17T18:41:12+00:00",
    "2026-12-17T18:51:12+00:00",
    "2026-12-17T19:01:44+00:00",
-   "2026-12-17T19:11:04+00:00"
+   "2026-12-17T19:11:04+00:00",
+   "2026-12-17T19:21:14+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-17T19:11:04+00:00",
+    "last_usable": "2026-12-17T19:21:14+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-17T19:11:04+00:00",
+    "last_usable": "2026-12-17T19:21:14+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-17T19:11:04+00:00",
+    "last_usable": "2026-12-17T19:21:14+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-17T19:11:04+00:00",
+    "last_usable": "2026-12-17T19:21:14+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-17T19:11:04+00:00",
+    "last_usable": "2026-12-17T19:21:14+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-17T19:11:04+00:00",
+    "last_usable": "2026-12-17T19:21:14+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-17T19:11:04+00:00",
+    "last_usable": "2026-12-17T19:21:14+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-17T19:11:04+00:00",
+    "last_usable": "2026-12-17T19:21:14+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-17T19:11:04+00:00",
+    "last_usable": "2026-12-17T19:21:14+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-17T19:11:04+00:00",
+    "last_usable": "2026-12-17T19:21:14+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-17T19:11:04+00:00",
+    "last_usable": "2026-12-17T19:21:14+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-17T19:11:04+00:00",
+    "last_usable": "2026-12-17T19:21:14+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-17T19:11:04+00:00",
+    "last_usable": "2026-12-17T19:21:14+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-17T19:11:04+00:00",
+    "last_usable": "2026-12-17T19:21:14+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-17T19:11:04+00:00",
+    "last_usable": "2026-12-17T19:21:14+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 243,
-    "last_usable": "2026-12-17T19:11:04+00:00",
+    "last_usable": "2026-12-17T19:21:14+00:00",
     "outcome": "complete"
    }
   },
