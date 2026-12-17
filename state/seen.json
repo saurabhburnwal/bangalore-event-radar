@@ -618,7 +618,7 @@
    "1817243": {
     "rounds": "Idea submission (online) → Grand finale (in person)",
     "screen": true,
-    "u": "2026-12-07T18:33:13+05:30",
+    "u": "2026-12-17T21:38:21+05:30",
     "version": 1
    },
    "1817499": {
@@ -4957,49 +4957,6 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/8cmdbayo"
-  },
-  "luma:evt-BXF7J70HpcoI1EX": {
-   "alerted": false,
-   "category": "Other events",
-   "end": "2026-12-10T16:15:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-04",
-   "host": "Voice AI Space",
-   "kind": "",
-   "last_seen": "2026-12-10",
-   "listing_ids": [
-    "luma:evt-BXF7J70HpcoI1EX"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "HAL 2nd Stage"
-   },
-   "org": "Voice AI Space, Voice AI Space Events, PRIAANSH GUPTA",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "luma",
-   "start": "2026-12-10T13:15:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Voice AI Day Bengaluru",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/voiceaiday-bengaluru"
   },
   "luma:evt-CP2qNvoFNU5p61V": {
    "alerted": false,
@@ -18456,7 +18413,7 @@
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "Organised by AltairX Tech Official Discord Community: https://discord.gg/pahks8FEW INVENTRA 2026 is a problem statement-based hackathon where participants get the opportunity to identify challenges, develop innovative solutions, and turn their ideas into functional projects.…",
+   "summary": "Organised by AltairX Tech Official Discord Community(Problem statements will be released here): https://discord.gg/pahks8FEW INVENTRA 2026 is a problem statement-based hackathon where participants get the opportunity to identify challenges, develop innovative solutions, and…",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -19910,7 +19867,6 @@
   "very merry 3d christmas|2026-12-19": "luma:evt-kpJ95M8remQw5DE",
   "visas end to end work student startup family indo japan kai dec 2026|2026-12-20": "meetup:316455880",
   "voice agent hackathon|2026-12-17": "luma:evt-3XOv6u9m2B2ONq6",
-  "voice ai day|2026-12-10": "luma:evt-BXF7J70HpcoI1EX",
   "voice ai mixer|2026-12-19": "luma:evt-lnArf4IsnCQ4OhX",
   "vytron 26 hackathon|2026-11-25": "unstop:1786652",
   "vytron 26 hackathon|2026-11-26": "unstop:1786652",
@@ -19950,8 +19906,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-17T16:11:03+00:00",
-  "last_usable": "2026-12-17T16:11:03+00:00",
+  "last_attempt": "2026-12-17T16:21:09+00:00",
+  "last_usable": "2026-12-17T16:21:09+00:00",
   "polls": [
    "2026-12-09T17:13:43+00:00",
    "2026-12-10T04:31:36+00:00",
@@ -19999,87 +19955,88 @@
    "2026-12-17T15:44:02+00:00",
    "2026-12-17T15:51:22+00:00",
    "2026-12-17T16:01:45+00:00",
-   "2026-12-17T16:11:03+00:00"
+   "2026-12-17T16:11:03+00:00",
+   "2026-12-17T16:21:09+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-17T16:11:03+00:00",
+    "last_usable": "2026-12-17T16:21:09+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-17T16:11:03+00:00",
+    "last_usable": "2026-12-17T16:21:09+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-17T16:11:03+00:00",
+    "last_usable": "2026-12-17T16:21:09+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-17T16:11:03+00:00",
+    "last_usable": "2026-12-17T16:21:09+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-17T16:11:03+00:00",
+    "last_usable": "2026-12-17T16:21:09+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-17T16:11:03+00:00",
+    "last_usable": "2026-12-17T16:21:09+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-17T16:11:03+00:00",
+    "last_usable": "2026-12-17T16:21:09+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-17T16:11:03+00:00",
+    "last_usable": "2026-12-17T16:21:09+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-17T16:11:03+00:00",
+    "last_usable": "2026-12-17T16:21:09+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-17T16:11:03+00:00",
+    "last_usable": "2026-12-17T16:21:09+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-17T16:11:03+00:00",
+    "last_usable": "2026-12-17T16:21:09+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-17T16:11:03+00:00",
+    "last_usable": "2026-12-17T16:21:09+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-17T16:11:03+00:00",
+    "last_usable": "2026-12-17T16:21:09+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-17T16:11:03+00:00",
+    "last_usable": "2026-12-17T16:21:09+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-17T16:11:03+00:00",
+    "last_usable": "2026-12-17T16:21:09+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-17T16:11:03+00:00",
+    "last_usable": "2026-12-17T16:21:09+00:00",
     "outcome": "complete"
    }
   },
@@ -20974,6 +20931,44 @@
    "start": "2026-12-01T04:00:00+00:00",
    "title": "The Web Discovery Workshop | Bangalore",
    "url": "https://luma.com/workshop-bangalore-dec-2026"
+  },
+  "luma:evt-BXF7J70HpcoI1EX": {
+   "category": "Other events",
+   "end": "2026-12-10T16:15:00+00:00",
+   "first_seen": "2026-12-04",
+   "host": "Voice AI Space",
+   "kind": "",
+   "last_seen": "2026-12-10",
+   "listing_ids": [
+    "luma:evt-BXF7J70HpcoI1EX"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "HAL 2nd Stage"
+   },
+   "org": "Voice AI Space, Voice AI Space Events, PRIAANSH GUPTA",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "luma",
+   "start": "2026-12-10T13:15:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Voice AI Day Bengaluru",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/voiceaiday-bengaluru"
   },
   "luma:evt-D0eRyZTAOgiWCuX": {
    "category": "Other events",

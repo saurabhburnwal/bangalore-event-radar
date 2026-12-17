@@ -7157,7 +7157,7 @@
    "where": "1st Sector, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -7181,7 +7181,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -14101,6 +14101,46 @@
   },
   {
    "archived": false,
+   "area": "Doopanahalli",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-19T12:30:00+00:00",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "Sarvam Guild",
+   "id": "luma:evt-1aaOEwEyCQFtRfg",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Sarvam Guild, Arnav Singla, Ansh Satwani",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T10:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Sarvam Guild : Sarvam Code",
+   "topics": [],
+   "url": "https://luma.com/ouxulji8",
+   "venue": "Doopanahalli",
+   "where": "Doopanahalli, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "HSR Layout",
    "category": "Other events",
    "city": "Bengaluru",
@@ -14140,46 +14180,6 @@
    "url": "https://luma.com/tpvbpmjx",
    "venue": "HSR Layout",
    "where": "HSR Layout, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "Doopanahalli",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-19T12:30:00+00:00",
-   "filling": false,
-   "first_seen": "2026-12-17",
-   "food_drink": "",
-   "host": "Sarvam Guild",
-   "id": "luma:evt-1aaOEwEyCQFtRfg",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Sarvam Guild, Arnav Singla, Ansh Satwani",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T10:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Sarvam Guild : Sarvam Code",
-   "topics": [],
-   "url": "https://luma.com/ouxulji8",
-   "venue": "Doopanahalli",
-   "where": "Doopanahalli, Bengaluru"
   },
   {
    "archived": false,
@@ -15624,7 +15624,7 @@
     "unstop"
    ],
    "start": null,
-   "summary": "Organised by AltairX Tech Official Discord Community: https://discord.gg/pahks8FEW INVENTRA 2026 is a problem statement-based hackathon where participants get the opportunity to identify challenges, develop innovative solutions, and turn their ideas into functional projects.…",
+   "summary": "Organised by AltairX Tech Official Discord Community(Problem statements will be released here): https://discord.gg/pahks8FEW INVENTRA 2026 is a problem statement-based hackathon where participants get the opportunity to identify challenges, develop innovative solutions, and…",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -21094,7 +21094,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-17T16:11:03+00:00",
+ "last_usable": "2026-12-17T16:21:09+00:00",
  "stats": {
   "active_events": 269,
   "avg_prize_inr": 318713,
