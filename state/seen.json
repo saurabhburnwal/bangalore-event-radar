@@ -3976,6 +3976,46 @@
    ],
    "url": "https://luma.com/232qy3xn"
   },
+  "luma:evt-1aaOEwEyCQFtRfg": {
+   "alerted": false,
+   "category": "Other events",
+   "end": "2026-12-19T12:30:00+00:00",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-17",
+   "host": "Sarvam Guild",
+   "kind": "",
+   "last_seen": "2026-12-17",
+   "listing_ids": [
+    "luma:evt-1aaOEwEyCQFtRfg"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Doopanahalli"
+   },
+   "org": "Sarvam Guild, Arnav Singla, Ansh Satwani",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2026-12-19T10:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Sarvam Guild : Sarvam Code",
+   "topics": [],
+   "url": "https://luma.com/ouxulji8"
+  },
   "luma:evt-2fFkyEGH37fOEA5": {
    "alerted": false,
    "category": "Big-tech & networking",
@@ -19805,6 +19845,7 @@
   "rootconf 2026 annual conference platforms ai ai platforms|2026-11-20": "hasgeek:rootconf/2026",
   "saas marketing leaders roundtable edition xv|2026-12-11": "luma:evt-tgaMDIoCIWHmDwQ",
   "sarvam guild document ai|2026-12-17": "luma:evt-8hRNOLtv3XqKsp3",
+  "sarvam guild sarvam code|2026-12-19": "luma:evt-1aaOEwEyCQFtRfg",
   "scaleupcircuit no agenda founders meetup|2026-12-15": "luma:evt-NcbDvM5lCnHnKxm",
   "script wars 2026|2026-12-20": "unstop:1862855",
   "security agent speed prove every exposure then prove fix hack hour by bugb|2026-12-12": "luma:evt-G2gsuDFtohU56cO",
@@ -19909,8 +19950,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-17T16:01:45+00:00",
-  "last_usable": "2026-12-17T16:01:45+00:00",
+  "last_attempt": "2026-12-17T16:11:03+00:00",
+  "last_usable": "2026-12-17T16:11:03+00:00",
   "polls": [
    "2026-12-09T17:13:43+00:00",
    "2026-12-10T04:31:36+00:00",
@@ -19957,87 +19998,88 @@
    "2026-12-17T15:41:08+00:00",
    "2026-12-17T15:44:02+00:00",
    "2026-12-17T15:51:22+00:00",
-   "2026-12-17T16:01:45+00:00"
+   "2026-12-17T16:01:45+00:00",
+   "2026-12-17T16:11:03+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-17T16:01:45+00:00",
+    "last_usable": "2026-12-17T16:11:03+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-17T16:01:45+00:00",
+    "last_usable": "2026-12-17T16:11:03+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-17T16:01:45+00:00",
+    "last_usable": "2026-12-17T16:11:03+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-17T16:01:45+00:00",
+    "last_usable": "2026-12-17T16:11:03+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-17T16:01:45+00:00",
+    "last_usable": "2026-12-17T16:11:03+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-17T16:01:45+00:00",
+    "last_usable": "2026-12-17T16:11:03+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-17T16:01:45+00:00",
+    "last_usable": "2026-12-17T16:11:03+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-17T16:01:45+00:00",
+    "last_usable": "2026-12-17T16:11:03+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-17T16:01:45+00:00",
+    "last_usable": "2026-12-17T16:11:03+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-17T16:01:45+00:00",
+    "last_usable": "2026-12-17T16:11:03+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-17T16:01:45+00:00",
+    "last_usable": "2026-12-17T16:11:03+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-17T16:01:45+00:00",
+    "last_usable": "2026-12-17T16:11:03+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-17T16:01:45+00:00",
+    "last_usable": "2026-12-17T16:11:03+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-17T16:01:45+00:00",
+    "last_usable": "2026-12-17T16:11:03+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-17T16:01:45+00:00",
+    "last_usable": "2026-12-17T16:11:03+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-17T16:01:45+00:00",
+    "last_usable": "2026-12-17T16:11:03+00:00",
     "outcome": "complete"
    }
   },
@@ -23984,6 +24026,21 @@
    "when": "2027-02-15T20:15:00+05:30",
    "when_label": "apply by Sun 10 Jan · 00:00 IST",
    "where": "Online"
+  },
+  {
+   "category": "Other events",
+   "id": "luma:evt-1aaOEwEyCQFtRfg",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "Sarvam Guild : Sarvam Code",
+   "url": "https://luma.com/ouxulji8",
+   "when": "2026-12-19T10:30:00+00:00",
+   "when_label": "Sat 19 Dec · 16:00 IST",
+   "where": "Doopanahalli, Bengaluru"
   }
  ],
  "reminders": {},
