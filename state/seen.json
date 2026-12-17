@@ -830,7 +830,7 @@
    "1845920": {
     "rounds": "Online Round (online) → Grand Finale (in person)",
     "screen": true,
-    "u": "2026-12-17T01:13:04+05:30",
+    "u": "2026-12-17T15:04:10+05:30",
     "version": 1
    },
    "1845922": {
@@ -932,7 +932,7 @@
    "1856859": {
     "rounds": "Idea/PPT Submission (online) → Idea Evaluation & Shortlisting (online) → Online Presentation (online) → Grand Finale (in person)",
     "screen": true,
-    "u": "2026-12-16T19:59:28+05:30",
+    "u": "2026-12-17T14:59:26+05:30",
     "version": 1
    },
    "1856976": {
@@ -950,7 +950,7 @@
    "1858368": {
     "rounds": "Round 1 (online) → Round 2 (in person)",
     "screen": true,
-    "u": "2026-12-12T16:03:48+05:30",
+    "u": "2026-12-17T15:06:16+05:30",
     "version": 1
    },
    "1859645": {
@@ -3817,7 +3817,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (3 spots left)"
+    "filling fast (1 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -4042,7 +4042,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (1 spots left)"
+    "filling fast (8 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -4352,7 +4352,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (6 spots left)"
+    "filling fast (4 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -5188,7 +5188,7 @@
     "mode": "offline",
     "venue": "XP Robotics"
    },
-   "org": "Jyoti Prabha, Ravi, Armature AI Labs",
+   "org": "Jyoti Prabha, Ravi, Armature AI Labs, Kamal Solanki",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -9590,7 +9590,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (3 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9889,48 +9889,6 @@
     "Startups & Founders"
    ],
    "url": "https://www.meetup.com/data-ai-forum/events/317669016/"
-  },
-  "meetup:317732559": {
-   "alerted": false,
-   "category": "Online events",
-   "end": null,
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-10",
-   "host": "Amazon Web Services Meetup by Cloud.in",
-   "kind": "",
-   "last_seen": "2026-12-10",
-   "listing_ids": [
-    "meetup:317732559"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-10T15:30:00+05:30",
-   "summary": "Cloud migration doesn't have to mean downtime, disruption or a six-month project. For SMBs, every hour offline costs revenue and customer trust. That's why we built a blueprint that gets you onto AWS in **30 days, with zero downtime.** Join our free live webinar: **AWS…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "AWS Migration Blueprint for SMBs: Zero Downtime, 30-Day Transition Strategies",
-   "topics": [
-    "Cloud & DevOps"
-   ],
-   "url": "https://www.meetup.com/amazon-web-services-aws-meetup-by-cloud-in-pune/events/317732559/"
   },
   "meetup:317733077": {
    "alerted": false,
@@ -15114,7 +15072,7 @@
     "hackathon",
     "team 1–4"
    ],
-   "reg_deadline": "2026-12-18T23:59:34+05:30",
+   "reg_deadline": "2026-12-23T23:59:34+05:30",
    "rounds": "Stage 1: The Screen (online quiz) (online) → Stage 2: The Pit (in person) → Stage 3: Final Bell (in person)",
    "score": 10.0,
    "sold_out": false,
@@ -16842,11 +16800,11 @@
    "correction_baseline": {
     "deadline": {
      "listing": "unstop:1850966",
-     "value": "2026-12-24T18:30:00+00:00"
+     "value": "2027-01-06T18:30:00+00:00"
     },
     "listing": "unstop:1850966"
    },
-   "end": "2026-12-31T12:01:00+05:30",
+   "end": "2027-01-13T12:01:00+05:30",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-09",
@@ -16871,13 +16829,13 @@
     "internship/PPO offer",
     "team 1–4"
    ],
-   "reg_deadline": "2026-12-25T00:00:00+05:30",
-   "rounds": "Round 1 – Submit Your Idea 26 December 2026 at 12:00 PM to 28 December 2026 at 12:00 PM IST. Selected teams will advance to Round 2. Round 2 – Build Your Product 29 December 2026 at 10:00 AM to 31 December 2026 at 10:01 AM IST. Turn your Round 1 idea into a working product.",
+   "reg_deadline": "2027-01-07T00:00:00+05:30",
+   "rounds": "Round 1 – Submit Your Idea Submit one short PDF per team. Round 2 – Build Your Product Turn your Round 1 idea into a working product.",
    "score": 110.0,
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "Join the group to receive all the info: https://chat.whatsapp.com/HXjkRpLP8cSKIZSQQqb3GS?s=cl&p=i&iam=2 JustCodeIt is a free, completely online hackathon. You can participate in 1-4 member . All participants receive Free domain and $500 in Adaption platform credits and a…",
+   "summary": "Join the group to receive all the info: https://chat.whatsapp.com/HXjkRpLP8cSKIZSQQqb3GS?s=cl&p=i&iam=2 JustCodeIt is a c ompletely online hackathon. You can participate in 1-4 member . All participants receive Free domain and $500 in Adaption platform credits and a verifiable…",
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
@@ -18015,6 +17973,51 @@
    ],
    "url": "https://unstop.com/hackathons/hacktron-2026-shree-venkateshwara-hi-tech-engineering-college-1860794"
   },
+  "unstop:1861107": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2026-12-20T08:00:00+05:30",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "ACM Student Chapter, XIM University",
+   "kind": "hackathon",
+   "last_seen": "2026-12-17",
+   "listing_ids": [
+    "unstop:1861107"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "ACM Student Chapter, XIM University",
+   "perks": "Amazon Gift Voucher worth ₹699 + Winner Certificate + Featured Social Media Shoutout on ACM XIM University handles / Amazon Gift Voucher worth ₹499 + Runner-Up Certificate + Featured Social Media Shoutout on ACM XIM University handles / Amazon Gift Voucher worth ₹299 + Runner-Up Certificate + Featured Social Media Shoutout on ACM XIM University handles",
+   "ppi": false,
+   "prize_inr": 1497,
+   "queued": true,
+   "reasons": [
+    "hackathon, ₹1,497 prizes",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-19T00:00:00+05:30",
+   "rounds": "Event Format & Process: Mode: 100% Online Mini-Hackathon Duration: 15 Hours (Single-Round Sprint) Step 1 – Brief Reveal: The problem statement (client brief) is released at the start of the 15-hour window. Step 3 – Final Submission: Submit a single Word document (max 2–3 pages) before the deadline containing: Your Live Prototype URL & Public GitHub Repository Link A 90-second (1.5 min) demo video link showing the core flow and live stress-tests A brief summary of your assumptions, system workflo",
+   "score": 10.1,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "Welcome to ShipFast: What the Client Forgot to Mention — organized by ACM Student Chapter, XIM University! One incomplete brief. 15 hours on the clock. Zero hand-holding. About the Opportunity: ShipFast is an online mini-hackathon where speed meets real-world problem-solving.…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "ShipFast",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/shipfast-acm-student-chapter-xim-university-1861107"
+  },
   "unstop:1861419": {
    "alerted": false,
    "category": "Online events",
@@ -18991,6 +18994,57 @@
    ],
    "url": "https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubanesw-1868952"
   },
+  "unstop:1869009": {
+   "alerted": true,
+   "category": "Online events",
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1869009",
+     "value": "2027-01-06T18:30:00+00:00"
+    },
+    "listing": "unstop:1869009"
+   },
+   "end": "2027-01-12T12:02:28+05:30",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "JustCode",
+   "kind": "hackathon",
+   "last_seen": "2026-12-17",
+   "listing_ids": [
+    "unstop:1869009"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "JustCode",
+   "perks": "50,000 Rs Prize pool and Paid Internship opportunities / 30,000 Rs Prize pool and Paid Internship opportunities / 20,000 Rs Prize pool and Paid Internship opportunities / Verified Certificate and 500$ Credits",
+   "ppi": true,
+   "prize_inr": 0,
+   "queued": false,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-01-07T00:00:00+05:30",
+   "rounds": "Round 1 – Submit Your Idea Submit one short PDF per team. Selected teams will advance to Round 2. Round 2 – Build Your Product Turn your Round 1 idea into a working product.",
+   "score": 110.0,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "A free, completely online hackathon. You can participate in 1-4 member . All participants receive Free domain and $500 in Adaption platform credits and a verifiable digital participation certificate . The top three teams receive paid internship opportunities and ₹1,00,000 prize…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "HackForTomorrow Hackathon",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009"
+  },
   "unstop:1869532": {
    "alerted": false,
    "category": "Online events",
@@ -19017,7 +19071,7 @@
    "queued": true,
    "reasons": [
     "hackathon",
-    "team 1–4",
+    "solo only",
     "swag"
    ],
    "reg_deadline": "2027-01-23T00:00:00+05:30",
@@ -19027,7 +19081,7 @@
    "source": "unstop",
    "start": null,
    "summary": "Participate here : https://www.devengers.org/r/DEV-F34121 ready for 12 hours of innovation, creativity, and coding! Inspired by the legendary Avengers universe, Hack Devengers 3.0 brings together developers, students, designers, and tech enthusiasts to turn their ideas into…",
-   "team_max": 4,
+   "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
    "title": "HACK DEVENGERS 3.0",
@@ -19086,7 +19140,6 @@
   "arcticathon|2027-01-31": "unstop:1759619",
   "asia hackathon|2027-01-03": "unstop:1859609",
   "aws cloud explorer|2026-12-16": "meetup:317761057",
-  "aws migration blueprint smbs zero downtime 30 day transition strategies|2026-12-10": "meetup:317732559",
   "aws student builder group aws sbg sjbit launch event|2026-12-14": "meetup:317768002",
   "aws winter league 2026|2026-12-25": "unstop:1820870",
   "azure sql user group meeting dec 2026|2026-12-19": "meetup:317510607",
@@ -19300,6 +19353,7 @@
   "hackday dec|2026-12-12": "unstop:1828678",
   "hackerz ember|2026-12-15": "devfolio:hackerzember",
   "hackfinity27|2026-12-16": "devfolio:hackfinity27",
+  "hackfortomorrow hackathon|2027-01-12": "unstop:1869009",
   "hackkumbh 2026 tech humanity|2026-12-19": "unstop:1800629",
   "hacknexus|2026-12-31": "unstop:1746846",
   "hacknova 27 2 0|2027-02-07": "unstop:1772235",
@@ -19346,6 +19400,7 @@
   "java training re exam|2026-12-12": "unstop:1849795",
   "java training re exam|2026-12-26": "unstop:1849795",
   "justcodeit hackathon|2026-12-31": "unstop:1850966",
+  "justcodeit hackathon|2027-01-13": "unstop:1850966",
   "k hacks 4 0|2026-12-18": "unstop:1772496",
   "kalpa 2026 deep tech hackathon|2027-01-07": "unstop:1829531",
   "kalpa 2026 deep tech hackathon|2027-01-24": "unstop:1829531",
@@ -19454,6 +19509,7 @@
   "ship day build company day airtribe|2026-12-19": "luma:evt-cDqgCBOa8hlKCak",
   "ship day by airtribe build company day edition|2026-12-19": "luma:evt-cDqgCBOa8hlKCak",
   "ship your first gtm agent edition|2026-12-12": "luma:evt-pMosGWXm0srRdcE",
+  "shipfast|2026-12-20": "unstop:1861107",
   "side quest s top founders builders reverse network meet|2027-01-08": "luma:evt-pFCCjfNoIKByx9z",
   "silicon valley buildathon|2026-11-08": "devpost:32060",
   "sis secret identity saturday by hsrmeetups|2026-12-18": "meetup:317539057",
@@ -19544,8 +19600,8 @@
   "zyrelyx global ai hackathon|2026-12-01": "devpost:32231"
  },
  "health": {
-  "last_attempt": "2026-12-17T08:58:44+00:00",
-  "last_usable": "2026-12-17T08:58:44+00:00",
+  "last_attempt": "2026-12-17T10:22:08+00:00",
+  "last_usable": "2026-12-17T10:22:08+00:00",
   "polls": [
    "2026-12-09T13:32:44+00:00",
    "2026-12-09T17:13:43+00:00",
@@ -19569,67 +19625,68 @@
    "2026-12-16T14:55:32+00:00",
    "2026-12-16T22:35:20+00:00",
    "2026-12-17T02:50:21+00:00",
-   "2026-12-17T08:58:44+00:00"
+   "2026-12-17T08:58:44+00:00",
+   "2026-12-17T10:22:08+00:00"
   ],
   "sources": {
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-17T08:58:44+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-17T08:58:44+00:00",
+    "last_usable": "2026-12-17T10:22:08+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-17T08:58:44+00:00",
+    "last_usable": "2026-12-17T10:22:08+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-17T08:58:44+00:00",
+    "last_usable": "2026-12-17T10:22:08+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-17T08:58:44+00:00",
+    "last_usable": "2026-12-17T10:22:08+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-17T08:58:44+00:00",
+    "last_usable": "2026-12-17T10:22:08+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 2,
-    "last_usable": "2026-12-17T08:58:44+00:00",
+    "last_usable": "2026-12-17T10:22:08+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-17T08:58:44+00:00",
+    "last_usable": "2026-12-17T10:22:08+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 64,
-    "last_usable": "2026-12-17T08:58:44+00:00",
+    "events": 63,
+    "last_usable": "2026-12-17T10:22:08+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-17T08:58:44+00:00",
+    "last_usable": "2026-12-17T10:22:08+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-17T08:58:44+00:00",
+    "last_usable": "2026-12-17T10:22:08+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 238,
-    "last_usable": "2026-12-17T08:58:44+00:00",
+    "events": 240,
+    "last_usable": "2026-12-17T10:22:08+00:00",
     "outcome": "complete"
    }
   },
@@ -22305,6 +22362,43 @@
    ],
    "url": "https://www.meetup.com/manifold-ai-learning-meetup-group/events/317698025/"
   },
+  "meetup:317732559": {
+   "category": "Online events",
+   "end": null,
+   "first_seen": "2026-12-10",
+   "host": "Amazon Web Services Meetup by Cloud.in",
+   "kind": "",
+   "last_seen": "2026-12-10",
+   "listing_ids": [
+    "meetup:317732559"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-10T15:30:00+05:30",
+   "summary": "Cloud migration doesn't have to mean downtime, disruption or a six-month project. For SMBs, every hour offline costs revenue and customer trust. That's why we built a blueprint that gets you onto AWS in **30 days, with zero downtime.** Join our free live webinar: **AWS…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AWS Migration Blueprint for SMBs: Zero Downtime, 30-Day Transition Strategies",
+   "topics": [
+    "Cloud & DevOps"
+   ],
+   "url": "https://www.meetup.com/amazon-web-services-aws-meetup-by-cloud-in-pune/events/317732559/"
+  },
   "unstop:1762519": {
    "end": "2026-11-30T10:29:00+05:30",
    "first_seen": "2026-11-11",
@@ -23113,11 +23207,29 @@
    "url": "https://unstop.com/hackathons/promptwar-hack2skill-lovely-professional-university-lpu-punjab-1848639"
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "category": "Online events",
+   "id": "unstop:1861107",
+   "reasons": [
+    "hackathon, ₹1,497 prizes",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-19T00:00:00+05:30",
+   "score": 10.1,
+   "source": "unstop",
+   "title": "ShipFast",
+   "url": "https://unstop.com/hackathons/shipfast-acm-student-chapter-xim-university-1861107",
+   "when": "2026-12-20T08:00:00+05:30",
+   "when_label": "apply by Sat 19 Dec · 00:00 IST",
+   "where": "Online"
+  }
+ ],
  "reminders": {},
  "sources": {
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {

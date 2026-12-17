@@ -6901,7 +6901,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -12359,7 +12359,7 @@
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "Jyoti Prabha, Ravi, Armature AI Labs",
+   "org": "Jyoti Prabha, Ravi, Armature AI Labs, Kamal Solanki",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -12585,7 +12585,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (1 spots left)"
+    "filling fast (8 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12925,7 +12925,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (3 spots left)"
+    "filling fast (1 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13118,6 +13118,50 @@
     "AI & Agents"
    ],
    "url": "https://unstop.com/hackathons/ai-agent-development-enhancement-hackathon-proton-solutions-1829674",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-20T08:00:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "ACM Student Chapter, XIM University",
+   "id": "unstop:1861107",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "ACM Student Chapter, XIM University",
+   "perks": "Amazon Gift Voucher worth ₹699 + Winner Certificate + Featured Social Media Shoutout on ACM XIM University handles / Amazon Gift Voucher worth ₹499 + Runner-Up Certificate + Featured Social Media Shoutout on ACM XIM University handles / Amazon Gift Voucher worth ₹299 + Runner-Up Certificate + Featured Social Media Shoutout on ACM XIM University handles",
+   "ppi": false,
+   "prize_inr": 1497,
+   "reasons": [
+    "hackathon, ₹1,497 prizes",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-19T00:00:00+05:30",
+   "rounds": "Event Format & Process: Mode: 100% Online Mini-Hackathon Duration: 15 Hours (Single-Round Sprint) Step 1 – Brief Reveal: The problem statement (client brief) is released at the start of the 15-hour window. Step 3 – Final Submission: Submit a single Word document (max 2–3 pages) before the deadline containing: Your Live Prototype URL & Public GitHub Repository Link A 90-second (1.5 min) demo video link showing the core flow and live stress-tests A brief summary of your assumptions, system workflo",
+   "score": 10.1,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Welcome to ShipFast: What the Client Forgot to Mention — organized by ACM Student Chapter, XIM University! One incomplete brief. 15 hours on the clock. Zero hand-holding. About the Opportunity: ShipFast is an online mini-hackathon where speed meets real-world problem-solving.…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "ShipFast",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/shipfast-acm-student-chapter-xim-university-1861107",
    "venue": "",
    "where": "Online"
   },
@@ -13822,7 +13866,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (6 spots left)"
+    "filling fast (4 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -14586,7 +14630,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (3 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -15821,49 +15865,6 @@
     "Startups & Founders"
    ],
    "url": "https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-31T12:01:00+05:30",
-   "filling": false,
-   "first_seen": "2026-12-09",
-   "food_drink": "",
-   "host": "JustCode",
-   "id": "unstop:1850966",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "JustCode",
-   "perks": "50,000 Rs Prize pool and Paid Internship opportunities / 30,000 Rs Prize pool and Paid Internship opportunities / 20,000 Rs Prize pool and Paid Internship opportunities / Verified Certificate and 500$ Credits",
-   "ppi": true,
-   "prize_inr": 0,
-   "reasons": [
-    "internship/PPO offer",
-    "team 1–4"
-   ],
-   "reg_deadline": "2026-12-25T00:00:00+05:30",
-   "rounds": "Round 1 – Submit Your Idea 26 December 2026 at 12:00 PM to 28 December 2026 at 12:00 PM IST. Selected teams will advance to Round 2. Round 2 – Build Your Product 29 December 2026 at 10:00 AM to 31 December 2026 at 10:01 AM IST. Turn your Round 1 idea into a working product.",
-   "score": 110.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Join the group to receive all the info: https://chat.whatsapp.com/HXjkRpLP8cSKIZSQQqb3GS?s=cl&p=i&iam=2 JustCodeIt is a free, completely online hackathon. You can participate in 1-4 member . All participants receive Free domain and $500 in Adaption platform credits and a…",
-   "team_max": 4,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "JustCodeIt Hackathon",
-   "topics": [
-    "Design & Product"
-   ],
-   "url": "https://unstop.com/hackathons/justcodeit-hackathon-justcode-1850966",
    "venue": "",
    "where": "Online"
   },
@@ -18100,6 +18101,92 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-01-13T12:01:00+05:30",
+   "filling": false,
+   "first_seen": "2026-12-09",
+   "food_drink": "",
+   "host": "JustCode",
+   "id": "unstop:1850966",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "JustCode",
+   "perks": "50,000 Rs Prize pool and Paid Internship opportunities / 30,000 Rs Prize pool and Paid Internship opportunities / 20,000 Rs Prize pool and Paid Internship opportunities / Verified Certificate and 500$ Credits",
+   "ppi": true,
+   "prize_inr": 0,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-01-07T00:00:00+05:30",
+   "rounds": "Round 1 – Submit Your Idea Submit one short PDF per team. Round 2 – Build Your Product Turn your Round 1 idea into a working product.",
+   "score": 110.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Join the group to receive all the info: https://chat.whatsapp.com/HXjkRpLP8cSKIZSQQqb3GS?s=cl&p=i&iam=2 JustCodeIt is a c ompletely online hackathon. You can participate in 1-4 member . All participants receive Free domain and $500 in Adaption platform credits and a verifiable…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "JustCodeIt Hackathon",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/justcodeit-hackathon-justcode-1850966",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-12T12:02:28+05:30",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "JustCode",
+   "id": "unstop:1869009",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "JustCode",
+   "perks": "50,000 Rs Prize pool and Paid Internship opportunities / 30,000 Rs Prize pool and Paid Internship opportunities / 20,000 Rs Prize pool and Paid Internship opportunities / Verified Certificate and 500$ Credits",
+   "ppi": true,
+   "prize_inr": 0,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-01-07T00:00:00+05:30",
+   "rounds": "Round 1 – Submit Your Idea Submit one short PDF per team. Selected teams will advance to Round 2. Round 2 – Build Your Product Turn your Round 1 idea into a working product.",
+   "score": 110.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "A free, completely online hackathon. You can participate in 1-4 member . All participants receive Free domain and $500 in Adaption platform credits and a verifiable digital participation certificate . The top three teams receive paid internship opportunities and ₹1,00,000 prize…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "HackForTomorrow Hackathon",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/hackfortomorrow-hackathon-justcode-1869009",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-01-07T00:00:00+05:30",
    "filling": false,
    "first_seen": "2026-12-09",
@@ -19323,7 +19410,7 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
-    "team 1–4",
+    "solo only",
     "swag"
    ],
    "reg_deadline": "2027-01-23T00:00:00+05:30",
@@ -19336,7 +19423,7 @@
    ],
    "start": null,
    "summary": "Participate here : https://www.devengers.org/r/DEV-F34121 ready for 12 hours of innovation, creativity, and coding! Inspired by the legendary Avengers universe, Hack Devengers 3.0 brings together developers, students, designers, and tech enthusiasts to turn their ideas into…",
-   "team_max": 4,
+   "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
    "title": "HACK DEVENGERS 3.0",
@@ -20447,15 +20534,15 @@
    "where": "Online"
   }
  ],
- "last_usable": "2026-12-17T08:58:44+00:00",
+ "last_usable": "2026-12-17T10:22:08+00:00",
  "stats": {
-  "active_events": 260,
-  "avg_prize_inr": 321950,
-  "hackathons": 186,
+  "active_events": 262,
+  "avg_prize_inr": 318713,
+  "hackathons": 188,
   "office_visits": 6,
-  "organizers": 196,
-  "total_events": 478,
-  "total_prize_inr": 31551175
+  "organizers": 197,
+  "total_events": 480,
+  "total_prize_inr": 31552672
  },
  "usd_inr": 88,
  "version": 1
