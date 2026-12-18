@@ -13,7 +13,7 @@ Coverage and freshness below are measured at the latest poll. Open the downloade
 | Source | Latest attempt | Listings | Last usable check (IST) | Freshness at poll |
 | --- | --- | ---: | --- | --- |
 | devevents | complete | 5 | 18 Dec 2026, 15:02 | Fresh |
-| devfolio | failed | 0 | 18 Dec 2026, 14:31 | Fresh |
+| devfolio | complete | 24 | 18 Dec 2026, 15:02 | Fresh |
 | devpost | complete | 29 | 18 Dec 2026, 15:02 | Fresh |
 | fossunited | complete | 11 | 18 Dec 2026, 15:02 | Fresh |
 | gdg | complete | 0 | 18 Dec 2026, 15:02 | Fresh |
