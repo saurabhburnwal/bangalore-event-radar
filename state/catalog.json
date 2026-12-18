@@ -13557,54 +13557,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-19T00:00:05+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-11-11",
-   "food_drink": "",
-   "host": "Droidecks",
-   "id": "unstop:1786652",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Droidecks",
-   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
-   "ppi": false,
-   "prize_inr": 200000,
-   "reasons": [
-    "internship/PPO offer",
-    "₹2,00,000 prize pool",
-    "team 2–4"
-   ],
-   "reg_deadline": "2026-12-19T00:00:05+05:30",
-   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
-   "score": 125.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "HIGH",
-   "title": "VYTRON'26 Hackathon",
-   "topics": [
-    "AI & Agents",
-    "Cloud & DevOps",
-    "Web3 & Blockchain",
-    "Cybersecurity"
-   ],
-   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-19T12:30:00+00:00",
@@ -13622,7 +13574,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (8 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -15056,6 +15008,54 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-20T00:00:05+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-11-11",
+   "food_drink": "",
+   "host": "Droidecks",
+   "id": "unstop:1786652",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Droidecks",
+   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
+   "ppi": false,
+   "prize_inr": 200000,
+   "reasons": [
+    "internship/PPO offer",
+    "₹2,00,000 prize pool",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-20T00:00:05+05:30",
+   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
+   "score": 125.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "HIGH",
+   "title": "VYTRON'26 Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
+    "Web3 & Blockchain",
+    "Cybersecurity"
+   ],
+   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-20T00:01:00+05:30",
    "fee": "",
    "filling": false,
@@ -15138,6 +15138,50 @@
    "url": "https://unstop.com/hackathons/superkreatives-buildathon-superkreatives-1867890",
    "venue": "",
    "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2026-12-20T15:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "food",
+   "host": "LocalHost Events",
+   "id": "luma:evt-S4a4EzObL2IgNwX",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "LocalHost Events, LocalHost, Hardeep Gambhir, Khushal Davesar, Vibhanshu Golia",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-20T05:30:00+00:00",
+   "summary": "We are hosting the 100x Ambition Hackathon at the LocalHost Bangalore office. [due to excess demand, we'll be accepting people to come virtually as well] Organized by LocalHost x Dhandha School x ProjectX (YCP26) Agents got good enough that making silly, fun ideas is easier…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "100x Ambition Hackathon",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/m5rbtyjn",
+   "venue": "4th Block",
+   "where": "4th Block, Bengaluru"
   },
   {
    "archived": false,
@@ -19631,6 +19675,51 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-01-10T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "WEFARO",
+   "id": "unstop:1870723",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "WEFARO",
+   "perks": "Atypikal’s four creatives design your brand and launch your website. Get a domain and hosting for 12 months, a cover, five visuals, Figma files, 12 months at 0% net WEFARO commission, a Winner badge and 30 days featured in Discover. / Six months at 0% net WEFARO commission across all your products, 14 days featured in Discover and a permanent 2027 Finalist badge on your profile and product. / A pa",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2027-01-04T00:00:00+05:30",
+   "rounds": "WEFARO submission ID — paste your confirmation URL or the ID after /publish/ .",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Build an AI tool worth using twice. You have seven days to solve one recurring problem. Win, and a team of four creatives at Atypikal , the studio behind WEFARO, will design your brand and build a dedicated website for your product. We’ll cover your domain and hosting for a…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "WEFARO AI Creator Challenge 2027 — Win a Custom Website & Brand Identity",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-identity-wefaro-1870723",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-01-13T12:01:00+05:30",
    "fee": "",
    "filling": false,
@@ -22564,15 +22653,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T18:31:38+00:00",
+ "last_usable": "2026-12-18T19:01:36+00:00",
  "stats": {
-  "active_events": 267,
-  "avg_prize_inr": 370179,
-  "hackathons": 188,
+  "active_events": 270,
+  "avg_prize_inr": 368460,
+  "hackathons": 191,
   "office_visits": 5,
-  "organizers": 195,
-  "total_events": 515,
-  "total_prize_inr": 36277592
+  "organizers": 198,
+  "total_events": 517,
+  "total_prize_inr": 36477592
  },
  "usd_inr": 88,
  "version": 1

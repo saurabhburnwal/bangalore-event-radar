@@ -294,7 +294,7 @@
     "v": 1
    },
    "evt-1JMysxafO71Vo7D": {
-    "expires": 1797619351,
+    "expires": 1797706983,
     "ppi": false,
     "prize_inr": 0,
     "text": "Just 10 spots available, so grab yours before they’re gone!\n🎄 Christmas is around the corner, and your little one deserves a festive plate of their own!\nNot sure what to put on it?\nWe’ve got you.\n✨ The Little Food Lab comes to Bangalore!\nJoin us for a live cook-along with Riddhi Verma, Founder of BLW India, Child Nutritionist & Behaviour Expert.\nCook everything from 6-month purées to toddler-ready bites, MasterChef-style, at your own station — including a special festive recipe!\n✅ Expect real recipes, real answers and a relaxed space to ask all your questions, as Riddhi walks you through each recipe live.",
@@ -398,13 +398,6 @@
     "text": "What does it actually look like to build in SF inside YC?\nJoin us for an honest evening about our time in Y Combinator's F26 batch in SF.\nWe'll talk about building hardware, what changed once we got into YC, and what we're still figuring out.\nantimattr is building a voice-first hardware interface to interact with your agents.\nA pair of earphones for voice and a ring for controlling agents.\n[what we'll cover]\nGetting into YC: the application, the interview, and what we'd do differently\nLife inside the batch: weekly rhythms, office hours, and the advice that changed our plans\nBuilding hardware in a software-first world: prototypes, supply chains, and shipping on a startup timeline",
     "v": 1
    },
-   "evt-F0vJH9Vsp5qXM9e": {
-    "expires": 1797693440,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Join Unsiloed for an intimate, invite-only dinner in Bengaluru, bringing together executives, founders, and technology leaders building and deploying AI across industries.\nAs AI moves from experimentation into real-world applications, the conversation is shifting from what's possible to what actually works in production.\nOver dinner, we'll bring together a small group of leaders for a candid conversation about where AI is creating meaningful impact, the challenges of deploying it at scale, and what the next generation of AI-powered enterprise workflows could look like.\nFrom legal and financial services to broader enterprise applications, we'll explore what's working, what isn't, and where the industry is headed.\nJust great food and thoughtful conversations with people at the forefront of AI adoption.",
-    "v": 1
-   },
    "evt-H5oW68rIA66RhZX": {
     "expires": 1797710550,
     "ppi": false,
@@ -427,7 +420,7 @@
     "v": 1
    },
    "evt-KBFfs5dKMGCdXH3": {
-    "expires": 1797619795,
+    "expires": 1797707426,
     "ppi": false,
     "prize_inr": 0,
     "text": "a house party for founders, builders and breakers\ndinner, drinks, music & games\nhosted by 8x, the human company.\nsat 19 dec.\nthe address goes out once you're approved.\ninvite only.",
@@ -473,6 +466,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "The Systems Gathering: Over Coffee '26 Edition is Decode Design Systems' year-end meetup.\nIt's a relaxed Saturday morning at a cafe in Bengaluru, for anyone who builds, maintains or is just getting into design systems.\nNo talks.\nNo slides.\nJust coffee and your 2026.\nThis year we're recapping the way a design system would: as a changelog.\nWhat we'll do\nWrite your 2026 changelog.\nFill in a card with what you shipped, what you fixed, what you're deprecating and what's on your roadmap for '27.\nLightning changelogs.\nRead yours out in 90 seconds if you want to.\nListening is just as welcome.\nThe deprecation wall.",
+    "v": 1
+   },
+   "evt-S4a4EzObL2IgNwX": {
+    "expires": 1797708816,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "We are hosting the 100x Ambition Hackathon at the LocalHost Bangalore office.\n[due to excess demand, we'll be accepting people to come virtually as well]\nOrganized by LocalHost x Dhandha School x ProjectX (YCP26)\nAgents got good enough that making silly, fun ideas is easier than it has ever been.\nAnd so are extremely ambitious ideas.\nIntelligence and building are basically solved.\nThe only thing left is ideas, and we want to see how creative you can be.\nCriteria:\nWe are working in two categories for this hackathon.\nExamples are given below for each category:\nResearch: Take on an an extremely ambitious scientific project that you have always wondered if it could be solved with AI or not.\nSnacks, chaos, and a room full of agents doing your bidding.\nPrizes:\nIf we get sponsors before the event, we'll add some spontaneous prizes.\nYou should be here at the event to have a lot of fun not for prizes.",
     "v": 1
    },
    "evt-SHH6UmrBQfslaWM": {
@@ -588,7 +588,7 @@
     "v": 1
    },
    "evt-hMFxPIMzgex30WE": {
-    "expires": 1797620463,
+    "expires": 1797707495,
     "ppi": false,
     "prize_inr": 0,
     "text": "The age of autonomous agents is here and Bangalore is already building it.\nJoin NVIDIA for a hands-on walkthrough of what autonomous agents can do today, from software agents that work while you sleep to physical AI systems that reason and act in the real world.\nAt this session you will build using the NVIDIA stack, try NVIDIA technology through  live demos, and see what’s possible.\nWhat you’ll see and build:\nLong agents in action: An agent that monitors your inbox, reasons, and delivers a daily briefing.\nRuns 24/7, no input needed.\nPhysical AI demos: Robots moving from demos to the real world, with long agents as the intelligence layer.\n| Lunch\n| Networking over high tea",
@@ -6946,6 +6946,49 @@
    ],
    "url": "https://luma.com/erzjbksy"
   },
+  "luma:evt-S4a4EzObL2IgNwX": {
+   "alerted": false,
+   "category": "Hackathons",
+   "end": "2026-12-20T15:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "food",
+   "host": "LocalHost Events",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "luma:evt-S4a4EzObL2IgNwX"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "4th Block"
+   },
+   "org": "LocalHost Events, LocalHost, Hardeep Gambhir, Khushal Davesar, Vibhanshu Golia",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2026-12-20T05:30:00+00:00",
+   "summary": "We are hosting the 100x Ambition Hackathon at the LocalHost Bangalore office. [due to excess demand, we'll be accepting people to come virtually as well] Organized by LocalHost x Dhandha School x ProjectX (YCP26) Agents got good enough that making silly, fun ideas is easier…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "100x Ambition Hackathon",
+   "topics": [],
+   "url": "https://luma.com/m5rbtyjn"
+  },
   "luma:evt-SDYZGejB8o0GMd1": {
    "alerted": false,
    "category": "Hackathons",
@@ -7792,7 +7835,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (8 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12689,11 +12732,11 @@
    "correction_baseline": {
     "deadline": {
      "listing": "unstop:1786652",
-     "value": "2026-12-18T18:30:05+00:00"
+     "value": "2026-12-19T18:30:05+00:00"
     },
     "listing": "unstop:1786652"
    },
-   "end": "2026-12-19T00:00:05+05:30",
+   "end": "2026-12-20T00:00:05+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -12701,7 +12744,7 @@
    "food_drink": "",
    "host": "Droidecks",
    "kind": "hackathon",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "listing_ids": [
     "unstop:1786652"
    ],
@@ -12720,7 +12763,7 @@
     "₹2,00,000 prize pool",
     "team 2–4"
    ],
-   "reg_deadline": "2026-12-19T00:00:05+05:30",
+   "reg_deadline": "2026-12-20T00:00:05+05:30",
    "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
    "score": 125.0,
    "sold_out": false,
@@ -14963,7 +15006,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T12:31:35.988618+00:00",
+   "missing_checked": "2026-12-18T19:01:36.923695+00:00",
    "org": "Bharat Academix",
    "perks": "",
    "ppi": true,
@@ -15072,7 +15115,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T12:31:35.988618+00:00",
+   "missing_checked": "2026-12-18T19:01:36.923695+00:00",
    "org": "BuildX",
    "perks": "10,000 Rs Prize Pool | Paid Internship opportunities / 5,000Rs Prize Pool | Paid Internship opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits / 15,000 Rs Prize Pool | Paid Internship opportunities",
    "ppi": true,
@@ -15331,7 +15374,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T12:31:35.988618+00:00",
+   "missing_checked": "2026-12-18T19:01:36.923695+00:00",
    "org": "Infriqa",
    "perks": "3 months of free access to all OpenAI models + 1 year of Infriqa access. / 6 months of free Infriqa access and exclusive stickers. / Top 10 eligible candidates will be fast-tracked for interviews for a paid 6-month internship (with potential full-time conversion).",
    "ppi": false,
@@ -20500,6 +20543,52 @@
    ],
    "url": "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-code-a-nova-1870719"
   },
+  "unstop:1870723": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-01-10T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "WEFARO",
+   "kind": "hackathon",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "unstop:1870723"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "WEFARO",
+   "perks": "Atypikal’s four creatives design your brand and launch your website. Get a domain and hosting for 12 months, a cover, five visuals, Figma files, 12 months at 0% net WEFARO commission, a Winner badge and 30 days featured in Discover. / Six months at 0% net WEFARO commission across all your products, 14 days featured in Discover and a permanent 2027 Finalist badge on your profile and product. / A pa",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2027-01-04T00:00:00+05:30",
+   "rounds": "WEFARO submission ID — paste your confirmation URL or the ID after /publish/ .",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "Build an AI tool worth using twice. You have seven days to solve one recurring problem. Win, and a team of four creatives at Atypikal , the studio behind WEFARO, will design your brand and build a dedicated website for your product. We’ll cover your domain and hosting for a…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "WEFARO AI Creator Challenge 2027 — Win a Custom Website & Brand Identity",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-identity-wefaro-1870723"
+  },
   "unstop:1871073": {
    "alerted": false,
    "category": "Online events",
@@ -20643,6 +20732,7 @@
   }
  },
  "fps": {
+  "100x ambition hackathon|2026-12-20": "luma:evt-S4a4EzObL2IgNwX",
   "2026 ai year review hits misses|2026-12-18": "meetup:317833552",
   "27th dot net meetup 12 december 2026|2026-12-12": "meetup:317286669",
   "30 day ai agent challenge build working ai agent get it verified ofed professionals|2027-01-07": "unstop:1850452",
@@ -21159,6 +21249,8 @@
   "vytron 26 hackathon|2026-12-17": "unstop:1786652",
   "vytron 26 hackathon|2026-12-18": "unstop:1786652",
   "vytron 26 hackathon|2026-12-19": "unstop:1786652",
+  "vytron 26 hackathon|2026-12-20": "unstop:1786652",
+  "wefaro ai creator challenge 2027 win custom website brand identity|2027-01-10": "unstop:1870723",
   "westlake chaparrals hack|2026-12-05": "devpost:31767",
   "what does your brand taste like edition 02|2026-12-18": "luma:evt-3N4J5bWs1kGhLOm",
   "winter code 6 0|2027-01-10": "fossunited:https://www.winter-of-code-6.tech/",
@@ -21174,10 +21266,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T18:31:38+00:00",
-  "last_usable": "2026-12-18T18:31:38+00:00",
+  "last_attempt": "2026-12-18T19:01:36+00:00",
+  "last_usable": "2026-12-18T19:01:36+00:00",
   "polls": [
-   "2026-12-10T18:47:14+00:00",
    "2026-12-10T20:05:23+00:00",
    "2026-12-11T10:14:20+00:00",
    "2026-12-11T19:59:51+00:00",
@@ -21290,87 +21381,88 @@
    "2026-12-18T17:31:42+00:00",
    "2026-12-18T17:43:17+00:00",
    "2026-12-18T18:01:47+00:00",
-   "2026-12-18T18:31:38+00:00"
+   "2026-12-18T18:31:38+00:00",
+   "2026-12-18T19:01:36+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-18T18:31:38+00:00",
+    "last_usable": "2026-12-18T19:01:36+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-18T18:31:38+00:00",
+    "last_usable": "2026-12-18T19:01:36+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T18:31:38+00:00",
+    "last_usable": "2026-12-18T19:01:36+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T18:31:38+00:00",
+    "last_usable": "2026-12-18T19:01:36+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T18:31:38+00:00",
+    "last_usable": "2026-12-18T19:01:36+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-18T18:31:38+00:00",
+    "last_usable": "2026-12-18T19:01:36+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T18:31:38+00:00",
+    "last_usable": "2026-12-18T19:01:36+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T18:31:38+00:00",
+    "last_usable": "2026-12-18T19:01:36+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-18T18:31:38+00:00",
+    "last_usable": "2026-12-18T19:01:36+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-18T18:31:38+00:00",
+    "last_usable": "2026-12-18T19:01:36+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-18T18:31:38+00:00",
+    "last_usable": "2026-12-18T19:01:36+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 17,
-    "last_usable": "2026-12-18T18:31:38+00:00",
+    "last_usable": "2026-12-18T19:01:36+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T18:31:38+00:00",
+    "last_usable": "2026-12-18T19:01:36+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T18:31:38+00:00",
+    "last_usable": "2026-12-18T19:01:36+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T18:31:38+00:00",
+    "last_usable": "2026-12-18T19:01:36+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 245,
-    "last_usable": "2026-12-18T18:31:38+00:00",
+    "events": 247,
+    "last_usable": "2026-12-18T19:01:36+00:00",
     "outcome": "complete"
    }
   },
@@ -25993,6 +26085,38 @@
    "when": "2026-12-26T04:30:00+00:00",
    "when_label": "Sat 26 Dec · 10:00 IST",
    "where": "Bangalore Palace, Bengaluru"
+  },
+  {
+   "category": "Hackathons",
+   "id": "luma:evt-S4a4EzObL2IgNwX",
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "score": 10.0,
+   "source": "luma",
+   "title": "100x Ambition Hackathon",
+   "url": "https://luma.com/m5rbtyjn",
+   "when": "2026-12-20T05:30:00+00:00",
+   "when_label": "Sun 20 Dec · 11:00 IST",
+   "where": "4th Block, Bengaluru"
+  },
+  {
+   "category": "Online events",
+   "id": "unstop:1870723",
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2027-01-04T00:00:00+05:30",
+   "score": 10.0,
+   "source": "unstop",
+   "title": "WEFARO AI Creator Challenge 2027 — Win a Custom Website & Brand Identity",
+   "url": "https://unstop.com/hackathons/wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-identity-wefaro-1870723",
+   "when": "2027-01-10T23:59:00+05:30",
+   "when_label": "apply by Mon 4 Jan · 00:00 IST",
+   "where": "Online"
   }
  ],
  "reminders": {},
