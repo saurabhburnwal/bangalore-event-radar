@@ -13384,6 +13384,48 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-28T18:29:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "",
+   "id": "hackerearth:bharatgen-hackathon-2026",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-28T18:29:00+00:00",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "hackerearth",
+   "sources": [
+    "hackerearth"
+   ],
+   "start": "2026-12-18T14:30:00+00:00",
+   "summary": "Patram 1.5 is BharatGen’s 7B open-weight model for reading documents. It looks at a page as an image..",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Patram Innovision Hackathon by BharatGen",
+   "topics": [],
+   "url": "https://www.hackerearth.com/challenges/hackathon/bharatgen-hackathon-2026/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": null,
    "fee": "",
    "filling": false,
@@ -13574,7 +13616,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (11 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13966,7 +14008,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (1 spots left)"
+    "filling fast (2 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -22738,14 +22780,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T19:31:18+00:00",
+ "last_usable": "2026-12-18T20:31:32+00:00",
  "stats": {
-  "active_events": 271,
+  "active_events": 272,
   "avg_prize_inr": 364825,
-  "hackathons": 191,
+  "hackathons": 192,
   "office_visits": 5,
   "organizers": 200,
-  "total_events": 519,
+  "total_events": 520,
   "total_prize_inr": 36482592
  },
  "usd_inr": 88,
