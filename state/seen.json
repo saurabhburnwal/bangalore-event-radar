@@ -531,6 +531,13 @@
     "text": "Founder's Meetup | Bengaluru\nBuilding businesses is challenging.\nBuilding the right connections makes the journey better.\nEntrepreneur Cafe (eCafe) is bringing together founders, entrepreneurs, startup enthusiasts, and aspiring business builders for an evening of meaningful conversations, networking, and collaboration.\nThis isn't just another networking event where you exchange business cards and forget names.\nIt's an opportunity to meet people who understand the entrepreneurial journey, share experiences, explore ideas, and discover opportunities to grow together.\nWhat to Expect\nMeaningful Networking: Connect with founders, entrepreneurs, and professionals from different industries.\nVenue: Hanto – Tranquil Centre, HSR Layout, Bengaluru\nVenue Partner: Hanto",
     "v": 1
    },
+   "evt-WvKqz41eXCujIP4": {
+    "expires": 1797659027,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Fintech has moved far beyond the launch.\nProducts are being rebuilt with AI, go-to-market playbooks are being rewritten, and partnerships increasingly decide who wins distribution.\nSo what does it really take to build, market and grow in fintech today?\nWhat to expect\nA panel with four women fintech leaders (we're revealing them one by one, so watch this space)\nOpen audience Q&A\nA dedicated session by Ashkar Gomez, Founder of The 7 Eagles, our Solution Partner\nNetworking with women in marketing, GTM, product and partnerships\nWho it's for\nWomen in product marketing, marketing, GTM, product and partnerships roles who work in fintech, work with fintech companies, or want to move into fintech.\nVenue Partner: Sanctuary Creative Studio",
+    "v": 1
+   },
    "evt-X75odvjGrNOogdS": {
     "expires": 1797639775,
     "ppi": false,
@@ -613,6 +620,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "A Christmas Open Mic with Rock by the River\n'Tis the season for a little Christmas cheer!\nJoin us at Tapas Reading Cafe for a Christmas-themed evening filled with music, poetry, creativity, and a little festive shopping!\nBring your poems or songs and take the stage, or come along to enjoy performances by others.\nWe'll also have a Christmas Flea Market, where you can browse through unique finds, handmade goodies, and little festive treasures.\nThe evening's main performance will be by Rock by the River, so stick around for some live music!\nWhether you want to perform, explore the flea market, or simply enjoy the show, there's something for everyone.\nVenue: Tapas Reading Cafe, HSR Layout",
+    "v": 1
+   },
+   "evt-jyLBFx8gvzUM6yq": {
+    "expires": 1797659656,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Everyone has a startup idea.\nFar fewer know what to do with it on Monday morning.\nThis Monday, spend two hours with someone who has been there.\nSandip Goswami left a seven-year run at The Times of India to start his own company in 2014, and he has been building businesses ever since.\nQuadX, in association with The StartUp, brings you Entrepreneurship 101: a practical masterclass on what it takes to start up.\nWHO SHOULD COME\nStudents curious about starting up\nWorking professionals sitting on an idea\nEarly founders still figuring out the first few steps\nNo business background or startup needed.\nVenue: Quad AI School of Technology and Business, 27th Main Road, beside RBIH, 1st Sector, HSR Layout, Bengaluru 560102",
     "v": 1
    },
    "evt-kpJ95M8remQw5DE": {
@@ -3221,10 +3235,12 @@
   "devpost:32309": {
    "alerted": false,
    "category": "Online events",
+   "dropped": true,
    "end": "2027-01-06T23:59:00+05:30",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-07",
+   "gone": true,
    "host": "SECE",
    "kind": "hackathon",
    "last_seen": "2026-12-10",
@@ -3236,13 +3252,13 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-17T19:31:23.289879+00:00",
-   "missing_count": 1,
+   "missing_checked": "2026-12-18T02:01:51.207815+00:00",
+   "missing_count": 2,
    "org": "SECE",
    "perks": "",
    "ppi": false,
    "prize_inr": 35000,
-   "queued": true,
+   "queued": false,
    "reasons": [
     "hackathon, ₹35,000 prizes",
     "team size not listed"
@@ -4325,7 +4341,7 @@
    },
    "end": "2026-12-18T14:00:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "filling_alerted": true,
    "first_seen": "2026-12-15",
    "food_drink": "",
@@ -4346,18 +4362,19 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (1 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "start": "2026-12-18T13:00:00+00:00",
    "summary": "Java Capital invests through SEBI-registered AIFs: CSQUARE VENTURE PARTNERS FUND I (IN/AIF1/21-22/0965) & ONEPOINT44 FUND 3 (IN/AIF1/26-27/2148). Deep Tech Fridays An open weekly gathering for founders, builders, investors, and researchers passionate about deep tech. Every…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Deep-Tech Fridays by Java Capital",
    "topics": [],
    "url": "https://luma.com/buzot6mz"
@@ -4567,7 +4584,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (2 spots left)"
+    "filling fast (3 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -6081,7 +6098,7 @@
     "mode": "offline",
     "venue": "Urban Vault 1515 - Coworking Space in HSR Layout"
    },
-   "missing_checked": "2026-12-17T19:31:23.289879+00:00",
+   "missing_checked": "2026-12-18T02:01:51.207815+00:00",
    "org": "BrowserStack Software Testing and QA Meetup Calendar",
    "perks": "",
    "ppi": false,
@@ -6953,7 +6970,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (12 spots left)"
+    "filling fast (11 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7044,7 +7061,7 @@
     "mode": "offline",
     "venue": "HSR Layout"
    },
-   "missing_checked": "2026-12-17T19:31:23.289879+00:00",
+   "missing_checked": "2026-12-18T02:01:51.207815+00:00",
    "org": "AI Garage 🇮🇳, AI Garage, Shubham Mittal",
    "perks": "",
    "ppi": false,
@@ -7073,12 +7090,14 @@
    "alerted": false,
    "category": "Other events",
    "end": "2027-01-16T12:30:00+00:00",
+   "fee": "",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-13",
+   "food_drink": "",
    "host": "Women in Product Marketing™",
    "kind": "",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-18",
    "listing_ids": [
     "luma:evt-WvKqz41eXCujIP4"
    ],
@@ -7087,7 +7106,6 @@
     "mode": "offline",
     "venue": "Sanctuary Creative Studio"
    },
-   "missing_checked": "2026-12-17T19:31:23.289879+00:00",
    "org": "Women in Product Marketing™, Ashkar Gomez",
    "perks": "",
    "ppi": false,
@@ -7102,7 +7120,7 @@
    "sold_out": false,
    "source": "luma",
    "start": "2027-01-16T10:30:00+00:00",
-   "summary": "",
+   "summary": "Fintech has moved far beyond the launch. Products are being rebuilt with AI, go-to-market playbooks are being rewritten, and partnerships increasingly decide who wins distribution. So what does it really take to build, market and grow in fintech today? What to expect A panel…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -7319,7 +7337,7 @@
     "mode": "offline",
     "venue": "CMS Business School"
    },
-   "missing_checked": "2026-12-17T19:31:23.289879+00:00",
+   "missing_checked": "2026-12-18T02:01:51.207815+00:00",
    "queued": true,
    "reg_deadline": null,
    "source": "luma",
@@ -7352,7 +7370,7 @@
     "mode": "offline",
     "venue": "1st Block Koramangala"
    },
-   "missing_checked": "2026-12-17T20:01:49.985743+00:00",
+   "missing_checked": "2026-12-18T02:01:51.207815+00:00",
    "org": "Tech Coach Circle, Tech Coach Circle, Vivek Ganesan, Kiran Kashyap, Kamal Raj Sekar",
    "perks": "",
    "ppi": false,
@@ -7470,7 +7488,7 @@
    },
    "end": "2026-12-19T12:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "filling_alerted": true,
    "first_seen": "2026-12-16",
    "food_drink": "",
@@ -7491,18 +7509,18 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (25 spots left)"
+    "tech event in Bangalore"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
+   "score": 5.0,
    "sold_out": false,
    "source": "luma",
    "start": "2026-12-19T03:30:00+00:00",
    "summary": "Ship Day by Airtribe: Build a company in a day 🚀 🗓️ December 19 (Saturday) | 🕘 9:00 AM – 6:00 PM 🤝 Ecosystem Partner: Quad AI School of Technology & Business One day. One product or AI agent. Your first 5 paying customers or 20 users. We're bringing builders together in…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Ship Day : Build a Company in a Day - Airtribe",
    "topics": [],
    "url": "https://luma.com/p6twbphi"
@@ -8146,6 +8164,50 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/MBsummit-ren"
+  },
+  "luma:evt-jyLBFx8gvzUM6yq": {
+   "alerted": false,
+   "category": "Big-tech & networking",
+   "end": "2026-12-21T07:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "QUAD AI",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "luma:evt-jyLBFx8gvzUM6yq"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Quad AI School of Technology and Business | Bengaluru"
+   },
+   "org": "QUAD AI",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2026-12-21T05:30:00+00:00",
+   "summary": "Everyone has a startup idea. Far fewer know what to do with it on Monday morning. This Monday, spend two hours with someone who has been there. Sandip Goswami left a seven-year run at The Times of India to start his own company in 2014, and he has been building businesses ever…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "So, You Want to Be a Founder? | Entrepreneurship 101",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/bvsfw7r4"
   },
   "luma:evt-kpJ95M8remQw5DE": {
    "alerted": false,
@@ -20529,6 +20591,7 @@
   "skillinf app design challenge 2026 design future skillinf|2026-12-20": "unstop:1849209",
   "skyvex 27|2026-12-15": "devfolio:skyvex",
   "smart infrastructure|2026-12-10": "devpost:32372",
+  "so you want to be founder entrepreneurship 101|2026-12-21": "luma:evt-jyLBFx8gvzUM6yq",
   "software architects meetup person on 19 december 2026|2026-12-19": "meetup:317478246",
   "solidworks|2027-03-04": "unstop:1799800",
   "spice 01|2027-01-10": "unstop:1856934",
@@ -20613,8 +20676,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T01:31:19+00:00",
-  "last_usable": "2026-12-18T01:31:19+00:00",
+  "last_attempt": "2026-12-18T02:01:51+00:00",
+  "last_usable": "2026-12-18T02:01:51+00:00",
   "polls": [
    "2026-12-10T04:31:36+00:00",
    "2026-12-10T18:47:14+00:00",
@@ -20694,87 +20757,88 @@
    "2026-12-18T00:31:50+00:00",
    "2026-12-18T00:32:12+00:00",
    "2026-12-18T01:01:42+00:00",
-   "2026-12-18T01:31:19+00:00"
+   "2026-12-18T01:31:19+00:00",
+   "2026-12-18T02:01:51+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-18T01:31:19+00:00",
+    "last_usable": "2026-12-18T02:01:51+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-18T01:31:19+00:00",
+    "last_usable": "2026-12-18T02:01:51+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T01:31:19+00:00",
+    "last_usable": "2026-12-18T02:01:51+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T01:31:19+00:00",
+    "last_usable": "2026-12-18T02:01:51+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T01:31:19+00:00",
+    "last_usable": "2026-12-18T02:01:51+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-18T01:31:19+00:00",
+    "last_usable": "2026-12-18T02:01:51+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T01:31:19+00:00",
+    "last_usable": "2026-12-18T02:01:51+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T01:31:19+00:00",
+    "last_usable": "2026-12-18T02:01:51+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-18T01:31:19+00:00",
+    "last_usable": "2026-12-18T02:01:51+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-18T01:31:19+00:00",
+    "last_usable": "2026-12-18T02:01:51+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 62,
-    "last_usable": "2026-12-18T01:31:19+00:00",
+    "events": 64,
+    "last_usable": "2026-12-18T02:01:51+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-18T01:31:19+00:00",
+    "last_usable": "2026-12-18T02:01:51+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T01:31:19+00:00",
+    "last_usable": "2026-12-18T02:01:51+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T01:31:19+00:00",
+    "last_usable": "2026-12-18T02:01:51+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T01:31:19+00:00",
+    "last_usable": "2026-12-18T02:01:51+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 243,
-    "last_usable": "2026-12-18T01:31:19+00:00",
+    "last_usable": "2026-12-18T02:01:51+00:00",
     "outcome": "complete"
    }
   },
@@ -24985,6 +25049,21 @@
    "when": "2026-12-23T20:00:00+05:30",
    "when_label": "Wed 23 Dec · 20:00 IST",
    "where": "Online"
+  },
+  {
+   "category": "Big-tech & networking",
+   "id": "luma:evt-jyLBFx8gvzUM6yq",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "So, You Want to Be a Founder? | Entrepreneurship 101",
+   "url": "https://luma.com/bvsfw7r4",
+   "when": "2026-12-21T05:30:00+00:00",
+   "when_label": "Mon 21 Dec · 11:00 IST",
+   "where": "Quad AI School of Technology and Business | Bengaluru"
   }
  ],
  "reminders": {},
