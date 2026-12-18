@@ -14048,45 +14048,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-19T07:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-11-30",
-   "food_drink": "",
-   "host": "",
-   "id": "luma:evt-iJ27u3onStrjwLw",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 0.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T05:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Beyond the Feature: How Do We Build True Innovation Moats That Competitors Cannot Easily Replicate?",
-   "topics": [],
-   "url": "https://luma.com/39738mc4",
-   "venue": "BHIVE Workspace MG Road",
-   "where": "BHIVE Workspace MG Road, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Online events",
    "city": "",
    "end": null,
@@ -14280,7 +14241,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (11 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -21732,14 +21693,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T02:01:51+00:00",
+ "last_usable": "2026-12-18T02:31:23+00:00",
  "stats": {
-  "active_events": 272,
+  "active_events": 271,
   "avg_prize_inr": 324138,
   "hackathons": 193,
   "office_visits": 5,
   "organizers": 202,
-  "total_events": 496,
+  "total_events": 495,
   "total_prize_inr": 32089672
  },
  "usd_inr": 88,
