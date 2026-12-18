@@ -6487,7 +6487,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (1 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -8221,7 +8221,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (17 spots left)"
+    "filling fast (12 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9012,7 +9012,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (18 spots left)"
+    "filling fast (12 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -14155,7 +14155,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-17T23:31:30.606115+00:00",
+   "missing_checked": "2026-12-18T06:01:58.490178+00:00",
    "org": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
    "perks": "Total Prize Pool including Cash Prizes , Goodies , Vouchers and Domains",
    "ppi": false,
@@ -14594,7 +14594,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-17T23:31:30.606115+00:00",
+   "missing_checked": "2026-12-18T06:01:58.490178+00:00",
    "org": "Invoqe",
    "perks": "Winners Certificate + Networking Opportunities + Open Source Recognition / 1st Runner up Certificate + Networking Opportunities + Open Source Recognition / 2nd Runner up Certificate + Networking Opportunities + Open Source Recognition / Certificate Of Merit",
    "ppi": false,
@@ -14691,7 +14691,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-17T23:31:30.606115+00:00",
+   "missing_checked": "2026-12-18T06:01:58.490178+00:00",
    "org": "Bharat Academix",
    "perks": "",
    "ppi": true,
@@ -14800,7 +14800,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-17T23:31:30.606115+00:00",
+   "missing_checked": "2026-12-18T06:01:58.490178+00:00",
    "org": "BuildX",
    "perks": "10,000 Rs Prize Pool | Paid Internship opportunities / 5,000Rs Prize Pool | Paid Internship opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits / 15,000 Rs Prize Pool | Paid Internship opportunities",
    "ppi": true,
@@ -15059,7 +15059,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T00:01:48.405815+00:00",
+   "missing_checked": "2026-12-18T06:01:58.490178+00:00",
    "org": "Infriqa",
    "perks": "3 months of free access to all OpenAI models + 1 year of Infriqa access. / 6 months of free Infriqa access and exclusive stickers. / Top 10 eligible candidates will be fast-tracked for interviews for a paid 6-month internship (with potential full-time conversion).",
    "ppi": false,
@@ -20794,8 +20794,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T05:31:34+00:00",
-  "last_usable": "2026-12-18T05:31:34+00:00",
+  "last_attempt": "2026-12-18T06:01:58+00:00",
+  "last_usable": "2026-12-18T06:01:58+00:00",
   "polls": [
    "2026-12-10T18:47:14+00:00",
    "2026-12-10T20:05:23+00:00",
@@ -20882,87 +20882,88 @@
    "2026-12-18T04:01:44+00:00",
    "2026-12-18T04:31:53+00:00",
    "2026-12-18T05:01:53+00:00",
-   "2026-12-18T05:31:34+00:00"
+   "2026-12-18T05:31:34+00:00",
+   "2026-12-18T06:01:58+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-18T05:31:34+00:00",
+    "last_usable": "2026-12-18T06:01:58+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-18T05:31:34+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T05:31:34+00:00",
+    "last_usable": "2026-12-18T06:01:58+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T05:31:34+00:00",
+    "last_usable": "2026-12-18T06:01:58+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T05:31:34+00:00",
+    "last_usable": "2026-12-18T06:01:58+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-18T05:31:34+00:00",
+    "last_usable": "2026-12-18T06:01:58+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T05:31:34+00:00",
+    "last_usable": "2026-12-18T06:01:58+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T05:31:34+00:00",
+    "last_usable": "2026-12-18T06:01:58+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-18T05:31:34+00:00",
+    "last_usable": "2026-12-18T06:01:58+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-18T05:31:34+00:00",
+    "last_usable": "2026-12-18T06:01:58+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 65,
-    "last_usable": "2026-12-18T05:31:34+00:00",
+    "last_usable": "2026-12-18T06:01:58+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-18T05:31:34+00:00",
+    "last_usable": "2026-12-18T06:01:58+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T05:31:34+00:00",
+    "last_usable": "2026-12-18T06:01:58+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T05:31:34+00:00",
+    "last_usable": "2026-12-18T06:01:58+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T05:31:34+00:00",
+    "last_usable": "2026-12-18T06:01:58+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 242,
-    "last_usable": "2026-12-18T05:31:34+00:00",
+    "events": 241,
+    "last_usable": "2026-12-18T06:01:58+00:00",
     "outcome": "complete"
    }
   },
@@ -24965,7 +24966,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
