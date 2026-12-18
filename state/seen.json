@@ -461,13 +461,6 @@
     "text": "Let's take a break from our screens and spend a fun morning outdoors!\n🌿\nAs we get ready to welcome 2027, AWS User Group Bangalore and JS Lovers Bangalore invite you to a different kind of community meetup – The Builders' Day Out!\nWe'll create vision boards, play games, reflect on our goals, meet new people and enjoy some quality time together.\nNo laptops, no presentations, no formal tech talks – just creativity, conversations and good company!\nAgenda\n8:00 - 8:15 AM: Meet & Greet\n8:15 - 8:35 AM: Fun Icebreaker - Human Bingo\n8:35 - 9:20 AM: Create Your 2027 Vision Board\n9:20 - 9:35 AM: Short Break & Casual Conversations\nFeel free to bring a water bottle and a small snack for yourself or to share with fellow community members.",
     "v": 1
    },
-   "evt-RHfdCGQxrBUilIB": {
-    "expires": 1797618749,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Founders’ Night Off | Bengaluru Startup Mixer & Game Night\nOne more before 2027.\nA table of founders.\nA round of Mafia.\nSomeone taking Catan far too seriously.\nIncentiv and Mervex are bringing together Bengaluru’s startup founders and a handful of early-stage investors for an evening of conversations, games, food and drinks.\nMeet people building companies, swap stories from the year and get to know each other over a little friendly competition.\nMeet fellow founders\nFrom finding your first customers to hiring, fundraising and figuring out what comes next, there’s plenty of common ground.\nCome exchange notes with other entrepreneurs and spend time with investors in a relaxed setting.\nExpect good food, cold drinks, music and some very debatable game strategies.\nApproved guests will receive the exact venue address by email.",
-    "v": 1
-   },
    "evt-RbEJZw2hle4z1Ff": {
     "expires": 1797620679,
     "ppi": false,
@@ -515,6 +508,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "Founder's Meetup | Bengaluru\nBuilding businesses is challenging.\nBuilding the right connections makes the journey better.\nEntrepreneur Cafe (eCafe) is bringing together founders, entrepreneurs, startup enthusiasts, and aspiring business builders for an evening of meaningful conversations, networking, and collaboration.\nThis isn't just another networking event where you exchange business cards and forget names.\nIt's an opportunity to meet people who understand the entrepreneurial journey, share experiences, explore ideas, and discover opportunities to grow together.\nWhat to Expect\nMeaningful Networking: Connect with founders, entrepreneurs, and professionals from different industries.\nVenue: Hanto – Tranquil Centre, HSR Layout, Bengaluru\nVenue Partner: Hanto",
+    "v": 1
+   },
+   "evt-WNaCXtmZP2RjrCR": {
+    "expires": 1797712315,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Building something?\nBefore you write more code, talk to real users who don’t owe you politeness.\nReality Check is an in-person validation lab by AI Garage where early-stage founders bring a landing page, prototype, Figma, WhatsApp demo, or MVP and put it directly in front of real people.\nNo stage pitches.\nNo investor panel.\nNo founder-to-founder validation.\nJust builders sitting across from users and finding out what they actually think.\nThe first Reality Check happened on 8th August.\nAfter 2 months and 4 reschedules, we finally got the first edition into a room.\n9 founders showed up with everything from landing pages and prototypes to live MVPs.\nVenue partners\nRefreshment partners",
     "v": 1
    },
    "evt-WvKqz41eXCujIP4": {
@@ -1035,7 +1035,7 @@
    "1810554": {
     "rounds": "Round 1: Build with AI (Online) (online) → Round 2: AI Code Comprehension Challenge (In-person) (in person) → Round 3: Agentic Engineering Challenge (In-person) (in person)",
     "screen": true,
-    "u": "2026-11-14T16:29:06+05:30",
+    "u": "2026-12-18T21:43:55+05:30",
     "version": 1
    },
    "1814983": {
@@ -4190,6 +4190,51 @@
    "topics": [],
    "url": "https://www.hackerearth.com/challenges/hackathon/forge-2027-2/"
   },
+  "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2026-12-31T18:29:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-18",
+   "host": "",
+   "kind": "hackathon",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-31T18:29:00+00:00",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "hackerearth",
+   "start": "2026-12-25T04:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Full Stack Developer Specialist – Applied AI and Engineering",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile"
+   ],
+   "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/"
+  },
   "hasgeek:fifthelephant/ai-and-safety-workshop": {
    "alerted": false,
    "category": "Other events",
@@ -5774,7 +5819,7 @@
    },
    "end": "2026-12-19T10:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "filling_alerted": true,
    "first_seen": "2026-12-17",
    "food_drink": "drinks",
@@ -5795,18 +5840,19 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (19 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "start": "2026-12-19T07:30:00+00:00",
    "summary": "Bhishmaraj and I ran an AI safety meetup at the EA Summit recently and some really interesting discussions came out of it. We're running a version of that meetup again this Saturday. We'll split into smaller groups based on what people are interested in discussing, with a few…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "AI Alignment Meetup Bangalore",
    "topics": [
     "AI & Agents"
@@ -7220,12 +7266,14 @@
     }
    },
    "end": "2027-01-02T08:00:00+00:00",
+   "fee": "",
    "filling": true,
    "filling_alerted": true,
    "first_seen": "2026-11-30",
+   "food_drink": "both",
    "host": "AI Garage 🇮🇳",
    "kind": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
    "listing_ids": [
     "luma:evt-WNaCXtmZP2RjrCR"
    ],
@@ -7234,7 +7282,6 @@
     "mode": "offline",
     "venue": "HSR Layout"
    },
-   "missing_checked": "2026-12-18T14:31:30.273209+00:00",
    "org": "AI Garage 🇮🇳, AI Garage, Shubham Mittal",
    "perks": "",
    "ppi": false,
@@ -7249,7 +7296,7 @@
    "sold_out": false,
    "source": "luma",
    "start": "2027-01-02T05:00:00+00:00",
-   "summary": "",
+   "summary": "Building something? Before you write more code, talk to real users who don’t owe you politeness. Reality Check is an in-person validation lab by AI Garage where early-stage founders bring a landing page, prototype, Figma, WhatsApp demo, or MVP and put it directly in front of…",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -7682,7 +7729,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (24 spots left)"
+    "filling fast (23 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12459,7 +12506,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T09:32:41.436859+00:00",
+   "missing_checked": "2026-12-18T16:31:27.964817+00:00",
    "org": "College of Engineering (CEG), Guindy, Anna University",
    "perks": "Rs.3000 per track",
    "ppi": false,
@@ -12506,7 +12553,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T09:32:41.436859+00:00",
+   "missing_checked": "2026-12-18T16:31:27.964817+00:00",
    "org": "Karma Enterprises",
    "perks": "Perks worth $2,150+ per member: winner certificates + exclusive Unstop goodies + $100 Fueler Premium + 2 months of OxCode Pro + $800 Fueler Digital Bundle + $1,250 Adaption credits + free .xyz domain + the biggest Rack'Em server discount + a feature on our site and socials / Winner certificates + 1 month of OxCode Pro + free .xyz domain + bigger Rack'Em server discount + $800 Fueler Digital Bundle",
    "ppi": false,
@@ -12549,7 +12596,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T09:32:41.436859+00:00",
+   "missing_checked": "2026-12-18T16:31:27.964817+00:00",
    "queued": true,
    "reg_deadline": "2026-12-03T00:00:00+05:30",
    "source": "unstop",
@@ -12575,7 +12622,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T10:01:46.540976+00:00",
+   "missing_checked": "2026-12-18T16:31:27.964817+00:00",
    "org": "Indian Institute of Technology (IIT), Madras",
    "perks": "",
    "ppi": false,
@@ -12616,7 +12663,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T10:01:46.540976+00:00",
+   "missing_checked": "2026-12-18T16:31:27.964817+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T20:00:00+05:30",
    "source": "unstop",
@@ -20867,6 +20914,7 @@
   "frontier 26|2026-12-04": "devpost:32093",
   "frontier|2026-12-17": "unstop:1842146",
   "frontier|2026-12-19": "unstop:1842146",
+  "full stack developer specialist applied ai engineering|2026-12-25": "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2",
   "future forward tech culture entrepreneurship|2026-12-12": "luma:evt-bvikkukaCu1klFl",
   "future materials|2026-12-10": "devpost:32370",
   "future open source security ai dominated world|2026-12-19": "luma:evt-tmlWNJoyzyZF2mT",
@@ -21160,8 +21208,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T16:01:52+00:00",
-  "last_usable": "2026-12-18T16:01:52+00:00",
+  "last_attempt": "2026-12-18T16:31:27+00:00",
+  "last_usable": "2026-12-18T16:31:27+00:00",
   "polls": [
    "2026-12-10T18:47:14+00:00",
    "2026-12-10T20:05:23+00:00",
@@ -21270,87 +21318,88 @@
    "2026-12-18T14:31:30+00:00",
    "2026-12-18T15:01:46+00:00",
    "2026-12-18T15:31:45+00:00",
-   "2026-12-18T16:01:52+00:00"
+   "2026-12-18T16:01:52+00:00",
+   "2026-12-18T16:31:27+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-18T16:01:52+00:00",
+    "last_usable": "2026-12-18T16:31:27+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-18T16:01:52+00:00",
+    "last_usable": "2026-12-18T16:31:27+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T16:01:52+00:00",
+    "last_usable": "2026-12-18T16:31:27+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T16:01:52+00:00",
+    "last_usable": "2026-12-18T16:31:27+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T16:01:52+00:00",
+    "last_usable": "2026-12-18T16:31:27+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-18T16:01:52+00:00",
+    "last_usable": "2026-12-18T16:31:27+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T16:01:52+00:00",
+    "last_usable": "2026-12-18T16:31:27+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T16:01:52+00:00",
+    "last_usable": "2026-12-18T16:31:27+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
-    "events": 2,
-    "last_usable": "2026-12-18T16:01:52+00:00",
+    "events": 3,
+    "last_usable": "2026-12-18T16:31:27+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-18T16:01:52+00:00",
+    "last_usable": "2026-12-18T16:31:27+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 62,
-    "last_usable": "2026-12-18T16:01:52+00:00",
+    "last_usable": "2026-12-18T16:31:27+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 18,
-    "last_usable": "2026-12-18T16:01:52+00:00",
+    "events": 20,
+    "last_usable": "2026-12-18T16:31:27+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T16:01:52+00:00",
+    "last_usable": "2026-12-18T16:31:27+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T16:01:52+00:00",
+    "last_usable": "2026-12-18T16:31:27+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T16:01:52+00:00",
+    "last_usable": "2026-12-18T16:31:27+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 247,
-    "last_usable": "2026-12-18T16:01:52+00:00",
+    "last_usable": "2026-12-18T16:31:27+00:00",
     "outcome": "complete"
    }
   },
@@ -25772,6 +25821,22 @@
    "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
    "when": "2027-01-01T23:45:00+05:30",
    "when_label": "apply by Fri 1 Jan · 23:45 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2",
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-31T18:29:00+00:00",
+   "score": 10.0,
+   "source": "hackerearth",
+   "title": "Full Stack Developer Specialist – Applied AI and Engineering",
+   "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/",
+   "when": "2026-12-25T04:30:00+00:00",
+   "when_label": "Fri 25 Dec · 10:00 IST",
    "where": "Online"
   }
  ],
