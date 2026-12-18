@@ -7764,7 +7764,7 @@
    "where": "Garden Layout, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -14238,7 +14238,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (8 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -19498,6 +19498,92 @@
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
+   "end": "2027-01-07T15:00:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "both",
+   "host": "Sherlock.sh",
+   "id": "luma:evt-4vhYRoaBGllStRT",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Sherlock.sh, Abhishek Kaushik",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-07T12:30:00+00:00",
+   "summary": "Hey fellow researchers! A few of us working on AI research are catching up in Bangalore on Jan 7 at the Sherlock.sh office in HSR. Whether you're training models, implementing papers, experimenting with post-training, RL, world models, or exploring something entirely new, we'd…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI Researchers Demo Night @ Sherlock.sh (Bangalore)",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/lptuxeux",
+   "venue": "Sherlock.sh India HQ",
+   "where": "Sherlock.sh India HQ, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2027-01-07T15:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "food",
+   "host": "Unsiloed Events",
+   "id": "luma:evt-F0vJH9Vsp5qXM9e",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Unsiloed Events, adnan, Aman, Andrew Aiken",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-07T12:30:00+00:00",
+   "summary": "Join Unsiloed for an intimate, invite-only dinner in Bengaluru, bringing together executives, founders, and technology leaders building and deploying AI across industries. As AI moves from experimentation into real-world applications, the conversation is shifting from what's…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "The Enterprise AI Roundtable : Bengaluru",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/0no5fqod",
+   "venue": "Bengaluru",
+   "where": "Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
    "end": null,
    "fee": "",
    "filling": false,
@@ -22257,14 +22343,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T14:01:54+00:00",
+ "last_usable": "2026-12-18T14:31:30+00:00",
  "stats": {
-  "active_events": 276,
+  "active_events": 274,
   "avg_prize_inr": 321046,
-  "hackathons": 193,
+  "hackathons": 192,
   "office_visits": 6,
-  "organizers": 204,
-  "total_events": 508,
+  "organizers": 201,
+  "total_events": 510,
   "total_prize_inr": 32104672
  },
  "usd_inr": 88,
