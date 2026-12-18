@@ -27,7 +27,7 @@
    "chiangmai": {
     "city": "",
     "desc": "ETHChiangmai & Longevity Hackathon 2026 brings together builders from Web3, AI and Longevity in Chiang Mai on December 26–27. Over two days, teams of 1–4 will build real products for real people, from stablecoin payments used by local merchants to tools that help people sleep, move and live better. Total Prize Pool: 10,000 USDT across four tracks PayFi & RWA (3,000 USDT): bring stablecoins and onchain assets into everyday life: payments, crypto cards, merchant acceptance, remittances, real-world assets, and agentic payments. Longevity (3,000 USDT): an open, product-focused track with no Web3 requirement. Build around movement, sleep, biohacking and peptides, including AI health companions. Privacy & Data Sovereignty (3,000 USDT): give people real ownership of their data through ZK, FHE, private identity, health data sovereignty and private AI. Cosmo-Localism (Bonus, 1,000 USDT): build for real users in Southeast Asia. It can be combined with any other track. AI is welcome in every track, and any tech stack is welcome. Whether you’re a developer, designer, researcher or health enthusiast, come build with a global community in one of the world’s favourite cities for digital nomads. h",
-    "expires": 1797631302,
+    "expires": 1797654686,
     "location": "4Seas Nimman Coliving Coworking Space Nimmana Haeminda Road Lane 15 Nimmanhaemin Suthep, Mueang Chiang Mai District, Chiang Mai, Thailand",
     "prize_inr": 880000,
     "rounds": "",
@@ -343,7 +343,7 @@
     "v": 1
    },
    "evt-7B0GrEt5MRcrJgh": {
-    "expires": 1797631327,
+    "expires": 1797732124,
     "ppi": false,
     "prize_inr": 0,
     "text": "Tech has rebuilt how we bank, shop, travel and eat, yet getting hired still means a PDF, a job portal and a long wait for someone to write back.\nFor this edition of hirist techground, we're opening up the hirist MCP and giving the people who've lived through that process one day to build what should replace it\nWhat you get\nAccess to hirist's MCP\nAccess to one month of ElevenLabs Creator\n$50 in Divyam.ai credits\nWhat you could walk out with\n₹50,000 cash for the project the room votes best\nThree months of ElevenLabs Pro for every member of the winning team\nThree months of ElevenLabs Scale for every member of the best ElevenLabs build",
@@ -364,7 +364,7 @@
     "v": 1
    },
    "evt-A0hZTyGrgrVNZfy": {
-    "expires": 1797632475,
+    "expires": 1797731470,
     "ppi": false,
     "prize_inr": 0,
     "text": "Bangalore's marketers, all in one room for one evening.\nWhether you run performance campaigns, shape brand stories, build communities, or lead a growth team, this mixer is for you.\nMeet peers from startups, agencies, and established brands across the city, and swap ideas, wins, and lessons learned.\nThere are no long keynotes or sales pitches.\nIt's just a relaxed evening of real conversations with people who understand your work.\nWhat to expect:\nCasual networking with marketing professionals from across Bangalore\nA short, informal round of \"one thing that worked this year\" stories from attendees",
@@ -504,7 +504,7 @@
     "v": 1
    },
    "evt-VDAtKkyRb2HzFBf": {
-    "expires": 1797631941,
+    "expires": 1797732166,
     "ppi": false,
     "prize_inr": 0,
     "text": "Founder's Meetup | Bengaluru\nBuilding businesses is challenging.\nBuilding the right connections makes the journey better.\nEntrepreneur Cafe (eCafe) is bringing together founders, entrepreneurs, startup enthusiasts, and aspiring business builders for an evening of meaningful conversations, networking, and collaboration.\nThis isn't just another networking event where you exchange business cards and forget names.\nIt's an opportunity to meet people who understand the entrepreneurial journey, share experiences, explore ideas, and discover opportunities to grow together.\nWhat to Expect\nMeaningful Networking: Connect with founders, entrepreneurs, and professionals from different industries.\nVenue: Hanto – Tranquil Centre, HSR Layout, Bengaluru\nVenue Partner: Hanto",
@@ -9207,7 +9207,7 @@
    },
    "end": "2026-12-19T09:00:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "filling_alerted": true,
    "first_seen": "2026-12-13",
    "food_drink": "",
@@ -9228,18 +9228,19 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (2 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "start": "2026-12-19T05:00:00+00:00",
    "summary": "If you've followed tech news at all in the past few weeks/months, it has been full of security issues. Remote code execution flaws in PHP, Drupal, Rust, and other ecosystems are troubling developers everywhere. All of us agree on one thing - open source software powers much of…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Future Of Open Source Security In An AI-dominated World",
    "topics": [
     "AI & Agents",
@@ -10059,7 +10060,7 @@
     "mode": "offline",
     "venue": "DevOn Software, 2A, Embassy Tech Village Rd, Devarabisanahalli, Bengaluru, Karnataka 560103, India"
    },
-   "missing_checked": "2026-12-18T16:01:52.665418+00:00",
+   "missing_checked": "2026-12-18T22:31:36.721218+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -10186,7 +10187,7 @@
     "mode": "offline",
     "venue": "Prestige Ferns Galaxy, 18, Bellandur Gate Rd"
    },
-   "missing_checked": "2026-12-18T16:01:52.665418+00:00",
+   "missing_checked": "2026-12-18T22:31:36.721218+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -12299,7 +12300,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T16:01:52.665418+00:00",
+   "missing_checked": "2026-12-18T22:31:36.721218+00:00",
    "queued": true,
    "reg_deadline": "2026-12-01T00:01:00+05:30",
    "source": "unstop",
@@ -12402,7 +12403,7 @@
     "mode": "hybrid",
     "venue": "Parul University"
    },
-   "missing_checked": "2026-12-18T16:01:52.665418+00:00",
+   "missing_checked": "2026-12-18T22:31:36.721218+00:00",
    "org": "Parul University (PU), Vadodara",
    "perks": "Trophy + Certificate of Appreciation",
    "ppi": false,
@@ -12608,7 +12609,7 @@
     "mode": "online",
     "venue": "SRI VENKATESHWARA HI-TECH ENGINEERING COLLEGE"
    },
-   "missing_checked": "2026-12-18T16:01:52.665418+00:00",
+   "missing_checked": "2026-12-18T22:31:36.721218+00:00",
    "org": "Decodep Community",
    "perks": "Cash Prize (TBA) + 6 month Internship + Certificate / Cash Prize (TBA) + Winner Certificate +  Official Decodep Recognition / Cash Prize (TBA) + Winner Certificate + Official Decodep Recognition / Certificate of EXCELLENCE+ Official Decodep Recognition / Certificate of Achivement +  Official Decodep Recognition / Certificate of Participation for every valid project submission that meets the event ",
    "ppi": false,
@@ -21451,8 +21452,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T22:01:48+00:00",
-  "last_usable": "2026-12-18T22:01:48+00:00",
+  "last_attempt": "2026-12-18T22:31:36+00:00",
+  "last_usable": "2026-12-18T22:31:36+00:00",
   "polls": [
    "2026-12-11T10:14:20+00:00",
    "2026-12-11T19:59:51+00:00",
@@ -21572,87 +21573,88 @@
    "2026-12-18T21:01:40+00:00",
    "2026-12-18T21:31:36+00:00",
    "2026-12-18T21:57:03+00:00",
-   "2026-12-18T22:01:48+00:00"
+   "2026-12-18T22:01:48+00:00",
+   "2026-12-18T22:31:36+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-18T22:01:48+00:00",
+    "last_usable": "2026-12-18T22:31:36+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-18T22:01:48+00:00",
+    "last_usable": "2026-12-18T22:31:36+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T22:01:48+00:00",
+    "last_usable": "2026-12-18T22:31:36+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T22:01:48+00:00",
+    "last_usable": "2026-12-18T22:31:36+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T22:01:48+00:00",
+    "last_usable": "2026-12-18T22:31:36+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-18T22:01:48+00:00",
+    "last_usable": "2026-12-18T22:31:36+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T22:01:48+00:00",
+    "last_usable": "2026-12-18T22:31:36+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T22:01:48+00:00",
+    "last_usable": "2026-12-18T22:31:36+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-18T22:01:48+00:00",
+    "last_usable": "2026-12-18T22:31:36+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-18T22:01:48+00:00",
+    "last_usable": "2026-12-18T22:31:36+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-18T22:01:48+00:00",
+    "last_usable": "2026-12-18T22:31:36+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 17,
-    "last_usable": "2026-12-18T22:01:48+00:00",
+    "last_usable": "2026-12-18T22:31:36+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T22:01:48+00:00",
+    "last_usable": "2026-12-18T22:31:36+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T22:01:48+00:00",
+    "last_usable": "2026-12-18T22:31:36+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T22:01:48+00:00",
+    "last_usable": "2026-12-18T22:31:36+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-18T22:01:48+00:00",
+    "last_usable": "2026-12-18T22:31:36+00:00",
     "outcome": "complete"
    }
   },

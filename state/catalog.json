@@ -14037,7 +14037,7 @@
    "city": "Bengaluru",
    "end": "2026-12-19T09:00:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-13",
    "food_drink": "",
    "host": "Khushi Trivedi",
@@ -14050,12 +14050,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (2 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -14064,7 +14065,7 @@
    "summary": "If you've followed tech news at all in the past few weeks/months, it has been full of security issues. Remote code execution flaws in PHP, Drupal, Rust, and other ecosystems are troubling developers everywhere. All of us agree on one thing - open source software powers much of…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Future Of Open Source Security In An AI-dominated World",
    "topics": [
     "AI & Agents",
@@ -22822,7 +22823,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T22:01:48+00:00",
+ "last_usable": "2026-12-18T22:31:36+00:00",
  "stats": {
   "active_events": 273,
   "avg_prize_inr": 369421,
