@@ -4645,7 +4645,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (2 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9435,7 +9435,7 @@
    "queued": false,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (25 spots left)"
+    "filling fast (24 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9778,6 +9778,51 @@
     "Startups & Founders"
    ],
    "url": "https://www.meetup.com/unite-build-xplore-u-b-x/events/317352878/"
+  },
+  "meetup:317367143": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "AWS User Group India AI ML",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "meetup:317367143"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-18T19:00:00+05:30",
+   "summary": "AI-DLC (AI-Driven Development Life Cycle) is the AWS Labs workflow for building software with AI as a collaborator. In this session, I'll walk through a full run of the v2.9.0 feature-scope workflow on a small real app: how the stages work, where the human stays in the loop…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI-DLC in practice",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps"
+   ],
+   "url": "https://www.meetup.com/awsaimlindia/events/317367143/"
   },
   "meetup:317478246": {
    "alerted": false,
@@ -10783,6 +10828,52 @@
    ],
    "url": "https://www.meetup.com/agilewow/events/317733077/"
   },
+  "meetup:317736305": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "Neural Models & Agent Builders community(NMABC)",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "meetup:317736305"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-19T13:00:00+05:30",
+   "summary": "``` Your product already has an API. In 60 minutes, we'll show you how to make it usable by AI agents. We'll take an existing product API and turn it into a working MCP server that any AI agent can use. We'll do it live, from start to finish. No sales pitch, just running code.…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "API to Agent: Turn Your Product's API into an MCP Server",
+   "topics": [
+    "AI & Agents",
+    "Design & Product",
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/neural-models-agent-builders-community-nmabc/events/317736305/"
+  },
   "meetup:317745169": {
    "alerted": false,
    "category": "Online events",
@@ -11006,6 +11097,51 @@
     "Design & Product"
    ],
    "url": "https://www.meetup.com/microsoft-reactor-bengaluru/events/317792368/"
+  },
+  "meetup:317797714": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "AWS SBG at Modern Inst of Technology and Research Centre",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "meetup:317797714"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-24T18:00:00+05:30",
+   "summary": "# AWS & AI: Your First Step as a Student Builder 🚀 Curious about AWS, Cloud Computing, and Artificial Intelligence but don't know where to begin? This session is for you! Join us for a beginner-friendly online session organised by the **AWS Student Builder Group at MITRC**.…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AWS & AI: Your First Step as a Student Builder 🚀",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps"
+   ],
+   "url": "https://www.meetup.com/aws-sbg-at-modern-inst-of-technology-and-research-centre/events/317797714/"
   },
   "meetup:317802901": {
    "alerted": false,
@@ -15315,7 +15451,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T00:01:48.405815+00:00",
+   "missing_checked": "2026-12-18T06:31:37.305648+00:00",
    "org": "ActTrident",
    "perks": "",
    "ppi": true,
@@ -15758,7 +15894,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T00:01:48.405815+00:00",
+   "missing_checked": "2026-12-18T06:31:37.305648+00:00",
    "org": "Ghanextech",
    "perks": "",
    "ppi": false,
@@ -15811,7 +15947,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T00:01:48.405815+00:00",
+   "missing_checked": "2026-12-18T06:31:37.305648+00:00",
    "org": "PanIIT Alumni India",
    "perks": "2 complimentary passes for the PanIIT Odisha Summit 2027 for the winning team",
    "ppi": false,
@@ -15857,7 +15993,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T00:01:48.405815+00:00",
+   "missing_checked": "2026-12-18T06:31:37.305648+00:00",
    "org": "Code Variant",
    "perks": "1st Rank / 2nd Rank / 3rd Rank / TOP 10 Teams / Top 50 Teams",
    "ppi": false,
@@ -20297,6 +20433,7 @@
   "ai career lab by tencys|2026-12-26": "luma:evt-7iZUwWMdhIAAfOE",
   "ai codestorm 2026|2027-01-31": "unstop:1826401",
   "ai coding software factory|2027-01-09": "meetup:317574640",
+  "ai dlc practice|2026-12-18": "meetup:317367143",
   "ai finance investing financial decisions|2026-12-10": "devpost:32343",
   "ai founders demo night sherlock sh|2026-12-17": "luma:evt-AxUEJFF2zftivoQ",
   "ai function calling tool calling build ai that takes action|2026-12-15": "meetup:317745169",
@@ -20314,8 +20451,10 @@
   "alfaaz unfiltered|2026-12-18": "luma:evt-L2dlPAwDBTmaGns",
   "all agents festive christmas party ai people|2026-12-21": "luma:evt-X75odvjGrNOogdS",
   "apex ctf|2026-12-20": "unstop:1820854",
+  "api to agent turn your product s api into mcp server|2026-12-19": "meetup:317736305",
   "arcticathon|2027-01-31": "unstop:1759619",
   "asia hackathon|2027-01-03": "unstop:1859609",
+  "aws ai your first step as student builder|2026-12-24": "meetup:317797714",
   "aws cloud explorer|2026-12-16": "meetup:317761057",
   "aws student builder group aws sbg sjbit launch event|2026-12-14": "meetup:317768002",
   "aws winter league 2026|2026-12-25": "unstop:1820870",
@@ -20794,8 +20933,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T06:01:58+00:00",
-  "last_usable": "2026-12-18T06:01:58+00:00",
+  "last_attempt": "2026-12-18T06:31:37+00:00",
+  "last_usable": "2026-12-18T06:31:37+00:00",
   "polls": [
    "2026-12-10T18:47:14+00:00",
    "2026-12-10T20:05:23+00:00",
@@ -20883,87 +21022,88 @@
    "2026-12-18T04:31:53+00:00",
    "2026-12-18T05:01:53+00:00",
    "2026-12-18T05:31:34+00:00",
-   "2026-12-18T06:01:58+00:00"
+   "2026-12-18T06:01:58+00:00",
+   "2026-12-18T06:31:37+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-18T06:01:58+00:00",
+    "last_usable": "2026-12-18T06:31:37+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-18T05:31:34+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-18T06:31:37+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T06:01:58+00:00",
+    "last_usable": "2026-12-18T06:31:37+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T06:01:58+00:00",
+    "last_usable": "2026-12-18T06:31:37+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T06:01:58+00:00",
+    "last_usable": "2026-12-18T06:31:37+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-18T06:01:58+00:00",
+    "last_usable": "2026-12-18T06:31:37+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T06:01:58+00:00",
+    "last_usable": "2026-12-18T06:31:37+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T06:01:58+00:00",
+    "last_usable": "2026-12-18T06:31:37+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-18T06:01:58+00:00",
+    "last_usable": "2026-12-18T06:31:37+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-18T06:01:58+00:00",
+    "last_usable": "2026-12-18T06:31:37+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 65,
-    "last_usable": "2026-12-18T06:01:58+00:00",
+    "last_usable": "2026-12-18T06:31:37+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-18T06:01:58+00:00",
+    "last_usable": "2026-12-18T06:31:37+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T06:01:58+00:00",
+    "last_usable": "2026-12-18T06:31:37+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T06:01:58+00:00",
+    "last_usable": "2026-12-18T06:31:37+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T06:01:58+00:00",
+    "last_usable": "2026-12-18T06:31:37+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 241,
-    "last_usable": "2026-12-18T06:01:58+00:00",
+    "last_usable": "2026-12-18T06:31:37+00:00",
     "outcome": "complete"
    }
   },
@@ -24958,7 +25098,53 @@
    "url": "https://unstop.com/hackathons/code-club-online-assessment-for-first-year-students-mkssss-cummins-college-of-engineering-for-women-ccoew-pun-1852459"
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "category": "Online events",
+   "id": "meetup:317736305",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "API to Agent: Turn Your Product's API into an MCP Server",
+   "url": "https://www.meetup.com/neural-models-agent-builders-community-nmabc/events/317736305/",
+   "when": "2026-12-19T13:00:00+05:30",
+   "when_label": "Sat 19 Dec · 13:00 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317797714",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "AWS & AI: Your First Step as a Student Builder 🚀",
+   "url": "https://www.meetup.com/aws-sbg-at-modern-inst-of-technology-and-research-centre/events/317797714/",
+   "when": "2026-12-24T18:00:00+05:30",
+   "when_label": "Thu 24 Dec · 18:00 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317367143",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "AI-DLC in practice",
+   "url": "https://www.meetup.com/awsaimlindia/events/317367143/",
+   "when": "2026-12-18T19:00:00+05:30",
+   "when_label": "Fri 18 Dec · 19:00 IST",
+   "where": "Online"
+  }
+ ],
  "reminders": {},
  "sources": {
   "devevents": {
@@ -24966,8 +25152,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {

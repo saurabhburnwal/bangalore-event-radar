@@ -12786,7 +12786,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (2 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13244,6 +13244,50 @@
    "url": "https://luma.com/rdhqk7nz",
    "venue": "HAL 2nd Stage",
    "where": "HAL 2nd Stage, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "AWS User Group India AI ML",
+   "id": "meetup:317367143",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-18T19:00:00+05:30",
+   "summary": "AI-DLC (AI-Driven Development Life Cycle) is the AWS Labs workflow for building software with AI as a collaborator. In this session, I'll walk through a full run of the v2.9.0 feature-scope workflow on a small real app: how the stages work, where the human stays in the loop…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI-DLC in practice",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps"
+   ],
+   "url": "https://www.meetup.com/awsaimlindia/events/317367143/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -14128,6 +14172,51 @@
    "url": "https://luma.com/k20yj8z4",
    "venue": "Matteo Coffea",
    "where": "Matteo Coffea, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "Neural Models & Agent Builders community(NMABC)",
+   "id": "meetup:317736305",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-19T13:00:00+05:30",
+   "summary": "``` Your product already has an API. In 60 minutes, we'll show you how to make it usable by AI agents. We'll take an existing product API and turn it into a working MCP server that any AI agent can use. We'll do it live, from start to finish. No sales pitch, just running code.…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "API to Agent: Turn Your Product's API into an MCP Server",
+   "topics": [
+    "AI & Agents",
+    "Design & Product",
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/neural-models-agent-builders-community-nmabc/events/317736305/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -16416,6 +16505,50 @@
    "url": "https://luma.com/luzk43ru",
    "venue": "Sherlock.sh India HQ",
    "where": "Sherlock.sh India HQ, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "AWS SBG at Modern Inst of Technology and Research Centre",
+   "id": "meetup:317797714",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-24T18:00:00+05:30",
+   "summary": "# AWS & AI: Your First Step as a Student Builder 🚀 Curious about AWS, Cloud Computing, and Artificial Intelligence but don't know where to begin? This session is for you! Join us for a beginner-friendly online session organised by the **AWS Student Builder Group at MITRC**.…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AWS & AI: Your First Step as a Student Builder 🚀",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps"
+   ],
+   "url": "https://www.meetup.com/aws-sbg-at-modern-inst-of-technology-and-research-centre/events/317797714/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -20101,7 +20234,7 @@
    "prize_inr": 0,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (25 spots left)"
+    "filling fast (24 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -21781,14 +21914,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T06:01:58+00:00",
+ "last_usable": "2026-12-18T06:31:37+00:00",
  "stats": {
-  "active_events": 272,
+  "active_events": 275,
   "avg_prize_inr": 324138,
   "hackathons": 192,
   "office_visits": 5,
-  "organizers": 203,
-  "total_events": 497,
+  "organizers": 206,
+  "total_events": 500,
   "total_prize_inr": 32089672
  },
  "usd_inr": 88,
