@@ -7720,7 +7720,7 @@
    "where": "HAL 2nd Stage, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -7745,7 +7745,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -13577,7 +13577,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (21 spots left)"
+    "filling fast (24 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13956,7 +13956,7 @@
    "city": "Bengaluru",
    "end": "2026-12-19T09:00:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-13",
    "food_drink": "",
    "host": "Khushi Trivedi",
@@ -13969,12 +13969,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (4 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -13983,7 +13984,7 @@
    "summary": "If you've followed tech news at all in the past few weeks/months, it has been full of security issues. Remote code execution flaws in PHP, Drupal, Rust, and other ecosystems are troubling developers everywhere. All of us agree on one thing - open source software powers much of…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Future Of Open Source Security In An AI-dominated World",
    "topics": [
     "AI & Agents",
@@ -14281,7 +14282,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (4 spots left)"
+    "filling fast (3 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -19048,6 +19049,51 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-01T23:45:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "Jaypee Institute of Information Technology (JIIT), Noida",
+   "id": "unstop:1871073",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Jaypee Institute of Information Technology (JIIT), Noida",
+   "perks": "A trophy for each winning team, physical certificates for every member of the winning teams, Claude credits for each winning team, plus the winning repo featured in the JODC GitHub org, social media shoutouts and a spot on the JODC website.",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–3"
+   ],
+   "reg_deadline": "2027-01-01T23:45:00+05:30",
+   "rounds": "How It Works (Single Round) Register your team and submit your project in the Project Submission section before the deadline. You can edit your submission anytime until the deadline. Submission Deadline: 1 January 2027, 11:45 PM IST.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Inner Circle Hack '26 Organised by JODC, with partner communities CICE & GDG 128 Inner Circle Hack '26 is an online, invite-only hackathon organised by the JIIT Open-Source Developers' Circle (JODC). Build anything over the winter break, ship it as real open source, and get it…",
+   "team_max": 3,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Inner Circle Hack '26",
+   "topics": [
+    "AI & Agents",
+    "Open Source"
+   ],
+   "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
    "area": "HSR Layout",
    "category": "Other events",
    "city": "Bengaluru",
@@ -19500,7 +19546,7 @@
    "city": "Bengaluru",
    "end": "2027-01-07T15:00:00+00:00",
    "fee": "",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-18",
    "food_drink": "both",
    "host": "Sherlock.sh",
@@ -19513,11 +19559,11 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore"
+    "filling fast (25 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 105.0,
    "sold_out": false,
    "source": "luma",
    "sources": [
@@ -19527,7 +19573,7 @@
    "summary": "Hey fellow researchers! A few of us working on AI research are catching up in Bangalore on Jan 7 at the Sherlock.sh office in HSR. Whether you're training models, implementing papers, experimenting with post-training, RL, world models, or exploring something entirely new, we'd…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "AI Researchers Demo Night @ Sherlock.sh (Bangalore)",
    "topics": [
     "AI & Agents"
@@ -20619,7 +20665,7 @@
    "prize_inr": 0,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (20 spots left)"
+    "filling fast (19 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -22343,14 +22389,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T15:01:46+00:00",
+ "last_usable": "2026-12-18T15:31:45+00:00",
  "stats": {
-  "active_events": 273,
+  "active_events": 272,
   "avg_prize_inr": 321046,
-  "hackathons": 192,
+  "hackathons": 193,
   "office_visits": 6,
-  "organizers": 200,
-  "total_events": 510,
+  "organizers": 199,
+  "total_events": 511,
   "total_prize_inr": 32104672
  },
  "usd_inr": 88,

@@ -405,6 +405,13 @@
     "text": "Join Unsiloed for an intimate, invite-only dinner in Bengaluru, bringing together executives, founders, and technology leaders building and deploying AI across industries.\nAs AI moves from experimentation into real-world applications, the conversation is shifting from what's possible to what actually works in production.\nOver dinner, we'll bring together a small group of leaders for a candid conversation about where AI is creating meaningful impact, the challenges of deploying it at scale, and what the next generation of AI-powered enterprise workflows could look like.\nFrom legal and financial services to broader enterprise applications, we'll explore what's working, what isn't, and where the industry is headed.\nJust great food and thoughtful conversations with people at the forefront of AI adoption.",
     "v": 1
    },
+   "evt-H5oW68rIA66RhZX": {
+    "expires": 1797710550,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Starting a new series for Startup Founders in HSR, which will happen every Saturday at 6 PM.\nConcept - We will approve 10-15 Startup founders, and everyone can sit in and discuss about their Goals, Problems and the help they are seeking.\nThe goal is to provide a space where they can connect with each other and help each other.\nNote\nWe will not repeat founders in this.\nOnce we do 5 editions, we will make a WhatsApp group and add everyone who joins.\nIf someone gets approved and doesn't turn up without informing 12 hours in advance, they will be banned forever.\nNo walk-ins or +1s will be entertained.",
+    "v": 1
+   },
    "evt-HTynFqAqwhMVtPN": {
     "expires": 1797621504,
     "ppi": false,
@@ -424,13 +431,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "a house party for founders, builders and breakers\ndinner, drinks, music & games\nhosted by 8x, the human company.\nsat 19 dec.\nthe address goes out once you're approved.\ninvite only.",
-    "v": 1
-   },
-   "evt-L2dlPAwDBTmaGns": {
-    "expires": 1797638017,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "🎤 ALFAAZ – UNFILTERED\nAn evening where talent takes the stage and entertainment has no limits!\nGet ready for a night filled with music, dance, laughter and creativity.\nFrom energetic dance performances and soulful singing to hilarious stand-up comedy and expressive poetry, ALFAAZ brings it all together under one roof.\n✨ Live Dance Performances\n🎶 Singing\n😂 Stand-up Comedy\n✍️ Poetry\n📅 18 December 2026\n⏰ 4 PM – 9 PM\n📍 Quad AI School of Technology, Bengaluru\nBring your friends, cheer for the performers and experience an evening full of unforgettable moments.\nALFAAZ – UNFILTERED.\nCome for the vibe, stay for the talent!",
     "v": 1
    },
    "evt-LH2Iiaum0C7Ulfi": {
@@ -459,13 +459,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "Let's take a break from our screens and spend a fun morning outdoors!\n🌿\nAs we get ready to welcome 2027, AWS User Group Bangalore and JS Lovers Bangalore invite you to a different kind of community meetup – The Builders' Day Out!\nWe'll create vision boards, play games, reflect on our goals, meet new people and enjoy some quality time together.\nNo laptops, no presentations, no formal tech talks – just creativity, conversations and good company!\nAgenda\n8:00 - 8:15 AM: Meet & Greet\n8:15 - 8:35 AM: Fun Icebreaker - Human Bingo\n8:35 - 9:20 AM: Create Your 2027 Vision Board\n9:20 - 9:35 AM: Short Break & Casual Conversations\nFeel free to bring a water bottle and a small snack for yourself or to share with fellow community members.",
-    "v": 1
-   },
-   "evt-Pqebmc8HxoDtQ6j": {
-    "expires": 1797632897,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "mylynk.ai invites you to an evening of networking and festive cheer as the year draws to a close.\nJoin us for an informal gathering of Founders, CTOs, and leaders and build meaningful professional connections.\nA little about us: mylynk.ai is an AI Native Recruitment agency with a mission to connect the best talent with the right roles.\nWorking with teams backed by marquee investors like Peak XV, General Catalyst, Z47, Stellaris Venture Partners, we aim to go deeper into Engineering and GTM roles and helping teams build their founding team.\nWe're keeping it to 7–10 people for the evening.\nExcited to meet you!",
     "v": 1
    },
    "evt-RHfdCGQxrBUilIB": {
@@ -4623,49 +4616,6 @@
    "topics": [],
    "url": "https://luma.com/ouxulji8"
   },
-  "luma:evt-2fFkyEGH37fOEA5": {
-   "alerted": false,
-   "category": "Big-tech & networking",
-   "end": "2026-12-11T15:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-09",
-   "host": "Antler India",
-   "kind": "",
-   "last_seen": "2026-12-11",
-   "listing_ids": [
-    "luma:evt-2fFkyEGH37fOEA5"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Garden Layout"
-   },
-   "org": "Antler India, Prratham Kamat, Raghav Goyal, Aditya Vijay, Nithin",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "luma",
-   "start": "2026-12-11T12:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Founder Poker Night",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/gal7gyds"
-  },
   "luma:evt-3FOAoTztmyxjf7L": {
    "alerted": false,
    "category": "Hackathons",
@@ -4854,12 +4804,19 @@
    "url": "https://luma.com/kas19tvr"
   },
   "luma:evt-4vhYRoaBGllStRT": {
-   "alerted": false,
+   "alerted": true,
    "category": "Other events",
+   "correction_baseline": {
+    "listing": "luma:evt-4vhYRoaBGllStRT",
+    "venue": {
+     "listing": "luma:evt-4vhYRoaBGllStRT",
+     "value": "Sherlock.sh India HQ"
+    }
+   },
    "end": "2027-01-07T15:00:00+00:00",
    "fee": "",
-   "filling": false,
-   "filling_alerted": false,
+   "filling": true,
+   "filling_alerted": true,
    "first_seen": "2026-12-18",
    "food_drink": "both",
    "host": "Sherlock.sh",
@@ -4879,18 +4836,18 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "tech event in Bangalore"
+    "filling fast (25 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 105.0,
    "sold_out": false,
    "source": "luma",
    "start": "2027-01-07T12:30:00+00:00",
    "summary": "Hey fellow researchers! A few of us working on AI research are catching up in Bangalore on Jan 7 at the Sherlock.sh office in HSR. Whether you're training models, implementing papers, experimenting with post-training, RL, world models, or exploring something entirely new, we'd…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "AI Researchers Demo Night @ Sherlock.sh (Bangalore)",
    "topics": [
     "AI & Agents"
@@ -5838,7 +5795,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (4 spots left)"
+    "filling fast (3 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7725,7 +7682,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (21 spots left)"
+    "filling fast (24 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9011,7 +8968,7 @@
    },
    "end": "2026-12-19T09:00:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "filling_alerted": true,
    "first_seen": "2026-12-13",
    "food_drink": "",
@@ -9032,18 +8989,19 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (4 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "start": "2026-12-19T05:00:00+00:00",
    "summary": "If you've followed tech news at all in the past few weeks/months, it has been full of security issues. Remote code execution flaws in PHP, Drupal, Rust, and other ecosystems are troubling developers everywhere. All of us agree on one thing - open source software powers much of…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Future Of Open Source Security In An AI-dominated World",
    "topics": [
     "AI & Agents",
@@ -9455,7 +9413,7 @@
    "queued": false,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (20 spots left)"
+    "filling fast (19 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20527,6 +20485,52 @@
    ],
    "url": "https://unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-code-a-nova-1870719"
   },
+  "unstop:1871073": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-01-01T23:45:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "Jaypee Institute of Information Technology (JIIT), Noida",
+   "kind": "hackathon",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "unstop:1871073"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Jaypee Institute of Information Technology (JIIT), Noida",
+   "perks": "A trophy for each winning team, physical certificates for every member of the winning teams, Claude credits for each winning team, plus the winning repo featured in the JODC GitHub org, social media shoutouts and a spot on the JODC website.",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team 1–3"
+   ],
+   "reg_deadline": "2027-01-01T23:45:00+05:30",
+   "rounds": "How It Works (Single Round) Register your team and submit your project in the Project Submission section before the deadline. You can edit your submission anytime until the deadline. Submission Deadline: 1 January 2027, 11:45 PM IST.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "Inner Circle Hack '26 Organised by JODC, with partner communities CICE & GDG 128 Inner Circle Hack '26 is an online, invite-only hackathon organised by the JIIT Open-Source Developers' Circle (JODC). Build anything over the winter break, ship it as real open source, and get it…",
+   "team_max": 3,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Inner Circle Hack '26",
+   "topics": [
+    "AI & Agents",
+    "Open Source"
+   ],
+   "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073"
+  },
   "unstop:1872132": {
    "alerted": false,
    "category": "Online events",
@@ -20852,7 +20856,6 @@
   "forge 2027 dec|2026-12-14": "hackerearth:forge-2027-2",
   "forge 2027|2026-12-14": "hackerearth:forge-2027-2",
   "forge|2027-01-12": "unstop:1787722",
-  "founder poker night|2026-12-11": "luma:evt-2fFkyEGH37fOEA5",
   "founder s meetup|2026-12-19": "luma:evt-gFAaW5kAMXhtQo8",
   "founders day|2026-12-19": "luma:evt-uNz78DPtI4jBBe8",
   "founders day|2027-01-30": "luma:evt-uNz78DPtI4jBBe8",
@@ -20936,6 +20939,7 @@
   "infriqa design build operate challenge|2026-12-11": "unstop:1829467",
   "infriqa design build operate challenge|2026-12-20": "unstop:1829467",
   "ingenium pragyan 27 hardware hackathon|2027-02-21": "unstop:1847928",
+  "inner circle hack 26|2027-01-01": "unstop:1871073",
   "innerve 11 0|2027-01-29": "devfolio:innerve-11",
   "innovate impact|2026-11-29": "devpost:32265",
   "innovateher hackathon girls who code|2026-11-10": "devpost:32072",
@@ -21156,8 +21160,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T15:01:46+00:00",
-  "last_usable": "2026-12-18T15:01:46+00:00",
+  "last_attempt": "2026-12-18T15:31:45+00:00",
+  "last_usable": "2026-12-18T15:31:45+00:00",
   "polls": [
    "2026-12-10T18:47:14+00:00",
    "2026-12-10T20:05:23+00:00",
@@ -21264,87 +21268,88 @@
    "2026-12-18T13:31:28+00:00",
    "2026-12-18T14:01:54+00:00",
    "2026-12-18T14:31:30+00:00",
-   "2026-12-18T15:01:46+00:00"
+   "2026-12-18T15:01:46+00:00",
+   "2026-12-18T15:31:45+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-18T15:01:46+00:00",
+    "last_usable": "2026-12-18T15:31:45+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-18T15:01:46+00:00",
+    "last_usable": "2026-12-18T15:31:45+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T15:01:46+00:00",
+    "last_usable": "2026-12-18T15:31:45+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T15:01:46+00:00",
+    "last_usable": "2026-12-18T15:31:45+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T15:01:46+00:00",
+    "last_usable": "2026-12-18T15:31:45+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-18T15:01:46+00:00",
+    "last_usable": "2026-12-18T15:31:45+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T15:01:46+00:00",
+    "last_usable": "2026-12-18T15:31:45+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T15:01:46+00:00",
+    "last_usable": "2026-12-18T15:31:45+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 2,
-    "last_usable": "2026-12-18T15:01:46+00:00",
+    "last_usable": "2026-12-18T15:31:45+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-18T15:01:46+00:00",
+    "last_usable": "2026-12-18T15:31:45+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 63,
-    "last_usable": "2026-12-18T15:01:46+00:00",
+    "events": 62,
+    "last_usable": "2026-12-18T15:31:45+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-18T15:01:46+00:00",
+    "last_usable": "2026-12-18T15:31:45+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T15:01:46+00:00",
+    "last_usable": "2026-12-18T15:31:45+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T15:01:46+00:00",
+    "last_usable": "2026-12-18T15:31:45+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T15:01:46+00:00",
+    "last_usable": "2026-12-18T15:31:45+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 246,
-    "last_usable": "2026-12-18T15:01:46+00:00",
+    "events": 247,
+    "last_usable": "2026-12-18T15:31:45+00:00",
     "outcome": "complete"
    }
   },
@@ -22001,6 +22006,44 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/aigtm101"
+  },
+  "luma:evt-2fFkyEGH37fOEA5": {
+   "category": "Big-tech & networking",
+   "end": "2026-12-11T15:30:00+00:00",
+   "first_seen": "2026-12-09",
+   "host": "Antler India",
+   "kind": "",
+   "last_seen": "2026-12-11",
+   "listing_ids": [
+    "luma:evt-2fFkyEGH37fOEA5"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Garden Layout"
+   },
+   "org": "Antler India, Prratham Kamat, Raghav Goyal, Aditya Vijay, Nithin",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "luma",
+   "start": "2026-12-11T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Founder Poker Night",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/gal7gyds"
   },
   "luma:evt-3WHWxQobnm083uE": {
    "end": "2026-11-30T12:30:00+00:00",
@@ -25701,21 +25744,6 @@
   },
   {
    "category": "Other events",
-   "id": "luma:evt-4vhYRoaBGllStRT",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "AI Researchers Demo Night @ Sherlock.sh (Bangalore)",
-   "url": "https://luma.com/lptuxeux",
-   "when": "2027-01-07T12:30:00+00:00",
-   "when_label": "Thu 7 Jan · 18:00 IST",
-   "where": "Sherlock.sh India HQ, Bengaluru"
-  },
-  {
-   "category": "Other events",
    "id": "luma:evt-F0vJH9Vsp5qXM9e",
    "reasons": [
     "tech event in Bangalore"
@@ -25728,6 +25756,22 @@
    "when": "2027-01-07T12:30:00+00:00",
    "when_label": "Thu 7 Jan · 18:00 IST",
    "where": "Bengaluru"
+  },
+  {
+   "category": "Online events",
+   "id": "unstop:1871073",
+   "reasons": [
+    "hackathon",
+    "team 1–3"
+   ],
+   "reg_deadline": "2027-01-01T23:45:00+05:30",
+   "score": 10.0,
+   "source": "unstop",
+   "title": "Inner Circle Hack '26",
+   "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
+   "when": "2027-01-01T23:45:00+05:30",
+   "when_label": "apply by Fri 1 Jan · 23:45 IST",
+   "where": "Online"
   }
  ],
  "reminders": {},
