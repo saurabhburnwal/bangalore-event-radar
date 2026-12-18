@@ -440,6 +440,13 @@
     "text": "The software testing world is moving faster than shift-left can keep up with.\nAutomating more tests, earlier, is no longer enough.\nQuality and security need to become part of how software is designed, developed and delivered.\nJoin us for a practical session on building an AI-driven engineering ecosystem - connecting AI across the testing lifecycle, embedding security guardrails inside AI-assisted development, and evolving CI/CD pipelines from passive test reporting into enforceable, evidence-driven quality gates.\nWhat Will You Learn\nHow to apply AI across the software testing lifecycle, not just test generation",
     "v": 1
    },
+   "evt-Mb3t0kbtPg5sZhZ": {
+    "expires": 1797721824,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Startup Conclave 2026 by Global Accelerator Vision Summit in collaboration with CEDAT\nGAVS – Startup Conclave 2026 brings together startups, founders, investors, industry leaders and startup ecosystem enablers for two days of meaningful conversations, valuable connections and new possibilities.\nThe conclave invites startups and founders from across India to walk in and experience insightful panel discussions, keynote addresses and speaker sessions featuring experienced entrepreneurs, investors, business leaders and policymakers.\nExplore conversations around entrepreneurship, investments, business growth, innovation, artificial intelligence and the future of India's startup ecosystem.",
+    "v": 1
+   },
    "evt-Mchbb6fBOCnWgZe": {
     "expires": 1797636450,
     "ppi": false,
@@ -508,13 +515,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "Founder's Meetup | Bengaluru\nBuilding businesses is challenging.\nBuilding the right connections makes the journey better.\nEntrepreneur Cafe (eCafe) is bringing together founders, entrepreneurs, startup enthusiasts, and aspiring business builders for an evening of meaningful conversations, networking, and collaboration.\nThis isn't just another networking event where you exchange business cards and forget names.\nIt's an opportunity to meet people who understand the entrepreneurial journey, share experiences, explore ideas, and discover opportunities to grow together.\nWhat to Expect\nMeaningful Networking: Connect with founders, entrepreneurs, and professionals from different industries.\nVenue: Hanto – Tranquil Centre, HSR Layout, Bengaluru\nVenue Partner: Hanto",
-    "v": 1
-   },
-   "evt-WNaCXtmZP2RjrCR": {
-    "expires": 1797712315,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Building something?\nBefore you write more code, talk to real users who don’t owe you politeness.\nReality Check is an in-person validation lab by AI Garage where early-stage founders bring a landing page, prototype, Figma, WhatsApp demo, or MVP and put it directly in front of real people.\nNo stage pitches.\nNo investor panel.\nNo founder-to-founder validation.\nJust builders sitting across from users and finding out what they actually think.\nThe first Reality Check happened on 8th August.\nAfter 2 months and 4 reschedules, we finally got the first edition into a room.\n9 founders showed up with everything from landing pages and prototypes to live MVPs.\nVenue partners\nRefreshment partners",
     "v": 1
    },
    "evt-WvKqz41eXCujIP4": {
@@ -6655,6 +6655,50 @@
    ],
    "url": "https://luma.com/MBsummit-memro"
   },
+  "luma:evt-Mb3t0kbtPg5sZhZ": {
+   "alerted": false,
+   "category": "Big-tech & networking",
+   "end": "2026-12-27T13:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "Akash Akku",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "luma:evt-Mb3t0kbtPg5sZhZ"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Bangalore Palace"
+   },
+   "org": "Akash Akku, CEDAT",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2026-12-26T04:30:00+00:00",
+   "summary": "Startup Conclave 2026 by Global Accelerator Vision Summit in collaboration with CEDAT GAVS – Startup Conclave 2026 brings together startups, founders, investors, industry leaders and startup ecosystem enablers for two days of meaningful conversations, valuable connections and…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Startup Conclave 2026 - Global Accelerator Vision Summit (GAVS)",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/qvw5kzkx"
+  },
   "luma:evt-Mchbb6fBOCnWgZe": {
    "alerted": true,
    "category": "Big-tech & networking",
@@ -7777,7 +7821,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -14239,7 +14283,7 @@
    "filling_alerted": false,
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-23",
-   "missing_checked": "2026-12-18T11:31:39.731573+00:00",
+   "missing_checked": "2026-12-18T18:01:47.596372+00:00",
    "queued": true,
    "reg_deadline": "2026-11-23T21:00:00+05:30",
    "source": "unstop",
@@ -14317,7 +14361,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T11:31:39.731573+00:00",
+   "missing_checked": "2026-12-18T18:01:47.596372+00:00",
    "org": "AccioJob",
    "perks": "Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month. / Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month",
    "ppi": true,
@@ -14416,7 +14460,7 @@
     "mode": "offline",
     "venue": "St. Vincent Pallotti College of Engineering and Technology, Gavsi Manapur, Wardha Road, Nagpur"
    },
-   "missing_checked": "2026-12-18T11:31:39.731573+00:00",
+   "missing_checked": "2026-12-18T18:01:47.596372+00:00",
    "org": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
    "perks": "Cash Prize along with a chance to interview for a paid internship / Special Category awards and honours",
    "ppi": false,
@@ -21127,6 +21171,7 @@
   "spice 01|2027-01-10": "unstop:1856934",
   "starforge 24 hour national level hackathon|2026-12-13": "unstop:1773675",
   "starlight arena ai red teaming competition|2026-12-14": "unstop:1824394",
+  "startup conclave 2026 global accelerator vision summit gavs|2026-12-26": "luma:evt-Mb3t0kbtPg5sZhZ",
   "startup ecosystem meetup by cedat|2026-12-23": "meetup:317352878",
   "startup founders meetup by cedat|2026-12-18": "luma:evt-CccSSvXi9NElQWT",
   "startup meetup hsr edition|2026-12-19": "luma:evt-HTynFqAqwhMVtPN",
@@ -21207,8 +21252,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T17:43:17+00:00",
-  "last_usable": "2026-12-18T17:43:17+00:00",
+  "last_attempt": "2026-12-18T18:01:47+00:00",
+  "last_usable": "2026-12-18T18:01:47+00:00",
   "polls": [
    "2026-12-10T18:47:14+00:00",
    "2026-12-10T20:05:23+00:00",
@@ -21321,87 +21366,88 @@
    "2026-12-18T16:31:27+00:00",
    "2026-12-18T17:02:12+00:00",
    "2026-12-18T17:31:42+00:00",
-   "2026-12-18T17:43:17+00:00"
+   "2026-12-18T17:43:17+00:00",
+   "2026-12-18T18:01:47+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-18T17:43:17+00:00",
+    "last_usable": "2026-12-18T18:01:47+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-18T17:43:17+00:00",
+    "last_usable": "2026-12-18T18:01:47+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T17:43:17+00:00",
+    "last_usable": "2026-12-18T18:01:47+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T17:43:17+00:00",
+    "last_usable": "2026-12-18T18:01:47+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T17:43:17+00:00",
+    "last_usable": "2026-12-18T18:01:47+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-18T17:43:17+00:00",
+    "last_usable": "2026-12-18T18:01:47+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T17:43:17+00:00",
+    "last_usable": "2026-12-18T18:01:47+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T17:43:17+00:00",
+    "last_usable": "2026-12-18T18:01:47+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-18T17:43:17+00:00",
+    "last_usable": "2026-12-18T18:01:47+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-18T17:43:17+00:00",
+    "last_usable": "2026-12-18T18:01:47+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 62,
-    "last_usable": "2026-12-18T17:43:17+00:00",
+    "last_usable": "2026-12-18T18:01:47+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 17,
-    "last_usable": "2026-12-18T17:43:17+00:00",
+    "last_usable": "2026-12-18T18:01:47+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T17:43:17+00:00",
+    "last_usable": "2026-12-18T18:01:47+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T17:43:17+00:00",
+    "last_usable": "2026-12-18T18:01:47+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T17:43:17+00:00",
+    "last_usable": "2026-12-18T18:01:47+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-18T17:43:17+00:00",
+    "last_usable": "2026-12-18T18:01:47+00:00",
     "outcome": "complete"
    }
   },
@@ -25894,6 +25940,21 @@
    "when": "2026-12-23T04:30:00+00:00",
    "when_label": "Wed 23 Dec · 10:00 IST",
    "where": "Online"
+  },
+  {
+   "category": "Big-tech & networking",
+   "id": "luma:evt-Mb3t0kbtPg5sZhZ",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "Startup Conclave 2026 - Global Accelerator Vision Summit (GAVS)",
+   "url": "https://luma.com/qvw5kzkx",
+   "when": "2026-12-26T04:30:00+00:00",
+   "when_label": "Sat 26 Dec · 10:00 IST",
+   "where": "Bangalore Palace, Bengaluru"
   }
  ],
  "reminders": {},
