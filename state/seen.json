@@ -4,12 +4,12 @@
   "devfolio": {
    "astrathon": {
     "city": "Hamirpur",
-    "desc": "**Beyond the Bounds of Possibility** Astrathon is a 24-hour physics-based hackathon at NIT Hamirpur, organised by Team Abraxas under Nimbus 2027. Pick a real-world problem rooted in physics and build something that works before the clock runs out. It could be a quantum simulator, a low-cost sensor, an earthquake alert system or a tool that discovers planets in telescope data. Code it, solder it, train it or simulate it. Any technology goes, as long as the physics is real. Explore four tracks: Quantum and Emerging Technologies, Cosmos: Space and Astrophysics, Energy and Earth Systems, and Open Innovation in Physics. You'll have mentors to guide you, a jury of experts to impress and a targeted prize pool of ₹1,00,000. You don't have to be a physics student to participate, and first-time hackers are more than welcome. Registration is free and open to undergraduate and postgraduate students from any institution. **See you in Hamirpur on 30–31 January 2027.**",
-    "expires": 1797556864,
+    "desc": "Beyond the Bounds of Possibility Astrathon is a 24-hour physics-based hackathon at NIT Hamirpur, organised by Team Abraxas under Nimbus 2027. Pick a real-world problem rooted in physics and build something that works before the clock runs out. It could be a quantum simulator, a low-cost sensor, an earthquake alert system or a tool that discovers planets in telescope data. Code it, solder it, train it or simulate it. Any technology goes, as long as the physics is real. Explore four tracks: Quantum and Emerging Technologies, Cosmos: Space and Astrophysics, Energy and Earth Systems, and Open Innovation in Physics. You'll have mentors to guide you, a jury of experts to impress and a targeted prize pool of ₹1,00,000. You don't have to be a physics student to participate, and first-time hackers are more than welcome. Registration is free and open to undergraduate and postgraduate students from any institution. **See you in Hamirpur on 30–31 January 2027.** Join our WhatsApp community: https://chat.whatsapp.com/L6vHEnJjj3kCnzTfKrjOYZ",
+    "expires": 1797579076,
     "location": "NIT Hamirpur, NIT, Hamirpur, Himachal Pradesh, India",
-    "prize_inr": 0,
-    "rounds": "",
-    "team_max": 3,
+    "prize_inr": 100000,
+    "rounds": "How does the screening round work?. Once applications close on 24 January, we read all of them and shortlist teams. Details about stay and meals, including any charges, will be shared after shortlisting.",
+    "team_max": 4,
     "team_min": 2,
     "v": 2
    },
@@ -445,6 +445,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "Hey fellow founders!\nA bunch of SF x Bangalore based founders building for global markets and raising in SF are getting together at Sherlock.sh HQ in HSR.\nIf you're planning to raise from US investors, actively fundraising, or have raised in Silicon Valley before, come hang out.\nWe'll exchange notes on:\nRaising venture capital in SF as an Indian founder\nGetting in front of the right investors\nBuilding a compelling fundraising narrative\nNavigating the Silicon Valley founder ecosystem\nWhat's working and what isn't in fundraising right now\nNo formal panels.\nNo company pitches.\nJust candid founder-to-founder conversations, shared experiences, and hopefully a few meaningful connections.\nFood and drinks are on us!\n📍 Sherlock.sh HQ, HSR Layout, Bangalore.",
+    "v": 1
+   },
+   "evt-NXRds9F6CT68qsB": {
+    "expires": 1797662187,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "As Writers; We wish to write, Let it be a blog, a short story, a poem, a novel, or a movie script; writing is the root of our yearning.\nWhen we do write; a correction, a critique or a compliment through the valuable feedback and opinion of our peers and fellow writers is vital.\nWriter’s Haven is an initiative to form and forge a kinship among passionate writers for the collective and individual growth among writers; A hobbyist, a novice or a seasoned veteran all are welcome.\nThe Gathering is simple and linear; Introduction to the theme of the session, followed by an hour or so of qualitative, undisturbed writing to cater to our soul’s content.",
     "v": 1
    },
    "evt-Ofj6TotOJYnhk1G": {
@@ -1642,7 +1649,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-17T19:21:14.213334+00:00",
+   "missing_checked": "2026-12-18T01:31:19.338530+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -1894,7 +1901,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-17T19:21:14.213334+00:00",
+   "missing_checked": "2026-12-18T01:31:19.338530+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -2228,7 +2235,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-17T19:21:14.213334+00:00",
+   "missing_checked": "2026-12-18T01:31:19.338530+00:00",
    "org": "Binnovative",
    "perks": "",
    "ppi": false,
@@ -2367,7 +2374,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-17T19:21:14.213334+00:00",
+   "missing_checked": "2026-12-18T01:31:19.338530+00:00",
    "org": "Cognizant",
    "perks": "",
    "ppi": false,
@@ -2494,7 +2501,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-17T19:21:14.213334+00:00",
+   "missing_checked": "2026-12-18T01:31:19.338530+00:00",
    "org": "LoveHack",
    "perks": "",
    "ppi": false,
@@ -20606,8 +20613,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T01:01:42+00:00",
-  "last_usable": "2026-12-18T01:01:42+00:00",
+  "last_attempt": "2026-12-18T01:31:19+00:00",
+  "last_usable": "2026-12-18T01:31:19+00:00",
   "polls": [
    "2026-12-10T04:31:36+00:00",
    "2026-12-10T18:47:14+00:00",
@@ -20686,87 +20693,88 @@
    "2026-12-18T00:01:48+00:00",
    "2026-12-18T00:31:50+00:00",
    "2026-12-18T00:32:12+00:00",
-   "2026-12-18T01:01:42+00:00"
+   "2026-12-18T01:01:42+00:00",
+   "2026-12-18T01:31:19+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-18T01:01:42+00:00",
+    "last_usable": "2026-12-18T01:31:19+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-18T01:01:42+00:00",
+    "last_usable": "2026-12-18T01:31:19+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T01:01:42+00:00",
+    "last_usable": "2026-12-18T01:31:19+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T01:01:42+00:00",
+    "last_usable": "2026-12-18T01:31:19+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T01:01:42+00:00",
+    "last_usable": "2026-12-18T01:31:19+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-18T01:01:42+00:00",
+    "last_usable": "2026-12-18T01:31:19+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T01:01:42+00:00",
+    "last_usable": "2026-12-18T01:31:19+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T01:01:42+00:00",
+    "last_usable": "2026-12-18T01:31:19+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-18T01:01:42+00:00",
+    "last_usable": "2026-12-18T01:31:19+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-18T01:01:42+00:00",
+    "last_usable": "2026-12-18T01:31:19+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 61,
-    "last_usable": "2026-12-18T01:01:42+00:00",
+    "events": 62,
+    "last_usable": "2026-12-18T01:31:19+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-18T01:01:42+00:00",
+    "last_usable": "2026-12-18T01:31:19+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T01:01:42+00:00",
+    "last_usable": "2026-12-18T01:31:19+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T01:01:42+00:00",
+    "last_usable": "2026-12-18T01:31:19+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T01:01:42+00:00",
+    "last_usable": "2026-12-18T01:31:19+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 243,
-    "last_usable": "2026-12-18T01:01:42+00:00",
+    "last_usable": "2026-12-18T01:31:19+00:00",
     "outcome": "complete"
    }
   },
