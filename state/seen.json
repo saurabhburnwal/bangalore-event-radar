@@ -13,6 +13,17 @@
     "team_min": 2,
     "v": 2
    },
+   "chain-forge": {
+    "city": "",
+    "desc": "ChainForge is a 24 hours Blockchain Hackathon",
+    "expires": 1797624103,
+    "location": "",
+    "prize_inr": 0,
+    "rounds": "",
+    "team_max": 4,
+    "team_min": 1,
+    "v": 2
+   },
    "chiangmai": {
     "city": "",
     "desc": "ETHChiangmai & Longevity Hackathon 2026 brings together builders from Web3, AI and Longevity in Chiang Mai on December 26–27. Over two days, teams of 1–4 will build real products for real people, from stablecoin payments used by local merchants to tools that help people sleep, move and live better. Total Prize Pool: 10,000 USDT across four tracks PayFi & RWA (3,000 USDT): bring stablecoins and onchain assets into everyday life: payments, crypto cards, merchant acceptance, remittances, real-world assets, and agentic payments. Longevity (3,000 USDT): an open, product-focused track with no Web3 requirement. Build around movement, sleep, biohacking and peptides, including AI health companions. Privacy & Data Sovereignty (3,000 USDT): give people real ownership of their data through ZK, FHE, private identity, health data sovereignty and private AI. Cosmo-Localism (Bonus, 1,000 USDT): build for real users in Southeast Asia. It can be combined with any other track. AI is welcome in every track, and any tech stack is welcome. Whether you’re a developer, designer, researcher or health enthusiast, come build with a global community in one of the world’s favourite cities for digital nomads. h",
@@ -22,17 +33,6 @@
     "rounds": "",
     "team_max": 4,
     "team_min": 1,
-    "v": 2
-   },
-   "coderave-2": {
-    "city": "",
-    "desc": "CODE • COLLABORATE • INNOVATE - The SLIET Annual Hackathon. # CODERAVE 2.0 ## National-Level Hybrid Hackathon **Organized by Internwell SLIET Club** **Venue:** Sant Longowal Institute of Engineering and Technology (SLIET), Longowal, Punjab **Mode:** Hybrid — Online (All India) + Offline (SLIET Campus) ### About the Hackathon Coderave 2.0 is a national-level hybrid hackathon designed to bring together innovative minds, passionate developers, designers, and problem-solvers to transform ideas into impactful technology solutions. Organized by Internwell SLIET Club, this edition offers students an opportunity to demonstrate their creativity, technical expertise, teamwork, and problem-solving abilities through a competitive, time-bound development experience. The hackathon welcomes teams from colleges and universities across India through its online participation track, while SLIET students can participate in the offline campus track. Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. Whether you are interested in web development, app de",
-    "expires": 1797615090,
-    "location": "",
-    "prize_inr": 0,
-    "rounds": "Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. - A maximum of 20 teams(not confirm) will be shortlisted nationally for the online track. - Shortlisted teams will pitch their PPT to the judges through an online meeting platform or offline. - Shortlisted teams will present their PPT in person on campus on 13 February. - Teams will develop and ",
-    "team_max": 6,
-    "team_min": 3,
     "v": 2
    },
    "convergence2027": {
@@ -286,13 +286,6 @@
   "hackerearth": {},
   "hasgeek": {},
   "luma": {
-   "evt-10pJiChS6fyS0sZ": {
-    "expires": 1797633958,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Java Capital invests through SEBI-registered AIFs: CSQUARE VENTURE PARTNERS FUND I (IN/AIF1/21-22/0965) & ONEPOINT44 FUND 3 (IN/AIF1/26-27/2148).\nDeep Tech Fridays\nAn open weekly gathering for founders, builders, investors, and researchers passionate about deep tech.\nEvery Friday from 6:30–7:30 pm, the Java Capital team hosts an informal meetup to share ideas and grow the deep tech ecosystem in Bengaluru.\nWhether you're building or researching something ambitious, exploring the space, or just curious, you're welcome here.\nRegister free and join the community.",
-    "v": 1
-   },
    "evt-1J5sVzP9ZLKuQ0C": {
     "expires": 1797623296,
     "ppi": false,
@@ -473,6 +466,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "An evening for founders using AI in their product or business.\nShow what you have built, swap tools that work and find co-builders, early users and partners.\nWho it is for: AI founders, developers, product builders and tech-curious founders.\nWhen: Saturday, 6:00 – 8:00 PM IST\nWhere: Join With Founders Community, 1st floor, 873, 28th Main Rd, Corporation Colony, Jayanagara 9th Block, Jayanagar, Bengaluru 560041\nBring your 60-second introduction: who you are, what you build and one ask.\nFree to attend.\nJoin the community: https://joinwithfounders.in/join.html",
+    "v": 1
+   },
+   "evt-PhNwqnPA8UrRrS9": {
+    "expires": 1797705753,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Let's take a break from our screens and spend a fun morning outdoors!\n🌿\nAs we get ready to welcome 2027, AWS User Group Bangalore and JS Lovers Bangalore invite you to a different kind of community meetup – The Builders' Day Out!\nWe'll create vision boards, play games, reflect on our goals, meet new people and enjoy some quality time together.\nNo laptops, no presentations, no formal tech talks – just creativity, conversations and good company!\nAgenda\n8:00 - 8:15 AM: Meet & Greet\n8:15 - 8:35 AM: Fun Icebreaker - Human Bingo\n8:35 - 9:20 AM: Create Your 2027 Vision Board\n9:20 - 9:35 AM: Short Break & Casual Conversations\nFeel free to bring a water bottle and a small snack for yourself or to share with fellow community members.",
     "v": 1
    },
    "evt-Pqebmc8HxoDtQ6j": {
@@ -1679,6 +1679,51 @@
    "topics": [],
    "url": "https://dev.events/conferences/zero-to-rust-a-practical-kickoff-for-developers-317773395"
   },
+  "devfolio:chain-forge": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2026-12-19T14:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "",
+   "kind": "hackathon",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "devfolio:chain-forge"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-19T14:30:00+00:00",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devfolio",
+   "start": "2026-12-18T14:30:00+00:00",
+   "summary": "ChainForge is a 24 hours Blockchain Hackathon Themes: No Restrictions",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Chain Forge",
+   "topics": [
+    "Web3 & Blockchain"
+   ],
+   "url": "https://chain-forge.devfolio.co/"
+  },
   "devfolio:hackerzember": {
    "alerted": false,
    "category": "Online events",
@@ -1740,7 +1785,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T07:31:34.781143+00:00",
+   "missing_checked": "2026-12-18T14:01:54.084275+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -1993,7 +2038,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T07:31:34.781143+00:00",
+   "missing_checked": "2026-12-18T14:01:54.084275+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -2327,7 +2372,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T07:31:34.781143+00:00",
+   "missing_checked": "2026-12-18T14:01:54.084275+00:00",
    "org": "Binnovative",
    "perks": "",
    "ppi": false,
@@ -2466,7 +2511,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T07:31:34.781143+00:00",
+   "missing_checked": "2026-12-18T14:01:54.084275+00:00",
    "org": "Cognizant",
    "perks": "",
    "ppi": false,
@@ -2593,7 +2638,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T07:31:34.781143+00:00",
+   "missing_checked": "2026-12-18T14:01:54.084275+00:00",
    "org": "LoveHack",
    "perks": "",
    "ppi": false,
@@ -6390,49 +6435,6 @@
    ],
    "url": "https://luma.com/lhln4y38"
   },
-  "luma:evt-KNrou6wGWBxzHKe": {
-   "alerted": false,
-   "category": "Other events",
-   "end": "2026-12-11T14:00:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-06",
-   "host": "Lossfunk Event Calendar",
-   "kind": "",
-   "last_seen": "2026-12-11",
-   "listing_ids": [
-    "luma:evt-KNrou6wGWBxzHKe"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Binnamangala"
-   },
-   "org": "Lossfunk Event Calendar, Team Lossfunk, Paras Chopra, Jay Joshi",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "luma",
-   "start": "2026-12-11T13:00:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "AI as Normal (= Reliable) Technology",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/uuafm68r"
-  },
   "luma:evt-L2dlPAwDBTmaGns": {
    "alerted": false,
    "category": "Other events",
@@ -7212,54 +7214,6 @@
    ],
    "url": "https://luma.com/cqfgpalx"
   },
-  "luma:evt-VQKNZ2XHEkbbY6y": {
-   "alerted": true,
-   "category": "Other events",
-   "correction_baseline": {
-    "listing": "luma:evt-VQKNZ2XHEkbbY6y",
-    "venue": {
-     "listing": "luma:evt-VQKNZ2XHEkbbY6y",
-     "value": "BHIVE Platinum 100ft Road, Indiranagar"
-    }
-   },
-   "end": "2026-12-11T14:00:00+00:00",
-   "filling": false,
-   "filling_alerted": true,
-   "first_seen": "2026-12-08",
-   "host": "Java Capital",
-   "kind": "",
-   "last_seen": "2026-12-11",
-   "listing_ids": [
-    "luma:evt-VQKNZ2XHEkbbY6y"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "BHIVE Platinum 100ft Road, Indiranagar"
-   },
-   "org": "Java Capital, Kritik Rajgaria",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "luma",
-   "start": "2026-12-11T13:00:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Deep-Tech Fridays by Java Capital",
-   "topics": [],
-   "url": "https://luma.com/77w45r3o"
-  },
   "luma:evt-WNaCXtmZP2RjrCR": {
    "alerted": true,
    "category": "Other events",
@@ -7733,7 +7687,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (17 spots left)"
+    "filling fast (19 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -8877,48 +8831,6 @@
    "topics": [],
    "url": "https://luma.com/6va240ih"
   },
-  "luma:evt-rlj4E8D9GhrBzJQ": {
-   "alerted": false,
-   "category": "Other events",
-   "end": "2026-12-11T14:00:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-09",
-   "host": "Together Fund",
-   "kind": "",
-   "last_seen": "2026-12-11",
-   "listing_ids": [
-    "luma:evt-rlj4E8D9GhrBzJQ"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "HAL 2nd Stage"
-   },
-   "org": "Together Fund, Vaibhav",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-11T11:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Building a Global Healthcare Company: A Roundtable with RapidClaims, SPRY & Confido",
-   "topics": [
-    "Climate & Health"
-   ],
-   "url": "https://luma.com/wx9a0xts"
-  },
   "luma:evt-tSnCVCJwISycb8D": {
    "alerted": false,
    "category": "Other events",
@@ -9082,7 +8994,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (3 spots left)"
+    "filling fast (4 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -10507,7 +10419,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -11302,7 +11214,7 @@
   },
   "meetup:317809375": {
    "alerted": true,
-   "category": "Big-tech & networking",
+   "category": "Office visits",
    "correction_baseline": {
     "listing": "luma:evt-PhNwqnPA8UrRrS9",
     "venue": {
@@ -11310,13 +11222,13 @@
      "value": "Cubbon Park Gate 1"
     }
    },
-   "end": null,
+   "end": "2026-12-26T05:00:00+00:00",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-13",
    "food_drink": "",
-   "host": "AWS User Group-Bengaluru",
+   "host": "AWS UG BLR meet-ups",
    "kind": "",
    "last_seen": "2026-12-18",
    "listing_ids": [
@@ -11328,31 +11240,36 @@
    "location": {
     "city": "Bengaluru",
     "mode": "offline",
-    "venue": "Cubbon Park Gate 1, XH9Q+8G7, Dr Ambedkar Rd, Nunegundlapalli, Sampangi Rama Nagara, Bengaluru, Karnataka 560001, India"
+    "venue": "Cubbon Park Gate 1"
    },
-   "org": "",
+   "office": {
+    "when_label": "Sat 26 Dec · 08:00 IST",
+    "where": "Cubbon Park Gate 1, Bengaluru",
+    "why": "organised by AWS"
+   },
+   "org": "AWS UG BLR meet-ups, Avinash Shashikant Dalvi, Omshree Butani, Smile Gupta, Jones Zachariah Noel 🥑, Ayyanar Jeyakrishnan, Bhuvaneswari Subramani",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "tech event in Bangalore"
+    "organised by AWS"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 125.0,
    "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-26T08:00:00+05:30",
+   "source": "luma",
+   "start": "2026-12-26T02:30:00+00:00",
    "summary": "Let's take a break from our screens and spend a fun morning outdoors! 🌿 As we get ready to welcome 2027, **AWS User Group Bangalore** and **JS Lovers Bangalore** are coming together for a different kind of community meetup - **The Builders' Day Out!** This time, we're swapping…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "The Builders' Day Out 🍃",
    "topics": [
     "Cloud & DevOps"
    ],
-   "url": "https://www.meetup.com/awsugblr/events/317821749/"
+   "url": "https://luma.com/6bm9qxrq"
   },
   "meetup:317820228": {
    "alerted": false,
@@ -20691,7 +20608,6 @@
   "ai agent sprint hackathon|2026-12-27": "unstop:1867476",
   "ai agentathon|2026-12-16": "devpost:32407",
   "ai alignment meetup|2026-12-19": "luma:evt-DAR9UhVvv2O5vMJ",
-  "ai as normal reliable technology|2026-12-11": "luma:evt-KNrou6wGWBxzHKe",
   "ai buildathon economic growth growth teams safl|2026-12-12": "luma:evt-h09lGbsuy9cv9BQ",
   "ai builders night join founders|2026-12-19": "luma:evt-Ofj6TotOJYnhk1G",
   "ai career lab by tencys|2026-12-26": "luma:evt-7iZUwWMdhIAAfOE",
@@ -20767,7 +20683,6 @@
   "build2hire|2027-02-11": "unstop:1846985",
   "builders day out|2026-12-26": "meetup:317809375",
   "buildfest 2026 national student hackathon|2026-12-28": "unstop:1814814",
-  "building global healthcare company roundtable rapidclaims spry confido|2026-12-11": "luma:evt-rlj4E8D9GhrBzJQ",
   "building inside yc hosted by antimattr yc f26|2026-12-19": "luma:evt-EGIBFPe5fclq1Py",
   "buildoff 2026 autonomous garbage collecting robot challenge|2026-12-29": "unstop:1869836",
   "buildwithbold india 2026 national hackathon|2027-01-07": "unstop:1832178",
@@ -20778,6 +20693,7 @@
   "caffeinated hours security circle|2026-12-19": "luma:evt-oFnefWBjRFhuUS9",
   "can your agent prove its fix worked catch double booking before you ship hack hour by noveum ai|2026-12-12": "luma:evt-dDze8rQWgzrtaAM",
   "chaiandcode hackathon|2027-01-19": "unstop:1849847",
+  "chain forge|2026-12-18": "devfolio:chain-forge",
   "circuitx|2026-12-20": "unstop:1811526",
   "claude build challenge 2026|2026-12-25": "unstop:1821912",
   "claude code skills hooks claude md build repeatable workflows live|2026-12-23": "meetup:317699470",
@@ -20861,7 +20777,6 @@
   "data blitz 2026|2027-01-11": "unstop:1865172",
   "data rl meetup|2026-12-20": "luma:evt-dsXRhP74k7wi4kj",
   "december 2026 rustacean meetup december 2026 rustacean meetup|2026-12-12": "hasgeek:rustbangalore/december-2026-rustacean-meetup",
-  "deep tech fridays by java capital|2026-12-11": "luma:evt-VQKNZ2XHEkbbY6y",
   "deep tech fridays by java capital|2026-12-18": "luma:evt-10pJiChS6fyS0sZ",
   "defy 27|2026-12-15": "unstop:1806122",
   "deloitte tohmatsu morning pitch india december 2026 edition infrastructure environment impact deep tech|2026-12-23": "luma:evt-SHH6UmrBQfslaWM",
@@ -21202,8 +21117,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T13:31:28+00:00",
-  "last_usable": "2026-12-18T13:31:28+00:00",
+  "last_attempt": "2026-12-18T14:01:54+00:00",
+  "last_usable": "2026-12-18T14:01:54+00:00",
   "polls": [
    "2026-12-10T18:47:14+00:00",
    "2026-12-10T20:05:23+00:00",
@@ -21307,87 +21222,88 @@
    "2026-12-18T12:01:42+00:00",
    "2026-12-18T12:31:35+00:00",
    "2026-12-18T13:01:57+00:00",
-   "2026-12-18T13:31:28+00:00"
+   "2026-12-18T13:31:28+00:00",
+   "2026-12-18T14:01:54+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-18T13:31:28+00:00",
+    "last_usable": "2026-12-18T14:01:54+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-18T13:31:28+00:00",
+    "last_usable": "2026-12-18T14:01:54+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T13:31:28+00:00",
+    "last_usable": "2026-12-18T14:01:54+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T13:31:28+00:00",
+    "last_usable": "2026-12-18T14:01:54+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T13:31:28+00:00",
+    "last_usable": "2026-12-18T14:01:54+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-18T13:31:28+00:00",
+    "last_usable": "2026-12-18T14:01:54+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T13:31:28+00:00",
+    "last_usable": "2026-12-18T14:01:54+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T13:31:28+00:00",
+    "last_usable": "2026-12-18T14:01:54+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 2,
-    "last_usable": "2026-12-18T13:31:28+00:00",
+    "last_usable": "2026-12-18T14:01:54+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-18T13:31:28+00:00",
+    "last_usable": "2026-12-18T14:01:54+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 64,
-    "last_usable": "2026-12-18T13:31:28+00:00",
+    "last_usable": "2026-12-18T14:01:54+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-18T13:31:28+00:00",
+    "last_usable": "2026-12-18T14:01:54+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T13:31:28+00:00",
+    "last_usable": "2026-12-18T14:01:54+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T13:31:28+00:00",
+    "last_usable": "2026-12-18T14:01:54+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T13:31:28+00:00",
+    "last_usable": "2026-12-18T14:01:54+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 246,
-    "last_usable": "2026-12-18T13:31:28+00:00",
+    "last_usable": "2026-12-18T14:01:54+00:00",
     "outcome": "complete"
    }
   },
@@ -22484,6 +22400,44 @@
    ],
    "url": "https://luma.com/49iy3qry"
   },
+  "luma:evt-KNrou6wGWBxzHKe": {
+   "category": "Other events",
+   "end": "2026-12-11T14:00:00+00:00",
+   "first_seen": "2026-12-06",
+   "host": "Lossfunk Event Calendar",
+   "kind": "",
+   "last_seen": "2026-12-11",
+   "listing_ids": [
+    "luma:evt-KNrou6wGWBxzHKe"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Binnamangala"
+   },
+   "org": "Lossfunk Event Calendar, Team Lossfunk, Paras Chopra, Jay Joshi",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "luma",
+   "start": "2026-12-11T13:00:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI as Normal (= Reliable) Technology",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/uuafm68r"
+  },
   "luma:evt-L5G2oZA7pfSVxo4": {
    "category": "Big-tech & networking",
    "end": "2026-12-05T14:30:00+00:00",
@@ -22694,6 +22648,42 @@
    "start": "2026-12-04T12:30:00+00:00",
    "title": "Proof of Motion - A physical AI demo night | Venture Catalysts x OpenAI",
    "url": "https://luma.com/9e4bqq9m"
+  },
+  "luma:evt-VQKNZ2XHEkbbY6y": {
+   "category": "Other events",
+   "end": "2026-12-11T14:00:00+00:00",
+   "first_seen": "2026-12-08",
+   "host": "Java Capital",
+   "kind": "",
+   "last_seen": "2026-12-11",
+   "listing_ids": [
+    "luma:evt-VQKNZ2XHEkbbY6y"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "BHIVE Platinum 100ft Road, Indiranagar"
+   },
+   "org": "Java Capital, Kritik Rajgaria",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "luma",
+   "start": "2026-12-11T13:00:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Deep-Tech Fridays by Java Capital",
+   "topics": [],
+   "url": "https://luma.com/77w45r3o"
   },
   "luma:evt-dHEJs59jT9O1Rmr": {
    "end": "2026-12-03T14:00:00+00:00",
@@ -23334,6 +23324,43 @@
    "start": "2026-12-02T11:30:00+00:00",
    "title": "Day Zero with Elevation Capital (Fintech Edition)",
    "url": "https://luma.com/dayzerofintech"
+  },
+  "luma:evt-rlj4E8D9GhrBzJQ": {
+   "category": "Other events",
+   "end": "2026-12-11T14:00:00+00:00",
+   "first_seen": "2026-12-09",
+   "host": "Together Fund",
+   "kind": "",
+   "last_seen": "2026-12-11",
+   "listing_ids": [
+    "luma:evt-rlj4E8D9GhrBzJQ"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "HAL 2nd Stage"
+   },
+   "org": "Together Fund, Vaibhav",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "luma",
+   "start": "2026-12-11T11:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Building a Global Healthcare Company: A Roundtable with RapidClaims, SPRY & Confido",
+   "topics": [
+    "Climate & Health"
+   ],
+   "url": "https://luma.com/wx9a0xts"
   },
   "luma:evt-tcmbXWHwU2Ry1v9": {
    "category": "Office visits",
@@ -25576,6 +25603,22 @@
    "when": "2027-01-09T00:00:00+05:30",
    "when_label": "Sat 9 Jan",
    "where": "Roku India Private Limited, Roku, Bangalore & Hybrid (hybrid)"
+  },
+  {
+   "category": "Online events",
+   "id": "devfolio:chain-forge",
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-19T14:30:00+00:00",
+   "score": 10.0,
+   "source": "devfolio",
+   "title": "Chain Forge",
+   "url": "https://chain-forge.devfolio.co/",
+   "when": "2026-12-18T14:30:00+00:00",
+   "when_label": "Fri 18 Dec · 20:00 IST",
+   "where": "Online"
   }
  ],
  "reminders": {},

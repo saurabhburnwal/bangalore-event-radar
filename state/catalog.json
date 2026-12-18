@@ -7677,7 +7677,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -7853,7 +7853,7 @@
    "where": "B.M.S. College of Engineering, Bangalore (hybrid)"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Binnamangala",
    "category": "Other events",
    "city": "Bengaluru",
@@ -7878,7 +7878,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -7897,7 +7897,7 @@
    "where": "Binnamangala, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Indiranagar",
    "category": "Other events",
    "city": "Bengaluru",
@@ -7922,7 +7922,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -13295,6 +13295,50 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-19T14:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "",
+   "id": "devfolio:chain-forge",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-19T14:30:00+00:00",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devfolio",
+   "sources": [
+    "devfolio"
+   ],
+   "start": "2026-12-18T14:30:00+00:00",
+   "summary": "ChainForge is a 24 hours Blockchain Hackathon Themes: No Restrictions",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Chain Forge",
+   "topics": [
+    "Web3 & Blockchain"
+   ],
+   "url": "https://chain-forge.devfolio.co/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": null,
    "fee": "",
    "filling": false,
@@ -13533,7 +13577,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (17 spots left)"
+    "filling fast (19 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13925,7 +13969,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (3 spots left)"
+    "filling fast (4 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -15285,7 +15329,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -17357,46 +17401,46 @@
   {
    "archived": false,
    "area": "",
-   "category": "Big-tech & networking",
+   "category": "Office visits",
    "city": "Bengaluru",
-   "end": null,
+   "end": "2026-12-26T05:00:00+00:00",
    "fee": "",
    "filling": false,
    "first_seen": "2026-12-13",
    "food_drink": "",
-   "host": "AWS User Group-Bengaluru",
+   "host": "AWS UG BLR meet-ups",
    "id": "meetup:317809375",
    "kind": "event",
    "mode": "offline",
-   "office": false,
-   "org": "",
+   "office": true,
+   "org": "AWS UG BLR meet-ups, Avinash Shashikant Dalvi, Omshree Butani, Smile Gupta, Jones Zachariah Noel 🥑, Ayyanar Jeyakrishnan, Bhuvaneswari Subramani",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore"
+    "organised by AWS"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 125.0,
    "sold_out": false,
-   "source": "meetup",
+   "source": "luma",
    "sources": [
     "devevents",
     "luma",
     "meetup"
    ],
-   "start": "2026-12-26T08:00:00+05:30",
+   "start": "2026-12-26T02:30:00+00:00",
    "summary": "Let's take a break from our screens and spend a fun morning outdoors! 🌿 As we get ready to welcome 2027, **AWS User Group Bangalore** and **JS Lovers Bangalore** are coming together for a different kind of community meetup - **The Builders' Day Out!** This time, we're swapping…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "The Builders' Day Out 🍃",
    "topics": [
     "Cloud & DevOps"
    ],
-   "url": "https://www.meetup.com/awsugblr/events/317821749/",
-   "venue": "Cubbon Park Gate 1, XH9Q+8G7, Dr Ambedkar Rd, Nunegundlapalli, Sampangi Rama Nagara, Bengaluru, Karnataka 560001, India",
+   "url": "https://luma.com/6bm9qxrq",
+   "venue": "Cubbon Park Gate 1",
    "where": "Cubbon Park Gate 1, Bengaluru"
   },
   {
@@ -22213,14 +22257,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T13:31:28+00:00",
+ "last_usable": "2026-12-18T14:01:54+00:00",
  "stats": {
   "active_events": 276,
   "avg_prize_inr": 321046,
-  "hackathons": 192,
-  "office_visits": 5,
-  "organizers": 205,
-  "total_events": 507,
+  "hackathons": 193,
+  "office_visits": 6,
+  "organizers": 204,
+  "total_events": 508,
   "total_prize_inr": 32104672
  },
  "usd_inr": 88,
