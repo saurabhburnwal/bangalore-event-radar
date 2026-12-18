@@ -12786,7 +12786,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (6 spots left)"
+    "filling fast (5 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12872,7 +12872,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (11 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13692,6 +13692,50 @@
   {
    "archived": false,
    "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-19T10:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-10",
+   "food_drink": "food",
+   "host": "WeMakeDevs",
+   "id": "luma:evt-lnArf4IsnCQ4OhX",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "WeMakeDevs, WeMakeDevs, Aayush Sharma, Sachin Sharma, Tanisha Sharma",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": true,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T04:30:00+00:00",
+   "summary": "What happens when a caller interrupts your AI agent halfway through a sentence, changes their mind, or gives an answer it didn’t expect? Join WeMakeDevs and Bolna AI for a hands-on meetup in Bellandur. We’ll start with a live call, listen for where it goes off track, and tweak…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Voice AI Mixer",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/voice-mixer",
+   "venue": "Bolna : AI Voice Agents | Automated conversational AI",
+   "where": "Bolna : AI Voice Agents | Automated conversational AI, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-19T08:30:00+00:00",
@@ -13731,49 +13775,6 @@
    "url": "https://luma.com/9yqqenri",
    "venue": "Harness.io R&D Labs",
    "where": "Harness.io R&D Labs, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2026-12-19T10:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-10",
-   "food_drink": "food",
-   "host": "WeMakeDevs",
-   "id": "luma:evt-lnArf4IsnCQ4OhX",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "WeMakeDevs, WeMakeDevs, Aayush Sharma, Sachin Sharma, Tanisha Sharma",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T04:30:00+00:00",
-   "summary": "What happens when a caller interrupts your AI agent halfway through a sentence, changes their mind, or gives an answer it didn’t expect? Join WeMakeDevs and Bolna AI for a hands-on meetup in Bellandur. We’ll start with a live call, listen for where it goes off track, and tweak…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Voice AI Mixer",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/voice-mixer",
-   "venue": "Bolna : AI Voice Agents | Automated conversational AI",
-   "where": "Bolna : AI Voice Agents | Automated conversational AI, Bengaluru"
   },
   {
    "archived": false,
@@ -13836,7 +13837,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (13 spots left)"
+    "filling fast (2 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -21914,7 +21915,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T08:32:03+00:00",
+ "last_usable": "2026-12-18T09:01:43+00:00",
  "stats": {
   "active_events": 274,
   "avg_prize_inr": 324138,
