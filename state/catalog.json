@@ -541,7 +541,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -7983,13 +7983,13 @@
    "where": "HAL 2nd Stage, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "HSR Layout",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-11T18:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-07",
    "food_drink": "",
    "host": "Amish Mittal",
@@ -8293,7 +8293,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bangalore",
@@ -12683,6 +12683,51 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-03-11T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "nebius",
+   "id": "devpost:32197",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "nebius",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 4400000,
+   "reasons": [
+    "₹44,00,000 prize pool",
+    "team size not listed"
+   ],
+   "reg_deadline": "2027-03-11T23:59:00+05:30",
+   "rounds": "",
+   "score": 135,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-18T00:00:00+05:30",
+   "summary": "Themes: Machine Learning/AI, Beginner Friendly, Robotic Process Automation",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Nebius AI Builder Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Robotics & IoT"
+   ],
+   "url": "https://nebiusaibuilderhackathon.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-22T09:45:00+05:30",
    "fee": "",
    "filling": false,
@@ -13956,7 +14001,7 @@
    "city": "Bengaluru",
    "end": "2026-12-19T09:00:00+00:00",
    "fee": "",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-13",
    "food_drink": "",
    "host": "Khushi Trivedi",
@@ -13969,13 +14014,12 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
+    "filling fast (1 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
+   "score": 105.0,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -13984,7 +14028,7 @@
    "summary": "If you've followed tech news at all in the past few weeks/months, it has been full of security issues. Remote code execution flaws in PHP, Drupal, Rust, and other ecosystems are troubling developers everywhere. All of us agree on one thing - open source software powers much of…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "Future Of Open Source Security In An AI-dominated World",
    "topics": [
     "AI & Agents",
@@ -20796,7 +20840,7 @@
    "prize_inr": 0,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (18 spots left)"
+    "filling fast (17 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -22520,15 +22564,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T18:01:47+00:00",
+ "last_usable": "2026-12-18T18:31:38+00:00",
  "stats": {
-  "active_events": 274,
-  "avg_prize_inr": 321046,
-  "hackathons": 195,
-  "office_visits": 6,
-  "organizers": 199,
-  "total_events": 514,
-  "total_prize_inr": 32104672
+  "active_events": 267,
+  "avg_prize_inr": 370179,
+  "hackathons": 188,
+  "office_visits": 5,
+  "organizers": 195,
+  "total_events": 515,
+  "total_prize_inr": 36277592
  },
  "usd_inr": 88,
  "version": 1
