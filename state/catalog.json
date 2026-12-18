@@ -7591,7 +7591,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -7634,7 +7634,7 @@
    "where": "Alliance University, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -13427,6 +13427,50 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-19T12:30:00+00:00",
+   "fee": "",
+   "filling": true,
+   "first_seen": "2026-12-16",
+   "food_drink": "",
+   "host": "Airtribe",
+   "id": "luma:evt-cDqgCBOa8hlKCak",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Airtribe, Airtribe, QUAD AI",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (20 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T03:30:00+00:00",
+   "summary": "Ship Day by Airtribe: Build a company in a day 🚀 🗓️ December 19 (Saturday) | 🕘 9:00 AM – 6:00 PM 🤝 Ecosystem Partner: Quad AI School of Technology & Business One day. One product or AI agent. Your first 5 paying customers or 20 users. We're bringing builders together in…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Ship Day : Build a Company in a Day - Airtribe",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://luma.com/p6twbphi",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "Bellandur",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -13469,50 +13513,6 @@
    "url": "https://www.meetup.com/azure-sql-bangalore-user-group-meetup/events/317510607/",
    "venue": "Prestige Ferns Galaxy, 18, Bellandur Gate Rd",
    "where": "Prestige Ferns Galaxy, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-19T12:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-16",
-   "food_drink": "",
-   "host": "Airtribe",
-   "id": "luma:evt-cDqgCBOa8hlKCak",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Airtribe, Airtribe, QUAD AI",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T03:30:00+00:00",
-   "summary": "Ship Day by Airtribe: Build a company in a day 🚀 🗓️ December 19 (Saturday) | 🕘 9:00 AM – 6:00 PM 🤝 Ecosystem Partner: Quad AI School of Technology & Business One day. One product or AI agent. Your first 5 paying customers or 20 users. We're bringing builders together in…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Ship Day : Build a Company in a Day - Airtribe",
-   "topics": [
-    "AI & Agents",
-    "Design & Product"
-   ],
-   "url": "https://luma.com/p6twbphi",
-   "venue": "1st Sector",
-   "where": "1st Sector, Bengaluru"
   },
   {
    "archived": false,
@@ -14106,7 +14106,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -15879,6 +15879,48 @@
     "Design & Product"
    ],
    "url": "https://www.meetup.com/chennai-artificial-intelligence-meetup-group/events/316428283/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-22T13:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "Aditya University",
+   "id": "unstop:1872132",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Aditya University",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-22T13:00:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Welcome to the MCA - Coding Assessment - by Aditya University! Take on an online hackathon focused on the MCA - Coding Assessment. About the Opportunity: Aditya University presents the MCA - Coding Assessment, an online coding challenge in a hackathon format. With team…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "MCA - Coding Assessment",
+   "topics": [],
+   "url": "https://unstop.com/hackathons/mca-coding-assessment-aditya-university-1872132",
    "venue": "",
    "where": "Online"
   },
@@ -20218,6 +20260,50 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-20T12:00:50+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "JustCode",
+   "id": "unstop:1872189",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "JustCode",
+   "perks": "15,000 Rs Prize pool and Paid Internship opportunities / 10,000 Rs Prize pool and Paid Internship opportunities / 5,000 Rs Prize pool and Paid Internship opportunities / Verified Certificate and 500$ Credits",
+   "ppi": true,
+   "prize_inr": 0,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–6"
+   ],
+   "reg_deadline": "2027-01-14T00:00:00+05:30",
+   "rounds": "Round 1 – Submit Your Idea Submit one short PDF per team. Round 2 – Build Your Product Turn your Round 1 idea into a working product.",
+   "score": 110.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "All participants receive Free domain and $500 in Adaption platform credits and a verifiable digital participation certificate . The top three teams receive paid internship opportunities and ₹30,000 prize pool . A c ompletely online hackathon. You can participate in 1-6 member .…",
+   "team_max": 6,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "CodeDreamer Hackathon",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bangalore & Hybrid",
    "end": "2027-01-16T00:00:00+05:30",
@@ -21957,14 +22043,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T11:02:02+00:00",
+ "last_usable": "2026-12-18T11:31:39+00:00",
  "stats": {
-  "active_events": 275,
+  "active_events": 276,
   "avg_prize_inr": 321046,
-  "hackathons": 191,
+  "hackathons": 192,
   "office_visits": 5,
   "organizers": 205,
-  "total_events": 501,
+  "total_events": 503,
   "total_prize_inr": 32104672
  },
  "usd_inr": 88,
