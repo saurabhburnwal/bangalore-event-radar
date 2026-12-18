@@ -328,6 +328,13 @@
     "text": "Small business owners wear every hat — but privacy doesn't have to be one you fumble.\nThis hands-on workshop helps you implement privacy-respecting practices in your operations, without enterprise budgets or a legal team on retainer.\nWhat you'll learn\nGDPR / CCPA / DPDP compliance basics — the laws that apply to your business and what they actually require\nPrivacy-friendly business tools — evaluating vendors and software that respect customer data\nTransparent data collection policies — writing clear, honest policies your customers can understand\nBuilding customer trust through privacy-first practices — turning good privacy into a competitive advantage\n​Venue Partner",
     "v": 1
    },
+   "evt-42yln4h87dlhoxd": {
+    "expires": 1797686069,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Shots by Taskies 4.0 💻\nCode.\nConnect.\nUnwind.\nNormal tech meetups have talks.\nWe’re doing things a little differently.\nJoin us for the 4th version of our event of live coding, friendly competition, drinks, food, and conversations with developers, builders, and curious minds across Bengaluru.\nThis time, we're bringing more challenges, more creative experiments, and more opportunities to build something cool together — with Taskies, the AI assistant by BhAI that lives on your laptop screen, helping bring ideas to life.\nWhat's in store?\n💻 Live coding challenges and creative problem-solving\n🏆 Friendly competition, unexpected twists, and bragging rights\n🍕 Food and non-alcoholic options",
+    "v": 1
+   },
    "evt-5rISWxkSBr2h1bC": {
     "expires": 1797635868,
     "ppi": false,
@@ -727,13 +734,6 @@
     "text": "AR Digital Fashion × Snapchat — Christmas Edition\nDesign it, wear it, share it.\nThis Christmas, we're building wearable AR.\nIn this hands-on session you'll learn to make your own AR filters in Lens Studio, Snapchat's tool for creating lenses, and design festive digital fashion that people can try on through a camera.\nWhat you'll do\nGet set up in Lens Studio from scratch\nDesign a Christmas-themed AR look, from accessories to full outfits\nBuild and test your own working filter\nLeave with a lens you can share\nWho it's for\nFashion designers, students, artists and anyone curious about digital fashion.",
     "v": 1
    },
-   "evt-zBGEl7tMmiWt0tP": {
-    "expires": 1797638295,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "​Connecting the Dots 🟣\nWhat if you could give your AI a name, a personality and a to-do list?\nThe OpenAI Student Collective at RVCE × RVU is back with another hands-on workshop, and this time, we're introducing you to ChatGPT Dots, your very own personal AI assistant.\nFrom helping you with assignments and creative projects to building websites, managing everyday tasks and bringing your wildest ideas to life, discover what happens when AI gets to know you a little better.\nWhat’s happening?\n🔍 Meet Dots and Pets through a live demo.\n🎨 Customise your Dot’s appearance, personality and communication style.",
-    "v": 1
-   },
    "evt-zYn9WQhWYkqWfLk": {
     "expires": 1797621269,
     "ppi": false,
@@ -996,7 +996,7 @@
    "1799091": {
     "rounds": "Idea Submission Round (online) → Online Elimination Round (online) → Offline Final Round (in person)",
     "screen": true,
-    "u": "2026-12-15T18:41:13+05:30",
+    "u": "2026-12-18T15:41:22+05:30",
     "version": 1
    },
    "1799758": {
@@ -4925,7 +4925,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -6457,15 +6457,14 @@
    "sold_out": false,
    "source": "luma",
    "start": "2026-12-19T05:00:00+00:00",
-   "summary": "**The software testing world is moving faster than shift-left can keep up with.** Automating more tests, earlier, is no longer enough. Quality and security need to become part of how software is designed, developed and delivered. Join us for a practical session on building an…",
+   "summary": "The software testing world is moving faster than shift-left can keep up with. Automating more tests, earlier, is no longer enough. Quality and security need to become part of how software is designed, developed and delivered. Join us for a practical session on building an…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
    "title": "BrowserStack QA Meetup Bengaluru: Beyond Shift-Left - AI-Driven Quality and Security",
    "topics": [
     "AI & Agents",
-    "Cybersecurity",
-    "Design & Product"
+    "Cybersecurity"
    ],
    "url": "https://luma.com/browse-h1l9"
   },
@@ -9800,12 +9799,14 @@
    "alerted": false,
    "category": "Big-tech & networking",
    "end": null,
+   "fee": "",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-13",
+   "food_drink": "",
    "host": "Startup Foundry India - Startups for Impact",
    "kind": "",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-18",
    "listing_ids": [
     "meetup:317352878"
    ],
@@ -9814,7 +9815,6 @@
     "mode": "offline",
     "venue": "Zieers Systems Pvt Ltd, KLP Arcade, 5BC-938, 2nd Cross Rd, Babusabpalya, Hennur Gardens, Bengaluru, Karnataka 560113, India"
    },
-   "missing_checked": "2026-12-18T09:32:02.567196+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -12973,7 +12973,7 @@
     "mode": "hybrid",
     "venue": "Shiv Nadar University, Chennai"
    },
-   "missing_checked": "2026-12-18T04:31:53.060154+00:00",
+   "missing_checked": "2026-12-18T10:31:56.421608+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T23:59:00+05:30",
    "source": "unstop",
@@ -12994,7 +12994,7 @@
      "value": "6th Floor, Tower C, Pioneer Urban Square, Sector 62, Gurugram, Ghata, Haryana 122098"
     }
    },
-   "end": "2027-02-14T18:00:00+05:30",
+   "end": "2027-02-21T09:10:00+05:30",
    "fee": "",
    "filling_alerted": false,
    "first_seen": "2026-11-18",
@@ -13049,7 +13049,7 @@
     "mode": "hybrid",
     "venue": "Indira Gandhi Delhi Technical University for Women"
    },
-   "missing_checked": "2026-12-18T04:31:53.060154+00:00",
+   "missing_checked": "2026-12-18T10:31:56.421608+00:00",
    "org": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
    "perks": "Internship Opportunity + Exclusive Domain Credits + Goodies / Exclusive Domain Credits + Goodies",
    "ppi": false,
@@ -13313,7 +13313,7 @@
    "listing_ids": [
     "unstop:1800629"
    ],
-   "missing_checked": "2026-12-18T04:31:53.060154+00:00",
+   "missing_checked": "2026-12-18T10:31:56.421608+00:00",
    "queued": true,
    "reg_deadline": "2026-11-25T23:59:00+05:30",
    "source": "unstop",
@@ -13392,7 +13392,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T04:31:53.060154+00:00",
+   "missing_checked": "2026-12-18T10:31:56.421608+00:00",
    "org": "Skill2Career",
    "perks": "Winner Certificate + Internship Opportunity / First Top Performance Certificate + Internship Opportunity / Second Top Performance Certificate + Internship Opportunity",
    "ppi": false,
@@ -13438,7 +13438,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T04:31:53.060154+00:00",
+   "missing_checked": "2026-12-18T10:31:56.421608+00:00",
    "org": "Hoollow",
    "perks": ".xyz domain & Mobbin Subscription / .xyz domain and Mobbin Subscription / Mobbin Subscription / Participation Certificate",
    "ppi": false,
@@ -20994,8 +20994,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T10:01:46+00:00",
-  "last_usable": "2026-12-18T10:01:46+00:00",
+  "last_attempt": "2026-12-18T10:31:56+00:00",
+  "last_usable": "2026-12-18T10:31:56+00:00",
   "polls": [
    "2026-12-10T18:47:14+00:00",
    "2026-12-10T20:05:23+00:00",
@@ -21092,87 +21092,88 @@
    "2026-12-18T09:01:43+00:00",
    "2026-12-18T09:32:02+00:00",
    "2026-12-18T09:32:41+00:00",
-   "2026-12-18T10:01:46+00:00"
+   "2026-12-18T10:01:46+00:00",
+   "2026-12-18T10:31:56+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-18T10:01:46+00:00",
+    "last_usable": "2026-12-18T10:31:56+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-18T10:01:46+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T10:01:46+00:00",
+    "last_usable": "2026-12-18T10:31:56+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T10:01:46+00:00",
+    "last_usable": "2026-12-18T10:31:56+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T10:01:46+00:00",
+    "last_usable": "2026-12-18T10:31:56+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
-    "events": 1,
-    "last_usable": "2026-12-18T10:01:46+00:00",
+    "events": 0,
+    "last_usable": "2026-12-18T10:31:56+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T10:01:46+00:00",
+    "last_usable": "2026-12-18T10:31:56+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T10:01:46+00:00",
+    "last_usable": "2026-12-18T10:31:56+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-18T10:01:46+00:00",
+    "last_usable": "2026-12-18T10:31:56+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-18T10:01:46+00:00",
+    "last_usable": "2026-12-18T10:31:56+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 65,
-    "last_usable": "2026-12-18T10:01:46+00:00",
+    "last_usable": "2026-12-18T10:31:56+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-18T10:01:46+00:00",
+    "last_usable": "2026-12-18T10:31:56+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T10:01:46+00:00",
+    "last_usable": "2026-12-18T10:31:56+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T10:01:46+00:00",
+    "last_usable": "2026-12-18T10:31:56+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T10:01:46+00:00",
+    "last_usable": "2026-12-18T10:31:56+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 243,
-    "last_usable": "2026-12-18T10:01:46+00:00",
+    "last_usable": "2026-12-18T10:31:56+00:00",
     "outcome": "complete"
    }
   },
@@ -25236,7 +25237,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
