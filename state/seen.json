@@ -356,6 +356,13 @@
     "text": "Where Cybersecurity Minds Meet\nJoin Bengaluru’s cybersecurity community for a relaxed, authentic evening over chai.\nNo presentations.\nNo product pitches.\nNo ticking off attendance checkboxes.\nThis is purely a human, open-heart connection for folks who want to build a real, long-term community.\nThis edition is specifically curated for cybersecurity professionals with 5+ years of experience.\nWhat to Expect;\nA friendly connect: Meet fellow practitioners facing the same everyday challenges, get to know each other, and build genuine relationships.\nOpen conversations: Talk freely about what’s actually happening across the industry and where things are heading.\nJust good people, honest conversations, and chai with peers who get it.",
     "v": 1
    },
+   "evt-7iZUwWMdhIAAfOE": {
+    "expires": 1797675428,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "AI Career Lab is a one-day, hands-on lab by TENCYS in Whitefield, Bengaluru.\nEvery great career has a day one.\nThis is a chance to see how an enterprise really works, and to build something real with AI.\nWhat you'll do\nSee how an enterprise runs: a TENCYS consultant walks you through a real business process, end to end\nSpot where AI adds value: find the step where work waits\nBuild it and demo it: build an AI agent with TENCYS AI engineers, then demo it to people who hire\nWho it's for\nLearners at any stage: students, fresh graduates and working professionals.\nBuilders write the code.\nThe business-and-process role needs no coding.\nRegistering is not a seat confirmation: our team reviews every registration, and approved learners get a confirmation email with the exact venue and a setup guide.",
+    "v": 1
+   },
    "evt-7wiSAXAheAv9LAD": {
     "expires": 1797631291,
     "ppi": false,
@@ -669,13 +676,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "The best part of any security meetup is usually the conversation in the parking lot afterwards.\nWe thought we'd just start there.\nThe idea is simple - no talks/panels/agenda.\nJust good coffee, chill cafe and a small enough gathering that everyone actually meets everyone.\nBring questions, bring something you're working on, bring an opinion you'd never post on LinkedIn.\nNote: We are a bunch of security geeks who meet occasionally, it’s a friendly meet up and we go dutch on whatever we order.\nYou are welcome to be part of the tribe!",
-    "v": 1
-   },
-   "evt-onVWx4DzQncQE0s": {
-    "expires": 1797633538,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "",
     "v": 1
    },
    "evt-pAW1nWzfANfTxc3": {
@@ -4149,7 +4149,7 @@
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-13",
-   "host": "The Fifth Elephant",
+   "host": "fifthelephant",
    "kind": "",
    "last_seen": "2026-12-18",
    "listing_ids": [
@@ -4234,7 +4234,7 @@
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-11-19",
-   "host": "fifthelephant",
+   "host": "The Fifth Elephant",
    "kind": "",
    "last_seen": "2026-12-18",
    "listing_ids": [
@@ -4645,7 +4645,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (8 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -4990,12 +4990,14 @@
     }
    },
    "end": "2026-12-26T12:30:00+00:00",
+   "fee": "",
    "filling": true,
    "filling_alerted": true,
    "first_seen": "2026-12-17",
+   "food_drink": "",
    "host": "TENCYS",
    "kind": "",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "listing_ids": [
     "luma:evt-7iZUwWMdhIAAfOE"
    ],
@@ -5018,7 +5020,7 @@
    "sold_out": false,
    "source": "luma",
    "start": "2026-12-26T08:30:00+00:00",
-   "summary": "",
+   "summary": "AI Career Lab is a one-day, hands-on lab by TENCYS in Whitefield, Bengaluru. Every great career has a day one. This is a chance to see how an enterprise really works, and to build something real with AI. What you'll do See how an enterprise runs: a TENCYS consultant walks you…",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -6466,7 +6468,7 @@
    },
    "end": "2026-12-24T14:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "filling_alerted": true,
    "first_seen": "2026-12-17",
    "food_drink": "both",
@@ -6487,18 +6489,19 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (1 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "start": "2026-12-24T12:30:00+00:00",
    "summary": "Hey fellow founders! A bunch of SF x Bangalore based founders building for global markets and raising in SF are getting together at Sherlock.sh HQ in HSR. If you're planning to raise from US investors, actively fundraising, or have raised in Silicon Valley before, come hang…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Bangalore Founders Raising in San Francisco",
    "topics": [
     "Startups & Founders"
@@ -9012,7 +9015,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (12 spots left)"
+    "filling fast (13 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9435,7 +9438,7 @@
    "queued": false,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (24 spots left)"
+    "filling fast (23 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -16442,7 +16445,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T00:31:50.716599+00:00",
+   "missing_checked": "2026-12-18T07:01:59.697474+00:00",
    "org": "Anna University (AU), Chennai",
    "perks": "",
    "ppi": false,
@@ -16584,7 +16587,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T00:31:50.716599+00:00",
+   "missing_checked": "2026-12-18T07:01:59.697474+00:00",
    "org": "Frontend Arena",
    "perks": "",
    "ppi": true,
@@ -16789,7 +16792,7 @@
     "mode": "offline",
     "venue": "The Hub, Sy No 8 & 8/2, Ambalipura Village, Varthur Hobli, Sarjapur Main Road, Bengaluru, Karnataka 560103"
    },
-   "missing_checked": "2026-12-18T00:31:50.716599+00:00",
+   "missing_checked": "2026-12-18T07:01:59.697474+00:00",
    "office": {
     "when_label": "apply by Sat 19 Dec · 00:00 IST",
     "where": "The Hub, Bangalore",
@@ -17215,7 +17218,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T00:31:50.716599+00:00",
+   "missing_checked": "2026-12-18T07:01:59.697474+00:00",
    "org": "ScaleFox Media Private Limited",
    "perks": "",
    "ppi": false,
@@ -18931,7 +18934,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T00:32:12.572422+00:00",
+   "missing_checked": "2026-12-18T07:01:59.697474+00:00",
    "org": "Shree Venkateshwara Hi-Tech Engineering College",
    "perks": "Winner Certificate",
    "ppi": false,
@@ -20933,8 +20936,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T06:31:37+00:00",
-  "last_usable": "2026-12-18T06:31:37+00:00",
+  "last_attempt": "2026-12-18T07:01:59+00:00",
+  "last_usable": "2026-12-18T07:01:59+00:00",
   "polls": [
    "2026-12-10T18:47:14+00:00",
    "2026-12-10T20:05:23+00:00",
@@ -21023,87 +21026,88 @@
    "2026-12-18T05:01:53+00:00",
    "2026-12-18T05:31:34+00:00",
    "2026-12-18T06:01:58+00:00",
-   "2026-12-18T06:31:37+00:00"
+   "2026-12-18T06:31:37+00:00",
+   "2026-12-18T07:01:59+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-18T06:31:37+00:00",
+    "last_usable": "2026-12-18T07:01:59+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-18T06:31:37+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T06:31:37+00:00",
+    "last_usable": "2026-12-18T07:01:59+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T06:31:37+00:00",
+    "last_usable": "2026-12-18T07:01:59+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T06:31:37+00:00",
+    "last_usable": "2026-12-18T07:01:59+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-18T06:31:37+00:00",
+    "last_usable": "2026-12-18T07:01:59+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T06:31:37+00:00",
+    "last_usable": "2026-12-18T07:01:59+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T06:31:37+00:00",
+    "last_usable": "2026-12-18T07:01:59+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-18T06:31:37+00:00",
+    "last_usable": "2026-12-18T07:01:59+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-18T06:31:37+00:00",
+    "last_usable": "2026-12-18T07:01:59+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 65,
-    "last_usable": "2026-12-18T06:31:37+00:00",
+    "last_usable": "2026-12-18T07:01:59+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-18T06:31:37+00:00",
+    "last_usable": "2026-12-18T07:01:59+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T06:31:37+00:00",
+    "last_usable": "2026-12-18T07:01:59+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T06:31:37+00:00",
+    "last_usable": "2026-12-18T07:01:59+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T06:31:37+00:00",
+    "last_usable": "2026-12-18T07:01:59+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 241,
-    "last_usable": "2026-12-18T06:31:37+00:00",
+    "last_usable": "2026-12-18T07:01:59+00:00",
     "outcome": "complete"
    }
   },
@@ -25152,7 +25156,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {

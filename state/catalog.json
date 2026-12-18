@@ -12786,7 +12786,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (8 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13836,7 +13836,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (12 spots left)"
+    "filling fast (13 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -16470,7 +16470,7 @@
    "city": "Bengaluru",
    "end": "2026-12-24T14:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-17",
    "food_drink": "both",
    "host": "Sherlock.sh",
@@ -16483,12 +16483,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (1 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -16497,7 +16498,7 @@
    "summary": "Hey fellow founders! A bunch of SF x Bangalore based founders building for global markets and raising in SF are getting together at Sherlock.sh HQ in HSR. If you're planning to raise from US investors, actively fundraising, or have raised in Silicon Valley before, come hang…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Bangalore Founders Raising in San Francisco",
    "topics": [
     "Startups & Founders"
@@ -17304,7 +17305,7 @@
     "luma"
    ],
    "start": "2026-12-26T08:30:00+00:00",
-   "summary": "",
+   "summary": "AI Career Lab is a one-day, hands-on lab by TENCYS in Whitefield, Bengaluru. Every great career has a day one. This is a chance to see how an enterprise really works, and to build something real with AI. What you'll do See how an enterprise runs: a TENCYS consultant walks you…",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -20182,7 +20183,7 @@
    "filling": false,
    "first_seen": "2026-12-13",
    "food_drink": "",
-   "host": "The Fifth Elephant",
+   "host": "fifthelephant",
    "id": "hasgeek:fifthelephant/ai-and-safety-workshop",
    "kind": "event",
    "mode": "hybrid",
@@ -20234,7 +20235,7 @@
    "prize_inr": 0,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (24 spots left)"
+    "filling fast (23 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20584,7 +20585,7 @@
    "filling": false,
    "first_seen": "2026-11-19",
    "food_drink": "",
-   "host": "fifthelephant",
+   "host": "The Fifth Elephant",
    "id": "hasgeek:fifthelephant/winter-2027",
    "kind": "event",
    "mode": "hybrid",
@@ -21914,13 +21915,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T06:31:37+00:00",
+ "last_usable": "2026-12-18T07:01:59+00:00",
  "stats": {
-  "active_events": 275,
+  "active_events": 274,
   "avg_prize_inr": 324138,
-  "hackathons": 192,
+  "hackathons": 191,
   "office_visits": 5,
-  "organizers": 206,
+  "organizers": 205,
   "total_events": 500,
   "total_prize_inr": 32089672
  },
