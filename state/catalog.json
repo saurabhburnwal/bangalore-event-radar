@@ -14212,6 +14212,51 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Data Analytics & Data Science Meetup Group",
+   "id": "meetup:317670503",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": true,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-19T11:00:00+05:30",
+   "summary": "**\"Tools get you hired. Business thinking gets you valued.\"** Entry only by only [Registering through this link](https://docs.google.com/forms/d/1qno2vso6qjy5OprLEJTRTdZj-CK_r88rt8flDi_7OcI/edit) Every business problem has answers hidden in its data. In this 90-minute live…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "A Data Analytics/Engineering Case Study : Business Problems to Signals",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics"
+   ],
+   "url": "https://www.meetup.com/maharashtra-data-analytics-group-meetup-group/events/317670503/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": null,
@@ -14297,6 +14342,51 @@
     "Web & Mobile"
    ],
    "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317625551/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "DubAI and Data Professional",
+   "id": "meetup:317272509",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-19T11:00:00+04:00",
+   "summary": "# Everyone can use an AI model. But how do you customize one for your specific business or industry? Fine-tuning is one of the key techniques for building specialized AI solutions that go beyond generic responses. Join our exclusive paid technical masterclass, part of the…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "MC 10: Data Preparation & Fine Tuning",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics",
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/dubaidata/events/317272509/",
    "venue": "",
    "where": "Online"
   },
@@ -22823,14 +22913,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T22:31:36+00:00",
+ "last_usable": "2026-12-18T23:01:48+00:00",
  "stats": {
-  "active_events": 273,
+  "active_events": 275,
   "avg_prize_inr": 369421,
   "hackathons": 193,
   "office_visits": 5,
-  "organizers": 201,
-  "total_events": 521,
+  "organizers": 203,
+  "total_events": 523,
   "total_prize_inr": 37311552
  },
  "usd_inr": 88,
