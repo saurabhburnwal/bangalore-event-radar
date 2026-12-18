@@ -777,6 +777,12 @@
     "u": "2026-12-07T22:07:31+05:30",
     "version": 1
    },
+   "1760483": {
+    "rounds": "Online Submission (online) → Offline Pitching & Evaluation (in person)",
+    "screen": true,
+    "u": "2026-12-18T18:04:11+05:30",
+    "version": 1
+   },
    "1763620": {
     "rounds": "Team Submission (online) → Online Round (online) → Grand Final - Offline Round (in person)",
     "screen": true,
@@ -1494,7 +1500,7 @@
    "1867659": {
     "rounds": "Round 1: Online Idea Submission & Screening (online) → Grand Offline Hackathon – Build Beyond Boundaries (in person)",
     "screen": true,
-    "u": "2026-12-16T18:48:25+05:30",
+    "u": "2026-12-18T18:27:41+05:30",
     "version": 1
    },
    "1868991": {
@@ -4327,6 +4333,47 @@
    ],
    "url": "https://hasgeek.com/rootconf/2026/"
   },
+  "hasgeek:rootconf/platform-engineering-meet-up-jan-9": {
+   "alerted": false,
+   "category": "Other events",
+   "end": "2027-01-10T00:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-18",
+   "host": "Rootconf",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "hasgeek:rootconf/platform-engineering-meet-up-jan-9"
+   ],
+   "location": {
+    "city": "Roku, Bangalore & Hybrid",
+    "mode": "hybrid",
+    "venue": "Roku India Private Limited, Bangalore"
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "hasgeek",
+   "start": "2027-01-09T00:00:00+05:30",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Platform Engineering meet-up - January 9: Real systems. Real engineers. Real lessons.",
+   "topics": [],
+   "url": "https://hasgeek.com/rootconf/platform-engineering-meet-up-jan-9/"
+  },
   "hasgeek:rustbangalore/december-2026-rustacean-meetup": {
    "alerted": false,
    "category": "Big-tech & networking",
@@ -4375,7 +4422,7 @@
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-16",
-   "host": "Rust Bangalore",
+   "host": "rustbangalore",
    "kind": "",
    "last_seen": "2026-12-18",
    "listing_ids": [
@@ -4663,7 +4710,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (5 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -4937,7 +4984,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (6 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -5758,7 +5805,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9041,7 +9088,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (2 spots left)"
+    "filling fast (3 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9464,7 +9511,7 @@
    "queued": false,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (22 spots left)"
+    "filling fast (21 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -11173,6 +11220,50 @@
    ],
    "url": "https://www.meetup.com/aws-sbg-at-modern-inst-of-technology-and-research-centre/events/317797714/"
   },
+  "meetup:317800884": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "Bitshala",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "meetup:317800884"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-18T20:00:00+05:30",
+   "summary": "Bitshala Reading Club: A New Chapter Begins! We are thrilled to announce the launch of a brand-new season of the **Bitshala Reading Club**, where we dive deep into the most influential literature surrounding the Bitcoin ecosystem. This season, we are tackling one of the most…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Bitshala Reading Club",
+   "topics": [
+    "Cybersecurity"
+   ],
+   "url": "https://www.meetup.com/bitshala/events/317800884/"
+  },
   "meetup:317802901": {
    "alerted": false,
    "category": "Online events",
@@ -11314,6 +11405,51 @@
     "Design & Product"
    ],
    "url": "https://www.meetup.com/devday_bangalore/events/317820228/"
+  },
+  "meetup:317833552": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "DubAI and Data Professional",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "meetup:317833552"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-18T19:00:00+04:00",
+   "summary": "Join Decoding Data Science for a free online panel on what worked in AI in 2026, what fell short, and what builders and teams can take into 2027. • Hits: Where did AI deliver measurable value and hold up in practice? • Misses: What did we overlook in evaluation, and which…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "2026 AI Year-in-Review: Hits & Misses",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics"
+   ],
+   "url": "https://www.meetup.com/dubaidata/events/317833552/"
   },
   "meetup:317847755": {
    "alerted": false,
@@ -15481,7 +15617,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T06:31:37.305648+00:00",
+   "missing_checked": "2026-12-18T13:01:57.816227+00:00",
    "org": "ActTrident",
    "perks": "",
    "ppi": true,
@@ -15924,7 +16060,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T06:31:37.305648+00:00",
+   "missing_checked": "2026-12-18T13:01:57.816227+00:00",
    "org": "Ghanextech",
    "perks": "",
    "ppi": false,
@@ -15977,7 +16113,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T06:31:37.305648+00:00",
+   "missing_checked": "2026-12-18T13:01:57.816227+00:00",
    "org": "PanIIT Alumni India",
    "perks": "2 complimentary passes for the PanIIT Odisha Summit 2027 for the winning team",
    "ppi": false,
@@ -16023,7 +16159,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T06:31:37.305648+00:00",
+   "missing_checked": "2026-12-18T13:01:57.816227+00:00",
    "org": "Code Variant",
    "perks": "1st Rank / 2nd Rank / 3rd Rank / TOP 10 Teams / Top 50 Teams",
    "ppi": false,
@@ -20490,6 +20626,7 @@
   }
  },
  "fps": {
+  "2026 ai year review hits misses|2026-12-18": "meetup:317833552",
   "27th dot net meetup 12 december 2026|2026-12-12": "meetup:317286669",
   "30 day ai agent challenge build working ai agent get it verified ofed professionals|2027-01-07": "unstop:1850452",
   "aarambh hr hackathon|2027-01-31": "unstop:1853268",
@@ -20559,6 +20696,7 @@
   "bio ai salon 1|2026-12-12": "luma:evt-GlWfbHy8VIlG0UD",
   "biodiscovery exploring science life|2026-12-05": "devpost:32334",
   "bioforge 2026 interdisciplinary healthcare innovation hackathon|2026-12-30": "unstop:1819682",
+  "bitshala reading club|2026-12-18": "meetup:317800884",
   "black box protocol stage 03 system convergence|2026-12-27": "unstop:1745778",
   "boardgame sunday|2026-12-20": "meetup:317629561",
   "break live backend watch it repair restructure recover itself hack hour by backenly|2026-12-12": "luma:evt-9RPZiN1UIik4NR1",
@@ -20874,6 +21012,7 @@
   "phystech 2027 physical activity technology hack day|2026-11-04": "devpost:31974",
   "pixels to prognosis|2027-01-04": "unstop:1781358",
   "platform engineering ai infrastructures|2026-12-19": "meetup:317302507",
+  "platform engineering meet up january 9 real systems real engineers real lessons|2027-01-09": "hasgeek:rootconf/platform-engineering-meet-up-jan-9",
   "podcast riten founder fueler|2026-12-14": "luma:evt-ZFKdcmDWYLfxOcw",
   "postponed bytebound ai mystery coding challenge|2026-12-15": "luma:evt-fEdSIIgQNy6fqWB",
   "postponed bytebound ai mystery coding challenge|2026-12-17": "luma:evt-fEdSIIgQNy6fqWB",
@@ -21019,8 +21158,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T12:31:35+00:00",
-  "last_usable": "2026-12-18T12:31:35+00:00",
+  "last_attempt": "2026-12-18T13:01:57+00:00",
+  "last_usable": "2026-12-18T13:01:57+00:00",
   "polls": [
    "2026-12-10T18:47:14+00:00",
    "2026-12-10T20:05:23+00:00",
@@ -21122,87 +21261,88 @@
    "2026-12-18T11:02:02+00:00",
    "2026-12-18T11:31:39+00:00",
    "2026-12-18T12:01:42+00:00",
-   "2026-12-18T12:31:35+00:00"
+   "2026-12-18T12:31:35+00:00",
+   "2026-12-18T13:01:57+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-18T12:31:35+00:00",
+    "last_usable": "2026-12-18T13:01:57+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-18T12:31:35+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T12:31:35+00:00",
+    "last_usable": "2026-12-18T13:01:57+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T12:31:35+00:00",
+    "last_usable": "2026-12-18T13:01:57+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T12:31:35+00:00",
+    "last_usable": "2026-12-18T13:01:57+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-18T12:31:35+00:00",
+    "last_usable": "2026-12-18T13:01:57+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T12:31:35+00:00",
+    "last_usable": "2026-12-18T13:01:57+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T12:31:35+00:00",
+    "last_usable": "2026-12-18T13:01:57+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
-    "events": 0,
-    "last_usable": "2026-12-18T12:31:35+00:00",
+    "events": 1,
+    "last_usable": "2026-12-18T13:01:57+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
-    "events": 7,
-    "last_usable": "2026-12-18T12:31:35+00:00",
+    "events": 8,
+    "last_usable": "2026-12-18T13:01:57+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 65,
-    "last_usable": "2026-12-18T12:31:35+00:00",
+    "last_usable": "2026-12-18T13:01:57+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-18T12:31:35+00:00",
+    "last_usable": "2026-12-18T13:01:57+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T12:31:35+00:00",
+    "last_usable": "2026-12-18T13:01:57+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T12:31:35+00:00",
+    "last_usable": "2026-12-18T13:01:57+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T12:31:35+00:00",
+    "last_usable": "2026-12-18T13:01:57+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 245,
-    "last_usable": "2026-12-18T12:31:35+00:00",
+    "events": 246,
+    "last_usable": "2026-12-18T13:01:57+00:00",
     "outcome": "complete"
    }
   },
@@ -25346,6 +25486,51 @@
    "when": "2026-12-22T13:00:00+05:30",
    "when_label": "apply by Tue 22 Dec · 13:00 IST",
    "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317800884",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "Bitshala Reading Club",
+   "url": "https://www.meetup.com/bitshala/events/317800884/",
+   "when": "2026-12-18T20:00:00+05:30",
+   "when_label": "Fri 18 Dec · 20:00 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317833552",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "2026 AI Year-in-Review: Hits & Misses",
+   "url": "https://www.meetup.com/dubaidata/events/317833552/",
+   "when": "2026-12-18T19:00:00+04:00",
+   "when_label": "Fri 18 Dec · 20:30 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Other events",
+   "id": "hasgeek:rootconf/platform-engineering-meet-up-jan-9",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "hasgeek",
+   "title": "Platform Engineering meet-up - January 9: Real systems. Real engineers. Real lessons.",
+   "url": "https://hasgeek.com/rootconf/platform-engineering-meet-up-jan-9/",
+   "when": "2027-01-09T00:00:00+05:30",
+   "when_label": "Sat 9 Jan",
+   "where": "Roku India Private Limited, Roku, Bangalore & Hybrid (hybrid)"
   }
  ],
  "reminders": {},
@@ -25355,7 +25540,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {

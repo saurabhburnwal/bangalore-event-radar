@@ -12786,7 +12786,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (5 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13286,6 +13286,93 @@
     "Cloud & DevOps"
    ],
    "url": "https://www.meetup.com/awsaimlindia/events/317367143/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "Bitshala",
+   "id": "meetup:317800884",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-18T20:00:00+05:30",
+   "summary": "Bitshala Reading Club: A New Chapter Begins! We are thrilled to announce the launch of a brand-new season of the **Bitshala Reading Club**, where we dive deep into the most influential literature surrounding the Bitcoin ecosystem. This season, we are tackling one of the most…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Bitshala Reading Club",
+   "topics": [
+    "Cybersecurity"
+   ],
+   "url": "https://www.meetup.com/bitshala/events/317800884/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "DubAI and Data Professional",
+   "id": "meetup:317833552",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-18T19:00:00+04:00",
+   "summary": "Join Decoding Data Science for a free online panel on what worked in AI in 2026, what fell short, and what builders and teams can take into 2027. • Hits: Where did AI deliver measurable value and hold up in practice? • Misses: What did we overlook in evaluation, and which…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "2026 AI Year-in-Review: Hits & Misses",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics"
+   ],
+   "url": "https://www.meetup.com/dubaidata/events/317833552/",
    "venue": "",
    "where": "Online"
   },
@@ -13837,7 +13924,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (2 spots left)"
+    "filling fast (3 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -14106,7 +14193,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (6 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -14149,7 +14236,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -19591,6 +19678,47 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Roku, Bangalore & Hybrid",
+   "end": "2027-01-10T00:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "Rootconf",
+   "id": "hasgeek:rootconf/platform-engineering-meet-up-jan-9",
+   "kind": "event",
+   "mode": "hybrid",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "hasgeek",
+   "sources": [
+    "hasgeek"
+   ],
+   "start": "2027-01-09T00:00:00+05:30",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Platform Engineering meet-up - January 9: Real systems. Real engineers. Real lessons.",
+   "topics": [],
+   "url": "https://hasgeek.com/rootconf/platform-engineering-meet-up-jan-9/",
+   "venue": "Roku India Private Limited, Bangalore",
+   "where": "Roku India Private Limited, Roku, Bangalore & Hybrid (hybrid)"
+  },
+  {
+   "archived": false,
    "area": "Koramangala",
    "category": "Other events",
    "city": "Bengaluru",
@@ -20319,7 +20447,7 @@
    "prize_inr": 0,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (22 spots left)"
+    "filling fast (21 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20841,7 +20969,7 @@
    "filling": false,
    "first_seen": "2026-12-16",
    "food_drink": "",
-   "host": "Rust Bangalore",
+   "host": "rustbangalore",
    "id": "hasgeek:rustbangalore/january-2027-rustacean-meetup",
    "kind": "event",
    "mode": "offline",
@@ -22043,14 +22171,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T12:31:35+00:00",
+ "last_usable": "2026-12-18T13:01:57+00:00",
  "stats": {
-  "active_events": 276,
+  "active_events": 279,
   "avg_prize_inr": 321046,
   "hackathons": 192,
   "office_visits": 5,
-  "organizers": 205,
-  "total_events": 503,
+  "organizers": 208,
+  "total_events": 506,
   "total_prize_inr": 32104672
  },
  "usd_inr": 88,
