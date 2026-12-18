@@ -13577,7 +13577,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (23 spots left)"
+    "filling fast (8 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -16283,6 +16283,93 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-31T18:29:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "",
+   "id": "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-31T18:29:00+00:00",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "hackerearth",
+   "sources": [
+    "hackerearth"
+   ],
+   "start": "2026-12-23T04:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Full Stack Developer Specialist – Applied AI and Engineering",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile"
+   ],
+   "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-31T18:29:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "",
+   "id": "hackerearth:google-operations-center-codequest-front-end-developer-specialist",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-31T18:29:00+00:00",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "hackerearth",
+   "sources": [
+    "hackerearth"
+   ],
+   "start": "2026-12-23T04:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Developer Specialist (Front-End)",
+   "topics": [],
+   "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-23T07:30:00+00:00",
@@ -17123,51 +17210,6 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/codepulse-48-national-hackathon-wecodecoders-1827866",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-31T18:29:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-18",
-   "food_drink": "",
-   "host": "",
-   "id": "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-31T18:29:00+00:00",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "hackerearth",
-   "sources": [
-    "hackerearth"
-   ],
-   "start": "2026-12-25T04:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Full Stack Developer Specialist – Applied AI and Engineering",
-   "topics": [
-    "AI & Agents",
-    "Web & Mobile"
-   ],
-   "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/",
    "venue": "",
    "where": "Online"
   },
@@ -20711,7 +20753,7 @@
    "prize_inr": 0,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (19 spots left)"
+    "filling fast (18 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -22435,14 +22477,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T16:31:27+00:00",
+ "last_usable": "2026-12-18T17:02:12+00:00",
  "stats": {
-  "active_events": 272,
+  "active_events": 273,
   "avg_prize_inr": 321046,
-  "hackathons": 194,
+  "hackathons": 195,
   "office_visits": 6,
   "organizers": 198,
-  "total_events": 512,
+  "total_events": 513,
   "total_prize_inr": 32104672
  },
  "usd_inr": 88,
