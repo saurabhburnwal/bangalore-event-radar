@@ -760,7 +760,7 @@
    "1759192": {
     "rounds": "Submission through Unstop (online) → Screening round (online) → Offline Round (in person)",
     "screen": true,
-    "u": "2026-12-07T22:07:31+05:30",
+    "u": "2026-12-18T20:25:32+05:30",
     "version": 1
    },
    "1760483": {
@@ -1378,7 +1378,7 @@
    "1855669": {
     "rounds": "Idea Submission Starts (in person)",
     "screen": false,
-    "u": "2026-12-17T19:11:49+05:30",
+    "u": "2026-12-18T20:26:39+05:30",
     "version": 1
    },
    "1856859": {
@@ -7725,7 +7725,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (19 spots left)"
+    "filling fast (21 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -8490,7 +8490,7 @@
     "mode": "offline",
     "venue": "HSR Layout"
    },
-   "missing_checked": "2026-12-18T08:32:03.105067+00:00",
+   "missing_checked": "2026-12-18T15:01:46.488351+00:00",
    "org": "AI Garage 🇮🇳, AI Garage, Shubham Mittal, Shipraa Shreyaa",
    "perks": "",
    "ppi": false,
@@ -8620,7 +8620,7 @@
     "mode": "offline",
     "venue": "Shanthala Nagar"
    },
-   "missing_checked": "2026-12-18T08:32:03.105067+00:00",
+   "missing_checked": "2026-12-18T15:01:46.488351+00:00",
    "org": "staaake, staaake",
    "perks": "",
    "ppi": false,
@@ -21156,8 +21156,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T14:31:30+00:00",
-  "last_usable": "2026-12-18T14:31:30+00:00",
+  "last_attempt": "2026-12-18T15:01:46+00:00",
+  "last_usable": "2026-12-18T15:01:46+00:00",
   "polls": [
    "2026-12-10T18:47:14+00:00",
    "2026-12-10T20:05:23+00:00",
@@ -21263,87 +21263,88 @@
    "2026-12-18T13:01:57+00:00",
    "2026-12-18T13:31:28+00:00",
    "2026-12-18T14:01:54+00:00",
-   "2026-12-18T14:31:30+00:00"
+   "2026-12-18T14:31:30+00:00",
+   "2026-12-18T15:01:46+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-18T14:31:30+00:00",
+    "last_usable": "2026-12-18T15:01:46+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-18T14:31:30+00:00",
+    "last_usable": "2026-12-18T15:01:46+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T14:31:30+00:00",
+    "last_usable": "2026-12-18T15:01:46+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T14:31:30+00:00",
+    "last_usable": "2026-12-18T15:01:46+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T14:31:30+00:00",
+    "last_usable": "2026-12-18T15:01:46+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-18T14:31:30+00:00",
+    "last_usable": "2026-12-18T15:01:46+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T14:31:30+00:00",
+    "last_usable": "2026-12-18T15:01:46+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T14:31:30+00:00",
+    "last_usable": "2026-12-18T15:01:46+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 2,
-    "last_usable": "2026-12-18T14:31:30+00:00",
+    "last_usable": "2026-12-18T15:01:46+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-18T14:31:30+00:00",
+    "last_usable": "2026-12-18T15:01:46+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-18T14:31:30+00:00",
+    "last_usable": "2026-12-18T15:01:46+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 19,
-    "last_usable": "2026-12-18T14:31:30+00:00",
+    "events": 18,
+    "last_usable": "2026-12-18T15:01:46+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T14:31:30+00:00",
+    "last_usable": "2026-12-18T15:01:46+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T14:31:30+00:00",
+    "last_usable": "2026-12-18T15:01:46+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T14:31:30+00:00",
+    "last_usable": "2026-12-18T15:01:46+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 246,
-    "last_usable": "2026-12-18T14:31:30+00:00",
+    "last_usable": "2026-12-18T15:01:46+00:00",
     "outcome": "complete"
    }
   },
