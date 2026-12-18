@@ -15321,7 +15321,7 @@
    "city": "Bengaluru",
    "end": "2026-12-20T15:30:00+00:00",
    "fee": "",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-19",
    "food_drink": "food",
    "host": "LocalHost Events",
@@ -15335,11 +15335,12 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
+    "filling fast (16 spots left)",
     "team size not listed"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
+   "score": 115.0,
    "sold_out": false,
    "source": "luma",
    "sources": [
@@ -15349,7 +15350,7 @@
    "summary": "We are hosting the 100x Ambition Hackathon at the LocalHost Bangalore office. [due to excess demand, we'll be accepting people to come virtually as well] Organized by LocalHost x Dhandha School x ProjectX (YCP26) Agents got good enough that making silly, fun ideas is easier…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "100x Ambition Hackathon",
    "topics": [
     "AI & Agents"
@@ -22913,7 +22914,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T23:01:48+00:00",
+ "last_usable": "2026-12-18T23:31:47+00:00",
  "stats": {
   "active_events": 275,
   "avg_prize_inr": 369421,
