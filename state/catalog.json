@@ -13117,6 +13117,49 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-18T14:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "Startup Founders Meetups",
+   "id": "luma:evt-CccSSvXi9NElQWT",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Startup Founders Meetups, Akash Akku, CEDAT",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-18T12:30:00+00:00",
+   "summary": "Building a startup? Or already running one? Come join us at Startup Founders Meetup – a chill and meaningful gathering for Startup Founders, Co-Founders, Entrepreneurs, Business Owners and MSMEs This meetup is all about real talk, real connections, and real support. We’re…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Startup Founders Meetup by CEDAT",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/m88zjp19",
+   "venue": "IKP EDEN",
+   "where": "IKP EDEN, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "Indiranagar",
    "category": "Other events",
    "city": "Bengaluru",
@@ -13840,7 +13883,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (19 spots left)"
+    "filling fast (17 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -14241,7 +14284,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (6 spots left)"
+    "filling fast (2 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -16337,7 +16380,7 @@
    "city": "Bengaluru",
    "end": "2026-12-24T14:30:00+00:00",
    "fee": "",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-17",
    "food_drink": "both",
    "host": "Sherlock.sh",
@@ -16350,11 +16393,11 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore"
+    "filling fast (17 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 105.0,
    "sold_out": false,
    "source": "luma",
    "sources": [
@@ -16364,7 +16407,7 @@
    "summary": "Hey fellow founders! A bunch of SF x Bangalore based founders building for global markets and raising in SF are getting together at Sherlock.sh HQ in HSR. If you're planning to raise from US investors, actively fundraising, or have raised in Silicon Valley before, come hang…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "Bangalore Founders Raising in San Francisco",
    "topics": [
     "Startups & Founders"
@@ -20661,6 +20704,49 @@
   {
    "archived": false,
    "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2027-01-31T00:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "",
+   "id": "devevents:react-meetup-111-317858357",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "devevents",
+   "sources": [
+    "devevents"
+   ],
+   "start": "2027-01-30T00:00:00+05:30",
+   "summary": "React meetup in Bengaluru, India",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "React Meetup #111",
+   "topics": [
+    "Web & Mobile"
+   ],
+   "url": "https://dev.events/conferences/react-meetup-111-317858357",
+   "venue": "",
+   "where": "Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2027-01-31T13:30:00+00:00",
@@ -21693,14 +21779,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T03:01:56+00:00",
+ "last_usable": "2026-12-18T03:31:28+00:00",
  "stats": {
-  "active_events": 271,
+  "active_events": 273,
   "avg_prize_inr": 324138,
   "hackathons": 193,
   "office_visits": 5,
-  "organizers": 202,
-  "total_events": 495,
+  "organizers": 203,
+  "total_events": 497,
   "total_prize_inr": 32089672
  },
  "usd_inr": 88,
