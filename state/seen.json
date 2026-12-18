@@ -357,7 +357,7 @@
     "v": 1
    },
    "evt-7wiSAXAheAv9LAD": {
-    "expires": 1797631291,
+    "expires": 1797729127,
     "ppi": false,
     "prize_inr": 0,
     "text": "Join us for eChai's Startup Open House in Bengaluru.\nAn easy, informal gathering with founders and startup folks from across the city.\nWalk in, meet people building interesting things, and join the conversations.\nWhether you are starting up, scaling, or simply curious about the ecosystem, you will fit right in.\nCome say hello and share what you are working on.\nMore details: https://echai.ventures/events/echai-s-startup-open-house-in-bengaluru-dec-20-2026",
@@ -623,10 +623,10 @@
     "v": 1
    },
    "evt-lnArf4IsnCQ4OhX": {
-    "expires": 1797631200,
+    "expires": 1797730210,
     "ppi": false,
     "prize_inr": 0,
-    "text": "What happens when a caller interrupts your AI agent halfway through a sentence, changes their mind, or gives an answer it didn’t expect?\nJoin WeMakeDevs and Bolna AI for a hands-on meetup in Bellandur.\nWe’ll start with a live call, listen for where it goes off track, and tweak the agent to see what works better.\nThen it’s your turn to build.\nYou’ll team up and use Bolna to build a voice agent for an everyday task, like rescheduling an appointment or checking on an order.\nOnce it’s ready, swap agents with another team and try a caller scenario they haven’t rehearsed.\nYou’ll have time to make a fix and run the call again.\nFood is on us, and we’ll have some swag for you to take home.\n11:00 AM to 3:00 PM · Team Building Challenge, food served at 1:00 PM IST\nCapacity at the Bolna AI office is limited, so please RSVP only if you plan to attend in person.",
+    "text": "What happens when a caller interrupts your AI agent halfway through a sentence, changes their mind, or gives an answer it didn’t expect?\nJoin WeMakeDevs and Bolna AI for a hands-on meetup in Bellandur.\nWe’ll start with a live call, listen for where it goes off track, and tweak the agent to see what works better.\nThen it’s your turn to build.\nYou’ll team up and use Bolna to build a voice agent for an everyday task, like rescheduling an appointment or checking on an order.\nOnce it’s ready, swap agents with another team and try a caller scenario they haven’t rehearsed.\nYou’ll have time to make a fix and run the call again.\nFood is on us, and we’ll have some swag for you to take home.\n10:30 to 3:00 PM · Team Building Challenge, food served at 1:00 PM IST\nCapacity at the Bolna AI office is limited, so please RSVP only if you plan to attend in person.",
     "v": 1
    },
    "evt-n4oT2cbNHF2Lzuq": {
@@ -714,7 +714,7 @@
     "v": 1
    },
    "evt-yuDMLXZV7tL0fxX": {
-    "expires": 1797631191,
+    "expires": 1797729026,
     "ppi": false,
     "prize_inr": 0,
     "text": "AR Digital Fashion × Snapchat — Christmas Edition\nDesign it, wear it, share it.\nThis Christmas, we're building wearable AR.\nIn this hands-on session you'll learn to make your own AR filters in Lens Studio, Snapchat's tool for creating lenses, and design festive digital fashion that people can try on through a camera.\nWhat you'll do\nGet set up in Lens Studio from scratch\nDesign a Christmas-themed AR look, from accessories to full outfits\nBuild and test your own working filter\nLeave with a lens you can share\nWho it's for\nFashion designers, students, artists and anyone curious about digital fashion.",
@@ -2580,12 +2580,14 @@
    "alerted": false,
    "category": "Online events",
    "end": "2026-12-24T23:59:00+05:30",
+   "fee": "",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-04",
+   "food_drink": "",
    "host": "LoveHack",
    "kind": "hackathon",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-19",
    "listing_ids": [
     "devpost:32093"
    ],
@@ -2594,7 +2596,6 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T21:01:40.827654+00:00",
    "org": "LoveHack",
    "perks": "",
    "ppi": false,
@@ -2619,6 +2620,56 @@
     "AI & Agents"
    ],
    "url": "https://frontier26.devpost.com/"
+  },
+  "devpost:32103": {
+   "alerted": true,
+   "category": "Online events",
+   "correction_baseline": {
+    "deadline": {
+     "listing": "devpost:32103",
+     "value": "2027-01-17T18:29:00+00:00"
+    },
+    "listing": "devpost:32103"
+   },
+   "end": "2027-01-17T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Syntax Hacks Team",
+   "kind": "hackathon",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "devpost:32103"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Syntax Hacks Team",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 828960,
+   "queued": false,
+   "reasons": [
+    "₹8,28,960 prize pool",
+    "team size not listed"
+   ],
+   "reg_deadline": "2027-01-17T23:59:00+05:30",
+   "rounds": "",
+   "score": 135,
+   "sold_out": false,
+   "source": "devpost",
+   "start": "2026-12-14T00:00:00+05:30",
+   "summary": "Themes: Open Ended",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Syntax Hacks 2026",
+   "topics": [],
+   "url": "https://syntax-hacks-2026.devpost.com/"
   },
   "devpost:32133": {
    "alerted": false,
@@ -21328,6 +21379,7 @@
   "studio sessions 04 build collaborate|2026-12-13": "luma:evt-qnBQkXOHui4EjWj",
   "superkreatives buildathon|2026-12-20": "unstop:1867890",
   "susegad sprint 2027|2027-04-22": "devfolio:susegad-sprint-1",
+  "syntax hacks 2026|2026-12-14": "devpost:32103",
   "tauras by revat crypto trading hackathon prove your edge then trade it live|2027-03-09": "unstop:1820715",
   "tauras by revat crypto trading hackathon prove your edge then trade it live|2027-03-15": "unstop:1820715",
   "tauras by revat crypto trading hackathon prove your edge then trade it live|2027-03-20": "unstop:1820715",
@@ -21399,8 +21451,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T21:57:03+00:00",
-  "last_usable": "2026-12-18T21:57:03+00:00",
+  "last_attempt": "2026-12-18T22:01:48+00:00",
+  "last_usable": "2026-12-18T22:01:48+00:00",
   "polls": [
    "2026-12-11T10:14:20+00:00",
    "2026-12-11T19:59:51+00:00",
@@ -21519,87 +21571,88 @@
    "2026-12-18T20:31:32+00:00",
    "2026-12-18T21:01:40+00:00",
    "2026-12-18T21:31:36+00:00",
-   "2026-12-18T21:57:03+00:00"
+   "2026-12-18T21:57:03+00:00",
+   "2026-12-18T22:01:48+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-18T21:57:03+00:00",
+    "last_usable": "2026-12-18T22:01:48+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-18T21:57:03+00:00",
+    "last_usable": "2026-12-18T22:01:48+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T21:57:03+00:00",
+    "last_usable": "2026-12-18T22:01:48+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T21:57:03+00:00",
+    "last_usable": "2026-12-18T22:01:48+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T21:57:03+00:00",
+    "last_usable": "2026-12-18T22:01:48+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-18T21:57:03+00:00",
+    "last_usable": "2026-12-18T22:01:48+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T21:57:03+00:00",
+    "last_usable": "2026-12-18T22:01:48+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T21:57:03+00:00",
+    "last_usable": "2026-12-18T22:01:48+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-18T21:57:03+00:00",
+    "last_usable": "2026-12-18T22:01:48+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-18T21:57:03+00:00",
+    "last_usable": "2026-12-18T22:01:48+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-18T21:57:03+00:00",
+    "last_usable": "2026-12-18T22:01:48+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 17,
-    "last_usable": "2026-12-18T21:57:03+00:00",
+    "last_usable": "2026-12-18T22:01:48+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T21:57:03+00:00",
+    "last_usable": "2026-12-18T22:01:48+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T21:57:03+00:00",
+    "last_usable": "2026-12-18T22:01:48+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T21:57:03+00:00",
+    "last_usable": "2026-12-18T22:01:48+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-18T21:57:03+00:00",
+    "last_usable": "2026-12-18T22:01:48+00:00",
     "outcome": "complete"
    }
   },
