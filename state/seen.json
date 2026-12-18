@@ -68,6 +68,17 @@
     "team_min": 1,
     "v": 2
    },
+   "doubleslash5": {
+    "city": "Bidhannagar",
+    "desc": "Code. Commit. Push. IEEE Jadavpur University Student Branch Presents the 5th edition of our flagship hackathon - doubleSlash 5.0. Whether you are just a beginner, or a seasoned developer, // 5.0 provides you with one of the best hackathon environments, in one of the most premier institutes of the country. Register Now!",
+    "expires": 1797643874,
+    "location": "School of Mobile Computing & Communication, LB Block, Sector 3, Bidhannagar, Kolkata, West Bengal, India",
+    "prize_inr": 48400,
+    "rounds": "",
+    "team_max": 4,
+    "team_min": 3,
+    "v": 2
+   },
    "eclipse": {
     "city": "Patiala",
     "desc": "> # **All that you need to know about Eclipse 7.0** **ECLIPSE 7.0** is the flagship event of the ACM Student Chapter, TIET, and a premier **24-hour hackathon** that draws participation from across the nation. As the chapter’s most distinguished and celebrated initiative, it serves as a dynamic platform for developers, designers, and innovators to collaborate and compete. With expert-led workshops, dedicated mentorship, and an intense build environment, **ECLIPSE 7.0** is designed to cultivate innovation, enhance technical excellence, and transform ambitious ideas into impactful, real-world solutions. > **Eligibility:** • The hackathon is open to students from all Colleges and Universities. • Students from all academic years are eligible to participate. Teams may include members from different colleges. • Participants from diverse specializations are welcome to form teams together. > **Team Format:** **Teams must consist of 2–5 members.** Participants are advised to form teams with complementary expertise, including design, frontend development, backend development, and database management. > **Problem Statements:** Each team must choose only ONE problem statement. The detailed prob",
@@ -76,17 +87,6 @@
     "prize_inr": 0,
     "rounds": "Rounds & Duration: Round 1: Pre-Screening Round (Online): Teams will be shortlisted based on their idea presentation. Round 2: Offline Hackathon Round: Shortlisted teams will participate in the on-site hackathon. During the offline round, teams will be assessed at regular checkpoints to ensure consistent progress. All rounds must be completed within the officially communicated timelines. Attendance: Physical attendance at the venue is mandatory for all qualifying participants. Required submissio",
     "team_max": 5,
-    "team_min": 2,
-    "v": 2
-   },
-   "electrothon-9": {
-    "city": "Hamirpur",
-    "desc": "Kintsugi of Paragons Beyond the torii gates, the mist lifts over a mountain road lit by lanterns. Somewhere below, a blacksmith's hammer rings out in the dark, and the first sparks of a new Electrothon fly. This is the Kintsugi of Paragons. The ronin are gathering. Coders with nothing but a laptop and a stubborn idea, hardware hackers with soldering irons drawn like katanas, designers who paint in pixels the way old masters painted in ink. Every one of them is walking toward the same gate, and every one will be tested by sleepless nights, broken builds, and bosses that don't go down on the first strike. As spring returns to the hills, the cherry blossoms open and so do the gates of North India's largest hackathon, grander in scale and wilder in spirit than before. Whether you build, break, design, or dream, there is a place for you beneath these petals. Bloom loudly, and leave something behind that others will remember.",
-    "expires": 1797634929,
-    "location": "National Institute of Technology, Hamirpur (NIT - Hamirpur), NIT, Hamirpur, Himachal Pradesh, India",
-    "prize_inr": 0,
-    "rounds": "",
-    "team_max": 4,
     "team_min": 2,
     "v": 2
    },
@@ -378,7 +378,7 @@
     "v": 1
    },
    "evt-BIlQFXTg8dXEgvI": {
-    "expires": 1797621648,
+    "expires": 1797711637,
     "ppi": false,
     "prize_inr": 0,
     "text": "Welcome to the Enterprise AI Showcase in Bangalore, in collaboration with Snowflake, Paytm.\nJoin us for deep dive tech talks on AI, GenAI, LLMs and Agents, hands-on experiences on code labs, workshops, and networking with speakers and fellow developers.\nAgenda:\n* 10:00am~10:30am: Checkin\n* 10:30am~10:45am: Welcome and Intro\n* 10:45am~12:00pm: Tech talks and Q&A\n* 12:00pm~1:00pm: Networking and Snacks\nSpeakers/Topics:\nTech Talk 1: Building Agentic AI Workflow, by Divyansh Saxena, Snowflake Data Superhero.\nTech Talk 2:  AI native SDLC - Green Tests, Wrong Code.\nby Jeevan D C, Entain India.\nTech Talk 3: TBD\nWhether it is by offering venue spaces, providing food, or cash sponsorship.",
@@ -398,22 +398,15 @@
     "text": "What does it actually look like to build in SF inside YC?\nJoin us for an honest evening about our time in Y Combinator's F26 batch in SF.\nWe'll talk about building hardware, what changed once we got into YC, and what we're still figuring out.\nantimattr is building a voice-first hardware interface to interact with your agents.\nA pair of earphones for voice and a ring for controlling agents.\n[what we'll cover]\nGetting into YC: the application, the interview, and what we'd do differently\nLife inside the batch: weekly rhythms, office hours, and the advice that changed our plans\nBuilding hardware in a software-first world: prototypes, supply chains, and shipping on a startup timeline",
     "v": 1
    },
-   "evt-H5oW68rIA66RhZX": {
-    "expires": 1797710550,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Starting a new series for Startup Founders in HSR, which will happen every Saturday at 6 PM.\nConcept - We will approve 10-15 Startup founders, and everyone can sit in and discuss about their Goals, Problems and the help they are seeking.\nThe goal is to provide a space where they can connect with each other and help each other.\nNote\nWe will not repeat founders in this.\nOnce we do 5 editions, we will make a WhatsApp group and add everyone who joins.\nIf someone gets approved and doesn't turn up without informing 12 hours in advance, they will be banned forever.\nNo walk-ins or +1s will be entertained.",
-    "v": 1
-   },
    "evt-HTynFqAqwhMVtPN": {
-    "expires": 1797621504,
+    "expires": 1797710918,
     "ppi": false,
     "prize_inr": 0,
     "text": "eChai Ventures is hosting the next Bengaluru Startup Meetup featuring a candid panel conversation with founders and operators building from the ground up.\nThe conversation will explore early wins, go-to-market challenges, team building, fundraising, and what it really takes to grow a startup in today's ecosystem.\nBeyond the panel, the meetup is a chance to meet fellow founders, operators, and startup folks over good conversations.\nShare what you are building, swap notes, and make a few new connections along the way.\nMore details: https://echai.ventures/events/bengaluru-startup-meetup-hsr-edition-dec-19-2026",
     "v": 1
    },
    "evt-Hk9SFEuoO934KM1": {
-    "expires": 1797620890,
+    "expires": 1797710303,
     "ppi": false,
     "prize_inr": 0,
     "text": "“Welcome to the Wedding” is a participatory art-play that places the institution of marriage on trial.\nA performance.\nA ceremony.\nA social experiment.\nTwo grooms are waiting at the altar.\nThey have arrived prepared to be married.\nThere is only one thing missing:\nWhat is marriage?\nWelcome to the Wedding is a play in which the audience is invited to define marriage for the two grooms.\nPlease proceed.\nYou are invited to officiate.\nYou are invited to decide.\nYou are invited to interfere.\nYou may marry them.\nYou may give them rules.\nYou may remove rules\nTell them how to live.\nThen stay long enough to watch what happens.",
@@ -462,7 +455,7 @@
     "v": 1
    },
    "evt-RbEJZw2hle4z1Ff": {
-    "expires": 1797620679,
+    "expires": 1797710666,
     "ppi": false,
     "prize_inr": 0,
     "text": "The Systems Gathering: Over Coffee '26 Edition is Decode Design Systems' year-end meetup.\nIt's a relaxed Saturday morning at a cafe in Bengaluru, for anyone who builds, maintains or is just getting into design systems.\nNo talks.\nNo slides.\nJust coffee and your 2026.\nThis year we're recapping the way a design system would: as a changelog.\nWhat we'll do\nWrite your 2026 changelog.\nFill in a card with what you shipped, what you fixed, what you're deprecating and what's on your roadmap for '27.\nLightning changelogs.\nRead yours out in 90 seconds if you want to.\nListening is just as welcome.\nThe deprecation wall.",
@@ -504,7 +497,7 @@
     "v": 1
    },
    "evt-UG7n9cA93hd0P3N": {
-    "expires": 1797621388,
+    "expires": 1797710802,
     "ppi": false,
     "prize_inr": 0,
     "text": "Think your AI agent is ready for the real world?\nLet's find out.\nAfter kicking off Breakathon in San Francisco, we're bringing it to Bengaluru.\nBREAKATHON is an in-person AI agent testing challenge for people who build agents.\nBring your agent, or build one at the event, we willl put it through live adversarial testing to find weaknesses, security gaps and unexpected behaviour.\nThe challenge:\nEntry is ₹500.\nIf your agent survives testing with no confirmed break, you get ₹5000.\nIf your agent doesn't meet the eligibility criteria, you're refunded in full.\nWhat we test for\nPrompt injection and jailbreaks",
@@ -595,7 +588,7 @@
     "v": 1
    },
    "evt-hda8NIiMHwG33x6": {
-    "expires": 1797622067,
+    "expires": 1797711481,
     "ppi": false,
     "prize_inr": 0,
     "text": "eChai Ventures is hosting the next Bengaluru Startup Meetup featuring a candid panel conversation with founders and operators building from the ground up.\nThe conversation will explore early wins, go-to-market challenges, team building, fundraising, and what it really takes to grow a startup in today's ecosystem.\nBeyond the panel, the meetup is a chance to meet fellow founders, operators, and startup folks over good conversations.\nShare what you are building, swap notes, and make a few new connections along the way.\nMore details: https://echai.ventures/events/bengaluru-startup-meetup-koramangala-edition-dec-19-2026",
@@ -620,6 +613,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "Everyone has a startup idea.\nFar fewer know what to do with it on Monday morning.\nThis Monday, spend two hours with someone who has been there.\nSandip Goswami left a seven-year run at The Times of India to start his own company in 2014, and he has been building businesses ever since.\nQuadX, in association with The StartUp, brings you Entrepreneurship 101: a practical masterclass on what it takes to start up.\nWHO SHOULD COME\nStudents curious about starting up\nWorking professionals sitting on an idea\nEarly founders still figuring out the first few steps\nNo business background or startup needed.\nVenue: Quad AI School of Technology and Business, 27th Main Road, beside RBIH, 1st Sector, HSR Layout, Bengaluru 560102",
+    "v": 1
+   },
+   "evt-kqwrLObM9sLaC8q": {
+    "expires": 1797726076,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "What a large language model is to text, the Mappls World Model is to the real world.\nMappls World is a realistic 3D World of the whole Earth: from space down to a single street, at any hour and in any weather, with navigation inside it that feels closer to a driving video game than a line on a map.\nEverything the app is built on (maps, search, routing, navigation, transit and the 3D World) is available to builders with one key, with SDKs for JavaScript, Kotlin and Swift.\nIt is a self-serve platform and you can get started free at https://developers.mappls.world\nJoin the Mappls team at our Indiranagar office, or online from anywhere, for a hands-on evening of building on it.\n30 seats at our Indiranagar office, Bengaluru.\n6:30 PM · Doors open: check-in, refreshments, Wi-Fi and Mappls World access on your laptop\n8:45 PM · Demos (2 minutes per team, in the room and online) and prizes\n9:10 PM · Food and networking in the office, until 9:30 PM",
     "v": 1
    },
    "evt-lnArf4IsnCQ4OhX": {
@@ -665,7 +665,7 @@
     "v": 1
    },
    "evt-pAW1nWzfANfTxc3": {
-    "expires": 1797621473,
+    "expires": 1797711458,
     "ppi": false,
     "prize_inr": 0,
     "text": "The Big Aaaaart Walk: Iconic Food Spots Edition\nWhat it is: A curated city walk where we stop, observe and create art together.\nAll skill levels are welcome, just bring your own stationery!\nThis month’s theme: Happening across Indian and international cities all month, we’re exploring iconic food spots from cafes to legendary eateries and sketching them along the way.\nWhat to expect: A guided route, quick creative pauses at each stop and hanging out with fellow artists and creative minds.\nRSVP!",
@@ -693,7 +693,7 @@
     "v": 1
    },
    "evt-uNz78DPtI4jBBe8": {
-    "expires": 1797620734,
+    "expires": 1797709547,
     "ppi": false,
     "prize_inr": 0,
     "text": "16VC Founders Day is bringing together ambitious founders, builders, investors, and startup operators in Bengaluru for a day of pitching, networking, collaboration, and opportunities.\nMore than just a meetup, this is a platform for founders to showcase what they're building, connect with potential investors, discover resources, and explore ways to accelerate their startups.\nWHAT TO EXPECT\nFounder pitches: Get on stage, showcase your startup, and share your vision.\nInvestor connections: Meet angel investors and explore potential fundraising opportunities.\nAI credits: Discover opportunities to access AI tools, credits, and technology resources.",
@@ -721,7 +721,7 @@
     "v": 1
    },
    "evt-zYn9WQhWYkqWfLk": {
-    "expires": 1797621269,
+    "expires": 1797711875,
     "ppi": false,
     "prize_inr": 0,
     "text": "User & Agents is a community shaping the future of user-agent systems.\nWe design and build software that gives people more agency, control, and choice in their digital lives.\nThis conference will bring together enthusiasts and professionals who share that vision.\nWe will hear from technologists building platforms, protocols, and applications that give people more agency, and take part in workshops to gain hands-on experience with these technologies.\nIf you have an idea for a presentation or a workshop, please fill out our call for speakers.\nCome say hi in our Discord!\nThis event has a Code of Conduct.",
@@ -2720,7 +2720,7 @@
    "food_drink": "",
    "host": "VidOpt LLC",
    "kind": "hackathon",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "listing_ids": [
     "devpost:32141"
    ],
@@ -7835,7 +7835,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -8536,6 +8536,48 @@
    "title": "A Very Merry 3D Christmas",
    "topics": [],
    "url": "https://luma.com/aic-christmas"
+  },
+  "luma:evt-kqwrLObM9sLaC8q": {
+   "alerted": false,
+   "category": "Other events",
+   "end": "2026-12-22T16:00:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "both",
+   "host": "Mappls Community Event",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "luma:evt-kqwrLObM9sLaC8q"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Mapmyindia"
+   },
+   "org": "Mappls Community Event, kalaivanan sundaram",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2026-12-22T13:00:00+00:00",
+   "summary": "What a large language model is to text, the Mappls World Model is to the real world. Mappls World is a realistic 3D World of the whole Earth: from space down to a single street, at any hour and in any weather, with navigation inside it that feels closer to a driving video game…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Mappls World Builder Night: Build real world apps, games, experiences, solutions",
+   "topics": [],
+   "url": "https://luma.com/hs1ahssl"
   },
   "luma:evt-lnArf4IsnCQ4OhX": {
    "alerted": false,
@@ -15630,7 +15672,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T13:01:57.816227+00:00",
+   "missing_checked": "2026-12-18T19:31:18.700236+00:00",
    "org": "ActTrident",
    "perks": "",
    "ppi": true,
@@ -16073,7 +16115,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T13:01:57.816227+00:00",
+   "missing_checked": "2026-12-18T19:31:18.700236+00:00",
    "org": "Ghanextech",
    "perks": "",
    "ppi": false,
@@ -16126,7 +16168,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T13:01:57.816227+00:00",
+   "missing_checked": "2026-12-18T19:31:18.700236+00:00",
    "org": "PanIIT Alumni India",
    "perks": "2 complimentary passes for the PanIIT Odisha Summit 2027 for the winning team",
    "ppi": false,
@@ -16172,7 +16214,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T13:01:57.816227+00:00",
+   "missing_checked": "2026-12-18T19:31:18.700236+00:00",
    "org": "Code Variant",
    "perks": "1st Rank / 2nd Rank / 3rd Rank / TOP 10 Teams / Top 50 Teams",
    "ppi": false,
@@ -20589,6 +20631,51 @@
    ],
    "url": "https://unstop.com/hackathons/wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-identity-wefaro-1870723"
   },
+  "unstop:1870928": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-01-03T00:33:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Delhi Technological University (DTU), New Delhi",
+   "kind": "hackathon",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "unstop:1870928"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Delhi Technological University (DTU), New Delhi",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 5000,
+   "queued": true,
+   "reasons": [
+    "hackathon, ₹5,000 prizes",
+    "team 1–5"
+   ],
+   "reg_deadline": "2026-12-26T00:35:29+05:30",
+   "rounds": "Judging Criteria: Originality Theme Implementation Visuals & Asset Harmony Gameplay & Fun Factor Polish & Completeness Submission Process: Requires documentation including credits, assets, and the compiled game; upload a Git repository link including all necessary game files.",
+   "score": 10.2,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "Presented by JoyStix (DTU's Video Game Development Society) — a week-long online game development challenge open to students and indie developers across India. Participants work solo or in teams to conceptualize, design, and build a complete game based on the announced jam…",
+   "team_max": 5,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "JoyStix Winter Game Jam",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928"
+  },
   "unstop:1871073": {
    "alerted": false,
    "category": "Online events",
@@ -21058,6 +21145,7 @@
   "january 2027 rustacean meetup january 2027 rustacean meetup|2027-01-23": "hasgeek:rustbangalore/january-2027-rustacean-meetup",
   "java training re exam|2026-12-12": "unstop:1849795",
   "java training re exam|2026-12-26": "unstop:1849795",
+  "joystix winter game jam|2027-01-03": "unstop:1870928",
   "justcodeit hackathon|2026-12-31": "unstop:1850966",
   "justcodeit hackathon|2027-01-13": "unstop:1850966",
   "k hacks 4 0|2026-12-18": "unstop:1772496",
@@ -21078,6 +21166,7 @@
   "make agent safer to operate permissions tests traces|2026-12-14": "meetup:317480824",
   "make it count stripe product folks|2026-12-13": "luma:evt-eqSRJVrdcqalsje",
   "makeathon 9 0|2027-01-30": "devfolio:makeathon-9",
+  "mappls world builder night build real world apps games experiences solutions|2026-12-22": "luma:evt-kqwrLObM9sLaC8q",
   "marketing mixer|2027-02-13": "luma:evt-A0hZTyGrgrVNZfy",
   "mca coding assessment|2026-12-22": "unstop:1872132",
   "meetandhack hackathon|2027-01-08": "unstop:1847820",
@@ -21266,8 +21355,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T19:01:36+00:00",
-  "last_usable": "2026-12-18T19:01:36+00:00",
+  "last_attempt": "2026-12-18T19:31:18+00:00",
+  "last_usable": "2026-12-18T19:31:18+00:00",
   "polls": [
    "2026-12-10T20:05:23+00:00",
    "2026-12-11T10:14:20+00:00",
@@ -21382,87 +21471,88 @@
    "2026-12-18T17:43:17+00:00",
    "2026-12-18T18:01:47+00:00",
    "2026-12-18T18:31:38+00:00",
-   "2026-12-18T19:01:36+00:00"
+   "2026-12-18T19:01:36+00:00",
+   "2026-12-18T19:31:18+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-18T19:01:36+00:00",
+    "last_usable": "2026-12-18T19:31:18+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-18T19:01:36+00:00",
+    "last_usable": "2026-12-18T19:31:18+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T19:01:36+00:00",
+    "last_usable": "2026-12-18T19:31:18+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T19:01:36+00:00",
+    "last_usable": "2026-12-18T19:31:18+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T19:01:36+00:00",
+    "last_usable": "2026-12-18T19:31:18+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-18T19:01:36+00:00",
+    "last_usable": "2026-12-18T19:31:18+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T19:01:36+00:00",
+    "last_usable": "2026-12-18T19:31:18+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T19:01:36+00:00",
+    "last_usable": "2026-12-18T19:31:18+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-18T19:01:36+00:00",
+    "last_usable": "2026-12-18T19:31:18+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-18T19:01:36+00:00",
+    "last_usable": "2026-12-18T19:31:18+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-18T19:01:36+00:00",
+    "last_usable": "2026-12-18T19:31:18+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 17,
-    "last_usable": "2026-12-18T19:01:36+00:00",
+    "last_usable": "2026-12-18T19:31:18+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T19:01:36+00:00",
+    "last_usable": "2026-12-18T19:31:18+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T19:01:36+00:00",
+    "last_usable": "2026-12-18T19:31:18+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T19:01:36+00:00",
+    "last_usable": "2026-12-18T19:31:18+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 247,
-    "last_usable": "2026-12-18T19:01:36+00:00",
+    "events": 248,
+    "last_usable": "2026-12-18T19:31:18+00:00",
     "outcome": "complete"
    }
   },
@@ -26116,6 +26206,37 @@
    "url": "https://unstop.com/hackathons/wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-identity-wefaro-1870723",
    "when": "2027-01-10T23:59:00+05:30",
    "when_label": "apply by Mon 4 Jan · 00:00 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Other events",
+   "id": "luma:evt-kqwrLObM9sLaC8q",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "Mappls World Builder Night: Build real world apps, games, experiences, solutions",
+   "url": "https://luma.com/hs1ahssl",
+   "when": "2026-12-22T13:00:00+00:00",
+   "when_label": "Tue 22 Dec · 18:30 IST",
+   "where": "Mapmyindia, Bengaluru"
+  },
+  {
+   "category": "Online events",
+   "id": "unstop:1870928",
+   "reasons": [
+    "hackathon, ₹5,000 prizes",
+    "team 1–5"
+   ],
+   "reg_deadline": "2026-12-26T00:35:29+05:30",
+   "score": 10.2,
+   "source": "unstop",
+   "title": "JoyStix Winter Game Jam",
+   "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
+   "when": "2027-01-03T00:33:00+05:30",
+   "when_label": "apply by Sat 26 Dec · 00:35 IST",
    "where": "Online"
   }
  ],

@@ -13574,7 +13574,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -16236,6 +16236,47 @@
   {
    "archived": false,
    "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-22T16:00:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "both",
+   "host": "Mappls Community Event",
+   "id": "luma:evt-kqwrLObM9sLaC8q",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Mappls Community Event, kalaivanan sundaram",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-22T13:00:00+00:00",
+   "summary": "What a large language model is to text, the Mappls World Model is to the real world. Mappls World is a realistic 3D World of the whole Earth: from space down to a single street, at any hour and in any weather, with navigation inside it that feels closer to a driving video game…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Mappls World Builder Night: Build real world apps, games, experiences, solutions",
+   "topics": [],
+   "url": "https://luma.com/hs1ahssl",
+   "venue": "Mapmyindia",
+   "where": "Mapmyindia, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": null,
@@ -17527,6 +17568,50 @@
     "Web & Mobile"
    ],
    "url": "https://unstop.com/hackathons/baloon-national-hackathon-20-baloon-1859127",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-03T00:33:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Delhi Technological University (DTU), New Delhi",
+   "id": "unstop:1870928",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Delhi Technological University (DTU), New Delhi",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 5000,
+   "reasons": [
+    "hackathon, ₹5,000 prizes",
+    "team 1–5"
+   ],
+   "reg_deadline": "2026-12-26T00:35:29+05:30",
+   "rounds": "Judging Criteria: Originality Theme Implementation Visuals & Asset Harmony Gameplay & Fun Factor Polish & Completeness Submission Process: Requires documentation including credits, assets, and the compiled game; upload a Git repository link including all necessary game files.",
+   "score": 10.2,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Presented by JoyStix (DTU's Video Game Development Society) — a week-long online game development challenge open to students and indie developers across India. Participants work solo or in teams to conceptualize, design, and build a complete game based on the announced jam…",
+   "team_max": 5,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "JoyStix Winter Game Jam",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
    "venue": "",
    "where": "Online"
   },
@@ -22653,15 +22738,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T19:01:36+00:00",
+ "last_usable": "2026-12-18T19:31:18+00:00",
  "stats": {
-  "active_events": 270,
-  "avg_prize_inr": 368460,
+  "active_events": 271,
+  "avg_prize_inr": 364825,
   "hackathons": 191,
   "office_visits": 5,
-  "organizers": 198,
-  "total_events": 517,
-  "total_prize_inr": 36477592
+  "organizers": 200,
+  "total_events": 519,
+  "total_prize_inr": 36482592
  },
  "usd_inr": 88,
  "version": 1
