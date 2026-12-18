@@ -2,15 +2,37 @@
  "cache": {
   "devevents": {},
   "devfolio": {
+   "astrathon": {
+    "city": "Hamirpur",
+    "desc": "Beyond the Bounds of Possibility Astrathon is a 24-hour physics-based hackathon at NIT Hamirpur, organised by Team Abraxas under Nimbus 2027. Pick a real-world problem rooted in physics and build something that works before the clock runs out. It could be a quantum simulator, a low-cost sensor, an earthquake alert system or a tool that discovers planets in telescope data. Code it, solder it, train it or simulate it. Any technology goes, as long as the physics is real. Explore four tracks: Quantum and Emerging Technologies, Cosmos: Space and Astrophysics, Energy and Earth Systems, and Open Innovation in Physics. You'll have mentors to guide you, a jury of experts to impress and a targeted prize pool of ₹1,00,000. You don't have to be a physics student to participate, and first-time hackers are more than welcome. Registration is free and open to undergraduate and postgraduate students from any institution. **See you in Hamirpur on 30–31 January 2027.** Join our WhatsApp community: https://chat.whatsapp.com/L6vHEnJjj3kCnzTfKrjOYZ",
+    "expires": 1797609698,
+    "location": "NIT Hamirpur, NIT, Hamirpur, Himachal Pradesh, India",
+    "prize_inr": 100000,
+    "rounds": "How does the screening round work?. Once applications close on 24 January, we read all of them and shortlist teams. Details about stay and meals, including any charges, will be shared after shortlisting.",
+    "team_max": 4,
+    "team_min": 2,
+    "v": 2
+   },
    "chiangmai": {
     "city": "",
     "desc": "ETHChiangmai & Longevity Hackathon 2026 brings together builders from Web3, AI and Longevity in Chiang Mai on December 26–27. Over two days, teams of 1–4 will build real products for real people, from stablecoin payments used by local merchants to tools that help people sleep, move and live better. Total Prize Pool: 10,000 USDT across four tracks PayFi & RWA (3,000 USDT): bring stablecoins and onchain assets into everyday life: payments, crypto cards, merchant acceptance, remittances, real-world assets, and agentic payments. Longevity (3,000 USDT): an open, product-focused track with no Web3 requirement. Build around movement, sleep, biohacking and peptides, including AI health companions. Privacy & Data Sovereignty (3,000 USDT): give people real ownership of their data through ZK, FHE, private identity, health data sovereignty and private AI. Cosmo-Localism (Bonus, 1,000 USDT): build for real users in Southeast Asia. It can be combined with any other track. AI is welcome in every track, and any tech stack is welcome. Whether you’re a developer, designer, researcher or health enthusiast, come build with a global community in one of the world’s favourite cities for digital nomads. h",
-    "expires": 1797588094,
+    "expires": 1797609695,
     "location": "4Seas Nimman Coliving Coworking Space Nimmana Haeminda Road Lane 15 Nimmanhaemin Suthep, Mueang Chiang Mai District, Chiang Mai, Thailand",
     "prize_inr": 880000,
     "rounds": "",
     "team_max": 4,
     "team_min": 1,
+    "v": 2
+   },
+   "coderave-2": {
+    "city": "",
+    "desc": "CODE • COLLABORATE • INNOVATE - The SLIET Annual Hackathon. # CODERAVE 2.0 ## National-Level Hybrid Hackathon **Organized by Internwell SLIET Club** **Venue:** Sant Longowal Institute of Engineering and Technology (SLIET), Longowal, Punjab **Mode:** Hybrid — Online (All India) + Offline (SLIET Campus) ### About the Hackathon Coderave 2.0 is a national-level hybrid hackathon designed to bring together innovative minds, passionate developers, designers, and problem-solvers to transform ideas into impactful technology solutions. Organized by Internwell SLIET Club, this edition offers students an opportunity to demonstrate their creativity, technical expertise, teamwork, and problem-solving abilities through a competitive, time-bound development experience. The hackathon welcomes teams from colleges and universities across India through its online participation track, while SLIET students can participate in the offline campus track. Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. Whether you are interested in web development, app de",
+    "expires": 1797609699,
+    "location": "",
+    "prize_inr": 0,
+    "rounds": "Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. - A maximum of 20 teams(not confirm) will be shortlisted nationally for the online track. - Shortlisted teams will pitch their PPT to the judges through an online meeting platform or offline. - Shortlisted teams will present their PPT in person on campus on 13 February. - Teams will develop and ",
+    "team_max": 6,
+    "team_min": 3,
     "v": 2
    },
    "convergence2027": {
@@ -54,17 +76,6 @@
     "prize_inr": 0,
     "rounds": "Rounds & Duration: Round 1: Pre-Screening Round (Online): Teams will be shortlisted based on their idea presentation. Round 2: Offline Hackathon Round: Shortlisted teams will participate in the on-site hackathon. During the offline round, teams will be assessed at regular checkpoints to ensure consistent progress. All rounds must be completed within the officially communicated timelines. Attendance: Physical attendance at the venue is mandatory for all qualifying participants. Required submissio",
     "team_max": 5,
-    "team_min": 2,
-    "v": 2
-   },
-   "educathon": {
-    "city": "Kolkata",
-    "desc": "Learn. Build. Innovate. **EDUC-A-THON ’27 | 3rd Edition** Where ideas meet innovation. Following two successful editions, EDUC-A-THON returns with its third edition, bringing together passionate developers, designers, innovators, and aspiring entrepreneurs from across the country for an immersive offline hackathon in Kolkata. EDUC-A-THON ’27 is a platform for curious minds to collaborate, explore emerging technologies, tackle real-world challenges, and transform ambitious ideas into impactful solutions. Whether you're an experienced developer, a first-time hacker, a designer, or someone passionate about solving problems, EDUC-A-THON welcomes you to learn, experiment, and build alongside a vibrant community of innovators. Participants will have the opportunity to work on innovative projects, receive guidance from experienced mentors, connect with industry professionals, showcase their solutions to an expert judging panel, and compete for exciting rewards. Come with an idea. Leave with an impact. **Learn. Build. Innovate.**",
-    "expires": 1797607950,
-    "location": "Offbeat CCU | TopCat CCU, Topsia Road, Panchanna Pally, Topsia, Kolkata, West Bengal, India",
-    "prize_inr": 0,
-    "rounds": "",
-    "team_max": 4,
     "team_min": 2,
     "v": 2
    },
@@ -145,6 +156,17 @@
     "team_min": 2,
     "v": 2
    },
+   "hacktonix-27": {
+    "city": "Rajpur Sonarpur",
+    "desc": "**Hacktonix** is a 24-hour live hackathon organised by Team XplOriCa at **Phoenix**, the annual techno-management fest of Future Institute of Engineering and Management. From brainstorming and coding to intense testing and pitching, Hacktonix is where creativity meets execution, all in a race against time. With mentorship from industry experts, exciting goodies, and a highly collaborative environment, it’s more of an adventure than just a competition. So techies, are you ready to take on the challenge at Hacktonix?",
+    "expires": 1797609696,
+    "location": "Future Institute of Engineering and Management, Sonarpur Station Road, Mission Pally, Narendrapur, Rajpur Sonarpur, West Bengal, India",
+    "prize_inr": 0,
+    "rounds": "",
+    "team_max": 4,
+    "team_min": 2,
+    "v": 2
+   },
    "haxfinity": {
     "city": "Myladi",
     "desc": "HAXFINITY — Hack the Infinite The 24-hour hackathon of XTHRON ’27 3 February – 10:30 AM to 4 February Amal College of Advanced Studies (Autonomous), Nilambur, Kerala Prizes:Exciting prizes — details to be announced Team size:2–4 participants Participation: Free Build real solutions, solve meaningful problems, and create something that works. HAXFINITY is a 24-hour hackathon conducted as part of XTHRON ’27, the annual IT fest of the Department of Computer Science, Amal College of Advanced Studies (Autonomous), Nilambur. Students from different colleges and backgrounds will identify problems, build software prototypes, and present their work to judges. The event includes the opening ceremony, a 21-hour project-building window, demonstrations, judging, and awards. There is no compulsory theme. Teams may choose any problem and build a software solution using any suitable technology. Tracks Open Innovation Build a product, tool, or prototype that solves a real problem or explores an idea. AI / ML Build an application using machine learning, generative AI, NLP, computer vision, data analysis, or another AI-related technology. Social Good Build technology that improves people’s lives — fo",
@@ -189,17 +211,6 @@
     "team_min": 1,
     "v": 2
    },
-   "off-the-way": {
-    "city": "Mumbai",
-    "desc": "A two hackathon + Workshop event for youth aged 13-20 A two day workshop + Hackathon event for youth aged 13-20.The event is for beginners and newcomers to tech and loves to make stuff. Event is divided into two parts workshop and hackathon. Workshop will be conducted on the first day and the hackathon on the second.",
-    "expires": 1797607949,
-    "location": "Mumbai, Maharashtra, India",
-    "prize_inr": 0,
-    "rounds": "",
-    "team_max": 4,
-    "team_min": 1,
-    "v": 2
-   },
    "peakhacks-2027": {
     "city": "Hamirpur",
     "desc": "Build for the Hills The theme of PeakHacks 2027 is \"Build for the Hills\": technology that solves real problems for our campus, for Himachal Pradesh and for communities like it. Every team works in one of five tracks, on a problem statement set by a partner or the institute, or on its own idea within the track.",
@@ -231,17 +242,6 @@
     "rounds": "",
     "team_max": 4,
     "team_min": 2,
-    "v": 2
-   },
-   "susegad-sprint-1": {
-    "city": "",
-    "desc": "India's Elite Hybrid Hackathon — Where Goan Tech Meets Innovation Susegad Sprint 2027 is a hybrid hackathon organized by Diecaste, bringing together developers, students, and builders for a virtual sprint leading into an in-person Goa finale. Focused on Smart Tourism, Nomad OS, and Eco-Innovation, participants collaborate to build impactful tech solutions.",
-    "expires": 1797607952,
-    "location": "",
-    "prize_inr": 88000,
-    "rounds": "India's Elite Hybrid Hackathon — Where Goan Tech Meets Innovation Susegad Sprint 2027 is a hybrid hackathon organized by Diecaste, bringing together developers, students, and builders for a virtual sprint leading into an in-person Goa finale. It brings together developers, students, and builders for an exciting virtual sprint leading into an in-person finale in Goa, focusing on Smart Tourism, Nomad OS, Eco-Innovation, and open innovation. The hackathon begins on Apr 22, 2027 (12:00 AM IST) and f",
-    "team_max": 4,
-    "team_min": 1,
     "v": 2
    },
    "techacks05": {
@@ -573,6 +573,13 @@
     "text": "Future of Mobility\nA Speculative Design Fiction Workshop\nThe way we move is changing.\nElectric vehicles, autonomous systems, flying taxis, drones, AI-powered mobility, shared transportation, and new forms of urban infrastructure are already challenging our assumptions about how people and things move.\nAt the same time, cities are grappling with congestion, climate, accessibility, safety, and how we use public space.\nWhat happens when we stop trying to predict what comes next — and start playing with possible futures instead?\nIn this playful, speculative workshop, we’ll explore emerging shifts in mobility and use them as a springboard for imagining futures that could look very different from today.",
     "v": 1
    },
+   "evt-aJwVTSmN12oUzKc": {
+    "expires": 1797681897,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "The Next Beat: Music in the Age of AI\nAI is changing music.\nBut where is it actually taking the industry?\nFrom streaming and social platforms to generative AI, the music industry has gone through profound shifts over the past 15 years.\nSome changes have transformed the dominant way the industry works.\nOthers have opened up entirely new possibilities.\nIn this interactive session, we’ll step back from the latest AI headlines and look at the larger patterns of change shaping music and audio.\nTogether, we’ll trace major disruptions and inflection points from the past 15 years, unpack the forces that have driven these shifts, and look at the trends and signals emerging today.",
+    "v": 1
+   },
    "evt-bhFvfuNNEjAamsp": {
     "expires": 1797639448,
     "ppi": false,
@@ -711,13 +718,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "A year-end Sunday brunch for India's top founders and operators building across the US-India corridor, co-hosted by Blackwing and The Founder Folks.\nWe spend most of the year on calls across two time zones.\nThis is a slow noon to unwind over amazing food, an open bar, and swap notes with people on the same journey.\nTo top it all off, Raunaq Rajani is flying in from Bombay to perform a stand-up set!\nWe're keeping it to 20 guests, and curating the table with care.\nWhat to expect\n12:00: Doors open\n12:30: Welcome, intros and brunch\n14:30: Wrap up\nWho it's for\nFounders and operators with a company, a team or customers on both sides of the US-India corridor.\nIf anyone pitches their product, they're buying the next round of drinks for everyone!",
-    "v": 1
-   },
-   "evt-wEBHo4595kP49Wg": {
-    "expires": 1797632604,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "AI Townhall by Bharat1.ai, India’s Largest AI Superpark Campus\nWhat if the next breakthrough in AI begins with a conversation in this room?\nAt Bharat1.ai, we are building a city for AI safety and frontier research in Bengaluru, bringing together some of the most ambitious minds working towards a future where AI advances humanity.\nWe invite AI Founders, Researchers, and Academicians to a genuine mixer gathering at India’s largest AI SuperPark, to exchange ideas, challenge assumptions and explore opportunities to build globally relevant AI companies and research institutions from India.\nWhat to expect\nExperience the campus and discover our vision for building a global destination for frontier AI research, innovation and entrepreneurship.",
     "v": 1
    },
    "evt-yuDMLXZV7tL0fxX": {
@@ -7715,7 +7715,7 @@
    "location": {
     "city": "Bengaluru",
     "mode": "offline",
-    "venue": "Harness.io R&D Labs"
+    "venue": "Garden Layout"
    },
    "org": "Harness, Pritesh, Harness, Teja Kummarikuntla",
    "perks": "",
@@ -8280,7 +8280,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (10 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9495,7 +9495,7 @@
    "queued": false,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (23 spots left)"
+    "filling fast (22 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12513,7 +12513,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T04:01:44.588459+00:00",
+   "missing_checked": "2026-12-18T10:01:46.540976+00:00",
    "org": "Indian Institute of Technology (IIT), Madras",
    "perks": "",
    "ppi": false,
@@ -12554,7 +12554,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T04:01:44.588459+00:00",
+   "missing_checked": "2026-12-18T10:01:46.540976+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T20:00:00+05:30",
    "source": "unstop",
@@ -12669,7 +12669,7 @@
    "filling_alerted": false,
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-22",
-   "missing_checked": "2026-12-18T04:01:44.588459+00:00",
+   "missing_checked": "2026-12-18T10:01:46.540976+00:00",
    "queued": false,
    "reg_deadline": "2026-11-22T23:59:00+05:30",
    "source": "unstop",
@@ -12917,7 +12917,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T04:01:44.588459+00:00",
+   "missing_checked": "2026-12-18T10:01:46.540976+00:00",
    "org": "SCHOOL OF COMPUTERS , IPS ACADEMY , INDORE",
    "perks": "1st winner / 2nd winner / 3rd winner / PRIZE AMOUNT WILL BE ANNOUNCED SOON!! .... / PRIZE AMOUNT WILL BE ANNOUNCED SOON",
    "ppi": false,
@@ -12951,7 +12951,7 @@
    "filling_alerted": false,
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-22",
-   "missing_checked": "2026-12-18T04:01:44.588459+00:00",
+   "missing_checked": "2026-12-18T10:01:46.540976+00:00",
    "queued": true,
    "reg_deadline": "2026-11-22T23:59:40+05:30",
    "source": "unstop",
@@ -13900,9 +13900,9 @@
     "venue": "Yet to be decided"
    },
    "org": "Riwa Creatives",
-   "perks": "($1000 API credits+ merch + sponsor merch)*included / ($1000 API credits + Merch + Sponsor Merch)*included / ($1000 API credits + Merch + Sponsor merch )*included / All Participants will be recieving atleast 1250 Credits + Winners Get MORE",
+   "perks": "($1000 API credits+ merch + sponsor merch)*included / ($1000 API credits + Merch + Sponsor Merch)*included / ($1000 API credits + Merch + Sponsor merch )*included / All Participants will be recieving atleast 1250 Credits(Prize-Pool estd. as per 2500 Particiapnts) + Winners Get MORE",
    "ppi": true,
-   "prize_inr": 415000,
+   "prize_inr": 100315000,
    "queued": false,
    "reg_deadline": "2026-12-31T00:00:00+05:30",
    "rounds": "Screening Call & Join Community for Free Ai Credits (online) → Validate your skill (online) → Offline Round At Kanpur (in person)",
@@ -17902,7 +17902,7 @@
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "Join the group to receive all the info: https://chat.whatsapp.com/HXjkRpLP8cSKIZSQQqb3GS?s=cl&p=i&iam=2 JustCodeIt is a c ompletely online hackathon. You can participate in 1-4 member . All participants receive Free domain and $500 in Adaption platform credits and a verifiable…",
+   "summary": "Join the group to receive all the info: https://chat.whatsapp.com/HXjkRpLP8cSKIZSQQqb3GS?s=cl&p=i&iam=2 All participants receive Free domain and $500 in Adaption platform credits and a verifiable digital participation certificate . The top three teams receive paid internship…",
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
@@ -20994,8 +20994,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T09:32:41+00:00",
-  "last_usable": "2026-12-18T09:32:41+00:00",
+  "last_attempt": "2026-12-18T10:01:46+00:00",
+  "last_usable": "2026-12-18T10:01:46+00:00",
   "polls": [
    "2026-12-10T18:47:14+00:00",
    "2026-12-10T20:05:23+00:00",
@@ -21091,87 +21091,88 @@
    "2026-12-18T08:32:03+00:00",
    "2026-12-18T09:01:43+00:00",
    "2026-12-18T09:32:02+00:00",
-   "2026-12-18T09:32:41+00:00"
+   "2026-12-18T09:32:41+00:00",
+   "2026-12-18T10:01:46+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-18T09:32:41+00:00",
+    "last_usable": "2026-12-18T10:01:46+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-18T09:32:41+00:00",
+    "last_usable": "2026-12-18T10:01:46+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T09:32:41+00:00",
+    "last_usable": "2026-12-18T10:01:46+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T09:32:41+00:00",
+    "last_usable": "2026-12-18T10:01:46+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T09:32:41+00:00",
+    "last_usable": "2026-12-18T10:01:46+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-18T09:32:41+00:00",
+    "last_usable": "2026-12-18T10:01:46+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T09:32:41+00:00",
+    "last_usable": "2026-12-18T10:01:46+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T09:32:41+00:00",
+    "last_usable": "2026-12-18T10:01:46+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-18T09:32:41+00:00",
+    "last_usable": "2026-12-18T10:01:46+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-18T09:32:41+00:00",
+    "last_usable": "2026-12-18T10:01:46+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 65,
-    "last_usable": "2026-12-18T09:32:41+00:00",
+    "last_usable": "2026-12-18T10:01:46+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-18T09:32:41+00:00",
+    "last_usable": "2026-12-18T10:01:46+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T09:32:41+00:00",
+    "last_usable": "2026-12-18T10:01:46+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T09:32:41+00:00",
+    "last_usable": "2026-12-18T10:01:46+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T09:32:41+00:00",
+    "last_usable": "2026-12-18T10:01:46+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 243,
-    "last_usable": "2026-12-18T09:32:41+00:00",
+    "last_usable": "2026-12-18T10:01:46+00:00",
     "outcome": "complete"
    }
   },
