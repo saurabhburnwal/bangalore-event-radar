@@ -4234,7 +4234,7 @@
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-11-19",
-   "host": "The Fifth Elephant",
+   "host": "fifthelephant",
    "kind": "",
    "last_seen": "2026-12-18",
    "listing_ids": [
@@ -4357,7 +4357,7 @@
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-16",
-   "host": "rustbangalore",
+   "host": "Rust Bangalore",
    "kind": "",
    "last_seen": "2026-12-18",
    "listing_ids": [
@@ -4645,7 +4645,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -5664,12 +5664,19 @@
    "url": "https://www.meetup.com/mariadb-bengaluru-meetup-group/events/317764408/"
   },
   "luma:evt-DAR9UhVvv2O5vMJ": {
-   "alerted": false,
+   "alerted": true,
    "category": "Big-tech & networking",
+   "correction_baseline": {
+    "listing": "luma:evt-DAR9UhVvv2O5vMJ",
+    "venue": {
+     "listing": "luma:evt-DAR9UhVvv2O5vMJ",
+     "value": "Matteo Coffea"
+    }
+   },
    "end": "2026-12-19T10:30:00+00:00",
    "fee": "",
-   "filling": false,
-   "filling_alerted": false,
+   "filling": true,
+   "filling_alerted": true,
    "first_seen": "2026-12-17",
    "food_drink": "drinks",
    "host": "Dhruva P Gowda",
@@ -5689,19 +5696,18 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
+    "filling fast (5 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
+   "score": 105.0,
+   "sold_out": false,
    "source": "luma",
    "start": "2026-12-19T07:30:00+00:00",
    "summary": "Bhishmaraj and I ran an AI safety meetup at the EA Summit recently and some really interesting discussions came out of it. We're running a version of that meetup again this Saturday. We'll split into smaller groups based on what people are interested in discussing, with a few…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "AI Alignment Meetup Bangalore",
    "topics": [
     "AI & Agents"
@@ -6205,7 +6211,7 @@
     "mode": "offline",
     "venue": "Urban Vault 1515 - Coworking Space in HSR Layout"
    },
-   "missing_checked": "2026-12-18T02:01:51.207815+00:00",
+   "missing_checked": "2026-12-18T08:02:05.209106+00:00",
    "org": "BrowserStack Software Testing and QA Meetup Calendar",
    "perks": "",
    "ppi": false,
@@ -7177,7 +7183,7 @@
     "mode": "offline",
     "venue": "HSR Layout"
    },
-   "missing_checked": "2026-12-18T02:01:51.207815+00:00",
+   "missing_checked": "2026-12-18T08:02:05.209106+00:00",
    "org": "AI Garage 🇮🇳, AI Garage, Shubham Mittal",
    "perks": "",
    "ppi": false,
@@ -7453,7 +7459,7 @@
     "mode": "offline",
     "venue": "CMS Business School"
    },
-   "missing_checked": "2026-12-18T02:01:51.207815+00:00",
+   "missing_checked": "2026-12-18T08:02:05.209106+00:00",
    "queued": true,
    "reg_deadline": null,
    "source": "luma",
@@ -7486,7 +7492,7 @@
     "mode": "offline",
     "venue": "1st Block Koramangala"
    },
-   "missing_checked": "2026-12-18T02:01:51.207815+00:00",
+   "missing_checked": "2026-12-18T08:02:05.209106+00:00",
    "org": "Tech Coach Circle, Tech Coach Circle, Vivek Ganesan, Kiran Kashyap, Kamal Raj Sekar",
    "perks": "",
    "ppi": false,
@@ -8224,7 +8230,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (12 spots left)"
+    "filling fast (11 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20936,8 +20942,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T07:31:34+00:00",
-  "last_usable": "2026-12-18T07:31:34+00:00",
+  "last_attempt": "2026-12-18T08:02:05+00:00",
+  "last_usable": "2026-12-18T08:02:05+00:00",
   "polls": [
    "2026-12-10T18:47:14+00:00",
    "2026-12-10T20:05:23+00:00",
@@ -21028,87 +21034,88 @@
    "2026-12-18T06:01:58+00:00",
    "2026-12-18T06:31:37+00:00",
    "2026-12-18T07:01:59+00:00",
-   "2026-12-18T07:31:34+00:00"
+   "2026-12-18T07:31:34+00:00",
+   "2026-12-18T08:02:05+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-18T07:31:34+00:00",
+    "last_usable": "2026-12-18T08:02:05+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-18T07:31:34+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T07:31:34+00:00",
+    "last_usable": "2026-12-18T08:02:05+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T07:31:34+00:00",
+    "last_usable": "2026-12-18T08:02:05+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T07:31:34+00:00",
+    "last_usable": "2026-12-18T08:02:05+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-18T07:31:34+00:00",
+    "last_usable": "2026-12-18T08:02:05+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T07:31:34+00:00",
+    "last_usable": "2026-12-18T08:02:05+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T07:31:34+00:00",
+    "last_usable": "2026-12-18T08:02:05+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-18T07:31:34+00:00",
+    "last_usable": "2026-12-18T08:02:05+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-18T07:31:34+00:00",
+    "last_usable": "2026-12-18T08:02:05+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 65,
-    "last_usable": "2026-12-18T07:31:34+00:00",
+    "last_usable": "2026-12-18T08:02:05+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-18T07:31:34+00:00",
+    "last_usable": "2026-12-18T08:02:05+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T07:31:34+00:00",
+    "last_usable": "2026-12-18T08:02:05+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T07:31:34+00:00",
+    "last_usable": "2026-12-18T08:02:05+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T07:31:34+00:00",
+    "last_usable": "2026-12-18T08:02:05+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 241,
-    "last_usable": "2026-12-18T07:31:34+00:00",
+    "last_usable": "2026-12-18T08:02:05+00:00",
     "outcome": "complete"
    }
   },
@@ -25157,7 +25164,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {

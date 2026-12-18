@@ -12786,7 +12786,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12872,7 +12872,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (12 spots left)"
+    "filling fast (11 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -14136,7 +14136,7 @@
    "city": "Bengaluru",
    "end": "2026-12-19T10:30:00+00:00",
    "fee": "",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-17",
    "food_drink": "drinks",
    "host": "Dhruva P Gowda",
@@ -14149,13 +14149,12 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
+    "filling fast (5 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
+   "score": 105.0,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -14164,7 +14163,7 @@
    "summary": "Bhishmaraj and I ran an AI safety meetup at the EA Summit recently and some really interesting discussions came out of it. We're running a version of that meetup again this Saturday. We'll split into smaller groups based on what people are interested in discussing, with a few…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "AI Alignment Meetup Bangalore",
    "topics": [
     "AI & Agents"
@@ -20585,7 +20584,7 @@
    "filling": false,
    "first_seen": "2026-11-19",
    "food_drink": "",
-   "host": "The Fifth Elephant",
+   "host": "fifthelephant",
    "id": "hasgeek:fifthelephant/winter-2027",
    "kind": "event",
    "mode": "hybrid",
@@ -20713,7 +20712,7 @@
    "filling": false,
    "first_seen": "2026-12-16",
    "food_drink": "",
-   "host": "rustbangalore",
+   "host": "Rust Bangalore",
    "id": "hasgeek:rustbangalore/january-2027-rustacean-meetup",
    "kind": "event",
    "mode": "offline",
@@ -21915,13 +21914,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T07:31:34+00:00",
+ "last_usable": "2026-12-18T08:02:05+00:00",
  "stats": {
   "active_events": 274,
   "avg_prize_inr": 324138,
   "hackathons": 191,
   "office_visits": 5,
-  "organizers": 205,
+  "organizers": 204,
   "total_events": 500,
   "total_prize_inr": 32089672
  },
