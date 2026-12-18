@@ -4919,7 +4919,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -5696,7 +5696,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (5 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -8437,7 +8437,7 @@
     "mode": "offline",
     "venue": "HSR Layout"
    },
-   "missing_checked": "2026-12-18T02:31:23.853610+00:00",
+   "missing_checked": "2026-12-18T08:32:03.105067+00:00",
    "org": "AI Garage 🇮🇳, AI Garage, Shubham Mittal, Shipraa Shreyaa",
    "perks": "",
    "ppi": false,
@@ -8567,7 +8567,7 @@
     "mode": "offline",
     "venue": "Shanthala Nagar"
    },
-   "missing_checked": "2026-12-18T02:31:23.853610+00:00",
+   "missing_checked": "2026-12-18T08:32:03.105067+00:00",
    "org": "staaake, staaake",
    "perks": "",
    "ppi": false,
@@ -19840,7 +19840,7 @@
    "food_drink": "",
    "host": "superkreatives",
    "kind": "hackathon",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "listing_ids": [
     "unstop:1867890"
    ],
@@ -20942,8 +20942,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T08:02:05+00:00",
-  "last_usable": "2026-12-18T08:02:05+00:00",
+  "last_attempt": "2026-12-18T08:32:03+00:00",
+  "last_usable": "2026-12-18T08:32:03+00:00",
   "polls": [
    "2026-12-10T18:47:14+00:00",
    "2026-12-10T20:05:23+00:00",
@@ -21035,12 +21035,13 @@
    "2026-12-18T06:31:37+00:00",
    "2026-12-18T07:01:59+00:00",
    "2026-12-18T07:31:34+00:00",
-   "2026-12-18T08:02:05+00:00"
+   "2026-12-18T08:02:05+00:00",
+   "2026-12-18T08:32:03+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-18T08:02:05+00:00",
+    "last_usable": "2026-12-18T08:32:03+00:00",
     "outcome": "complete"
    },
    "devfolio": {
@@ -21050,72 +21051,72 @@
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T08:02:05+00:00",
+    "last_usable": "2026-12-18T08:32:03+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T08:02:05+00:00",
+    "last_usable": "2026-12-18T08:32:03+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T08:02:05+00:00",
+    "last_usable": "2026-12-18T08:32:03+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-18T08:02:05+00:00",
+    "last_usable": "2026-12-18T08:32:03+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T08:02:05+00:00",
+    "last_usable": "2026-12-18T08:32:03+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T08:02:05+00:00",
+    "last_usable": "2026-12-18T08:32:03+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 1,
-    "last_usable": "2026-12-18T08:02:05+00:00",
+    "last_usable": "2026-12-18T08:32:03+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 7,
-    "last_usable": "2026-12-18T08:02:05+00:00",
+    "last_usable": "2026-12-18T08:32:03+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 65,
-    "last_usable": "2026-12-18T08:02:05+00:00",
+    "last_usable": "2026-12-18T08:32:03+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-18T08:02:05+00:00",
+    "last_usable": "2026-12-18T08:32:03+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T08:02:05+00:00",
+    "last_usable": "2026-12-18T08:32:03+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T08:02:05+00:00",
+    "last_usable": "2026-12-18T08:32:03+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T08:02:05+00:00",
+    "last_usable": "2026-12-18T08:32:03+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 241,
-    "last_usable": "2026-12-18T08:02:05+00:00",
+    "events": 242,
+    "last_usable": "2026-12-18T08:32:03+00:00",
     "outcome": "complete"
    }
   },
@@ -25164,7 +25165,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "HTTP 403",
    "warned": false
   },
