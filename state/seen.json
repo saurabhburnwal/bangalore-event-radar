@@ -405,6 +405,13 @@
     "text": "Hey fellow founders!\nA bunch of SF x Bangalore based founders building for global markets and raising in SF are getting together at Sherlock.sh HQ in HSR.\nIf you're planning to raise from US investors, actively fundraising, or have raised in Silicon Valley before, come hang out.\nWe'll exchange notes on:\nRaising venture capital in SF as an Indian founder\nGetting in front of the right investors\nBuilding a compelling fundraising narrative\nNavigating the Silicon Valley founder ecosystem\nWhat's working and what isn't in fundraising right now\nNo formal panels.\nNo company pitches.\nJust candid founder-to-founder conversations, shared experiences, and hopefully a few meaningful connections.\nFood and drinks are on us!\n📍 Sherlock.sh HQ, HSR Layout, Bangalore.",
     "v": 1
    },
+   "evt-NwXnWSFeNIXAmKn": {
+    "expires": 1797792817,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Demo Room is a curated space for AI-native founders to demo their product live, in front of a small room of serious builders.\nThis is not a pitch competition.\nThis is not a networking mixer.\nThis is a room for peer-peer learning.\nMentor in the room: Harshit Agarwal, co-founded Appknox, where he's now working on AI-powered security testing.\nHe's a founder who has shipped, sold to enterprises and adapted as AI changed the game, and knows exactly where to poke at your product.\nWhat Makes Demo Room Different\nDemo Room is a curated showcase that is designed for actionable feedback.\nWe are deliberately structured to help you improve your product, not just showcase it.",
+    "v": 1
+   },
    "evt-PhNwqnPA8UrRrS9": {
     "expires": 1797705753,
     "ppi": false,
@@ -431,13 +438,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "2026 changed how things get designed and built.\nWith AI and modern tools moving so fast, the real edge going into 2027 is having strong design fundamentals and the taste to direct them well.\nJoin us at Tapas Reading Cafe on Saturday, Dec 26 (12 PM to 3 PM) for an intimate, beginner-friendly Design Curator session.\nWe'll walk through core design principles in a simple, interactive way and show you how to combine good taste with today's tools and AI.\nWhat we'll cover:\nDesign Fundamentals: Hierarchy, typography, spacing, and layout made simple through live interactive examples\nDeveloping Taste: How to train your eye and understand why certain designs feel calm, clear, and intentional\nSince we're hanging out at the cafe over lunch for about 3 hours, we just kindly ask that you order whatever food or coffee you like from the menu.",
-    "v": 1
-   },
-   "evt-UG7n9cA93hd0P3N": {
-    "expires": 1797710802,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Think your AI agent is ready for the real world?\nLet's find out.\nAfter kicking off Breakathon in San Francisco, we're bringing it to Bengaluru.\nBREAKATHON is an in-person AI agent testing challenge for people who build agents.\nBring your agent, or build one at the event, we willl put it through live adversarial testing to find weaknesses, security gaps and unexpected behaviour.\nThe challenge:\nEntry is ₹500.\nIf your agent survives testing with no confirmed break, you get ₹5000.\nIf your agent doesn't meet the eligibility criteria, you're refunded in full.\nWhat we test for\nPrompt injection and jailbreaks",
     "v": 1
    },
    "evt-UlYaEI0cuZqZGrA": {
@@ -1050,7 +1050,7 @@
    "1825414": {
     "rounds": "Existing Project Showcase & House Allocation (online) → Common Problem Statement Coding Challenge (online) → Offline Grand Finale (in person)",
     "screen": true,
-    "u": "2026-12-19T20:58:16+05:30",
+    "u": "2026-12-19T21:18:22+05:30",
     "version": 1
    },
    "1825823": {
@@ -1428,7 +1428,7 @@
    "1865347": {
     "rounds": "Idea Submission Round (On Unstop) (online)",
     "screen": true,
-    "u": "2026-12-19T16:36:19+05:30",
+    "u": "2026-12-19T20:58:57+05:30",
     "version": 1
    },
    "1865683": {
@@ -5113,7 +5113,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (4 spots left)"
+    "filling fast (3 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7114,7 +7114,7 @@
     "mode": "offline",
     "venue": "CMS Business School"
    },
-   "missing_checked": "2026-12-19T09:31:47.672910+00:00",
+   "missing_checked": "2026-12-19T16:01:33.342611+00:00",
    "queued": true,
    "reg_deadline": null,
    "source": "luma",
@@ -7147,7 +7147,7 @@
     "mode": "offline",
     "venue": "1st Block Koramangala"
    },
-   "missing_checked": "2026-12-19T09:31:47.672910+00:00",
+   "missing_checked": "2026-12-19T16:01:33.342611+00:00",
    "org": "Tech Coach Circle, Tech Coach Circle, Vivek Ganesan, Kiran Kashyap, Kamal Raj Sekar",
    "perks": "",
    "ppi": false,
@@ -20674,8 +20674,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-19T15:31:20+00:00",
-  "last_usable": "2026-12-19T15:31:20+00:00",
+  "last_attempt": "2026-12-19T16:01:33+00:00",
+  "last_usable": "2026-12-19T16:01:33+00:00",
   "polls": [
    "2026-12-11T19:59:51+00:00",
    "2026-12-12T03:27:21+00:00",
@@ -20831,87 +20831,88 @@
    "2026-12-19T14:01:43+00:00",
    "2026-12-19T14:31:27+00:00",
    "2026-12-19T15:02:10+00:00",
-   "2026-12-19T15:31:20+00:00"
+   "2026-12-19T15:31:20+00:00",
+   "2026-12-19T16:01:33+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-19T15:31:20+00:00",
+    "last_usable": "2026-12-19T16:01:33+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-19T15:31:20+00:00",
+    "last_usable": "2026-12-19T16:01:33+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-19T15:31:20+00:00",
+    "last_usable": "2026-12-19T16:01:33+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 9,
-    "last_usable": "2026-12-19T15:31:20+00:00",
+    "last_usable": "2026-12-19T16:01:33+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-19T15:31:20+00:00",
+    "last_usable": "2026-12-19T16:01:33+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 5,
-    "last_usable": "2026-12-19T15:31:20+00:00",
+    "last_usable": "2026-12-19T16:01:33+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-19T15:31:20+00:00",
+    "last_usable": "2026-12-19T16:01:33+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-19T15:31:20+00:00",
+    "last_usable": "2026-12-19T16:01:33+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-19T15:31:20+00:00",
+    "last_usable": "2026-12-19T16:01:33+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-19T15:31:20+00:00",
+    "last_usable": "2026-12-19T16:01:33+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 59,
-    "last_usable": "2026-12-19T15:31:20+00:00",
+    "last_usable": "2026-12-19T16:01:33+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 22,
-    "last_usable": "2026-12-19T15:31:20+00:00",
+    "events": 20,
+    "last_usable": "2026-12-19T16:01:33+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-19T15:31:20+00:00",
+    "last_usable": "2026-12-19T16:01:33+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-19T15:31:20+00:00",
+    "last_usable": "2026-12-19T16:01:33+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-19T15:31:20+00:00",
+    "last_usable": "2026-12-19T16:01:33+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 249,
-    "last_usable": "2026-12-19T15:31:20+00:00",
+    "last_usable": "2026-12-19T16:01:33+00:00",
     "outcome": "complete"
    }
   },
