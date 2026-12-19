@@ -14211,51 +14211,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": null,
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-19",
-   "food_drink": "",
-   "host": "Data Analytics & Data Science Meetup Group",
-   "id": "meetup:317670503",
-   "kind": "event",
-   "mode": "online",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "online tech event",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "meetup",
-   "sources": [
-    "meetup"
-   ],
-   "start": "2026-12-19T11:00:00+05:30",
-   "summary": "**\"Tools get you hired. Business thinking gets you valued.\"** Entry only by only [Registering through this link](https://docs.google.com/forms/d/1qno2vso6qjy5OprLEJTRTdZj-CK_r88rt8flDi_7OcI/edit) Every business problem has answers hidden in its data. In this 90-minute live…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "A Data Analytics/Engineering Case Study : Business Problems to Signals",
-   "topics": [
-    "AI & Agents",
-    "Data & Analytics"
-   ],
-   "url": "https://www.meetup.com/maharashtra-data-analytics-group-meetup-group/events/317670503/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": null,
@@ -18015,6 +17970,51 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Data Analytics & Data Science Meetup Group",
+   "id": "meetup:317670503",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": true,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-26T11:00:00+05:30",
+   "summary": "**\"Tools get you hired. Business thinking gets you valued.\"** Entry only by only [Registering through this link](https://docs.google.com/forms/d/1qno2vso6qjy5OprLEJTRTdZj-CK_r88rt8flDi_7OcI/edit) Every business problem has answers hidden in its data. In this 90-minute live…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "A Data Analytics/Engineering Case Study : Business Problems to Signals",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics"
+   ],
+   "url": "https://www.meetup.com/maharashtra-data-analytics-group-meetup-group/events/317670503/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-27T20:00:00+05:30",
    "fee": "",
    "filling": false,
@@ -21320,7 +21320,7 @@
    "prize_inr": 0,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (14 spots left)"
+    "filling fast (13 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -23044,13 +23044,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T04:01:35+00:00",
+ "last_usable": "2026-12-19T04:31:31+00:00",
  "stats": {
-  "active_events": 277,
+  "active_events": 274,
   "avg_prize_inr": 372785,
-  "hackathons": 193,
-  "office_visits": 5,
-  "organizers": 205,
+  "hackathons": 192,
+  "office_visits": 4,
+  "organizers": 203,
   "total_events": 526,
   "total_prize_inr": 37278552
  },
