@@ -765,7 +765,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-18T23:59:00+05:30",
+   "end": "2026-12-20T23:59:00+05:30",
    "fee": "",
    "filling": false,
    "first_seen": "2026-12-04",
@@ -783,7 +783,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-18T23:59:00+05:30",
+   "reg_deadline": "2026-12-20T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -1846,7 +1846,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-18T23:59:00+05:30",
+   "end": "2026-12-20T23:59:00+05:30",
    "fee": "",
    "filling": false,
    "first_seen": "2026-12-04",
@@ -1864,7 +1864,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-18T23:59:00+05:30",
+   "reg_deadline": "2026-12-20T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -14408,7 +14408,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -15637,7 +15637,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -21364,7 +21364,7 @@
    "prize_inr": 0,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (13 spots left)"
+    "filling fast (12 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -23088,13 +23088,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T05:31:52+00:00",
+ "last_usable": "2026-12-19T06:01:57+00:00",
  "stats": {
-  "active_events": 273,
+  "active_events": 275,
   "avg_prize_inr": 372785,
-  "hackathons": 192,
+  "hackathons": 194,
   "office_visits": 4,
-  "organizers": 202,
+  "organizers": 204,
   "total_events": 527,
   "total_prize_inr": 37278552
  },
