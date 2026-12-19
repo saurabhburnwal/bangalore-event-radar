@@ -8948,7 +8948,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -10035,90 +10035,6 @@
    "where": "Online"
   },
   {
-   "archived": false,
-   "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2026-12-12T14:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-07",
-   "food_drink": "",
-   "host": "eChai Ventures",
-   "id": "luma:evt-5t403ZsqH3W6KZ7",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "eChai Ventures, eChai Ventures",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-12T12:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Bengaluru Startup Meetup",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/cllc3mcn",
-   "venue": "Founder Startup House Bangalore",
-   "where": "Founder Startup House Bangalore, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "HSR Layout",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-12T14:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-08",
-   "food_drink": "",
-   "host": "eChai Ventures",
-   "id": "luma:evt-bvikkukaCu1klFl",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "eChai Ventures, eChai Ventures",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-12T12:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Future Forward: Tech, Culture and Entrepreneurship",
-   "topics": [],
-   "url": "https://luma.com/19d2o6r9",
-   "venue": "UrbanVault HSR Layout 477",
-   "where": "UrbanVault HSR Layout 477, Bengaluru"
-  },
-  {
    "archived": true,
    "area": "",
    "category": "Online events",
@@ -10161,6 +10077,90 @@
    "url": "https://www.meetup.com/aws-sbg-at-guru-gobind-singh-education-society-technical/events/317644065/",
    "venue": "",
    "where": "Online"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-12T14:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-07",
+   "food_drink": "",
+   "host": "eChai Ventures",
+   "id": "luma:evt-5t403ZsqH3W6KZ7",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "eChai Ventures, eChai Ventures",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Bengaluru Startup Meetup",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/cllc3mcn",
+   "venue": "Founder Startup House Bangalore",
+   "where": "Founder Startup House Bangalore, Bengaluru"
+  },
+  {
+   "archived": true,
+   "area": "HSR Layout",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-12T14:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-08",
+   "food_drink": "",
+   "host": "eChai Ventures",
+   "id": "luma:evt-bvikkukaCu1klFl",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "eChai Ventures, eChai Ventures",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Future Forward: Tech, Culture and Entrepreneurship",
+   "topics": [],
+   "url": "https://luma.com/19d2o6r9",
+   "venue": "UrbanVault HSR Layout 477",
+   "where": "UrbanVault HSR Layout 477, Bengaluru"
   },
   {
    "archived": false,
@@ -15429,12 +15429,13 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
-    "team size not listed"
+    "team size not listed",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
+   "score": 15.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -20826,8 +20827,51 @@
    "end": "2027-01-08T14:30:00+00:00",
    "fee": "",
    "filling": false,
-   "first_seen": "2026-11-30",
+   "first_seen": "2026-12-19",
    "food_drink": "",
+   "host": "IDTA",
+   "id": "luma:evt-otutzks6YYtIqN7",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "IDTA, Ankit Harjai, Vatsal Srivastava, India Deep Tech Alliance (IDTA)",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-08T12:00:00+00:00",
+   "summary": "Space Tech Soiree is an evening of networking and conversations, hosted by the India Deep Tech Alliance (IDTA) and AWS, following IDTA Space Tech Frontiers India 2027. As India’s space technology ecosystem enters its next phase of growth, meaningful engagement between founders…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Space Tech Soiree - An Industry NFS Mixer",
+   "topics": [
+    "Robotics & IoT"
+   ],
+   "url": "https://luma.com/a7t0k8pf",
+   "venue": "",
+   "where": "Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2027-01-08T14:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-11-30",
+   "food_drink": "drinks",
    "host": "staaake",
    "id": "luma:evt-pFCCjfNoIKByx9z",
    "kind": "event",
@@ -20849,7 +20893,7 @@
     "luma"
    ],
    "start": "2027-01-08T13:30:00+00:00",
-   "summary": "",
+   "summary": "You can't build an interesting company if you're not an interesting person. Creativity comes from new experiences, talking to different people and doing things that have nothing to do with your startup. When your life is narrow, your thinking is narrow. Join Bengaluru's top…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -21962,6 +22006,49 @@
    "url": "https://luma.com/uwjy8huc",
    "venue": "Vemana Institute of Technology",
    "where": "Vemana Institute of Technology, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2027-01-16T09:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "both",
+   "host": "Secure AI Futures Lab | SAFL",
+   "id": "luma:evt-iyMibWHknFmupqw",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Secure AI Futures Lab | SAFL, Team SAFL",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-16T04:30:00+00:00",
+   "summary": "Join us for a day of engaging deeply with the current trends and the future of AI. We will have talks, Q&As, presentations, and network sessions for the whole day. Date: Jan 16th, 2027, 10 am onwards. Venue: Secure AI Hub, Bengaluru (Location shared upon approval). Tentative…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "SAFL AI Research Symposium 2027",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/8qj4cthz",
+   "venue": "KHB Games Village",
+   "where": "KHB Games Village, Bengaluru"
   },
   {
    "archived": false,
@@ -23663,14 +23750,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T14:01:43+00:00",
+ "last_usable": "2026-12-19T14:31:27+00:00",
  "stats": {
-  "active_events": 268,
+  "active_events": 265,
   "avg_prize_inr": 370773,
-  "hackathons": 195,
+  "hackathons": 194,
   "office_visits": 3,
-  "organizers": 195,
-  "total_events": 540,
+  "organizers": 194,
+  "total_events": 542,
   "total_prize_inr": 36706552
  },
  "usd_inr": 88,
