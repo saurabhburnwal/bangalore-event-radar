@@ -976,7 +976,7 @@
    "1798284": {
     "rounds": "Preliminary Round (online) → ICPC Style Team Contest (online) → Individual Contest (online)",
     "screen": true,
-    "u": "2026-12-07T20:24:22+05:30",
+    "u": "2026-12-19T16:06:47+05:30",
     "version": 1
    },
    "1798677": {
@@ -9350,7 +9350,7 @@
    "queued": false,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (6 spots left)"
+    "filling fast (4 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12040,7 +12040,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T05:01:47.871560+00:00",
+   "missing_checked": "2026-12-19T11:01:53.149797+00:00",
    "queued": true,
    "reg_deadline": "2026-12-01T00:01:00+05:30",
    "source": "unstop",
@@ -12143,7 +12143,7 @@
     "mode": "hybrid",
     "venue": "Parul University"
    },
-   "missing_checked": "2026-12-19T05:01:47.871560+00:00",
+   "missing_checked": "2026-12-19T11:01:53.149797+00:00",
    "org": "Parul University (PU), Vadodara",
    "perks": "Trophy + Certificate of Appreciation",
    "ppi": false,
@@ -12349,7 +12349,7 @@
     "mode": "online",
     "venue": "SRI VENKATESHWARA HI-TECH ENGINEERING COLLEGE"
    },
-   "missing_checked": "2026-12-19T05:01:47.871560+00:00",
+   "missing_checked": "2026-12-19T11:01:53.149797+00:00",
    "org": "Decodep Community",
    "perks": "Cash Prize (TBA) + 6 month Internship + Certificate / Cash Prize (TBA) + Winner Certificate +  Official Decodep Recognition / Cash Prize (TBA) + Winner Certificate + Official Decodep Recognition / Certificate of EXCELLENCE+ Official Decodep Recognition / Certificate of Achivement +  Official Decodep Recognition / Certificate of Participation for every valid project submission that meets the event ",
    "ppi": false,
@@ -21145,8 +21145,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-19T10:31:35+00:00",
-  "last_usable": "2026-12-19T10:31:35+00:00",
+  "last_attempt": "2026-12-19T11:01:53+00:00",
+  "last_usable": "2026-12-19T11:01:53+00:00",
   "polls": [
    "2026-12-11T19:59:51+00:00",
    "2026-12-12T03:27:21+00:00",
@@ -21291,87 +21291,88 @@
    "2026-12-19T09:01:55+00:00",
    "2026-12-19T09:31:47+00:00",
    "2026-12-19T10:01:41+00:00",
-   "2026-12-19T10:31:35+00:00"
+   "2026-12-19T10:31:35+00:00",
+   "2026-12-19T11:01:53+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-19T10:31:35+00:00",
+    "last_usable": "2026-12-19T11:01:53+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-19T10:31:35+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-19T10:31:35+00:00",
+    "last_usable": "2026-12-19T11:01:53+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 10,
-    "last_usable": "2026-12-19T10:31:35+00:00",
+    "last_usable": "2026-12-19T11:01:53+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-19T10:31:35+00:00",
+    "last_usable": "2026-12-19T11:01:53+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 5,
-    "last_usable": "2026-12-19T10:31:35+00:00",
+    "last_usable": "2026-12-19T11:01:53+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-19T10:31:35+00:00",
+    "last_usable": "2026-12-19T11:01:53+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-19T10:31:35+00:00",
+    "last_usable": "2026-12-19T11:01:53+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-19T10:31:35+00:00",
+    "last_usable": "2026-12-19T11:01:53+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-19T10:31:35+00:00",
+    "last_usable": "2026-12-19T11:01:53+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-19T10:31:35+00:00",
+    "last_usable": "2026-12-19T11:01:53+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 21,
-    "last_usable": "2026-12-19T10:31:35+00:00",
+    "last_usable": "2026-12-19T11:01:53+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-19T10:31:35+00:00",
+    "last_usable": "2026-12-19T11:01:53+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-19T10:31:35+00:00",
+    "last_usable": "2026-12-19T11:01:53+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-19T10:31:35+00:00",
+    "last_usable": "2026-12-19T11:01:53+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-19T10:31:35+00:00",
+    "last_usable": "2026-12-19T11:01:53+00:00",
     "outcome": "complete"
    }
   },
@@ -26752,7 +26753,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
