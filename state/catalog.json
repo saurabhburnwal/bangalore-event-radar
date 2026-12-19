@@ -8904,7 +8904,7 @@
    "where": "WeWork, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -8990,7 +8990,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -13685,6 +13685,51 @@
   {
    "archived": false,
    "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-20T00:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-07",
+   "food_drink": "",
+   "host": "",
+   "id": "meetup:317302507",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "devevents",
+   "sources": [
+    "devevents",
+    "meetup"
+   ],
+   "start": "2026-12-19T00:00:00+05:30",
+   "summary": "DevOps meetup in Bengaluru, India",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Platform Engineering & AI Infrastructures",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps"
+   ],
+   "url": "https://dev.events/conferences/platform-engineering-and-ai-infrastructures-317302507",
+   "venue": "",
+   "where": "Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-19T12:30:00+00:00",
@@ -13817,52 +13862,6 @@
   },
   {
    "archived": false,
-   "area": "",
-   "category": "Office visits",
-   "city": "Bengaluru",
-   "end": null,
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-07",
-   "food_drink": "",
-   "host": "Platform Engineering & Resilience Engineering Meetup",
-   "id": "meetup:317302507",
-   "kind": "event",
-   "mode": "offline",
-   "office": true,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "at Red Hat office"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 125.0,
-   "sold_out": false,
-   "source": "meetup",
-   "sources": [
-    "devevents",
-    "meetup"
-   ],
-   "start": "2026-12-19T10:00:00+05:30",
-   "summary": "The Platform Engineering Meetup group is back and excited to announced its 8th meetup and the last one for 2026! Welcome to the Platform Engineering & AI Infrastructure Meetup 2026! We’re here to explore how internal platforms are transforming the way teams build, ship, and…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "HIGH",
-   "title": "Platform Engineering & AI Infrastructures",
-   "topics": [
-    "AI & Agents",
-    "Cloud & DevOps",
-    "Data & Analytics"
-   ],
-   "url": "https://www.meetup.com/platform-resilience-engineering-meetup-group/events/317302507/",
-   "venue": "Red Hat India Pvt. Ltd., 10th Floor East, NEUBAR, Carina Building, Ferns City, Doddanekkundi, Bengaluru, Karnataka 560037, India",
-   "where": "Red Hat India Pvt. Ltd., Bengaluru"
-  },
-  {
-   "archived": false,
    "area": "Bellandur",
    "category": "Office visits",
    "city": "Bengaluru",
@@ -13893,7 +13892,7 @@
     "meetup"
    ],
    "start": "2026-12-19T04:30:00+00:00",
-   "summary": "Important: register on the [AICamp event website](https://www.aicamp.ai/event/eventdetails/W2026121821) is required for admission. RSVP on meetup was turned off. **Description:** Welcome to the Enterprise AI Meetup in Bangalore. Join us for deep dive tech talks on AI, GenAI…",
+   "summary": "Welcome to the Enterprise AI Showcase in Bangalore, in collaboration with Snowflake, Paytm. Join us for deep dive tech talks on AI, GenAI, LLMs and Agents, hands-on experiences on code labs, workshops, and networking with speakers and fellow developers. Agenda: *…",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -14403,7 +14402,7 @@
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "Natasha",
+   "org": "Natasha, Saahi Dubey",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -14563,6 +14562,51 @@
    "url": "https://luma.com/aic-christmas",
    "venue": "Indiranagar",
    "where": "Indiranagar, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "HSR Layout",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Bitshala",
+   "id": "meetup:317773490",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-19T15:00:00+05:30",
+   "summary": "## Bitspace Technical Learning Session; Understanding Bitcoin, engineering, and the future of open-source development) As AI changes how we approach software development and advances in quantum computing raise questions about the future of cryptography, understanding the…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Why Learn Bitcoin in the Age of AI and Emerging Quantum Technologies?",
+   "topics": [
+    "AI & Agents",
+    "Open Source",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/bitshala/events/317773490/",
+   "venue": "Bitshala Bitspace, 455, 4th Floor, 365 Spaces, Mohan Edara Enclave, 17th B Cross, Service Rd, Sector 6, HSR Layout, Bengaluru, Karnataka 560102, In",
+   "where": "Bitshala Bitspace, Bengaluru"
   },
   {
    "archived": false,
@@ -15226,6 +15270,51 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Flutter Gwalior",
+   "id": "meetup:317646252",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo allowed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-20T00:00:00+05:30",
+   "summary": "**Flutter Hackathon 2.0 - Powered by Serverpod** 🚀 Get ready for an exciting online Flutter Hackathon filled with innovation, creativity, learning, and coding! Join Flutter Gwalior Community for Flutter Hackathon 2.0, an online hackathon where flutter developers or tech…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Flutter Hackathon 2.0",
+   "topics": [
+    "Cloud & DevOps",
+    "Web & Mobile"
+   ],
+   "url": "https://www.meetup.com/flutter-gwalior-meetup-group/events/317646252/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-20T00:00:05+05:30",
    "fee": "",
    "filling": false,
@@ -15310,6 +15399,50 @@
    "url": "https://unstop.com/hackathons/collzap-college-fest26-hackathon-collzap-college-fest26-collzap-1821495",
    "venue": "",
    "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bangalore",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Dazflo",
+   "id": "meetup:317818295",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-20T07:00:00+05:30",
+   "summary": "Run for Change — Every Weekend, Bangalore What if your weekend run actually meant something? Join us for a relaxed 5km through the green trails of Cubbon Park. Not a race. Not a competition. Just a bunch of good people moving together, breathing fresh air, and running for…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Run For Change",
+   "topics": [
+    "Climate & Health",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/dazflo/events/317818295/",
+   "venue": "Konark Kanteerva, Sree kanteerava outdoor stadium, Next to main gate, Kasturba Rd Nunegundlapalli, Ambedkar Veedhi, Sampangi Rama Nagara, Bengalur",
+   "where": "Konark Kanteerva, Bangalore"
   },
   {
    "archived": false,
@@ -15529,6 +15662,51 @@
    "url": "https://luma.com/kas19tvr",
    "venue": "Sector 6",
    "where": "Sector 6, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "₹1,000",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Bangalore Ethical Hacking Meetup",
+   "id": "meetup:317639909",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-20T12:00:00+05:30",
+   "summary": "If you are interested in ethical hacking and dont know where to start then this course is for you Following modules are covered 1. Intro to Ethical hacking 2. Network hacking 3. Wifi hacking 4. Mobile Hacking 5. Website Hacking 6. System Hacking 7. Data Privacy All the above…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Learn Ethical Hacking",
+   "topics": [
+    "Cybersecurity",
+    "Data & Analytics",
+    "Web & Mobile"
+   ],
+   "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317639909/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -23088,14 +23266,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T06:01:57+00:00",
+ "last_usable": "2026-12-19T06:31:31+00:00",
  "stats": {
-  "active_events": 275,
+  "active_events": 279,
   "avg_prize_inr": 372785,
-  "hackathons": 194,
+  "hackathons": 195,
   "office_visits": 4,
-  "organizers": 204,
-  "total_events": 527,
+  "organizers": 207,
+  "total_events": 531,
   "total_prize_inr": 37278552
  },
  "usd_inr": 88,

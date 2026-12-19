@@ -1108,7 +1108,7 @@
    "1829321": {
     "rounds": "🚨 MANDATORY TASK 1 (online) → PPT + Project Submission Round (online) → Final Evaluation - 8 HR Offline Round (in person)",
     "screen": true,
-    "u": "2026-12-03T12:41:41+05:30",
+    "u": "2026-12-19T11:44:17+05:30",
     "version": 1
    },
    "1830666": {
@@ -5262,7 +5262,7 @@
     "mode": "offline",
     "venue": "CONCEPT01"
    },
-   "org": "Natasha",
+   "org": "Natasha, Saahi Dubey",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -9947,7 +9947,7 @@
   },
   "meetup:317302507": {
    "alerted": true,
-   "category": "Office visits",
+   "category": "Big-tech & networking",
    "correction_baseline": {
     "listing": "meetup:317302507",
     "venue": {
@@ -9955,13 +9955,13 @@
      "value": "Red Hat India Pvt. Ltd., 10th Floor East, NEUBAR, Carina Building, Ferns City, Doddanekkundi, Bengaluru, Karnataka 560037, India"
     }
    },
-   "end": null,
+   "end": "2026-12-20T00:00:00+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-07",
    "food_drink": "",
-   "host": "Platform Engineering & Resilience Engineering Meetup",
+   "host": "",
    "kind": "",
    "last_seen": "2026-12-19",
    "listing_ids": [
@@ -9971,12 +9971,7 @@
    "location": {
     "city": "Bengaluru",
     "mode": "offline",
-    "venue": "Red Hat India Pvt. Ltd., 10th Floor East, NEUBAR, Carina Building, Ferns City, Doddanekkundi, Bengaluru, Karnataka 560037, India"
-   },
-   "office": {
-    "when_label": "Sat 19 Dec · 10:00 IST",
-    "where": "Red Hat India Pvt. Ltd., Bengaluru",
-    "why": "at Red Hat office"
+    "venue": ""
    },
    "org": "",
    "perks": "",
@@ -9984,25 +9979,24 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "at Red Hat office"
+    "tech event in Bangalore"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 125.0,
+   "score": 5.0,
    "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-19T10:00:00+05:30",
-   "summary": "The Platform Engineering Meetup group is back and excited to announced its 8th meetup and the last one for 2026! Welcome to the Platform Engineering & AI Infrastructure Meetup 2026! We’re here to explore how internal platforms are transforming the way teams build, ship, and…",
+   "source": "devevents",
+   "start": "2026-12-19T00:00:00+05:30",
+   "summary": "DevOps meetup in Bengaluru, India",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Platform Engineering & AI Infrastructures",
    "topics": [
     "AI & Agents",
-    "Cloud & DevOps",
-    "Data & Analytics"
+    "Cloud & DevOps"
    ],
-   "url": "https://www.meetup.com/platform-resilience-engineering-meetup-group/events/317302507/"
+   "url": "https://dev.events/conferences/platform-engineering-and-ai-infrastructures-317302507"
   },
   "meetup:317352878": {
    "alerted": false,
@@ -10015,7 +10009,7 @@
    "food_drink": "",
    "host": "Startup Foundry India - Startups for Impact",
    "kind": "",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
    "listing_ids": [
     "meetup:317352878"
    ],
@@ -10265,50 +10259,6 @@
     "Startups & Founders"
    ],
    "url": "https://www.meetup.com/aicommunity/events/317524756/"
-  },
-  "meetup:317534757": {
-   "alerted": false,
-   "category": "Online events",
-   "end": null,
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-06",
-   "host": "Bangalore Ethical Hacking Meetup",
-   "kind": "",
-   "last_seen": "2026-12-12",
-   "listing_ids": [
-    "meetup:317534757"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-12T12:00:00+05:30",
-   "summary": "If you are interested in ethical hacking and dont know where to start then this course is for you Following modules are covered 1. Intro to Ethical hacking 2. Network hacking 3. Wifi hacking 4. Mobile Hacking 5. Website Hacking 6. System Hacking 7. Data Privacy All the above…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Learn Ethical Hacking",
-   "topics": [
-    "Cybersecurity",
-    "Data & Analytics",
-    "Web & Mobile"
-   ],
-   "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317534757/"
   },
   "meetup:317539057": {
    "alerted": true,
@@ -10723,6 +10673,52 @@
    ],
    "url": "https://www.meetup.com/electric-sheep/events/317639892/"
   },
+  "meetup:317639909": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "₹1,000",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Bangalore Ethical Hacking Meetup",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "meetup:317639909"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-20T12:00:00+05:30",
+   "summary": "If you are interested in ethical hacking and dont know where to start then this course is for you Following modules are covered 1. Intro to Ethical hacking 2. Network hacking 3. Wifi hacking 4. Mobile Hacking 5. Website Hacking 6. System Hacking 7. Data Privacy All the above…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Learn Ethical Hacking",
+   "topics": [
+    "Cybersecurity",
+    "Data & Analytics",
+    "Web & Mobile"
+   ],
+   "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317639909/"
+  },
   "meetup:317642406": {
    "alerted": false,
    "category": "Online events",
@@ -10810,6 +10806,52 @@
    ],
    "url": "https://www.meetup.com/aws-sbg-at-guru-gobind-singh-education-society-technical/events/317644065/"
   },
+  "meetup:317646252": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Flutter Gwalior",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "meetup:317646252"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "solo allowed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-20T00:00:00+05:30",
+   "summary": "**Flutter Hackathon 2.0 - Powered by Serverpod** 🚀 Get ready for an exciting online Flutter Hackathon filled with innovation, creativity, learning, and coding! Join Flutter Gwalior Community for Flutter Hackathon 2.0, an online hackathon where flutter developers or tech…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Flutter Hackathon 2.0",
+   "topics": [
+    "Cloud & DevOps",
+    "Web & Mobile"
+   ],
+   "url": "https://www.meetup.com/flutter-gwalior-meetup-group/events/317646252/"
+  },
   "meetup:317653072": {
    "alerted": true,
    "category": "Office visits",
@@ -10857,7 +10899,7 @@
    "sold_out": false,
    "source": "luma",
    "start": "2026-12-19T04:30:00+00:00",
-   "summary": "Important: register on the [AICamp event website](https://www.aicamp.ai/event/eventdetails/W2026121821) is required for admission. RSVP on meetup was turned off. **Description:** Welcome to the Enterprise AI Meetup in Bangalore. Join us for deep dive tech talks on AI, GenAI…",
+   "summary": "Welcome to the Enterprise AI Showcase in Bangalore, in collaboration with Snowflake, Paytm. Join us for deep dive tech talks on AI, GenAI, LLMs and Agents, hands-on experiences on code labs, workshops, and networking with speakers and fellow developers. Agenda: *…",
    "team_max": null,
    "team_min": null,
    "tier": "HIGH",
@@ -11278,6 +11320,52 @@
    ],
    "url": "https://www.meetup.com/caelora-the-gathering-dubai/events/317771810/"
   },
+  "meetup:317773490": {
+   "alerted": false,
+   "category": "Big-tech & networking",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Bitshala",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "meetup:317773490"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Bitshala Bitspace, 455, 4th Floor, 365 Spaces, Mohan Edara Enclave, 17th B Cross, Service Rd, Sector 6, HSR Layout, Bengaluru, Karnataka 560102, In"
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-19T15:00:00+05:30",
+   "summary": "## Bitspace Technical Learning Session; Understanding Bitcoin, engineering, and the future of open-source development) As AI changes how we approach software development and advances in quantum computing raise questions about the future of cryptography, understanding the…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Why Learn Bitcoin in the Age of AI and Emerging Quantum Technologies?",
+   "topics": [
+    "AI & Agents",
+    "Open Source",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/bitshala/events/317773490/"
+  },
   "meetup:317792368": {
    "alerted": false,
    "category": "Online events",
@@ -11509,6 +11597,51 @@
     "Cloud & DevOps"
    ],
    "url": "https://luma.com/6bm9qxrq"
+  },
+  "meetup:317818295": {
+   "alerted": false,
+   "category": "Other events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Dazflo",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "meetup:317818295"
+   ],
+   "location": {
+    "city": "Bangalore",
+    "mode": "offline",
+    "venue": "Konark Kanteerva, Sree kanteerava outdoor stadium, Next to main gate, Kasturba Rd Nunegundlapalli, Ambedkar Veedhi, Sampangi Rama Nagara, Bengalur"
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-20T07:00:00+05:30",
+   "summary": "Run for Change — Every Weekend, Bangalore What if your weekend run actually meant something? Join us for a relaxed 5km through the green trails of Cubbon Park. Not a race. Not a competition. Just a bunch of good people moving together, breathing fresh air, and running for…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Run For Change",
+   "topics": [
+    "Climate & Health",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/dazflo/events/317818295/"
   },
   "meetup:317820228": {
    "alerted": false,
@@ -13742,7 +13875,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T00:02:12.663213+00:00",
+   "missing_checked": "2026-12-19T06:31:31.486263+00:00",
    "org": "Skill2Career",
    "perks": "Winner Certificate + Internship Opportunity / First Top Performance Certificate + Internship Opportunity / Second Top Performance Certificate + Internship Opportunity",
    "ppi": false,
@@ -13788,7 +13921,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T00:02:12.663213+00:00",
+   "missing_checked": "2026-12-19T06:31:31.486263+00:00",
    "org": "Hoollow",
    "perks": ".xyz domain & Mobbin Subscription / .xyz domain and Mobbin Subscription / Mobbin Subscription / Participation Certificate",
    "ppi": false,
@@ -13832,7 +13965,7 @@
     "mode": "hybrid",
     "venue": "Dr. D. Y. Patil Institute of Technology"
    },
-   "missing_checked": "2026-12-19T00:02:12.663213+00:00",
+   "missing_checked": "2026-12-19T06:31:31.486263+00:00",
    "org": "Dr. DY Patil Institute of Technology",
    "perks": "Best overall solution, execution, impact and demo / Second-best overall project / Third-best overall project / AI & Agentic Systems track excellence / Cybersecurity & FinTech track excellence / GovTech track excellence / Smart Cities track excellence / Open Innovation, with extra weight on real, important problems",
    "ppi": false,
@@ -13941,7 +14074,7 @@
     "mode": "hybrid",
     "venue": "Indian Institute of Technology, Bhubaneswar"
    },
-   "missing_checked": "2026-12-19T00:02:12.663213+00:00",
+   "missing_checked": "2026-12-19T06:31:31.486263+00:00",
    "org": "Indian Institute of Technology (IIT), Bhubaneswar",
    "perks": "Shortlisted participants will be provided AI token for Round 2 / Swags, credits etc / Valid submissions from Round 1 will get Certificates",
    "ppi": false,
@@ -14125,7 +14258,7 @@
     "mode": "offline",
     "venue": "BMS Institute of Technology and Management (BMSITM), Bangalore"
    },
-   "missing_checked": "2026-12-19T00:31:30.699372+00:00",
+   "missing_checked": "2026-12-19T06:31:31.486263+00:00",
    "org": "BMS Institute of Technology and Management (BMSITM), Bangalore",
    "perks": "",
    "ppi": false,
@@ -14418,49 +14551,6 @@
     "Startups & Founders"
    ],
    "url": "https://unstop.com/hackathons/nurn-2026-national-innovation-technology-challenge-pranveer-singh-institute-of-technology-psit-kanpur-1817757"
-  },
-  "unstop:1817824": {
-   "alerted": false,
-   "category": "Online events",
-   "end": "2026-12-12T11:59:00+05:30",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-11-30",
-   "host": "NEXORA Navyug",
-   "kind": "hackathon",
-   "last_seen": "2026-12-12",
-   "listing_ids": [
-    "unstop:1817824"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "NEXORA Navyug",
-   "perks": "There is a prize pool of Rs 15000- 50000 and it depends on number of submissions. You will also receive certificate for participating.",
-   "ppi": false,
-   "prize_inr": 15000,
-   "queued": true,
-   "reasons": [
-    "hackathon, ₹15,000 prizes",
-    "solo only"
-   ],
-   "reg_deadline": "2026-12-12T11:59:00+05:30",
-   "rounds": "",
-   "score": 10.8,
-   "sold_out": false,
-   "source": "unstop",
-   "start": null,
-   "summary": "Registration Step: PromptWars x NEXORA: [https://hack2skill.com/event/promptwars-x-nexora/registration?utm_source=hack2skill&utm_medium=homepage] You all have to first register on the link given above and then register on Unstop otherwise the registration will not be counted.…",
-   "team_max": 1,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "PromptWars x NEXORA",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://unstop.com/hackathons/promptwars-x-nexora-promptwars-x-nexora-nexora-navyug-1817824"
   },
   "unstop:1819296": {
    "alerted": true,
@@ -21191,6 +21281,7 @@
   "find every exposure fix it keep it fixed hack hour by bugb|2026-12-12": "luma:evt-G2gsuDFtohU56cO",
   "find zero day exploitable vulnerabilities hiding your tech stack hack hour by kira|2026-12-12": "luma:evt-eLzFgtld6CSftD9",
   "first orbit build using kepler|2026-12-29": "unstop:1856637",
+  "flutter hackathon 2 0|2026-12-20": "meetup:317646252",
   "forge 2027 dec|2026-12-14": "hackerearth:forge-2027-2",
   "forge 2027|2026-12-14": "hackerearth:forge-2027-2",
   "forge|2027-01-12": "unstop:1787722",
@@ -21300,9 +21391,9 @@
   "ksug ai india 13 meetup hpe|2026-12-19": "meetup:316324557",
   "ksug ai india 13 meetup hpe|2027-01-16": "meetup:316324557",
   "leaders catch up mylynk ai|2026-12-18": "luma:evt-Pqebmc8HxoDtQ6j",
-  "learn ethical hacking|2026-12-12": "meetup:317534757",
   "learn ethical hacking|2026-12-13": "meetup:317547853",
   "learn ethical hacking|2026-12-19": "meetup:317625551",
+  "learn ethical hacking|2026-12-20": "meetup:317639909",
   "lighthouse hackathon|2027-01-10": "unstop:1809486",
   "logitech mx roadshow 2 ai ides agentic workflows edition|2026-12-12": "luma:evt-AiqDvwMPbUHx74b",
   "lovable builders|2026-12-12": "luma:evt-XozJ4jFTE0z8QzX",
@@ -21369,7 +21460,6 @@
   "project zero 2027 international 36 hour online hackathon from zero to startup|2027-01-10": "unstop:1846518",
   "project zero 2027 international 36 hour online hackathon from zero to startup|2027-02-15": "unstop:1846518",
   "project zero 2027 international 36 hour online hackathon|2027-02-15": "unstop:1870719",
-  "promptwars nexora|2026-12-12": "unstop:1817824",
   "protect your dev machine ai agent repo from supply chain attacks hack hour by safedep|2026-12-12": "luma:evt-SDYZGejB8o0GMd1",
   "protocol 03 national level hackathon|2026-12-19": "unstop:1836910",
   "protocol 03|2026-12-19": "unstop:1836910",
@@ -21392,6 +21482,7 @@
   "robotic colloquium 2|2026-12-17": "luma:evt-DmHNoB257GXDAxE",
   "robotrix ieee hackathon|2026-12-24": "unstop:1861419",
   "rootconf 2026 annual conference platforms ai ai platforms|2026-11-20": "hasgeek:rootconf/2026",
+  "run change|2026-12-20": "meetup:317818295",
   "sarvam guild document ai|2026-12-17": "luma:evt-8hRNOLtv3XqKsp3",
   "sarvam guild sarvam code|2026-12-19": "luma:evt-1aaOEwEyCQFtRfg",
   "scaleupcircuit no agenda founders meetup|2026-12-15": "luma:evt-NcbDvM5lCnHnKxm",
@@ -21490,6 +21581,7 @@
   "wefaro ai creator challenge 2027 win custom website brand identity|2027-01-10": "unstop:1870723",
   "westlake chaparrals hack|2026-12-05": "devpost:31767",
   "what does your brand taste like edition 02|2026-12-18": "luma:evt-3N4J5bWs1kGhLOm",
+  "why learn bitcoin age ai emerging quantum technologies|2026-12-19": "meetup:317773490",
   "winter code 6 0|2027-01-10": "fossunited:https://www.winter-of-code-6.tech/",
   "winter code social 2026|2027-02-01": "unstop:1841253",
   "winter data science hackathon|2027-01-03": "unstop:1839499",
@@ -21503,8 +21595,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-19T06:01:57+00:00",
-  "last_usable": "2026-12-19T06:01:57+00:00",
+  "last_attempt": "2026-12-19T06:31:31+00:00",
+  "last_usable": "2026-12-19T06:31:31+00:00",
   "polls": [
    "2026-12-11T10:14:20+00:00",
    "2026-12-11T19:59:51+00:00",
@@ -21641,87 +21733,88 @@
    "2026-12-19T05:01:47+00:00",
    "2026-12-19T05:07:05+00:00",
    "2026-12-19T05:31:52+00:00",
-   "2026-12-19T06:01:57+00:00"
+   "2026-12-19T06:01:57+00:00",
+   "2026-12-19T06:31:31+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-19T06:01:57+00:00",
+    "last_usable": "2026-12-19T06:31:31+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-19T06:01:57+00:00",
+    "last_usable": "2026-12-19T06:31:31+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-19T06:01:57+00:00",
+    "last_usable": "2026-12-19T06:31:31+00:00",
     "outcome": "complete"
    },
    "fossunited": {
-    "events": 11,
-    "last_usable": "2026-12-19T06:01:57+00:00",
+    "events": 9,
+    "last_usable": "2026-12-19T06:31:31+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-19T06:01:57+00:00",
+    "last_usable": "2026-12-19T06:31:31+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-19T06:01:57+00:00",
+    "last_usable": "2026-12-19T06:31:31+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-19T06:01:57+00:00",
+    "last_usable": "2026-12-19T06:31:31+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-19T06:01:57+00:00",
+    "last_usable": "2026-12-19T06:31:31+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-19T06:01:57+00:00",
+    "last_usable": "2026-12-19T06:31:31+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-19T06:01:57+00:00",
+    "last_usable": "2026-12-19T06:31:31+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-19T06:01:57+00:00",
+    "last_usable": "2026-12-19T06:31:31+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 19,
-    "last_usable": "2026-12-19T06:01:57+00:00",
+    "events": 22,
+    "last_usable": "2026-12-19T06:31:31+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-19T06:01:57+00:00",
+    "last_usable": "2026-12-19T06:31:31+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-19T06:01:57+00:00",
+    "last_usable": "2026-12-19T06:31:31+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-19T06:01:57+00:00",
+    "last_usable": "2026-12-19T06:31:31+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-19T06:01:57+00:00",
+    "last_usable": "2026-12-19T06:31:31+00:00",
     "outcome": "complete"
    }
   },
@@ -25094,6 +25187,45 @@
    ],
    "url": "https://www.meetup.com/lead-with-tech-meetup-group/events/317526805/"
   },
+  "meetup:317534757": {
+   "category": "Online events",
+   "end": null,
+   "first_seen": "2026-12-06",
+   "host": "Bangalore Ethical Hacking Meetup",
+   "kind": "",
+   "last_seen": "2026-12-12",
+   "listing_ids": [
+    "meetup:317534757"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-12T12:00:00+05:30",
+   "summary": "If you are interested in ethical hacking and dont know where to start then this course is for you Following modules are covered 1. Intro to Ethical hacking 2. Network hacking 3. Wifi hacking 4. Mobile Hacking 5. Website Hacking 6. System Hacking 7. Data Privacy All the above…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Learn Ethical Hacking",
+   "topics": [
+    "Cybersecurity",
+    "Data & Analytics",
+    "Web & Mobile"
+   ],
+   "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317534757/"
+  },
   "meetup:317548455": {
    "end": null,
    "first_seen": "2026-11-30",
@@ -25853,6 +25985,44 @@
    "title": "AI Kaushal Hackathon 2026",
    "url": "https://unstop.com/hackathons/ai-kaushal-hackathon-2026-indian-institute-of-information-technology-iiit-lucknow-1817798"
   },
+  "unstop:1817824": {
+   "category": "Online events",
+   "end": "2026-12-12T11:59:00+05:30",
+   "first_seen": "2026-11-30",
+   "host": "NEXORA Navyug",
+   "kind": "hackathon",
+   "last_seen": "2026-12-12",
+   "listing_ids": [
+    "unstop:1817824"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "NEXORA Navyug",
+   "perks": "There is a prize pool of Rs 15000- 50000 and it depends on number of submissions. You will also receive certificate for participating.",
+   "ppi": false,
+   "prize_inr": 15000,
+   "reasons": [
+    "hackathon, ₹15,000 prizes",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-12T11:59:00+05:30",
+   "rounds": "",
+   "score": 10.8,
+   "source": "unstop",
+   "start": null,
+   "summary": "Registration Step: PromptWars x NEXORA: [https://hack2skill.com/event/promptwars-x-nexora/registration?utm_source=hack2skill&utm_medium=homepage] You all have to first register on the link given above and then register on Unstop otherwise the registration will not be counted.…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "PromptWars x NEXORA",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://unstop.com/hackathons/promptwars-x-nexora-promptwars-x-nexora-nexora-navyug-1817824"
+  },
   "unstop:1818490": {
    "category": "Online events",
    "end": "2026-12-09T13:30:00+05:30",
@@ -26373,6 +26543,67 @@
    "when": "2026-12-19T00:00:00+05:30",
    "when_label": "Sat 19 Dec",
    "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317646252",
+   "reasons": [
+    "hackathon",
+    "solo allowed"
+   ],
+   "reg_deadline": null,
+   "score": 10.0,
+   "source": "meetup",
+   "title": "Flutter Hackathon 2.0",
+   "url": "https://www.meetup.com/flutter-gwalior-meetup-group/events/317646252/",
+   "when": "2026-12-20T00:00:00+05:30",
+   "when_label": "Sun 20 Dec",
+   "where": "Online"
+  },
+  {
+   "category": "Big-tech & networking",
+   "id": "meetup:317773490",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "Why Learn Bitcoin in the Age of AI and Emerging Quantum Technologies?",
+   "url": "https://www.meetup.com/bitshala/events/317773490/",
+   "when": "2026-12-19T15:00:00+05:30",
+   "when_label": "Sat 19 Dec · 15:00 IST",
+   "where": "Bitshala Bitspace, Bengaluru"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317639909",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "Learn Ethical Hacking",
+   "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317639909/",
+   "when": "2026-12-20T12:00:00+05:30",
+   "when_label": "Sun 20 Dec · 12:00 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Other events",
+   "id": "meetup:317818295",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "Run For Change",
+   "url": "https://www.meetup.com/dazflo/events/317818295/",
+   "when": "2026-12-20T07:00:00+05:30",
+   "when_label": "Sun 20 Dec · 07:00 IST",
+   "where": "Konark Kanteerva, Bangalore"
   }
  ],
  "reminders": {},
