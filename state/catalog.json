@@ -9426,50 +9426,6 @@
    "where": "Online, Bangalore"
   },
   {
-   "archived": false,
-   "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2026-12-12T11:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-06",
-   "food_drink": "",
-   "host": "Bio + AI",
-   "id": "luma:evt-GlWfbHy8VIlG0UD",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Bio + AI, Setu Saurabh, Bitshala Bitspace",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-12T09:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Health + AI Field Building Meetup in Bengaluru #1",
-   "topics": [
-    "AI & Agents",
-    "Climate & Health"
-   ],
-   "url": "https://luma.com/cp9wl9rr",
-   "venue": "Bitshala Bitspace",
-   "where": "Bitshala Bitspace, Bengaluru"
-  },
-  {
    "archived": true,
    "area": "Koramangala",
    "category": "Big-tech & networking",
@@ -9514,7 +9470,51 @@
    "where": "CodeTrappers, Bangalore"
   },
   {
-   "archived": false,
+   "archived": true,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-12T11:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-06",
+   "food_drink": "",
+   "host": "Bio + AI",
+   "id": "luma:evt-GlWfbHy8VIlG0UD",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Bio + AI, Setu Saurabh, Bitshala Bitspace",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Health + AI Field Building Meetup in Bengaluru #1",
+   "topics": [
+    "AI & Agents",
+    "Climate & Health"
+   ],
+   "url": "https://luma.com/cp9wl9rr",
+   "venue": "Bitshala Bitspace",
+   "where": "Bitshala Bitspace, Bengaluru"
+  },
+  {
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
@@ -9558,7 +9558,7 @@
    "where": "1st Sector, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
@@ -9600,7 +9600,7 @@
    "where": "1st Sector, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
@@ -9645,7 +9645,7 @@
    "where": "1st Sector, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
@@ -17139,7 +17139,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (8 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -21719,7 +21719,7 @@
    "prize_inr": 0,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (4 spots left)"
+    "filling fast (3 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -23444,13 +23444,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T11:01:53+00:00",
+ "last_usable": "2026-12-19T11:32:01+00:00",
  "stats": {
-  "active_events": 274,
+  "active_events": 272,
   "avg_prize_inr": 372785,
   "hackathons": 196,
   "office_visits": 3,
-  "organizers": 201,
+  "organizers": 199,
   "total_events": 535,
   "total_prize_inr": 37278552
  },
