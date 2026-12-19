@@ -385,7 +385,7 @@
     "v": 1
    },
    "evt-DAR9UhVvv2O5vMJ": {
-    "expires": 1797638236,
+    "expires": 1797744467,
     "ppi": false,
     "prize_inr": 0,
     "text": "Bhishmaraj and I ran an AI safety meetup at the EA Summit recently and some really interesting discussions came out of it.\nWe're running a version of that meetup again this Saturday.\nWe'll split into smaller groups based on what people are interested in discussing, with a few rounds of reshuffling.\nSome discussion themes\nOpen vs closed models, misuse vs concentration of power, whether we should pause AI.\nDifferent alignment research agendas, their theories of change and why they might or might not work.\nInterface design and the extent to which our values are downstream of the kind of coupling we have with AI.\n1:00 — Arrivals and coffee",
@@ -420,7 +420,7 @@
     "v": 1
    },
    "evt-LH2Iiaum0C7Ulfi": {
-    "expires": 1797638027,
+    "expires": 1797744258,
     "ppi": false,
     "prize_inr": 0,
     "text": "The software testing world is moving faster than shift-left can keep up with.\nAutomating more tests, earlier, is no longer enough.\nQuality and security need to become part of how software is designed, developed and delivered.\nJoin us for a practical session on building an AI-driven engineering ecosystem - connecting AI across the testing lifecycle, embedding security guardrails inside AI-assisted development, and evolving CI/CD pipelines from passive test reporting into enforceable, evidence-driven quality gates.\nWhat Will You Learn\nHow to apply AI across the software testing lifecycle, not just test generation",
@@ -686,7 +686,7 @@
     "v": 1
    },
    "evt-tmlWNJoyzyZF2mT": {
-    "expires": 1797637847,
+    "expires": 1797744078,
     "ppi": false,
     "prize_inr": 0,
     "text": "If you've followed tech news at all in the past few weeks/months, it has been full of security issues.\nRemote code execution flaws in PHP, Drupal, Rust, and other ecosystems are troubling developers everywhere.\nAll of us agree on one thing - open source software powers much of the technology we build and rely on today.\nAs the software ecosystem evolves, so do the security challenges around it.\nWhat is the future going to be like for this community?\nLet's get together to discuss this.\nWhen is it?\n19th Dec 2026, Saturday.\nDoors open at 10:30 am.\nWho is it for?\nEveryone.\nEspecially ―\nCISOs\nSecurity conscious CTOs",
@@ -2671,6 +2671,51 @@
    "title": "Syntax Hacks 2026",
    "topics": [],
    "url": "https://syntax-hacks-2026.devpost.com/"
+  },
+  "devpost:32132": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2026-12-20T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Ovo Talent",
+   "kind": "hackathon",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "devpost:32132"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Ovo Talent",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-20T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "start": "2026-12-18T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Machine Learning/AI, Productivity",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "OVO Hack 48",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://ovo-hack-48.devpost.com/"
   },
   "devpost:32133": {
    "alerted": false,
@@ -7053,7 +7098,7 @@
    },
    "end": "2026-12-20T15:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "filling_alerted": true,
    "first_seen": "2026-12-19",
    "food_drink": "food",
@@ -7075,19 +7120,19 @@
    "queued": true,
    "reasons": [
     "hackathon",
-    "filling fast (16 spots left)",
-    "team size not listed"
+    "team size not listed",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 115.0,
-   "sold_out": false,
+   "score": 15.0,
+   "sold_out": true,
    "source": "luma",
    "start": "2026-12-20T05:30:00+00:00",
    "summary": "We are hosting the 100x Ambition Hackathon at the LocalHost Bangalore office. [due to excess demand, we'll be accepting people to come virtually as well] Organized by LocalHost x Dhandha School x ProjectX (YCP26) Agents got good enough that making silly, fun ideas is easier…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "100x Ambition Hackathon",
    "topics": [],
    "url": "https://luma.com/m5rbtyjn"
@@ -7938,7 +7983,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (11 spots left)"
+    "filling fast (12 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13715,7 +13760,7 @@
    "listing_ids": [
     "unstop:1800629"
    ],
-   "missing_checked": "2026-12-18T17:31:42.802796+00:00",
+   "missing_checked": "2026-12-19T00:02:12.663213+00:00",
    "queued": true,
    "reg_deadline": "2026-11-25T23:59:00+05:30",
    "source": "unstop",
@@ -13794,7 +13839,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T17:31:42.802796+00:00",
+   "missing_checked": "2026-12-19T00:02:12.663213+00:00",
    "org": "Skill2Career",
    "perks": "Winner Certificate + Internship Opportunity / First Top Performance Certificate + Internship Opportunity / Second Top Performance Certificate + Internship Opportunity",
    "ppi": false,
@@ -13840,7 +13885,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T17:31:42.802796+00:00",
+   "missing_checked": "2026-12-19T00:02:12.663213+00:00",
    "org": "Hoollow",
    "perks": ".xyz domain & Mobbin Subscription / .xyz domain and Mobbin Subscription / Mobbin Subscription / Participation Certificate",
    "ppi": false,
@@ -13884,7 +13929,7 @@
     "mode": "hybrid",
     "venue": "Dr. D. Y. Patil Institute of Technology"
    },
-   "missing_checked": "2026-12-18T17:31:42.802796+00:00",
+   "missing_checked": "2026-12-19T00:02:12.663213+00:00",
    "org": "Dr. DY Patil Institute of Technology",
    "perks": "Best overall solution, execution, impact and demo / Second-best overall project / Third-best overall project / AI & Agentic Systems track excellence / Cybersecurity & FinTech track excellence / GovTech track excellence / Smart Cities track excellence / Open Innovation, with extra weight on real, important problems",
    "ppi": false,
@@ -13993,7 +14038,7 @@
     "mode": "hybrid",
     "venue": "Indian Institute of Technology, Bhubaneswar"
    },
-   "missing_checked": "2026-12-18T17:31:42.802796+00:00",
+   "missing_checked": "2026-12-19T00:02:12.663213+00:00",
    "org": "Indian Institute of Technology (IIT), Bhubaneswar",
    "perks": "Shortlisted participants will be provided AI token for Round 2 / Swags, credits etc / Valid submissions from Round 1 will get Certificates",
    "ppi": false,
@@ -21400,6 +21445,7 @@
   "opencode 2026|2027-01-16": "unstop:1811349",
   "openverse 26|2027-01-01": "unstop:1821473",
   "operation blackout doomsday protocol ctf|2027-01-02": "unstop:1841367",
+  "ovo hack 48|2026-12-18": "devpost:32132",
   "paid ai training product owners pspo ai|2026-12-14": "meetup:317733077",
   "parallax hackathon 2026|2026-12-20": "unstop:1826157",
   "patram innovision hackathon by bharatgen|2026-12-18": "hackerearth:bharatgen-hackathon-2026",
@@ -21555,8 +21601,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-18T23:31:47+00:00",
-  "last_usable": "2026-12-18T23:31:47+00:00",
+  "last_attempt": "2026-12-19T00:02:12+00:00",
+  "last_usable": "2026-12-19T00:02:12+00:00",
   "polls": [
    "2026-12-11T10:14:20+00:00",
    "2026-12-11T19:59:51+00:00",
@@ -21679,87 +21725,88 @@
    "2026-12-18T22:01:48+00:00",
    "2026-12-18T22:31:36+00:00",
    "2026-12-18T23:01:48+00:00",
-   "2026-12-18T23:31:47+00:00"
+   "2026-12-18T23:31:47+00:00",
+   "2026-12-19T00:02:12+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-18T23:31:47+00:00",
+    "last_usable": "2026-12-19T00:02:12+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-18T23:31:47+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-18T23:31:47+00:00",
+    "last_usable": "2026-12-19T00:02:12+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-18T23:31:47+00:00",
+    "last_usable": "2026-12-19T00:02:12+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-18T23:31:47+00:00",
+    "last_usable": "2026-12-19T00:02:12+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-18T23:31:47+00:00",
+    "last_usable": "2026-12-19T00:02:12+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-18T23:31:47+00:00",
+    "last_usable": "2026-12-19T00:02:12+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-18T23:31:47+00:00",
+    "last_usable": "2026-12-19T00:02:12+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-18T23:31:47+00:00",
+    "last_usable": "2026-12-19T00:02:12+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-18T23:31:47+00:00",
+    "last_usable": "2026-12-19T00:02:12+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-18T23:31:47+00:00",
+    "last_usable": "2026-12-19T00:02:12+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 20,
-    "last_usable": "2026-12-18T23:31:47+00:00",
+    "events": 17,
+    "last_usable": "2026-12-19T00:02:12+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-18T23:31:47+00:00",
+    "last_usable": "2026-12-19T00:02:12+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-18T23:31:47+00:00",
+    "last_usable": "2026-12-19T00:02:12+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-18T23:31:47+00:00",
+    "last_usable": "2026-12-19T00:02:12+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-18T23:31:47+00:00",
+    "last_usable": "2026-12-19T00:02:12+00:00",
     "outcome": "complete"
    }
   },
@@ -26476,6 +26523,22 @@
    "when": "2026-12-19T11:00:00+05:30",
    "when_label": "Sat 19 Dec · 11:00 IST",
    "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "devpost:32132",
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-20T23:59:00+05:30",
+   "score": 10.0,
+   "source": "devpost",
+   "title": "OVO Hack 48",
+   "url": "https://ovo-hack-48.devpost.com/",
+   "when": "2026-12-18T00:00:00+05:30",
+   "when_label": "Fri 18 Dec",
+   "where": "Online"
   }
  ],
  "reminders": {},
@@ -26485,7 +26548,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {

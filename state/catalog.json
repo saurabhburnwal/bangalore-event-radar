@@ -12815,6 +12815,50 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-20T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Ovo Talent",
+   "id": "devpost:32132",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Ovo Talent",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-20T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-18T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Machine Learning/AI, Productivity",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "OVO Hack 48",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://ovo-hack-48.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-02-21T00:54:00+05:30",
    "fee": "",
    "filling": false,
@@ -13658,7 +13702,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (11 spots left)"
+    "filling fast (12 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -15321,7 +15365,7 @@
    "city": "Bengaluru",
    "end": "2026-12-20T15:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-19",
    "food_drink": "food",
    "host": "LocalHost Events",
@@ -15335,13 +15379,13 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
-    "filling fast (16 spots left)",
-    "team size not listed"
+    "team size not listed",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 115.0,
-   "sold_out": false,
+   "score": 15.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -15350,7 +15394,7 @@
    "summary": "We are hosting the 100x Ambition Hackathon at the LocalHost Bangalore office. [due to excess demand, we'll be accepting people to come virtually as well] Organized by LocalHost x Dhandha School x ProjectX (YCP26) Agents got good enough that making silly, fun ideas is easier…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "100x Ambition Hackathon",
    "topics": [
     "AI & Agents"
@@ -22914,14 +22958,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-18T23:31:47+00:00",
+ "last_usable": "2026-12-19T00:02:12+00:00",
  "stats": {
-  "active_events": 275,
+  "active_events": 276,
   "avg_prize_inr": 369421,
-  "hackathons": 193,
+  "hackathons": 194,
   "office_visits": 5,
-  "organizers": 203,
-  "total_events": 523,
+  "organizers": 204,
+  "total_events": 524,
   "total_prize_inr": 37311552
  },
  "usd_inr": 88,
