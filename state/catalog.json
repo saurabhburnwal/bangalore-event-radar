@@ -10037,50 +10037,6 @@
   {
    "archived": true,
    "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": null,
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-05",
-   "food_drink": "",
-   "host": "AWS SBG at Guru Gobind Singh Education Society Tech Campus",
-   "id": "meetup:317644065",
-   "kind": "event",
-   "mode": "online",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "sources": [
-    "meetup"
-   ],
-   "start": "2026-12-12T18:00:00+05:30",
-   "summary": "Join us for the 2nd AWS Student Builder Group (AWS SBG) event at GGSESTC! In this session, “Build and Deploy a RAG Application on AWS,” we will explore how Retrieval-Augmented Generation (RAG) applications work and how they can be built and deployed using AWS. We are pleased to…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Build and Deploy RAG application on AWS",
-   "topics": [
-    "AI & Agents",
-    "Cloud & DevOps"
-   ],
-   "url": "https://www.meetup.com/aws-sbg-at-guru-gobind-singh-education-society-technical/events/317644065/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": true,
-   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-12T14:30:00+00:00",
@@ -10161,6 +10117,50 @@
    "url": "https://luma.com/19d2o6r9",
    "venue": "UrbanVault HSR Layout 477",
    "where": "UrbanVault HSR Layout 477, Bengaluru"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-05",
+   "food_drink": "",
+   "host": "AWS SBG at Guru Gobind Singh Education Society Tech Campus",
+   "id": "meetup:317644065",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-12T18:00:00+05:30",
+   "summary": "Join us for the 2nd AWS Student Builder Group (AWS SBG) event at GGSESTC! In this session, “Build and Deploy a RAG Application on AWS,” we will explore how Retrieval-Augmented Generation (RAG) applications work and how they can be built and deployed using AWS. We are pleased to…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Build and Deploy RAG application on AWS",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps"
+   ],
+   "url": "https://www.meetup.com/aws-sbg-at-guru-gobind-singh-education-society-technical/events/317644065/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -20703,7 +20703,7 @@
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "IDTA, Ankit Harjai, Vatsal Srivastava, India Deep Tech Alliance (IDTA)",
+   "org": "IDTA, India Deep Tech Alliance (IDTA), Ankit Harjai, Vatsal Srivastava",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -20834,7 +20834,7 @@
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "IDTA, Ankit Harjai, Vatsal Srivastava, India Deep Tech Alliance (IDTA)",
+   "org": "IDTA, India Deep Tech Alliance (IDTA), Ankit Harjai, Vatsal Srivastava",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -21130,7 +21130,7 @@
    "fee": "",
    "filling": false,
    "first_seen": "2026-11-30",
-   "food_drink": "",
+   "food_drink": "both",
    "host": "AI Garage 🇮🇳",
    "id": "luma:evt-m5FQuTffDaTSU3h",
    "kind": "event",
@@ -21152,7 +21152,7 @@
     "luma"
    ],
    "start": "2027-01-09T05:00:00+00:00",
-   "summary": "",
+   "summary": "Building a consumer brand? Before you spend more on product, packaging or ads, put it in front of real buyers. This time, Reality Check by AI Garage returns with a special D2C Edition for founders building products people can discover, compare, try and buy. Bring your product…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -21865,7 +21865,7 @@
     "unstop"
    ],
    "start": null,
-   "summary": "All participants receive Free domain and $500 in Adaption platform credits and a verifiable digital participation certificate . The top three teams receive paid internship opportunities and ₹30,000 prize pool . A c ompletely online hackathon. You can participate in 1-6 member .…",
+   "summary": "Join group to receive more info : https://chat.whatsapp.com/B6ImddJLA7L3PARlBLCbEV All participants receive Free domain and $500 in Adaption platform credits and a verifiable digital participation certificate . The top three teams receive paid internship opportunities and…",
    "team_max": 6,
    "team_min": 1,
    "tier": "HIGH",
@@ -22365,6 +22365,49 @@
    "url": "https://unstop.com/hackathons/moss-inference-hackathon-bengaluru-edition-build-sub-200ms-ai-agents-moss-inference-hackathon-blr-hidevs-1856898",
    "venue": "",
    "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2027-01-19T16:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Airwallex",
+   "id": "luma:evt-0YeW2NNEHSZl3HB",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Airwallex, Shivam Desai, Rahul Kumar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-19T12:30:00+00:00",
+   "summary": "AI and Deeptech founders, investors, and operators San Francisco and Bengaluru are two cornerstones of the global AI landscape. Airwallex is committed to bringing networks, investment, and practical cross-border financial support to startups. Networks: Customer, VC, and…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Airwallex AI Exchange: SF × BLR",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/zq35sbf2",
+   "venue": "Srirampuram",
+   "where": "Srirampuram, Bengaluru"
   },
   {
    "archived": false,
@@ -23750,14 +23793,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T14:31:27+00:00",
+ "last_usable": "2026-12-19T15:02:10+00:00",
  "stats": {
-  "active_events": 265,
+  "active_events": 264,
   "avg_prize_inr": 370773,
   "hackathons": 194,
   "office_visits": 3,
-  "organizers": 194,
-  "total_events": 542,
+  "organizers": 193,
+  "total_events": 543,
   "total_prize_inr": 36706552
  },
  "usd_inr": 88,
