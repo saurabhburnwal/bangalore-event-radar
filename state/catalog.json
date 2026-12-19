@@ -9077,7 +9077,51 @@
    "where": "1st Sector, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
+   "area": "",
+   "category": "Other events",
+   "city": "Bangalore",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-11-30",
+   "food_drink": "",
+   "host": "Electric Sheep",
+   "id": "meetup:317639892",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-12T15:00:00+05:30",
+   "summary": "Organized by Electric Sheep [www.electricsheep.is](http://www.electricsheep.is) **Click here for the registration link: [https://luma.com/bder512o](https://luma.com/bder512o)** Animal welfare organisations are facing real problems that the right technology could help solve. And…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Code for Compassion Bangalore | Winter Edition",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://www.meetup.com/electric-sheep/events/317639892/",
+   "venue": "Online, on Discord, Bangalore",
+   "where": "Online, Bangalore"
+  },
+  {
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
@@ -9122,7 +9166,7 @@
    "where": "1st Sector, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
@@ -9166,7 +9210,7 @@
    "where": "1st Sector, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
@@ -9210,7 +9254,7 @@
    "where": "1st Sector, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
@@ -9252,7 +9296,7 @@
    "where": "1st Sector, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
@@ -9296,7 +9340,7 @@
    "where": "1st Sector, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
@@ -9338,7 +9382,7 @@
    "where": "1st Sector, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
@@ -9380,50 +9424,6 @@
    "url": "https://luma.com/MBsummit-ren",
    "venue": "1st Sector",
    "where": "1st Sector, Bengaluru"
-  },
-  {
-   "archived": true,
-   "area": "",
-   "category": "Other events",
-   "city": "Bangalore",
-   "end": null,
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-11-30",
-   "food_drink": "",
-   "host": "Electric Sheep",
-   "id": "meetup:317639892",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "meetup",
-   "sources": [
-    "meetup"
-   ],
-   "start": "2026-12-12T15:00:00+05:30",
-   "summary": "Organized by Electric Sheep [www.electricsheep.is](http://www.electricsheep.is) **Click here for the registration link: [https://luma.com/bder512o](https://luma.com/bder512o)** Animal welfare organisations are facing real problems that the right technology could help solve. And…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Code for Compassion Bangalore | Winter Edition",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://www.meetup.com/electric-sheep/events/317639892/",
-   "venue": "Online, on Discord, Bangalore",
-   "where": "Online, Bangalore"
   },
   {
    "archived": false,
@@ -11565,7 +11565,8 @@
    "tier": "HIGH",
    "title": "SKYVEX'27",
    "topics": [
-    "AI & Agents"
+    "AI & Agents",
+    "Climate & Health"
    ],
    "url": "https://skyvex.devfolio.co/",
    "venue": "",
@@ -12366,50 +12367,6 @@
    "url": "https://luma.com/4kdbd79k",
    "venue": "Roastea - Curated Coffee And Tea Artisans",
    "where": "Roastea - Curated Coffee And Tea Artisans, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-17T11:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-13",
-   "food_drink": "",
-   "host": "OpenAI Student Collective at Alliance University",
-   "id": "luma:evt-fEdSIIgQNy6fqWB",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "OpenAI Student Collective at Alliance University, Ansh Raj, Satyasundar",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-17T08:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "[Postponed] ByteBound | AI & the Mystery Coding Challenge",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/gcawftnm",
-   "venue": "Alliance University",
-   "where": "Alliance University, Bengaluru"
   },
   {
    "archived": false,
@@ -21120,6 +21077,49 @@
   {
    "archived": false,
    "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2027-01-09T12:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "both",
+   "host": "AI Dev Circle",
+   "id": "luma:evt-BHWGVdKOFSYjwsX",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "AI Dev Circle, Pritesh, Tapas Adhikary, AI Dev Circle Meetup",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-09T08:30:00+00:00",
+   "summary": "We're back! 🚀 This time, AI Dev Circle is collaborating with ZopDev to bring together developers, AI engineers, founders, and tech enthusiasts for an exciting afternoon of learning, discussions, and networking. AI is moving beyond traditional chat interfaces. From…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Building the Next Generation of AI Experiences | AI Dev Circle × Zop Dev",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/y8l4yera",
+   "venue": "Vanganahalli",
+   "where": "Vanganahalli, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-10T00:00:00+05:30",
@@ -21438,6 +21438,50 @@
   {
    "archived": false,
    "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2027-01-11T11:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "food_drink": "",
+   "host": "OpenAI Student Collective at Alliance University",
+   "id": "luma:evt-fEdSIIgQNy6fqWB",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "OpenAI Student Collective at Alliance University, Ansh Raj, Satyasundar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": true,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-11T08:30:00+00:00",
+   "summary": "POSTPONED: The December 14 session is not going ahead. The new date, time and room will be announced once confirmed. The problem stays secret until the live reveal. Once the clock starts, you’ll have 60 minutes to code and test your solution. Join the OpenAI Student Collective…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "[Postponed] ByteBound | AI & the Mystery Coding Challenge",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/gcawftnm",
+   "venue": "Alliance University",
+   "where": "Alliance University, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "Bhubaneswar",
    "end": "2027-02-07T16:00:43+05:30",
@@ -21675,7 +21719,7 @@
    "prize_inr": 0,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (8 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -23400,14 +23444,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T10:01:41+00:00",
+ "last_usable": "2026-12-19T10:31:35+00:00",
  "stats": {
   "active_events": 274,
   "avg_prize_inr": 372785,
   "hackathons": 196,
   "office_visits": 3,
   "organizers": 201,
-  "total_events": 534,
+  "total_events": 535,
   "total_prize_inr": 37278552
  },
  "usd_inr": 88,

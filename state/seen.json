@@ -2,17 +2,6 @@
  "cache": {
   "devevents": {},
   "devfolio": {
-   "astrathon": {
-    "city": "Hamirpur",
-    "desc": "Beyond the Bounds of Possibility Astrathon is a 24-hour physics-based hackathon at NIT Hamirpur, organised by Team Abraxas under Nimbus 2027. Pick a real-world problem rooted in physics and build something that works before the clock runs out. It could be a quantum simulator, a low-cost sensor, an earthquake alert system or a tool that discovers planets in telescope data. Code it, solder it, train it or simulate it. Any technology goes, as long as the physics is real. Explore four tracks: Quantum and Emerging Technologies, Cosmos: Space and Astrophysics, Energy and Earth Systems, and Open Innovation in Physics. You'll have mentors to guide you, a jury of experts to impress and a targeted prize pool of ₹1,00,000. You don't have to be a physics student to participate, and first-time hackers are more than welcome. Registration is free and open to undergraduate and postgraduate students from any institution. **See you in Hamirpur on 30–31 January 2027.** Join our WhatsApp community: https://chat.whatsapp.com/L6vHEnJjj3kCnzTfKrjOYZ",
-    "expires": 1797696091,
-    "location": "NIT Hamirpur, NIT, Hamirpur, Himachal Pradesh, India",
-    "prize_inr": 100000,
-    "rounds": "How does the screening round work?. Once applications close on 24 January, we read all of them and shortlist teams. Details about stay and meals, including any charges, will be shared after shortlisting.",
-    "team_max": 4,
-    "team_min": 2,
-    "v": 2
-   },
    "chain-forge": {
     "city": "",
     "desc": "ChainForge is a 24 hours Blockchain Hackathon",
@@ -33,17 +22,6 @@
     "rounds": "",
     "team_max": 4,
     "team_min": 1,
-    "v": 2
-   },
-   "coderave-2": {
-    "city": "",
-    "desc": "CODE • COLLABORATE • INNOVATE - The SLIET Annual Hackathon. # CODERAVE 2.0 ## National-Level Hybrid Hackathon **Organized by Internwell SLIET Club** **Venue:** Sant Longowal Institute of Engineering and Technology (SLIET), Longowal, Punjab **Mode:** Hybrid — Online (All India) + Offline (SLIET Campus) ### About the Hackathon Coderave 2.0 is a national-level hybrid hackathon designed to bring together innovative minds, passionate developers, designers, and problem-solvers to transform ideas into impactful technology solutions. Organized by Internwell SLIET Club, this edition offers students an opportunity to demonstrate their creativity, technical expertise, teamwork, and problem-solving abilities through a competitive, time-bound development experience. The hackathon welcomes teams from colleges and universities across India through its online participation track, while SLIET students can participate in the offline campus track. Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. Whether you are interested in web development, app de",
-    "expires": 1797696093,
-    "location": "",
-    "prize_inr": 0,
-    "rounds": "Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. - A maximum of 20 teams(not confirm) will be shortlisted nationally for the online track. - Shortlisted teams will pitch their PPT to the judges through an online meeting platform or offline. - Shortlisted teams will present their PPT in person on campus on 13 February. - Teams will develop and ",
-    "team_max": 6,
-    "team_min": 3,
     "v": 2
    },
    "convergence2027": {
@@ -87,6 +65,17 @@
     "prize_inr": 0,
     "rounds": "Rounds & Duration: Round 1: Pre-Screening Round (Online): Teams will be shortlisted based on their idea presentation. Round 2: Offline Hackathon Round: Shortlisted teams will participate in the on-site hackathon. During the offline round, teams will be assessed at regular checkpoints to ensure consistent progress. All rounds must be completed within the officially communicated timelines. Attendance: Physical attendance at the venue is mandatory for all qualifying participants. Required submissio",
     "team_max": 5,
+    "team_min": 2,
+    "v": 2
+   },
+   "educathon": {
+    "city": "Kolkata",
+    "desc": "Learn. Build. Innovate. **EDUC-A-THON ’27 | 3rd Edition** Where ideas meet innovation. Following two successful editions, EDUC-A-THON returns with its third edition, bringing together passionate developers, designers, innovators, and aspiring entrepreneurs from across the country for an immersive offline hackathon in Kolkata. EDUC-A-THON ’27 is a platform for curious minds to collaborate, explore emerging technologies, tackle real-world challenges, and transform ambitious ideas into impactful solutions. Whether you're an experienced developer, a first-time hacker, a designer, or someone passionate about solving problems, EDUC-A-THON welcomes you to learn, experiment, and build alongside a vibrant community of innovators. Participants will have the opportunity to work on innovative projects, receive guidance from experienced mentors, connect with industry professionals, showcase their solutions to an expert judging panel, and compete for exciting rewards. Come with an idea. Leave with an impact. **Learn. Build. Innovate.**",
+    "expires": 1797697886,
+    "location": "Offbeat CCU | TopCat CCU, Topsia Road, Panchanna Pally, Topsia, Kolkata, West Bengal, India",
+    "prize_inr": 0,
+    "rounds": "",
+    "team_max": 4,
     "team_min": 2,
     "v": 2
    },
@@ -167,17 +156,6 @@
     "team_min": 2,
     "v": 2
    },
-   "hacktonix-27": {
-    "city": "Rajpur Sonarpur",
-    "desc": "**Hacktonix** is a 24-hour live hackathon organised by Team XplOriCa at **Phoenix**, the annual techno-management fest of Future Institute of Engineering and Management. From brainstorming and coding to intense testing and pitching, Hacktonix is where creativity meets execution, all in a race against time. With mentorship from industry experts, exciting goodies, and a highly collaborative environment, it’s more of an adventure than just a competition. So techies, are you ready to take on the challenge at Hacktonix?",
-    "expires": 1797696090,
-    "location": "Future Institute of Engineering and Management, Sonarpur Station Road, Mission Pally, Narendrapur, Rajpur Sonarpur, West Bengal, India",
-    "prize_inr": 0,
-    "rounds": "",
-    "team_max": 4,
-    "team_min": 2,
-    "v": 2
-   },
    "haxfinity": {
     "city": "Myladi",
     "desc": "HAXFINITY — Hack the Infinite The 24-hour hackathon of XTHRON ’27 3 February – 10:30 AM to 4 February Amal College of Advanced Studies (Autonomous), Nilambur, Kerala Prizes:Exciting prizes — details to be announced Team size:2–4 participants Participation: Free Build real solutions, solve meaningful problems, and create something that works. HAXFINITY is a 24-hour hackathon conducted as part of XTHRON ’27, the annual IT fest of the Department of Computer Science, Amal College of Advanced Studies (Autonomous), Nilambur. Students from different colleges and backgrounds will identify problems, build software prototypes, and present their work to judges. The event includes the opening ceremony, a 21-hour project-building window, demonstrations, judging, and awards. There is no compulsory theme. Teams may choose any problem and build a software solution using any suitable technology. Tracks Open Innovation Build a product, tool, or prototype that solves a real problem or explores an idea. AI / ML Build an application using machine learning, generative AI, NLP, computer vision, data analysis, or another AI-related technology. Social Good Build technology that improves people’s lives — fo",
@@ -211,6 +189,17 @@
     "team_min": 2,
     "v": 2
    },
+   "off-the-way": {
+    "city": "Mumbai",
+    "desc": "A two hackathon + Workshop event for youth aged 13-20 A two day workshop + Hackathon event for youth aged 13-20.The event is for beginners and newcomers to tech and loves to make stuff. Event is divided into two parts workshop and hackathon. Workshop will be conducted on the first day and the hackathon on the second.",
+    "expires": 1797697885,
+    "location": "Mumbai, Maharashtra, India",
+    "prize_inr": 0,
+    "rounds": "",
+    "team_max": 4,
+    "team_min": 1,
+    "v": 2
+   },
    "peakhacks-2027": {
     "city": "Hamirpur",
     "desc": "Build for the Hills The theme of PeakHacks 2027 is \"Build for the Hills\": technology that solves real problems for our campus, for Himachal Pradesh and for communities like it. Every team works in one of five tracks, on a problem statement set by a partner or the institute, or on its own idea within the track.",
@@ -242,6 +231,17 @@
     "rounds": "",
     "team_max": 4,
     "team_min": 2,
+    "v": 2
+   },
+   "susegad-sprint-1": {
+    "city": "",
+    "desc": "India's Elite Hybrid Hackathon — Where Goan Tech Meets Innovation Susegad Sprint 2027 is a hybrid hackathon organized by Diecaste, bringing together developers, students, and builders for a virtual sprint leading into an in-person Goa finale. Focused on Smart Tourism, Nomad OS, and Eco-Innovation, participants collaborate to build impactful tech solutions.",
+    "expires": 1797697888,
+    "location": "",
+    "prize_inr": 88000,
+    "rounds": "India's Elite Hybrid Hackathon — Where Goan Tech Meets Innovation Susegad Sprint 2027 is a hybrid hackathon organized by Diecaste, bringing together developers, students, and builders for a virtual sprint leading into an in-person Goa finale. It brings together developers, students, and builders for an exciting virtual sprint leading into an in-person finale in Goa, focusing on Smart Tourism, Nomad OS, Eco-Innovation, and open innovation. The hackathon begins on Apr 22, 2027 (12:00 AM IST) and f",
+    "team_max": 4,
+    "team_min": 1,
     "v": 2
    },
    "techacks05": {
@@ -343,7 +343,7 @@
     "v": 1
    },
    "evt-7iZUwWMdhIAAfOE": {
-    "expires": 1797675428,
+    "expires": 1797774402,
     "ppi": false,
     "prize_inr": 0,
     "text": "AI Career Lab is a one-day, hands-on lab by TENCYS in Whitefield, Bengaluru.\nEvery great career has a day one.\nThis is a chance to see how an enterprise really works, and to build something real with AI.\nWhat you'll do\nSee how an enterprise runs: a TENCYS consultant walks you through a real business process, end to end\nSpot where AI adds value: find the step where work waits\nBuild it and demo it: build an AI agent with TENCYS AI engineers, then demo it to people who hire\nWho it's for\nLearners at any stage: students, fresh graduates and working professionals.\nBuilders write the code.\nThe business-and-process role needs no coding.\nRegistering is not a seat confirmation: our team reviews every registration, and approved learners get a confirmation email with the exact venue and a setup guide.",
@@ -370,11 +370,11 @@
     "text": "Welcome to the Namma Bengaluru Startups Meetup a place where you feel at home with like-minded people.\nWhether you are starting your journey, running a business or just exploring ideas, you will find support, inspiration and real conversations here.\nEngage with industry leaders, gain insights from seasoned entrepreneurs and explore opportunities to collaborate with like-minded individuals.\nThis meetup provides a unique chance to learn from the experiences of others, share your challenges and discover innovative solutions to accelerate your journey.\nThis meetup is about more than business it’s about building real connections that last.",
     "v": 1
    },
-   "evt-DAR9UhVvv2O5vMJ": {
-    "expires": 1797744467,
+   "evt-BHWGVdKOFSYjwsX": {
+    "expires": 1797768179,
     "ppi": false,
     "prize_inr": 0,
-    "text": "Bhishmaraj and I ran an AI safety meetup at the EA Summit recently and some really interesting discussions came out of it.\nWe're running a version of that meetup again this Saturday.\nWe'll split into smaller groups based on what people are interested in discussing, with a few rounds of reshuffling.\nSome discussion themes\nOpen vs closed models, misuse vs concentration of power, whether we should pause AI.\nDifferent alignment research agendas, their theories of change and why they might or might not work.\nInterface design and the extent to which our values are downstream of the kind of coupling we have with AI.\n1:00 — Arrivals and coffee",
+    "text": "We're back!\n🚀\nThis time, AI Dev Circle is collaborating with ZopDev to bring together developers, AI engineers, founders, and tech enthusiasts for an exciting afternoon of learning, discussions, and networking.\nAI is moving beyond traditional chat interfaces.\nFrom conversational voice agents and autonomous systems to multimodal applications and intelligent workflows, we're witnessing a fundamental shift in how we build and interact with technology.\nBut what does it actually take to build these next-generation AI experiences?\nWhat are the engineering challenges, emerging technologies, and opportunities shaping this space?\nDelicious food and refreshments!\n📍 Venue: ZopDev Office, Bengaluru",
     "v": 1
    },
    "evt-EGIBFPe5fclq1Py": {
@@ -538,6 +538,13 @@
     "text": "We're partnering with Proximal to bring together Bangalore's builders and researchers in data and RL under one roof.\nThis industry runs on network effects, yet most of us have been building in silos.\nWe hope this event is a starting point for closing that gap.\nWho should come\nPeople building RL environments, creating training data or evals, researching in the space, or starting a company around it.\nSchedule\n4:00 pm Intros\n4:15 pm Lightning talks from founders and researchers\n5:15 pm Networking, drinks and snacks\nVenue partner: Together.fund",
     "v": 1
    },
+   "evt-fEdSIIgQNy6fqWB": {
+    "expires": 1797770666,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "POSTPONED: The December 14 session is not going ahead.\nThe new date, time and room will be announced once confirmed.\nThe problem stays secret until the live reveal.\nOnce the clock starts, you’ll have 60 minutes to code and test your solution.\nJoin the OpenAI Student Collective and Hack Club for ByteBound, a hands-on AI and coding event for students.\nWhat to expect\nExplore OpenAI tools through practical coding examples.\nFind out what you’ll be building when the hosts reveal the theme and explain the rules.\nAsk questions before the timer starts.\nPut your ideas to the test in a 60-minute coding challenge.",
+    "v": 1
+   },
    "evt-gFAaW5kAMXhtQo8": {
     "expires": 1797721378,
     "ppi": false,
@@ -564,13 +571,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "eChai Ventures is hosting the next Bengaluru Startup Meetup featuring a candid panel conversation with founders and operators building from the ground up.\nThe conversation will explore early wins, go-to-market challenges, team building, fundraising, and what it really takes to grow a startup in today's ecosystem.\nBeyond the panel, the meetup is a chance to meet fellow founders, operators, and startup folks over good conversations.\nShare what you are building, swap notes, and make a few new connections along the way.\nMore details: https://echai.ventures/events/bengaluru-startup-meetup-koramangala-edition-dec-19-2026",
-    "v": 1
-   },
-   "evt-i8lNtl7RHcQRAa9": {
-    "expires": 1797694599,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Grok Bot is coming to Bengaluru.\nWhat to expect:\nGrok Bot demos from the community.\nHow SpaceXSI uses Grok Bot internally.\nMeet the team, builders and ambassadors\nFood, Swags, Vibe & Networking\nAccess to exclusive Bengaluru SpaceXSI Community\n🎤 Want to present?\nGot a cool way you use Grok Bot at work or in life?\nWe'd love to have you share with our audience.\nReach out to me on X\nhttps://x.com/TheSuranaverse\n📅 Saturday, 27th December 2026 | ⏰ 5:00 PM to 8:00 PM IST\n📍 Bangalore (shared upon approval)\nSpots are limited and registrations are approval-based, so apply early.\nSee you there!\n🚀",
     "v": 1
    },
    "evt-iDUfsWBIsJjZ93J": {
@@ -608,11 +608,11 @@
     "text": "",
     "v": 1
    },
-   "evt-lnArf4IsnCQ4OhX": {
-    "expires": 1797730210,
+   "evt-mWwYkHDGEcsB8oh": {
+    "expires": 1797774831,
     "ppi": false,
     "prize_inr": 0,
-    "text": "What happens when a caller interrupts your AI agent halfway through a sentence, changes their mind, or gives an answer it didn’t expect?\nJoin WeMakeDevs and Bolna AI for a hands-on meetup in Bellandur.\nWe’ll start with a live call, listen for where it goes off track, and tweak the agent to see what works better.\nThen it’s your turn to build.\nYou’ll team up and use Bolna to build a voice agent for an everyday task, like rescheduling an appointment or checking on an order.\nOnce it’s ready, swap agents with another team and try a caller scenario they haven’t rehearsed.\nYou’ll have time to make a fix and run the call again.\nFood is on us, and we’ll have some swag for you to take home.\n10:30 to 3:00 PM · Team Building Challenge, food served at 1:00 PM IST\nCapacity at the Bolna AI office is limited, so please RSVP only if you plan to attend in person.",
+    "text": "The Next Beat: Music in the Age of AI\nAI is changing music.\nBut where is it actually taking the industry?\nFrom streaming and social platforms to generative AI, the music industry has gone through profound shifts over the past 15 years.\nSome changes have transformed the dominant way the industry works.\nOthers have opened up entirely new possibilities.\nIn this interactive session, we’ll step back from the latest AI headlines and look at the larger patterns of change shaping music and audio.\nTogether, we’ll trace major disruptions and inflection points from the past 15 years, unpack the forces that have driven these shifts, and look at the trends and signals emerging today.",
     "v": 1
    },
    "evt-mqTvxhe6rF4iYsT": {
@@ -1414,7 +1414,7 @@
    "1861730": {
     "rounds": "Online Round (online) → Grand Finale (in person)",
     "screen": true,
-    "u": "2026-12-16T00:42:22+05:30",
+    "u": "2026-12-19T15:36:55+05:30",
     "version": 1
    },
    "1862660": {
@@ -1967,7 +1967,8 @@
    "tier": "HIGH",
    "title": "SKYVEX'27",
    "topics": [
-    "AI & Agents"
+    "AI & Agents",
+    "Climate & Health"
    ],
    "url": "https://skyvex.devfolio.co/"
   },
@@ -5425,50 +5426,6 @@
    ],
    "url": "https://luma.com/c806yv12"
   },
-  "luma:evt-84bNqiQo26X8F3B": {
-   "alerted": false,
-   "category": "Hackathons",
-   "end": "2026-12-12T10:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-05",
-   "host": "Magicball",
-   "kind": "",
-   "last_seen": "2026-12-11",
-   "listing_ids": [
-    "luma:evt-84bNqiQo26X8F3B"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "1st Sector"
-   },
-   "org": "Magicball, Vikram Bhandari, Vedant Vyawahare, Kalpesh Bhalekar",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-12T09:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Cut Your Cloud Bill with an Agent: Prove Every Saving Before You Merge It | Hack Hour by Scoutflo",
-   "topics": [
-    "AI & Agents",
-    "Cloud & DevOps"
-   ],
-   "url": "https://luma.com/MBsummit-scoutflo"
-  },
   "luma:evt-8hRNOLtv3XqKsp3": {
    "alerted": false,
    "category": "Other events",
@@ -5559,49 +5516,6 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/14pn1orq"
-  },
-  "luma:evt-940gR5OIlYl5B78": {
-   "alerted": false,
-   "category": "Hackathons",
-   "end": "2026-12-12T10:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-05",
-   "host": "Magicball",
-   "kind": "",
-   "last_seen": "2026-12-09",
-   "listing_ids": [
-    "luma:evt-940gR5OIlYl5B78"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "1st Sector"
-   },
-   "org": "Magicball, Vikram Bhandari, Kamal",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-12T09:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Review the Proof, Not the Diff: Trust the Code Your Agent Ships | Hack Hour by Quire",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/MBsummit-quire"
   },
   "luma:evt-9RPZiN1UIik4NR1": {
    "alerted": false,
@@ -5823,6 +5737,50 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/8cmdbayo"
+  },
+  "luma:evt-BHWGVdKOFSYjwsX": {
+   "alerted": false,
+   "category": "Other events",
+   "end": "2027-01-09T12:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "both",
+   "host": "AI Dev Circle",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "luma:evt-BHWGVdKOFSYjwsX"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Vanganahalli"
+   },
+   "org": "AI Dev Circle, Pritesh, Tapas Adhikary, AI Dev Circle Meetup",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-01-09T08:30:00+00:00",
+   "summary": "We're back! 🚀 This time, AI Dev Circle is collaborating with ZopDev to bring together developers, AI engineers, founders, and tech enthusiasts for an exciting afternoon of learning, discussions, and networking. AI is moving beyond traditional chat interfaces. From…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Building the Next Generation of AI Experiences | AI Dev Circle × Zop Dev",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/y8l4yera"
   },
   "luma:evt-CccSSvXi9NElQWT": {
    "alerted": false,
@@ -6179,49 +6137,6 @@
    "title": "building inside YC - hosted by antimattr [YC F26]",
    "topics": [],
    "url": "https://luma.com/sq8pgj9o"
-  },
-  "luma:evt-EIcpPs9wHEDkNCh": {
-   "alerted": false,
-   "category": "Hackathons",
-   "end": "2026-12-12T10:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-08",
-   "host": "Magicball",
-   "kind": "",
-   "last_seen": "2026-12-12",
-   "listing_ids": [
-    "luma:evt-EIcpPs9wHEDkNCh"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "1st Sector"
-   },
-   "org": "Magicball, Vikram Bhandari, Nivedit Jain, Niki Agarwal, Siddartha A Y",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-12T09:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "The Harness Engineering Challenge: Fix the Agent, Not the Model | Hack Hour by Failproof AI",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/MBsummit-failproof"
   },
   "luma:evt-EgYLlXFwjQDjmAp": {
    "alerted": false,
@@ -6854,47 +6769,6 @@
    ],
    "url": "https://luma.com/lae7gzfc"
   },
-  "luma:evt-PUSVEZyYzuyFtEA": {
-   "alerted": false,
-   "category": "Hackathons",
-   "end": "2026-12-12T10:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-11-30",
-   "host": "Magicball",
-   "kind": "",
-   "last_seen": "2026-12-12",
-   "listing_ids": [
-    "luma:evt-PUSVEZyYzuyFtEA"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "1st Sector"
-   },
-   "org": "Magicball, Vikram Bhandari, Hari, Subramania Raja, Hemalatha Madeswaran",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-12T09:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Build a software factory that one-shots a CRM | Hack Hour by Observal",
-   "topics": [],
-   "url": "https://luma.com/MBsummit-observal"
-  },
   "luma:evt-Pqebmc8HxoDtQ6j": {
    "alerted": false,
    "category": "Big-tech & networking",
@@ -7119,49 +6993,6 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/ywzs3j4p"
-  },
-  "luma:evt-SInu6KcUtjj0EdY": {
-   "alerted": false,
-   "category": "Hackathons",
-   "end": "2026-12-12T10:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-11",
-   "host": "Magicball",
-   "kind": "",
-   "last_seen": "2026-12-12",
-   "listing_ids": [
-    "luma:evt-SInu6KcUtjj0EdY"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "1st Sector"
-   },
-   "org": "Magicball, Vikram Bhandari, Chaitanya Giri",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-12T09:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Build your own office of AI coworkers | Hack Hour by Munder Difflin",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/MBsummit-munderdifflin"
   },
   "luma:evt-SmGx21WfvxGHeOe": {
    "alerted": false,
@@ -8026,47 +7857,6 @@
    ],
    "url": "https://luma.com/uwszaqi8"
   },
-  "luma:evt-eLzFgtld6CSftD9": {
-   "alerted": false,
-   "category": "Hackathons",
-   "end": "2026-12-12T10:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-11-29",
-   "host": "Magicball",
-   "kind": "",
-   "last_seen": "2026-12-12",
-   "listing_ids": [
-    "luma:evt-eLzFgtld6CSftD9"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "1st Sector"
-   },
-   "org": "Magicball, Vikram Bhandari, Aditi Bhatnagar",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-12T09:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Find the zero-day exploitable vulnerabilities hiding in your tech stack | Hack Hour by Kira",
-   "topics": [],
-   "url": "https://luma.com/MBsummit-kira"
-  },
   "luma:evt-eqSRJVrdcqalsje": {
    "alerted": false,
    "category": "Other events",
@@ -8112,13 +7902,15 @@
   "luma:evt-fEdSIIgQNy6fqWB": {
    "alerted": false,
    "category": "Other events",
-   "end": "2026-12-17T11:30:00+00:00",
+   "end": "2027-01-11T11:30:00+00:00",
+   "fee": "",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-13",
+   "food_drink": "",
    "host": "OpenAI Student Collective at Alliance University",
    "kind": "",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-19",
    "listing_ids": [
     "luma:evt-fEdSIIgQNy6fqWB"
    ],
@@ -8141,8 +7933,8 @@
    "score": 10.0,
    "sold_out": true,
    "source": "luma",
-   "start": "2026-12-17T08:30:00+00:00",
-   "summary": "",
+   "start": "2027-01-11T08:30:00+00:00",
+   "summary": "POSTPONED: The December 14 session is not going ahead. The new date, time and room will be announced once confirmed. The problem stays secret until the live reveal. Once the clock starts, you’ll have 60 minutes to code and test your solution. Join the OpenAI Student Collective…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -8500,49 +8292,6 @@
    "title": "Crossroads - BengalURU",
    "topics": [],
    "url": "https://luma.com/y2e7yxdx"
-  },
-  "luma:evt-jMovnoVFnZPxk59": {
-   "alerted": false,
-   "category": "Hackathons",
-   "end": "2026-12-12T10:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-12",
-   "host": "Magicball",
-   "kind": "",
-   "last_seen": "2026-12-12",
-   "listing_ids": [
-    "luma:evt-jMovnoVFnZPxk59"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "1st Sector"
-   },
-   "org": "Magicball, Vikram Bhandari, Shreyansh Chandak, Parth Kashikar",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": false,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-12T09:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Terraform for Agents: Replace One You Pay For With One You Own | Hack Hour by Ren AI",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/MBsummit-ren"
   },
   "luma:evt-jyLBFx8gvzUM6yq": {
    "alerted": false,
@@ -9601,7 +9350,7 @@
    "queued": false,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (8 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20953,14 +20702,13 @@
   "build nova 2 0|2026-12-24": "unstop:1854919",
   "build setu 2026 national prototype ai hackathon|2027-01-08": "unstop:1837448",
   "build setu 2026 national prototype ai hackathon|2027-01-10": "unstop:1837448",
-  "build software factory that one shots crm hack hour by observal|2026-12-12": "luma:evt-PUSVEZyYzuyFtEA",
   "build your bharat|2027-03-24": "unstop:1853486",
-  "build your own office ai coworkers hack hour by munder difflin|2026-12-12": "luma:evt-SInu6KcUtjj0EdY",
   "build2hire|2027-02-11": "unstop:1846985",
   "builders day out|2026-12-26": "meetup:317809375",
   "builders roundtable s1 e1|2027-01-09": "luma:evt-gsTVdB8K30FPHFd",
   "buildfest 2026 national student hackathon|2026-12-28": "unstop:1814814",
   "building inside yc hosted by antimattr yc f26|2026-12-19": "luma:evt-EGIBFPe5fclq1Py",
+  "building next generation ai experiences ai dev circle zop dev|2027-01-09": "luma:evt-BHWGVdKOFSYjwsX",
   "buildoff 2026 autonomous garbage collecting robot challenge|2026-12-29": "unstop:1869836",
   "buildwithbold india 2026 national hackathon|2027-01-07": "unstop:1832178",
   "buildwithprompts hackathon|2027-01-27": "unstop:1870113",
@@ -21045,7 +20793,6 @@
   "css battle|2027-03-01": "unstop:1802090",
   "ctf capture flag|2027-01-06": "unstop:1782683",
   "curiosity build lasercube build jam|2026-12-24": "meetup:317873312",
-  "cut your cloud bill agent prove every saving before you merge it hack hour by scoutflo|2026-12-12": "luma:evt-84bNqiQo26X8F3B",
   "cyber chaupal 4th edition|2026-12-18": "luma:evt-7LwqRejlgYjumBz",
   "cyber cypher 6 0|2027-02-28": "unstop:1860418",
   "cyber security workshop|2026-12-20": "hackbriven:cyber-security-workshop7c7cf445",
@@ -21088,7 +20835,6 @@
   "finance next hackathon 2026|2027-01-30": "unstop:1827472",
   "find cofounder help or join tech startup|2027-01-08": "meetup:317827946",
   "find every exposure fix it keep it fixed hack hour by bugb|2026-12-12": "luma:evt-G2gsuDFtohU56cO",
-  "find zero day exploitable vulnerabilities hiding your tech stack hack hour by kira|2026-12-12": "luma:evt-eLzFgtld6CSftD9",
   "first orbit build using kepler|2026-12-29": "unstop:1856637",
   "flutter hackathon 2 0|2026-12-20": "meetup:317646252",
   "forge 2027 dec|2026-12-14": "hackerearth:forge-2027-2",
@@ -21158,7 +20904,6 @@
   "hackz 26|2027-01-30": "unstop:1776729",
   "hands on workshop agentic development build ai agents|2026-12-14": "meetup:317618283",
   "hands on workshop on evaluating llm apps rag agents|2027-01-09": "meetup:317820228",
-  "harness engineering challenge fix agent not model hack hour by failproof ai|2026-12-12": "luma:evt-EIcpPs9wHEDkNCh",
   "health ai field building meetup 1|2026-12-12": "luma:evt-GlWfbHy8VIlG0UD",
   "hirist techground|2026-12-19": "luma:evt-7B0GrEt5MRcrJgh",
   "ideathon futurex innovating global challenges|2026-12-19": "unstop:1803074",
@@ -21258,6 +21003,7 @@
   "podcast riten founder fueler|2026-12-14": "luma:evt-ZFKdcmDWYLfxOcw",
   "postponed bytebound ai mystery coding challenge|2026-12-15": "luma:evt-fEdSIIgQNy6fqWB",
   "postponed bytebound ai mystery coding challenge|2026-12-17": "luma:evt-fEdSIIgQNy6fqWB",
+  "postponed bytebound ai mystery coding challenge|2027-01-11": "luma:evt-fEdSIIgQNy6fqWB",
   "product mixer 4 product reactor|2026-12-05": "luma:evt-1J5sVzP9ZLKuQ0C",
   "product mixer 4 product reactor|2027-02-06": "luma:evt-1J5sVzP9ZLKuQ0C",
   "product showcase day project shipyard season 4|2026-12-13": "luma:evt-GunIJJyAsomXZO4",
@@ -21282,7 +21028,6 @@
   "react meetup 111|2027-01-30": "devevents:react-meetup-111-317858357",
   "reality check pitch your idea to 10 real people d2c edition|2027-01-09": "luma:evt-m5FQuTffDaTSU3h",
   "reality check pitch your idea to 10 real people|2027-01-02": "luma:evt-WNaCXtmZP2RjrCR",
-  "review proof not diff trust code your agent ships hack hour by quire|2026-12-12": "luma:evt-940gR5OIlYl5B78",
   "road safety hackathon 2027|2026-12-20": "unstop:1849206",
   "roar rise agentic retail|2026-12-16": "luma:evt-iFTAlG2e9XENn6j",
   "robotic colloquium 2|2026-12-17": "luma:evt-DmHNoB257GXDAxE",
@@ -21337,7 +21082,6 @@
   "tech talks drinks monty anna widenius|2027-01-07": "luma:evt-CpUgTJAiUuVOpEl",
   "techfiesta 27|2027-02-21": "unstop:1842625",
   "teens ai global challenge 2027|2026-11-15": "devpost:31905",
-  "terraform agents replace one you pay one you own hack hour by ren ai|2026-12-12": "luma:evt-jMovnoVFnZPxk59",
   "testing safety open models trace refusal behaviour measure model responses strengthen safeguards|2027-01-15": "hasgeek:fifthelephant/ai-and-safety-workshop",
   "thincovation 2026|2026-12-15": "unstop:1821962",
   "thunder code season 01|2026-12-11": "devfolio:thunder-code-season",
@@ -21401,10 +21145,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-19T10:01:41+00:00",
-  "last_usable": "2026-12-19T10:01:41+00:00",
+  "last_attempt": "2026-12-19T10:31:35+00:00",
+  "last_usable": "2026-12-19T10:31:35+00:00",
   "polls": [
-   "2026-12-11T10:14:20+00:00",
    "2026-12-11T19:59:51+00:00",
    "2026-12-12T03:27:21+00:00",
    "2026-12-12T18:48:48+00:00",
@@ -21547,87 +21290,88 @@
    "2026-12-19T08:31:31+00:00",
    "2026-12-19T09:01:55+00:00",
    "2026-12-19T09:31:47+00:00",
-   "2026-12-19T10:01:41+00:00"
+   "2026-12-19T10:01:41+00:00",
+   "2026-12-19T10:31:35+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-19T10:01:41+00:00",
+    "last_usable": "2026-12-19T10:31:35+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-19T10:01:41+00:00",
+    "last_usable": "2026-12-19T10:31:35+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-19T10:01:41+00:00",
+    "last_usable": "2026-12-19T10:31:35+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 10,
-    "last_usable": "2026-12-19T10:01:41+00:00",
+    "last_usable": "2026-12-19T10:31:35+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-19T10:01:41+00:00",
+    "last_usable": "2026-12-19T10:31:35+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 5,
-    "last_usable": "2026-12-19T10:01:41+00:00",
+    "last_usable": "2026-12-19T10:31:35+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-19T10:01:41+00:00",
+    "last_usable": "2026-12-19T10:31:35+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-19T10:01:41+00:00",
+    "last_usable": "2026-12-19T10:31:35+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-19T10:01:41+00:00",
+    "last_usable": "2026-12-19T10:31:35+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-19T10:01:41+00:00",
+    "last_usable": "2026-12-19T10:31:35+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-19T10:01:41+00:00",
+    "last_usable": "2026-12-19T10:31:35+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 21,
-    "last_usable": "2026-12-19T10:01:41+00:00",
+    "last_usable": "2026-12-19T10:31:35+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-19T10:01:41+00:00",
+    "last_usable": "2026-12-19T10:31:35+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-19T10:01:41+00:00",
+    "last_usable": "2026-12-19T10:31:35+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-19T10:01:41+00:00",
+    "last_usable": "2026-12-19T10:31:35+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-19T10:01:41+00:00",
+    "last_usable": "2026-12-19T10:31:35+00:00",
     "outcome": "complete"
    }
   },
@@ -22543,6 +22287,45 @@
    ],
    "url": "https://luma.com/bhive-9a07"
   },
+  "luma:evt-84bNqiQo26X8F3B": {
+   "category": "Hackathons",
+   "end": "2026-12-12T10:30:00+00:00",
+   "first_seen": "2026-12-05",
+   "host": "Magicball",
+   "kind": "",
+   "last_seen": "2026-12-11",
+   "listing_ids": [
+    "luma:evt-84bNqiQo26X8F3B"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "1st Sector"
+   },
+   "org": "Magicball, Vikram Bhandari, Vedant Vyawahare, Kalpesh Bhalekar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "luma",
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Cut Your Cloud Bill with an Agent: Prove Every Saving Before You Merge It | Hack Hour by Scoutflo",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps"
+   ],
+   "url": "https://luma.com/MBsummit-scoutflo"
+  },
   "luma:evt-8X28BWtmOZh1eCB": {
    "category": "Other events",
    "end": "2026-12-05T12:30:00+00:00",
@@ -22580,6 +22363,44 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/workato-airo-blr"
+  },
+  "luma:evt-940gR5OIlYl5B78": {
+   "category": "Hackathons",
+   "end": "2026-12-12T10:30:00+00:00",
+   "first_seen": "2026-12-05",
+   "host": "Magicball",
+   "kind": "",
+   "last_seen": "2026-12-09",
+   "listing_ids": [
+    "luma:evt-940gR5OIlYl5B78"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "1st Sector"
+   },
+   "org": "Magicball, Vikram Bhandari, Kamal",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "luma",
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Review the Proof, Not the Diff: Trust the Code Your Agent Ships | Hack Hour by Quire",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/MBsummit-quire"
   },
   "luma:evt-9zW743D6VNcSYrQ": {
    "end": "2026-12-02T15:00:00+00:00",
@@ -22827,6 +22648,44 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/t2w02t41"
+  },
+  "luma:evt-EIcpPs9wHEDkNCh": {
+   "category": "Hackathons",
+   "end": "2026-12-12T10:30:00+00:00",
+   "first_seen": "2026-12-08",
+   "host": "Magicball",
+   "kind": "",
+   "last_seen": "2026-12-12",
+   "listing_ids": [
+    "luma:evt-EIcpPs9wHEDkNCh"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "1st Sector"
+   },
+   "org": "Magicball, Vikram Bhandari, Nivedit Jain, Niki Agarwal, Siddartha A Y",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "luma",
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "The Harness Engineering Challenge: Fix the Agent, Not the Model | Hack Hour by Failproof AI",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/MBsummit-failproof"
   },
   "luma:evt-FtoWHl3c1KhnjEQ": {
    "category": "Other events",
@@ -23100,6 +22959,42 @@
    "title": "Future of Data - Bangalore",
    "url": "https://luma.com/puppyg-rz8o"
   },
+  "luma:evt-PUSVEZyYzuyFtEA": {
+   "category": "Hackathons",
+   "end": "2026-12-12T10:30:00+00:00",
+   "first_seen": "2026-11-30",
+   "host": "Magicball",
+   "kind": "",
+   "last_seen": "2026-12-12",
+   "listing_ids": [
+    "luma:evt-PUSVEZyYzuyFtEA"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "1st Sector"
+   },
+   "org": "Magicball, Vikram Bhandari, Hari, Subramania Raja, Hemalatha Madeswaran",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "luma",
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Build a software factory that one-shots a CRM | Hack Hour by Observal",
+   "topics": [],
+   "url": "https://luma.com/MBsummit-observal"
+  },
   "luma:evt-QbFYhUXXU2YEvXj": {
    "category": "Other events",
    "end": "2026-12-05T07:30:00+00:00",
@@ -23210,6 +23105,44 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/bptsx8u2"
+  },
+  "luma:evt-SInu6KcUtjj0EdY": {
+   "category": "Hackathons",
+   "end": "2026-12-12T10:30:00+00:00",
+   "first_seen": "2026-12-11",
+   "host": "Magicball",
+   "kind": "",
+   "last_seen": "2026-12-12",
+   "listing_ids": [
+    "luma:evt-SInu6KcUtjj0EdY"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "1st Sector"
+   },
+   "org": "Magicball, Vikram Bhandari, Chaitanya Giri",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "luma",
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Build your own office of AI coworkers | Hack Hour by Munder Difflin",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/MBsummit-munderdifflin"
   },
   "luma:evt-U7GTbfJZwAdOiQO": {
    "end": "2026-11-28T11:30:00+00:00",
@@ -23370,6 +23303,42 @@
    ],
    "url": "https://luma.com/svr6zk1u"
   },
+  "luma:evt-eLzFgtld6CSftD9": {
+   "category": "Hackathons",
+   "end": "2026-12-12T10:30:00+00:00",
+   "first_seen": "2026-11-29",
+   "host": "Magicball",
+   "kind": "",
+   "last_seen": "2026-12-12",
+   "listing_ids": [
+    "luma:evt-eLzFgtld6CSftD9"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "1st Sector"
+   },
+   "org": "Magicball, Vikram Bhandari, Aditi Bhatnagar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "luma",
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Find the zero-day exploitable vulnerabilities hiding in your tech stack | Hack Hour by Kira",
+   "topics": [],
+   "url": "https://luma.com/MBsummit-kira"
+  },
   "luma:evt-h09lGbsuy9cv9BQ": {
    "category": "Hackathons",
    "end": "2026-12-12T07:30:00+00:00",
@@ -23521,6 +23490,44 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/0zsz1v3c"
+  },
+  "luma:evt-jMovnoVFnZPxk59": {
+   "category": "Hackathons",
+   "end": "2026-12-12T10:30:00+00:00",
+   "first_seen": "2026-12-12",
+   "host": "Magicball",
+   "kind": "",
+   "last_seen": "2026-12-12",
+   "listing_ids": [
+    "luma:evt-jMovnoVFnZPxk59"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "1st Sector"
+   },
+   "org": "Magicball, Vikram Bhandari, Shreyansh Chandak, Parth Kashikar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "luma",
+   "start": "2026-12-12T09:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Terraform for Agents: Replace One You Pay For With One You Own | Hack Hour by Ren AI",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/MBsummit-ren"
   },
   "luma:evt-jSMIvP682AaW2mD": {
    "category": "Hackathons",
@@ -26721,6 +26728,21 @@
    "when": "2027-01-09T06:30:00+00:00",
    "when_label": "Sat 9 Jan · 12:00 IST",
    "where": "Sherlock.sh India HQ, Bengaluru"
+  },
+  {
+   "category": "Other events",
+   "id": "luma:evt-BHWGVdKOFSYjwsX",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "Building the Next Generation of AI Experiences | AI Dev Circle × Zop Dev",
+   "url": "https://luma.com/y8l4yera",
+   "when": "2027-01-09T08:30:00+00:00",
+   "when_label": "Sat 9 Jan · 14:00 IST",
+   "where": "Vanganahalli, Bengaluru"
   }
  ],
  "reminders": {},
