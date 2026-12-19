@@ -8689,7 +8689,7 @@
    "where": "Yahoo!, Bangalore"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Office visits",
    "city": "Bengaluru",
@@ -8714,7 +8714,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 130.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -23400,7 +23400,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T09:31:47+00:00",
+ "last_usable": "2026-12-19T10:01:41+00:00",
  "stats": {
   "active_events": 274,
   "avg_prize_inr": 372785,
