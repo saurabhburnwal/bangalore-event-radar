@@ -38,7 +38,7 @@
    "coderave-2": {
     "city": "",
     "desc": "CODE • COLLABORATE • INNOVATE - The SLIET Annual Hackathon. # CODERAVE 2.0 ## National-Level Hybrid Hackathon **Organized by Internwell SLIET Club** **Venue:** Sant Longowal Institute of Engineering and Technology (SLIET), Longowal, Punjab **Mode:** Hybrid — Online (All India) + Offline (SLIET Campus) ### About the Hackathon Coderave 2.0 is a national-level hybrid hackathon designed to bring together innovative minds, passionate developers, designers, and problem-solvers to transform ideas into impactful technology solutions. Organized by Internwell SLIET Club, this edition offers students an opportunity to demonstrate their creativity, technical expertise, teamwork, and problem-solving abilities through a competitive, time-bound development experience. The hackathon welcomes teams from colleges and universities across India through its online participation track, while SLIET students can participate in the offline campus track. Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. Whether you are interested in web development, app de",
-    "expires": 1797649297,
+    "expires": 1797672678,
     "location": "",
     "prize_inr": 0,
     "rounds": "Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. - A maximum of 20 teams(not confirm) will be shortlisted nationally for the online track. - Shortlisted teams will pitch their PPT to the judges through an online meeting platform or offline. - Shortlisted teams will present their PPT in person on campus on 13 February. - Teams will develop and ",
@@ -1510,30 +1510,25 @@
   }
  },
  "digest_delivery": {
-  "day": "2026-12-18",
+  "day": "2026-12-19",
   "keys": [
-   "closing:devpost:32133",
-   "closing:devpost:32134",
+   "closing:devfolio:chain-forge",
+   "closing:devpost:32132",
    "closing:devpost:32161",
    "closing:devpost:32218",
    "closing:devpost:32261",
-   "closing:devpost:32265",
-   "closing:devpost:32318",
    "closing:hackbriven:cyber-security-workshop7c7cf445",
    "closing:unstop:1786652",
    "closing:unstop:1820715",
    "closing:unstop:1820870",
    "closing:unstop:1821495",
    "closing:unstop:1823604",
-   "closing:unstop:1829674",
-   "closing:unstop:1842625",
-   "closing:unstop:1844651",
    "closing:unstop:1845929",
-   "closing:unstop:1847086",
    "closing:unstop:1847407",
    "closing:unstop:1849206",
    "closing:unstop:1849209",
-   "closing:unstop:1851398",
+   "closing:unstop:1850229",
+   "closing:unstop:1850693",
    "closing:unstop:1860794",
    "closing:unstop:1861107",
    "closing:unstop:1861419",
@@ -1545,7 +1540,7 @@
    "office:meetup:316324557",
    "office:meetup:317302507",
    "office:meetup:317653072",
-   "office:unstop:1844651"
+   "office:meetup:317809375"
   ]
  },
  "events": {
@@ -6213,7 +6208,7 @@
     "mode": "offline",
     "venue": "Srirampuram"
    },
-   "org": "Sridipto Ghosh, Sirsho Chakraborty",
+   "org": "Sridipto Ghosh, Sirsho Chakraborty, Phalgun Chidanand",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -6561,7 +6556,7 @@
     "mode": "offline",
     "venue": "Urban Vault 1515 - Coworking Space in HSR Layout"
    },
-   "missing_checked": "2026-12-18T21:01:40.827654+00:00",
+   "missing_checked": "2026-12-19T03:31:28.095045+00:00",
    "org": "BrowserStack Software Testing and QA Meetup Calendar",
    "perks": "",
    "ppi": false,
@@ -7812,7 +7807,7 @@
     "mode": "offline",
     "venue": "CMS Business School"
    },
-   "missing_checked": "2026-12-18T21:01:40.827654+00:00",
+   "missing_checked": "2026-12-19T03:31:28.095045+00:00",
    "queued": true,
    "reg_deadline": null,
    "source": "luma",
@@ -7845,7 +7840,7 @@
     "mode": "offline",
     "venue": "1st Block Koramangala"
    },
-   "missing_checked": "2026-12-18T21:01:40.827654+00:00",
+   "missing_checked": "2026-12-19T03:31:28.095045+00:00",
    "org": "Tech Coach Circle, Tech Coach Circle, Vivek Ganesan, Kiran Kashyap, Kamal Raj Sekar",
    "perks": "",
    "ppi": false,
@@ -7984,7 +7979,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (15 spots left)"
+    "filling fast (18 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9751,7 +9746,7 @@
    "queued": false,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (15 spots left)"
+    "filling fast (14 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -10166,7 +10161,7 @@
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
-   "queued": true,
+   "queued": false,
    "reasons": [
     "online tech event"
    ],
@@ -11622,7 +11617,7 @@
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
-   "queued": true,
+   "queued": false,
    "reasons": [
     "online tech event"
    ],
@@ -11858,7 +11853,7 @@
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
-   "queued": true,
+   "queued": false,
    "reasons": [
     "online tech event"
    ],
@@ -21740,8 +21735,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-19T03:01:33+00:00",
-  "last_usable": "2026-12-19T03:01:33+00:00",
+  "last_attempt": "2026-12-19T03:31:28+00:00",
+  "last_usable": "2026-12-19T03:31:28+00:00",
   "polls": [
    "2026-12-11T10:14:20+00:00",
    "2026-12-11T19:59:51+00:00",
@@ -21871,94 +21866,95 @@
    "2026-12-19T01:31:31+00:00",
    "2026-12-19T02:01:45+00:00",
    "2026-12-19T02:31:24+00:00",
-   "2026-12-19T03:01:33+00:00"
+   "2026-12-19T03:01:33+00:00",
+   "2026-12-19T03:31:28+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-19T03:01:33+00:00",
+    "last_usable": "2026-12-19T03:31:28+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-19T03:01:33+00:00",
+    "last_usable": "2026-12-19T03:31:28+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-19T03:01:33+00:00",
+    "last_usable": "2026-12-19T03:31:28+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-19T03:01:33+00:00",
+    "last_usable": "2026-12-19T03:31:28+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-19T03:01:33+00:00",
+    "last_usable": "2026-12-19T03:31:28+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-19T03:01:33+00:00",
+    "last_usable": "2026-12-19T03:31:28+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-19T03:01:33+00:00",
+    "last_usable": "2026-12-19T03:31:28+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-19T03:01:33+00:00",
+    "last_usable": "2026-12-19T03:31:28+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-19T03:01:33+00:00",
+    "last_usable": "2026-12-19T03:31:28+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-19T03:01:33+00:00",
+    "last_usable": "2026-12-19T03:31:28+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-19T03:01:33+00:00",
+    "last_usable": "2026-12-19T03:31:28+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 19,
-    "last_usable": "2026-12-19T03:01:33+00:00",
+    "events": 20,
+    "last_usable": "2026-12-19T03:31:28+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-19T03:01:33+00:00",
+    "last_usable": "2026-12-19T03:31:28+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-19T03:01:33+00:00",
+    "last_usable": "2026-12-19T03:31:28+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-19T03:01:33+00:00",
+    "last_usable": "2026-12-19T03:31:28+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-19T03:01:33+00:00",
+    "last_usable": "2026-12-19T03:31:28+00:00",
     "outcome": "complete"
    }
   },
   "started_at": "2026-11-25T12:52:05+00:00"
  },
  "initialized": true,
- "last_digest_day": "2026-12-18",
+ "last_digest_day": "2026-12-19",
  "past": {
   "devfolio:promptwaves": {
    "category": "Online events",
@@ -26359,378 +26355,7 @@
    "url": "https://unstop.com/hackathons/code-club-online-assessment-for-first-year-students-mkssss-cummins-college-of-engineering-for-women-ccoew-pun-1852459"
   }
  },
- "queue": [
-  {
-   "category": "Online events",
-   "id": "meetup:317736305",
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "API to Agent: Turn Your Product's API into an MCP Server",
-   "url": "https://www.meetup.com/neural-models-agent-builders-community-nmabc/events/317736305/",
-   "when": "2026-12-19T13:00:00+05:30",
-   "when_label": "Sat 19 Dec · 13:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "meetup:317797714",
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "AWS & AI: Your First Step as a Student Builder 🚀",
-   "url": "https://www.meetup.com/aws-sbg-at-modern-inst-of-technology-and-research-centre/events/317797714/",
-   "when": "2026-12-24T18:00:00+05:30",
-   "when_label": "Thu 24 Dec · 18:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "meetup:317367143",
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "AI-DLC in practice",
-   "url": "https://www.meetup.com/awsaimlindia/events/317367143/",
-   "when": "2026-12-18T19:00:00+05:30",
-   "when_label": "Fri 18 Dec · 19:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Big-tech & networking",
-   "id": "luma:evt-AQCAaP3FSVGjUGI",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "Namma Bengaluru Startups Meetup",
-   "url": "https://luma.com/fqb7sfxt",
-   "when": "2026-12-22T12:30:00+00:00",
-   "when_label": "Tue 22 Dec · 18:00 IST",
-   "where": "Kaarya Shared Workspaces, Bengaluru"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1872132",
-   "reasons": [
-    "hackathon",
-    "solo only"
-   ],
-   "reg_deadline": "2026-12-22T13:00:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "MCA - Coding Assessment",
-   "url": "https://unstop.com/hackathons/mca-coding-assessment-aditya-university-1872132",
-   "when": "2026-12-22T13:00:00+05:30",
-   "when_label": "apply by Tue 22 Dec · 13:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "meetup:317800884",
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "Bitshala Reading Club",
-   "url": "https://www.meetup.com/bitshala/events/317800884/",
-   "when": "2026-12-18T20:00:00+05:30",
-   "when_label": "Fri 18 Dec · 20:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "meetup:317833552",
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "2026 AI Year-in-Review: Hits & Misses",
-   "url": "https://www.meetup.com/dubaidata/events/317833552/",
-   "when": "2026-12-18T19:00:00+04:00",
-   "when_label": "Fri 18 Dec · 20:30 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Other events",
-   "id": "hasgeek:rootconf/platform-engineering-meet-up-jan-9",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "hasgeek",
-   "title": "Platform Engineering meet-up - January 9: Real systems. Real engineers. Real lessons.",
-   "url": "https://hasgeek.com/rootconf/platform-engineering-meet-up-jan-9/",
-   "when": "2027-01-09T00:00:00+05:30",
-   "when_label": "Sat 9 Jan",
-   "where": "Roku India Private Limited, Roku, Bangalore & Hybrid (hybrid)"
-  },
-  {
-   "category": "Online events",
-   "id": "devfolio:chain-forge",
-   "reasons": [
-    "hackathon",
-    "team 1–4"
-   ],
-   "reg_deadline": "2026-12-19T14:30:00+00:00",
-   "score": 10.0,
-   "source": "devfolio",
-   "title": "Chain Forge",
-   "url": "https://chain-forge.devfolio.co/",
-   "when": "2026-12-18T14:30:00+00:00",
-   "when_label": "Fri 18 Dec · 20:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Other events",
-   "id": "luma:evt-F0vJH9Vsp5qXM9e",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "The Enterprise AI Roundtable : Bengaluru",
-   "url": "https://luma.com/0no5fqod",
-   "when": "2027-01-07T12:30:00+00:00",
-   "when_label": "Thu 7 Jan · 18:00 IST",
-   "where": "Bengaluru"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1871073",
-   "reasons": [
-    "hackathon",
-    "team 1–3"
-   ],
-   "reg_deadline": "2027-01-01T23:45:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "Inner Circle Hack '26",
-   "url": "https://unstop.com/hackathons/inner-circle-hack-26-jaypee-institute-of-information-technology-jiit-noida-1871073",
-   "when": "2027-01-01T23:45:00+05:30",
-   "when_label": "apply by Fri 1 Jan · 23:45 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2",
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-31T18:29:00+00:00",
-   "score": 10.0,
-   "source": "hackerearth",
-   "title": "Full Stack Developer Specialist – Applied AI and Engineering",
-   "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/",
-   "when": "2026-12-23T04:30:00+00:00",
-   "when_label": "Wed 23 Dec · 10:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "hackerearth:google-operations-center-codequest-front-end-developer-specialist",
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-31T18:29:00+00:00",
-   "score": 10.0,
-   "source": "hackerearth",
-   "title": "Developer Specialist (Front-End)",
-   "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/",
-   "when": "2026-12-23T04:30:00+00:00",
-   "when_label": "Wed 23 Dec · 10:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Big-tech & networking",
-   "id": "luma:evt-Mb3t0kbtPg5sZhZ",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "Startup Conclave 2026 - Global Accelerator Vision Summit (GAVS)",
-   "url": "https://luma.com/qvw5kzkx",
-   "when": "2026-12-26T04:30:00+00:00",
-   "when_label": "Sat 26 Dec · 10:00 IST",
-   "where": "Bangalore Palace, Bengaluru"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1870723",
-   "reasons": [
-    "hackathon",
-    "solo only"
-   ],
-   "reg_deadline": "2027-01-04T00:00:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "WEFARO AI Creator Challenge 2027 — Win a Custom Website & Brand Identity",
-   "url": "https://unstop.com/hackathons/wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-identity-wefaro-1870723",
-   "when": "2027-01-10T23:59:00+05:30",
-   "when_label": "apply by Mon 4 Jan · 00:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Other events",
-   "id": "luma:evt-kqwrLObM9sLaC8q",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "Mappls World Builder Night: Build real world apps, games, experiences, solutions",
-   "url": "https://luma.com/hs1ahssl",
-   "when": "2026-12-22T13:00:00+00:00",
-   "when_label": "Tue 22 Dec · 18:30 IST",
-   "where": "Mapmyindia, Bengaluru"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1870928",
-   "reasons": [
-    "hackathon, ₹5,000 prizes",
-    "team 1–5"
-   ],
-   "reg_deadline": "2026-12-26T00:35:29+05:30",
-   "score": 10.2,
-   "source": "unstop",
-   "title": "JoyStix Winter Game Jam",
-   "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
-   "when": "2027-01-03T00:33:00+05:30",
-   "when_label": "apply by Sat 26 Dec · 00:35 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "hackerearth:bharatgen-hackathon-2026",
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-28T18:29:00+00:00",
-   "score": 10.0,
-   "source": "hackerearth",
-   "title": "Patram Innovision Hackathon by BharatGen",
-   "url": "https://www.hackerearth.com/challenges/hackathon/bharatgen-hackathon-2026/",
-   "when": "2026-12-18T14:30:00+00:00",
-   "when_label": "Fri 18 Dec · 20:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "meetup:317272509",
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "MC 10: Data Preparation & Fine Tuning",
-   "url": "https://www.meetup.com/dubaidata/events/317272509/",
-   "when": "2026-12-19T11:00:00+04:00",
-   "when_label": "Sat 19 Dec · 12:30 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "meetup:317670503",
-   "reasons": [
-    "online tech event",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "score": 10.0,
-   "source": "meetup",
-   "title": "A Data Analytics/Engineering Case Study : Business Problems to Signals",
-   "url": "https://www.meetup.com/maharashtra-data-analytics-group-meetup-group/events/317670503/",
-   "when": "2026-12-19T11:00:00+05:30",
-   "when_label": "Sat 19 Dec · 11:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "devpost:32132",
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-20T23:59:00+05:30",
-   "score": 10.0,
-   "source": "devpost",
-   "title": "OVO Hack 48",
-   "url": "https://ovo-hack-48.devpost.com/",
-   "when": "2026-12-18T00:00:00+05:30",
-   "when_label": "Fri 18 Dec",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "meetup:317545431",
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "AI Architecture (Artificial Intillgence Architecture)",
-   "url": "https://www.meetup.com/software-architecture-and-system-design-or-core-design/events/317545431/",
-   "when": "2026-12-19T17:00:00+05:30",
-   "when_label": "Sat 19 Dec · 17:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Other events",
-   "id": "luma:evt-nVcQXFCt3ZO3dVT",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "Modal Bangalore AI Engineering Night",
-   "url": "https://luma.com/modal-bhbu",
-   "when": "2027-01-06T12:30:00+00:00",
-   "when_label": "Wed 6 Jan · 18:00 IST",
-   "where": "Kalyan Nagar, Bengaluru"
-  },
-  {
-   "category": "Online events",
-   "id": "meetup:317827946",
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "Find a Cofounder, Help or Join a Tech Startup",
-   "url": "https://www.meetup.com/bangalore-startup-founder-101/events/317827946/",
-   "when": "2027-01-08T06:30:00+05:30",
-   "when_label": "Fri 8 Jan · 06:30 IST",
-   "where": "Online"
-  }
- ],
+ "queue": [],
  "reminders": {},
  "sources": {
   "devevents": {
