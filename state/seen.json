@@ -13,17 +13,6 @@
     "team_min": 2,
     "v": 2
    },
-   "chain-forge": {
-    "city": "",
-    "desc": "ChainForge is a 24 hours Blockchain Hackathon",
-    "expires": 1797712285,
-    "location": "",
-    "prize_inr": 0,
-    "rounds": "",
-    "team_max": 4,
-    "team_min": 1,
-    "v": 2
-   },
    "chiangmai": {
     "city": "",
     "desc": "ETHChiangmai & Longevity Hackathon 2026 brings together builders from Web3, AI and Longevity in Chiang Mai on December 26–27. Over two days, teams of 1–4 will build real products for real people, from stablecoin payments used by local merchants to tools that help people sleep, move and live better. Total Prize Pool: 10,000 USDT across four tracks PayFi & RWA (3,000 USDT): bring stablecoins and onchain assets into everyday life: payments, crypto cards, merchant acceptance, remittances, real-world assets, and agentic payments. Longevity (3,000 USDT): an open, product-focused track with no Web3 requirement. Build around movement, sleep, biohacking and peptides, including AI health companions. Privacy & Data Sovereignty (3,000 USDT): give people real ownership of their data through ZK, FHE, private identity, health data sovereignty and private AI. Cosmo-Localism (Bonus, 1,000 USDT): build for real users in Southeast Asia. It can be combined with any other track. AI is welcome in every track, and any tech stack is welcome. Whether you’re a developer, designer, researcher or health enthusiast, come build with a global community in one of the world’s favourite cities for digital nomads. h",
@@ -209,6 +198,17 @@
     "rounds": "[Tracks here](https://makeathon9.mlsctiet.com/tracks) Follow our Instagram for all updates: [@mlsc_tiet](https://www.instagram.com/mlsc_tiet/) Round 1 — Online Screening There is no presentation to upload. Shortlisted teams will advance to the on-campus hackathon. Round 2 — On-Campus Hackathon Shortlisted teams will develop a functional prototype from scratch during the hackathon. Final Submission Each team must provide: - A functional prototype with a live demonstration. Judges’ decisions are f",
     "team_max": 4,
     "team_min": 2,
+    "v": 2
+   },
+   "minefesto2k27": {
+    "city": "Kolkata",
+    "desc": "Manifest The Unbuilt # MINEFESTO 2027: Manifest the Unbuilt **MINEFESTO 2027** is a 36-hour, student-led hackathon built for creators, innovators, and problem-solvers who believe every great idea deserves a chance to become reality. More than just a hackathon, **MINEFESTO** is a space where imagination meets technology, bold ideas turn into working prototypes, and passionate minds come together to build something meaningful. Bringing together developers, designers, and tech enthusiasts, MINEFESTO 2027 creates an environment driven by creativity, collaboration, experimentation, and innovation. With four exciting challenge tracks — **AI/ML, Web3, Game Development, and Open Innovation** — participants will explore emerging technologies, tackle real-world challenges, and push the boundaries of what's possible. At MINEFESTO 2027, you will get the opportunity to: - **Collaborate** – Connect with passionate developers, designers, and innovators who share your vision. - **Create** – Turn your ideas into functional prototypes and build solutions that matter. - **Explore** – Experiment with emerging technologies and discover new possibilities across diverse domains. - **Compete** – Put your ",
+    "expires": 1797715876,
+    "location": "Kolkata, West Bengal, India",
+    "prize_inr": 0,
+    "rounds": "The final venue details will be announced soon.",
+    "team_max": 4,
+    "team_min": 1,
     "v": 2
    },
    "peakhacks-2027": {
@@ -550,13 +550,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "Join us for a day of engaging deeply with the current trends and the future of AI.\nWe will have talks, Q&As, presentations, and network sessions for the whole day.\nDate: Jan 16th, 2027, 10 am onwards.\nVenue: Secure AI Hub, Bengaluru (Location shared upon approval).\nTentative day schedule\n10:00-11:00 - Registration + tea/coffee + networking\n11:00-12:00 - Talks session 1 (including Q&As)\n12:00-13:00 - Lunch + networking\n13:00-14:00 - Talks session 2 (including Q&As)\n14:00-15:00 - Open discussion + networking\nAdmission is free of cost.\nSpots are limited and subject to approval.\nWe will prioritize researchers who are giving a talk or presenting their work.",
-    "v": 1
-   },
-   "evt-jftmAzDLV1NKIi6": {
-    "expires": 1797721646,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "A Christmas Open Mic with Rock by the River\n'Tis the season for a little Christmas cheer!\nJoin us at Tapas Reading Cafe for a Christmas-themed evening filled with music, poetry, creativity, and a little festive shopping!\nBring your poems or songs and take the stage, or come along to enjoy performances by others.\nWe'll also have a Christmas Flea Market, where you can browse through unique finds, handmade goodies, and little festive treasures.\nThe evening's main performance will be by Rock by the River, so stick around for some live music!\nWhether you want to perform, explore the flea market, or simply enjoy the show, there's something for everyone.\nVenue: Tapas Reading Cafe, HSR Layout",
     "v": 1
    },
    "evt-jyLBFx8gvzUM6yq": {
@@ -1057,7 +1050,7 @@
    "1825414": {
     "rounds": "Existing Project Showcase & House Allocation (online) → Common Problem Statement Coding Challenge (online) → Offline Grand Finale (in person)",
     "screen": true,
-    "u": "2026-12-18T18:52:37+05:30",
+    "u": "2026-12-19T20:58:16+05:30",
     "version": 1
    },
    "1825823": {
@@ -5918,48 +5911,6 @@
    ],
    "url": "https://luma.com/5yg8s6bx"
   },
-  "luma:evt-E1niRm6Pkz57Qo8": {
-   "alerted": false,
-   "category": "Other events",
-   "end": "2026-12-12T15:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-01",
-   "host": "Bitshala Bitspace Events and Meetups",
-   "kind": "",
-   "last_seen": "2026-12-12",
-   "listing_ids": [
-    "luma:evt-E1niRm6Pkz57Qo8"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Sector 6"
-   },
-   "org": "Bitshala Bitspace Events and Meetups, paperpsych, madkilla, Basanta Goswami, Bitshala Bitspace",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-12T11:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "CyberSwaraj: They Warned Us",
-   "topics": [
-    "Cybersecurity"
-   ],
-   "url": "https://luma.com/b0vusjr0"
-  },
   "luma:evt-EGIBFPe5fclq1Py": {
    "alerted": false,
    "category": "Other events",
@@ -9891,7 +9842,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -14772,49 +14723,6 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/interactup-nexus-national-hackathon-interactup-1828645"
-  },
-  "unstop:1828678": {
-   "alerted": false,
-   "category": "Online events",
-   "end": "2026-12-12T21:00:47+05:30",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-11-30",
-   "host": "TrishulX",
-   "kind": "hackathon",
-   "last_seen": "2026-12-11",
-   "listing_ids": [
-    "unstop:1828678"
-   ],
-   "location": {
-    "city": "Chennai",
-    "mode": "online",
-    "venue": "Vel Tech, Avadi, Chennai, Tamil Nadu"
-   },
-   "org": "TrishulX",
-   "perks": "Kero Hive 75 keyboard / Kero Hive 65 RGB keyboard / Kero Hive 65 RGB keyboard + sticker pack",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "hackathon",
-    "team 1–4"
-   ],
-   "reg_deadline": "2026-12-11T23:59:27+05:30",
-   "rounds": "Your submission must be your team's own work; plagiarism leads to disqualification. The organisers' decision on winners is final.",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "unstop",
-   "start": null,
-   "summary": "Hackday Dec is a 12-hour online AI hackathon by Team TrishulX. Build and ship a working project in one day. Format: 12-hour online hackathon on Saturday, 12 December 2026, 9:00 AM to 9:00 PM IST. Open to students and developers. Solo participants or teams of up to 4. Any tech…",
-   "team_max": 4,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Hackday Dec",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://unstop.com/hackathons/hackday-dec-trishulx-1828678"
   },
   "unstop:1829467": {
    "alerted": true,
@@ -20192,7 +20100,7 @@
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "Join group to receive more info : https://chat.whatsapp.com/B6ImddJLA7L3PARlBLCbEV All participants receive Free domain and $500 in Adaption platform credits and a verifiable digital participation certificate . The top three teams receive paid internship opportunities and…",
+   "summary": "Join the group to receive more info: https://chat.whatsapp.com/DoO9yXzr09o7QxJaKTlyvd?s=cl&p=i&iam=2 All participants receive Free domain and $500 in Adaption platform credits and a verifiable digital participation certificate . The top three teams receive paid internship…",
    "team_max": 6,
    "team_min": 1,
    "tier": "HIGH",
@@ -20428,7 +20336,6 @@
   "cyber cypher 6 0|2027-02-28": "unstop:1860418",
   "cyber security workshop|2026-12-20": "hackbriven:cyber-security-workshop7c7cf445",
   "cyberswaraj privacy small business owners|2026-12-20": "luma:evt-3mjgy1ikcZRSy7U",
-  "cyberswaraj they warned us|2026-12-12": "luma:evt-E1niRm6Pkz57Qo8",
   "cysinfo cyber security meetup|2027-01-16": "luma:evt-mOzUbrqClFWAdJU",
   "data analytics engineering case study business problems to signals|2026-12-19": "meetup:317670503",
   "data analytics engineering case study business problems to signals|2026-12-26": "meetup:317670503",
@@ -20512,7 +20419,6 @@
   "hackbeyondborders hackathon|2027-01-09": "unstop:1868247",
   "hackbeyondborders hackathon|2027-01-28": "unstop:1868247",
   "hackday 2 0|2026-12-20": "unstop:1773120",
-  "hackday dec|2026-12-12": "unstop:1828678",
   "hackerz ember|2026-12-15": "devfolio:hackerzember",
   "hackfinity27|2026-12-16": "devfolio:hackfinity27",
   "hackfortomorrow hackathon|2027-01-12": "unstop:1869009",
@@ -20768,8 +20674,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-19T15:02:10+00:00",
-  "last_usable": "2026-12-19T15:02:10+00:00",
+  "last_attempt": "2026-12-19T15:31:20+00:00",
+  "last_usable": "2026-12-19T15:31:20+00:00",
   "polls": [
    "2026-12-11T19:59:51+00:00",
    "2026-12-12T03:27:21+00:00",
@@ -20924,87 +20830,88 @@
    "2026-12-19T13:31:34+00:00",
    "2026-12-19T14:01:43+00:00",
    "2026-12-19T14:31:27+00:00",
-   "2026-12-19T15:02:10+00:00"
+   "2026-12-19T15:02:10+00:00",
+   "2026-12-19T15:31:20+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-19T15:02:10+00:00",
+    "last_usable": "2026-12-19T15:31:20+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-19T14:31:27+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-19T15:31:20+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-19T15:02:10+00:00",
+    "last_usable": "2026-12-19T15:31:20+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 9,
-    "last_usable": "2026-12-19T15:02:10+00:00",
+    "last_usable": "2026-12-19T15:31:20+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-19T15:02:10+00:00",
+    "last_usable": "2026-12-19T15:31:20+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 5,
-    "last_usable": "2026-12-19T15:02:10+00:00",
+    "last_usable": "2026-12-19T15:31:20+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-19T15:02:10+00:00",
+    "last_usable": "2026-12-19T15:31:20+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-19T15:02:10+00:00",
+    "last_usable": "2026-12-19T15:31:20+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-19T15:02:10+00:00",
+    "last_usable": "2026-12-19T15:31:20+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-19T15:02:10+00:00",
+    "last_usable": "2026-12-19T15:31:20+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 60,
-    "last_usable": "2026-12-19T15:02:10+00:00",
+    "events": 59,
+    "last_usable": "2026-12-19T15:31:20+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 22,
-    "last_usable": "2026-12-19T15:02:10+00:00",
+    "last_usable": "2026-12-19T15:31:20+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-19T15:02:10+00:00",
+    "last_usable": "2026-12-19T15:31:20+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-19T15:02:10+00:00",
+    "last_usable": "2026-12-19T15:31:20+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-19T15:02:10+00:00",
+    "last_usable": "2026-12-19T15:31:20+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 249,
-    "last_usable": "2026-12-19T15:02:10+00:00",
+    "last_usable": "2026-12-19T15:31:20+00:00",
     "outcome": "complete"
    }
   },
@@ -22428,6 +22335,43 @@
    "title": "Hack Summit 2026",
    "topics": [],
    "url": "https://luma.com/hack-summit-2026"
+  },
+  "luma:evt-E1niRm6Pkz57Qo8": {
+   "category": "Other events",
+   "end": "2026-12-12T15:30:00+00:00",
+   "first_seen": "2026-12-01",
+   "host": "Bitshala Bitspace Events and Meetups",
+   "kind": "",
+   "last_seen": "2026-12-12",
+   "listing_ids": [
+    "luma:evt-E1niRm6Pkz57Qo8"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Sector 6"
+   },
+   "org": "Bitshala Bitspace Events and Meetups, paperpsych, madkilla, Basanta Goswami, Bitshala Bitspace",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "luma",
+   "start": "2026-12-12T11:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "CyberSwaraj: They Warned Us",
+   "topics": [
+    "Cybersecurity"
+   ],
+   "url": "https://luma.com/b0vusjr0"
   },
   "luma:evt-EIcpPs9wHEDkNCh": {
    "category": "Hackathons",
@@ -26606,6 +26550,44 @@
    "topics": [],
    "url": "https://unstop.com/hackathons/snow-code-stampers-1828497"
   },
+  "unstop:1828678": {
+   "category": "Online events",
+   "end": "2026-12-12T21:00:47+05:30",
+   "first_seen": "2026-11-30",
+   "host": "TrishulX",
+   "kind": "hackathon",
+   "last_seen": "2026-12-11",
+   "listing_ids": [
+    "unstop:1828678"
+   ],
+   "location": {
+    "city": "Chennai",
+    "mode": "online",
+    "venue": "Vel Tech, Avadi, Chennai, Tamil Nadu"
+   },
+   "org": "TrishulX",
+   "perks": "Kero Hive 75 keyboard / Kero Hive 65 RGB keyboard / Kero Hive 65 RGB keyboard + sticker pack",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-11T23:59:27+05:30",
+   "rounds": "Your submission must be your team's own work; plagiarism leads to disqualification. The organisers' decision on winners is final.",
+   "score": 10.0,
+   "source": "unstop",
+   "start": null,
+   "summary": "Hackday Dec is a 12-hour online AI hackathon by Team TrishulX. Build and ship a working project in one day. Format: 12-hour online hackathon on Saturday, 12 December 2026, 9:00 AM to 9:00 PM IST. Open to students and developers. Solo participants or teams of up to 4. Any tech…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Hackday Dec",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://unstop.com/hackathons/hackday-dec-trishulx-1828678"
+  },
   "unstop:1828890": {
    "category": "Online events",
    "end": "2026-12-10T00:00:00+05:30",
@@ -27120,8 +27102,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
