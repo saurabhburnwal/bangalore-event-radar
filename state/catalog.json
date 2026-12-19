@@ -12770,6 +12770,50 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-20T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Ovo Talent",
+   "id": "devpost:32132",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Ovo Talent",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-20T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-18T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Machine Learning/AI, Productivity",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "OVO Hack 48",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://ovo-hack-48.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-22T09:45:00+05:30",
    "fee": "",
    "filling": false,
@@ -12807,50 +12851,6 @@
     "Data & Analytics"
    ],
    "url": "https://unstop.com/hackathons/hackthedata-neta-ji-shuabsh-university-of-technology-1864183",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-20T23:59:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-19",
-   "food_drink": "",
-   "host": "Ovo Talent",
-   "id": "devpost:32132",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Ovo Talent",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-20T23:59:00+05:30",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devpost",
-   "sources": [
-    "devpost"
-   ],
-   "start": "2026-12-18T00:00:00+05:30",
-   "summary": "Themes: Beginner Friendly, Machine Learning/AI, Productivity",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "OVO Hack 48",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://ovo-hack-48.devpost.com/",
    "venue": "",
    "where": "Online"
   },
@@ -15379,13 +15379,12 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
-    "team size not listed",
-    "full — waitlist only"
+    "team size not listed"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 15.0,
-   "sold_out": true,
+   "score": 10.0,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -22958,7 +22957,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T00:02:12+00:00",
+ "last_usable": "2026-12-19T00:31:30+00:00",
  "stats": {
   "active_events": 276,
   "avg_prize_inr": 369421,
