@@ -8822,7 +8822,7 @@
    "where": "Zeliot, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -9382,7 +9382,7 @@
    "where": "1st Sector, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bangalore",
@@ -9470,7 +9470,7 @@
    "where": "Bitshala Bitspace, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Koramangala",
    "category": "Big-tech & networking",
    "city": "Bangalore",
@@ -20351,7 +20351,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (10 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -21029,6 +21029,50 @@
    "url": "https://luma.com/h69gqmg7",
    "venue": "HSR Layout",
    "where": "HSR Layout, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2027-01-10T09:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "both",
+   "host": "Sherlock.sh",
+   "id": "luma:evt-mqTvxhe6rF4iYsT",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Sherlock.sh, Abhishek Kaushik",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-09T06:30:00+00:00",
+   "summary": "Most AI hackathons are about building applications on top of models. This one is about training the models themselves. We're bringing together AI researchers and ML engineers in Bangalore to train, fine-tune and experiment with V-JEPA - exploring how machines learn…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "World Models Overnight Hackathon",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/2y5hhotz",
+   "venue": "Sherlock.sh India HQ",
+   "where": "Sherlock.sh India HQ, Bengaluru"
   },
   {
    "archived": false,
@@ -23356,14 +23400,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T09:01:55+00:00",
+ "last_usable": "2026-12-19T09:31:47+00:00",
  "stats": {
-  "active_events": 275,
+  "active_events": 274,
   "avg_prize_inr": 372785,
-  "hackathons": 195,
+  "hackathons": 196,
   "office_visits": 3,
-  "organizers": 203,
-  "total_events": 533,
+  "organizers": 201,
+  "total_events": 534,
   "total_prize_inr": 37278552
  },
  "usd_inr": 88,

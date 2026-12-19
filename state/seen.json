@@ -335,13 +335,6 @@
     "text": "AI, SaaS & Deeptech Founders Meetup\nBuilding the Next Generation of Technology Businesses\nAI, SaaS and Deeptech are reshaping how businesses operate, compete and scale.\nBut building a technology company comes with its own set of challenges — from finding product-market fit and acquiring customers to navigating technology choices, fundraising and scaling teams.\nJoin us for an evening of conversations with founders, entrepreneurs and technology builders working at the intersection of AI, software and deep technology.\nWhether you're building an AI-powered product, scaling a SaaS business, developing deeptech solutions or exploring your next big idea, this meetup is an opportunity to connect with people facing similar challenges.",
     "v": 1
    },
-   "evt-71kMNmbdQC0R66p": {
-    "expires": 1797725606,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "UAV Engineering: Hands-on Drone Workshop\nAn exclusive, in-person technical workshop designed for students, engineers and technology enthusiasts interested in unmanned aerial vehicles (UAVs).\nThe workshop focuses on understanding drone technology from an engineering perspective, combining theoretical fundamentals with practical demonstrations and hands-on learning.\nWhat you'll learn\nUAV fundamentals and system architecture\nDrone hardware and electronic components\nFlight controllers and onboard sensors\nFlight principles and stabilization\nGround control stations and telemetry\nDrone cybersecurity fundamentals",
-    "v": 1
-   },
    "evt-7B0GrEt5MRcrJgh": {
     "expires": 1797732124,
     "ppi": false,
@@ -419,6 +412,13 @@
     "text": "a house party for founders, builders and breakers\ndinner, drinks, music & games\nhosted by 8x, the human company.\nsat 19 dec.\nthe address goes out once you're approved.\ninvite only.",
     "v": 1
    },
+   "evt-Mb3t0kbtPg5sZhZ": {
+    "expires": 1797777625,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Startup Conclave 2026 by Global Accelerator Vision Summit in collaboration with CEDAT\nGAVS – Startup Conclave 2026 brings together startups, founders, investors, industry leaders and startup ecosystem enablers for two days of meaningful conversations, valuable connections and new possibilities.\nThe conclave invites startups and founders from across India to walk in and experience insightful panel discussions, keynote addresses and speaker sessions featuring experienced entrepreneurs, investors, business leaders and policymakers.\nExplore conversations around entrepreneurship, investments, business growth, innovation, artificial intelligence and the future of India's startup ecosystem.",
+    "v": 1
+   },
    "evt-Mchbb6fBOCnWgZe": {
     "expires": 1797739666,
     "ppi": false,
@@ -452,13 +452,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "We are excited to invite you to this edition of Morning Pitch Asia @India on 23rd December on Infrastructure and Environment impact Deep tech\nThis edition has 7 promising companies from the various sectors impacting Infrastructure and Environment presepting thier solutions.\nSchedule:\n10:30 ~ 11:00 (IST) - Venue opens.\n11:00 ~ 12:00 (IST) - Morning Pitch starts (Zoom webinar is open for online audience)\n11:00 ~ 11:05 (IST) - Morning Pitch India Introduction\n11:05 ~ 11:10 (IST) - Industry Overview\n11:10 ~ 12:00 (IST) - Pitches by the start-ups\n12:00 ~ 13:00 (IST) - Networking session with Lunch (Great opportunity for a face-to-face discussion with founders)",
-    "v": 1
-   },
-   "evt-TjFWYXwsopOcivy": {
-    "expires": 1797725876,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Go from an AI idea to a live, deployed AI agent in just 3.5 hours!\nMost developers have explored AI tools.\nBut how many have actually built an AI agent and deployed it live?\nJoin OSCode × Google for Developers at Quad AI, Bengaluru, for Gemini 4 Build Day - a hands-on buildathon bringing together developers, AI builders, and tech enthusiasts to explore Google's latest AI capabilities and build real-world AI agents using Gemini 4, Agent Development Kit (ADK) and Google Cloud.\nLearn from Google Developer Experts, build alongside fellow developers, and take your AI project from an idea to a working application deployed on Google Cloud.\nNetworking & Lunch: Connect with developers, AI enthusiasts, mentors and fellow builders.",
     "v": 1
    },
    "evt-U2iSUsLlGgCvtPP": {
@@ -622,8 +615,15 @@
     "text": "What happens when a caller interrupts your AI agent halfway through a sentence, changes their mind, or gives an answer it didn’t expect?\nJoin WeMakeDevs and Bolna AI for a hands-on meetup in Bellandur.\nWe’ll start with a live call, listen for where it goes off track, and tweak the agent to see what works better.\nThen it’s your turn to build.\nYou’ll team up and use Bolna to build a voice agent for an everyday task, like rescheduling an appointment or checking on an order.\nOnce it’s ready, swap agents with another team and try a caller scenario they haven’t rehearsed.\nYou’ll have time to make a fix and run the call again.\nFood is on us, and we’ll have some swag for you to take home.\n10:30 to 3:00 PM · Team Building Challenge, food served at 1:00 PM IST\nCapacity at the Bolna AI office is limited, so please RSVP only if you plan to attend in person.",
     "v": 1
    },
+   "evt-mqTvxhe6rF4iYsT": {
+    "expires": 1797780514,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Most AI hackathons are about building applications on top of models.\nThis one is about training the models themselves.\nWe're bringing together AI researchers and ML engineers in Bangalore to train, fine-tune and experiment with V-JEPA - exploring how machines learn representations of the visual world.\n🌙 This is an overnight hackathon!\nFood, snacks and refreshments will be served, with couches to crash on and dedicated nap rooms available.\nFeel free to stay overnight, experiment, collaborate and hack at your own pace.\nResearch tracks:\nSelf-supervised video representation learning\nContrastive learning and post-training\n📍 Sherlock.sh HQ, HSR Layout, Bangalore",
+    "v": 1
+   },
    "evt-n4oT2cbNHF2Lzuq": {
-    "expires": 1797672423,
+    "expires": 1797780436,
     "ppi": false,
     "prize_inr": 0,
     "text": "Founders & Investors Xplore - FIX in partnership with Bangalore Bioinnovation Centre.\nFIX is an exclusive event that brings together founders, investors, mentors, experts, enablers, operators, professionals & freelancers\nFIX also features a live startup pitch session, where selected founders will get the chance to present their startups directly to investors and enablers of the startup ecosystem\nFounders will get live feedback, valuable connections and potential funding opportunities for their startup.\nAlong with that, they can explore the startup ecosystems and communities through CEDAT for their startup journey",
@@ -5131,7 +5131,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (10 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7762,7 +7762,7 @@
     "mode": "offline",
     "venue": "CMS Business School"
    },
-   "missing_checked": "2026-12-19T03:31:28.095045+00:00",
+   "missing_checked": "2026-12-19T09:31:47.672910+00:00",
    "queued": true,
    "reg_deadline": null,
    "source": "luma",
@@ -7795,7 +7795,7 @@
     "mode": "offline",
     "venue": "1st Block Koramangala"
    },
-   "missing_checked": "2026-12-19T03:31:28.095045+00:00",
+   "missing_checked": "2026-12-19T09:31:47.672910+00:00",
    "org": "Tech Coach Circle, Tech Coach Circle, Vivek Ganesan, Kiran Kashyap, Kamal Raj Sekar",
    "perks": "",
    "ppi": false,
@@ -8814,6 +8814,49 @@
    ],
    "url": "https://luma.com/h69gqmg7"
   },
+  "luma:evt-mqTvxhe6rF4iYsT": {
+   "alerted": false,
+   "category": "Hackathons",
+   "end": "2027-01-10T09:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "both",
+   "host": "Sherlock.sh",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "luma:evt-mqTvxhe6rF4iYsT"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Sherlock.sh India HQ"
+   },
+   "org": "Sherlock.sh, Abhishek Kaushik",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-01-09T06:30:00+00:00",
+   "summary": "Most AI hackathons are about building applications on top of models. This one is about training the models themselves. We're bringing together AI researchers and ML engineers in Bangalore to train, fine-tune and experiment with V-JEPA - exploring how machines learn…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "World Models Overnight Hackathon",
+   "topics": [],
+   "url": "https://luma.com/2y5hhotz"
+  },
   "luma:evt-nVcQXFCt3ZO3dVT": {
    "alerted": false,
    "category": "Other events",
@@ -8987,48 +9030,6 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/staaake-8hw0"
-  },
-  "luma:evt-pMosGWXm0srRdcE": {
-   "alerted": false,
-   "category": "Other events",
-   "end": "2026-12-12T09:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-11",
-   "host": "Airtribe",
-   "kind": "",
-   "last_seen": "2026-12-12",
-   "listing_ids": [
-    "luma:evt-pMosGWXm0srRdcE"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Vanganahalli"
-   },
-   "org": "Airtribe, Airtribe",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-12T05:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Ship Your First GTM Agent - Bengaluru Edition",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/1cvr4pox"
   },
   "luma:evt-qi69ewSERIoEnqi": {
    "alerted": true,
@@ -10398,49 +10399,6 @@
    ],
    "url": "https://www.meetup.com/geekyants-events-meetup-group/events/317574640/"
   },
-  "meetup:317606744": {
-   "alerted": false,
-   "category": "Big-tech & networking",
-   "end": null,
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-05",
-   "host": "Bengaluru WordPress",
-   "kind": "",
-   "last_seen": "2026-12-13",
-   "listing_ids": [
-    "meetup:317606744"
-   ],
-   "location": {
-    "city": "Bangalore",
-    "mode": "offline",
-    "venue": "CodeTrappers, 2nd Floor, Sony World Signal, SJR Koramangala, Plot 36, 100 Feet Rd, Bengaluru, Karnataka 560095"
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-12T15:00:00+05:30",
-   "summary": "**When & Where** **Date:** Saturday, 12 December 2026 **Time:** 3:00 PM to 5:30 PM IST **Venue:** CodeTrappers, 2nd Floor, Sony World Signal, SJR Koramangala, Plot 36, 100 Feet Rd, Bengaluru 560095 **Map:**…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Monthly Meetup - December 2026: AI, Business and E-Commerce",
-   "topics": [
-    "AI & Agents",
-    "Design & Product"
-   ],
-   "url": "https://www.meetup.com/bengaluruwordpress/events/317606744/"
-  },
   "meetup:317618283": {
    "alerted": false,
    "category": "Online events",
@@ -10578,56 +10536,6 @@
    "title": "The BoardGame Sunday",
    "topics": [],
    "url": "https://www.meetup.com/playhouseblr/events/317629561/"
-  },
-  "meetup:317639892": {
-   "alerted": true,
-   "category": "Other events",
-   "correction_baseline": {
-    "listing": "meetup:317639892",
-    "venue": {
-     "listing": "meetup:317639892",
-     "value": "Online, on Discord, Bangalore"
-    }
-   },
-   "end": null,
-   "filling": false,
-   "filling_alerted": true,
-   "first_seen": "2026-11-30",
-   "host": "Electric Sheep",
-   "kind": "",
-   "last_seen": "2026-12-13",
-   "listing_ids": [
-    "meetup:317639892"
-   ],
-   "location": {
-    "city": "Bangalore",
-    "mode": "offline",
-    "venue": "Online, on Discord, Bangalore"
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": false,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-12T15:00:00+05:30",
-   "summary": "Organized by Electric Sheep [www.electricsheep.is](http://www.electricsheep.is) **Click here for the registration link: [https://luma.com/bder512o](https://luma.com/bder512o)** Animal welfare organisations are facing real problems that the right technology could help solve. And…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Code for Compassion Bangalore | Winter Edition",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://www.meetup.com/electric-sheep/events/317639892/"
   },
   "meetup:317639909": {
    "alerted": false,
@@ -21129,7 +21037,6 @@
   "codathon 1 global coding contest|2027-01-23": "unstop:1811016",
   "code clash|2027-01-03": "unstop:1845850",
   "code clash|2027-01-07": "unstop:1845850",
-  "code compassion winter edition|2026-12-12": "meetup:317639892",
   "code craft|2026-12-17": "unstop:1866404",
   "code guerra 2026|2027-01-08": "unstop:1863695",
   "code relay 5 0|2027-01-17": "unstop:1810370",
@@ -21366,7 +21273,6 @@
   "meetandhack hackathon|2027-01-08": "unstop:1847820",
   "meltdown hacks|2026-12-10": "devpost:32339",
   "modal ai engineering night|2027-01-06": "luma:evt-nVcQXFCt3ZO3dVT",
-  "monthly meetup december 2026 ai business e commerce|2026-12-12": "meetup:317606744",
   "moonbrain online hour build your own ai office assistant|2026-12-15": "meetup:316676876",
   "moss inference hackathon edition build sub 200ms ai agents|2027-01-19": "unstop:1856898",
   "moss inference hackathon edition|2027-01-13": "devpost:32377",
@@ -21451,7 +21357,6 @@
   "sherlock d detective themed ctf challenge|2027-01-30": "unstop:1847407",
   "ship day build company day airtribe|2026-12-19": "luma:evt-cDqgCBOa8hlKCak",
   "ship day by airtribe build company day edition|2026-12-19": "luma:evt-cDqgCBOa8hlKCak",
-  "ship your first gtm agent edition|2026-12-12": "luma:evt-pMosGWXm0srRdcE",
   "shipfast|2026-12-20": "unstop:1861107",
   "side quest s top founders builders reverse network meet|2027-01-08": "luma:evt-pFCCjfNoIKByx9z",
   "silicon valley buildathon|2026-11-08": "devpost:32060",
@@ -21542,6 +21447,7 @@
   "winter code social 2026|2027-02-01": "unstop:1841253",
   "winter data science hackathon|2027-01-03": "unstop:1839499",
   "workflows that survive failure community meetup|2026-12-19": "meetup:317669016",
+  "world models overnight hackathon|2027-01-09": "luma:evt-mqTvxhe6rF4iYsT",
   "wth is quantum computing circles quantum edition|2027-01-09": "luma:evt-anw5tqOEcpp8lUp",
   "z kei jam|2026-12-24": "unstop:1865177",
   "zenith 2k26|2026-12-13": "unstop:1826211",
@@ -21551,8 +21457,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-19T09:01:55+00:00",
-  "last_usable": "2026-12-19T09:01:55+00:00",
+  "last_attempt": "2026-12-19T09:31:47+00:00",
+  "last_usable": "2026-12-19T09:31:47+00:00",
   "polls": [
    "2026-12-11T10:14:20+00:00",
    "2026-12-11T19:59:51+00:00",
@@ -21695,12 +21601,13 @@
    "2026-12-19T07:31:32+00:00",
    "2026-12-19T08:01:45+00:00",
    "2026-12-19T08:31:31+00:00",
-   "2026-12-19T09:01:55+00:00"
+   "2026-12-19T09:01:55+00:00",
+   "2026-12-19T09:31:47+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-19T09:01:55+00:00",
+    "last_usable": "2026-12-19T09:31:47+00:00",
     "outcome": "complete"
    },
    "devfolio": {
@@ -21710,72 +21617,72 @@
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-19T09:01:55+00:00",
+    "last_usable": "2026-12-19T09:31:47+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 10,
-    "last_usable": "2026-12-19T09:01:55+00:00",
+    "last_usable": "2026-12-19T09:31:47+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-19T09:01:55+00:00",
+    "last_usable": "2026-12-19T09:31:47+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 5,
-    "last_usable": "2026-12-19T09:01:55+00:00",
+    "last_usable": "2026-12-19T09:31:47+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-19T09:01:55+00:00",
+    "last_usable": "2026-12-19T09:31:47+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-19T09:01:55+00:00",
+    "last_usable": "2026-12-19T09:31:47+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-19T09:01:55+00:00",
+    "last_usable": "2026-12-19T09:31:47+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-19T09:01:55+00:00",
+    "last_usable": "2026-12-19T09:31:47+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-19T09:01:55+00:00",
+    "last_usable": "2026-12-19T09:31:47+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 22,
-    "last_usable": "2026-12-19T09:01:55+00:00",
+    "events": 21,
+    "last_usable": "2026-12-19T09:31:47+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-19T09:01:55+00:00",
+    "last_usable": "2026-12-19T09:31:47+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-19T09:01:55+00:00",
+    "last_usable": "2026-12-19T09:31:47+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-19T09:01:55+00:00",
+    "last_usable": "2026-12-19T09:31:47+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-19T09:01:55+00:00",
+    "last_usable": "2026-12-19T09:31:47+00:00",
     "outcome": "complete"
    }
   },
@@ -23989,6 +23896,43 @@
    ],
    "url": "https://luma.com/95zsjtqa"
   },
+  "luma:evt-pMosGWXm0srRdcE": {
+   "category": "Other events",
+   "end": "2026-12-12T09:30:00+00:00",
+   "first_seen": "2026-12-11",
+   "host": "Airtribe",
+   "kind": "",
+   "last_seen": "2026-12-12",
+   "listing_ids": [
+    "luma:evt-pMosGWXm0srRdcE"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Vanganahalli"
+   },
+   "org": "Airtribe, Airtribe",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "luma",
+   "start": "2026-12-12T05:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Ship Your First GTM Agent - Bengaluru Edition",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/1cvr4pox"
+  },
   "luma:evt-pi7XCApvQKlSOhB": {
    "end": "2026-12-03T12:00:00+00:00",
    "first_seen": "2026-11-30",
@@ -25379,6 +25323,44 @@
    ],
    "url": "https://www.meetup.com/bangalore-kafka-data-ai/events/317603085/"
   },
+  "meetup:317606744": {
+   "category": "Big-tech & networking",
+   "end": null,
+   "first_seen": "2026-12-05",
+   "host": "Bengaluru WordPress",
+   "kind": "",
+   "last_seen": "2026-12-13",
+   "listing_ids": [
+    "meetup:317606744"
+   ],
+   "location": {
+    "city": "Bangalore",
+    "mode": "offline",
+    "venue": "CodeTrappers, 2nd Floor, Sony World Signal, SJR Koramangala, Plot 36, 100 Feet Rd, Bengaluru, Karnataka 560095"
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-12T15:00:00+05:30",
+   "summary": "**When & Where** **Date:** Saturday, 12 December 2026 **Time:** 3:00 PM to 5:30 PM IST **Venue:** CodeTrappers, 2nd Floor, Sony World Signal, SJR Koramangala, Plot 36, 100 Feet Rd, Bengaluru 560095 **Map:**…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Monthly Meetup - December 2026: AI, Business and E-Commerce",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/bengaluruwordpress/events/317606744/"
+  },
   "meetup:317617213": {
    "category": "Online events",
    "end": null,
@@ -25416,6 +25398,44 @@
     "AI & Agents"
    ],
    "url": "https://www.meetup.com/lead-with-tech-meetup-group/events/317617213/"
+  },
+  "meetup:317639892": {
+   "category": "Other events",
+   "end": null,
+   "first_seen": "2026-11-30",
+   "host": "Electric Sheep",
+   "kind": "",
+   "last_seen": "2026-12-13",
+   "listing_ids": [
+    "meetup:317639892"
+   ],
+   "location": {
+    "city": "Bangalore",
+    "mode": "offline",
+    "venue": "Online, on Discord, Bangalore"
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "meetup",
+   "start": "2026-12-12T15:00:00+05:30",
+   "summary": "Organized by Electric Sheep [www.electricsheep.is](http://www.electricsheep.is) **Click here for the registration link: [https://luma.com/bder512o](https://luma.com/bder512o)** Animal welfare organisations are facing real problems that the right technology could help solve. And…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Code for Compassion Bangalore | Winter Edition",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://www.meetup.com/electric-sheep/events/317639892/"
   },
   "meetup:317641708": {
    "category": "Big-tech & networking",
@@ -26697,6 +26717,22 @@
    "when": "2027-01-08T02:30:00+00:00",
    "when_label": "Fri 8 Jan · 08:00 IST",
    "where": "BIEC, Bengaluru"
+  },
+  {
+   "category": "Hackathons",
+   "id": "luma:evt-mqTvxhe6rF4iYsT",
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "score": 10.0,
+   "source": "luma",
+   "title": "World Models Overnight Hackathon",
+   "url": "https://luma.com/2y5hhotz",
+   "when": "2027-01-09T06:30:00+00:00",
+   "when_label": "Sat 9 Jan · 12:00 IST",
+   "where": "Sherlock.sh India HQ, Bengaluru"
   }
  ],
  "reminders": {},
@@ -26706,7 +26742,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "HTTP 403",
    "warned": false
   },
