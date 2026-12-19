@@ -9427,50 +9427,6 @@
   },
   {
    "archived": true,
-   "area": "Koramangala",
-   "category": "Big-tech & networking",
-   "city": "Bangalore",
-   "end": null,
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-05",
-   "food_drink": "",
-   "host": "Bengaluru WordPress",
-   "id": "meetup:317606744",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "sources": [
-    "meetup"
-   ],
-   "start": "2026-12-12T15:00:00+05:30",
-   "summary": "**When & Where** **Date:** Saturday, 12 December 2026 **Time:** 3:00 PM to 5:30 PM IST **Venue:** CodeTrappers, 2nd Floor, Sony World Signal, SJR Koramangala, Plot 36, 100 Feet Rd, Bengaluru 560095 **Map:**…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Monthly Meetup - December 2026: AI, Business and E-Commerce",
-   "topics": [
-    "AI & Agents",
-    "Design & Product"
-   ],
-   "url": "https://www.meetup.com/bengaluruwordpress/events/317606744/",
-   "venue": "CodeTrappers, 2nd Floor, Sony World Signal, SJR Koramangala, Plot 36, 100 Feet Rd, Bengaluru, Karnataka 560095",
-   "where": "CodeTrappers, Bangalore"
-  },
-  {
-   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -9512,6 +9468,50 @@
    "url": "https://luma.com/cp9wl9rr",
    "venue": "Bitshala Bitspace",
    "where": "Bitshala Bitspace, Bengaluru"
+  },
+  {
+   "archived": true,
+   "area": "Koramangala",
+   "category": "Big-tech & networking",
+   "city": "Bangalore",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-05",
+   "food_drink": "",
+   "host": "Bengaluru WordPress",
+   "id": "meetup:317606744",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-12T15:00:00+05:30",
+   "summary": "**When & Where** **Date:** Saturday, 12 December 2026 **Time:** 3:00 PM to 5:30 PM IST **Venue:** CodeTrappers, 2nd Floor, Sony World Signal, SJR Koramangala, Plot 36, 100 Feet Rd, Bengaluru 560095 **Map:**…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Monthly Meetup - December 2026: AI, Business and E-Commerce",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/bengaluruwordpress/events/317606744/",
+   "venue": "CodeTrappers, 2nd Floor, Sony World Signal, SJR Koramangala, Plot 36, 100 Feet Rd, Bengaluru, Karnataka 560095",
+   "where": "CodeTrappers, Bangalore"
   },
   {
    "archived": true,
@@ -21719,7 +21719,7 @@
    "prize_inr": 0,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (3 spots left)"
+    "filling fast (2 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -23444,13 +23444,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T11:32:01+00:00",
+ "last_usable": "2026-12-19T12:00:11+00:00",
  "stats": {
-  "active_events": 272,
+  "active_events": 271,
   "avg_prize_inr": 372785,
-  "hackathons": 196,
+  "hackathons": 195,
   "office_visits": 3,
-  "organizers": 199,
+  "organizers": 198,
   "total_events": 535,
   "total_prize_inr": 37278552
  },
