@@ -419,13 +419,6 @@
     "text": "a house party for founders, builders and breakers\ndinner, drinks, music & games\nhosted by 8x, the human company.\nsat 19 dec.\nthe address goes out once you're approved.\ninvite only.",
     "v": 1
    },
-   "evt-LH2Iiaum0C7Ulfi": {
-    "expires": 1797744258,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "The software testing world is moving faster than shift-left can keep up with.\nAutomating more tests, earlier, is no longer enough.\nQuality and security need to become part of how software is designed, developed and delivered.\nJoin us for a practical session on building an AI-driven engineering ecosystem - connecting AI across the testing lifecycle, embedding security guardrails inside AI-assisted development, and evolving CI/CD pipelines from passive test reporting into enforceable, evidence-driven quality gates.\nWhat Will You Learn\nHow to apply AI across the software testing lifecycle, not just test generation",
-    "v": 1
-   },
    "evt-Mchbb6fBOCnWgZe": {
     "expires": 1797739666,
     "ppi": false,
@@ -592,6 +585,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "Grok Bot is coming to Bengaluru.\nWhat to expect:\nGrok Bot demos from the community.\nHow SpaceXSI uses Grok Bot internally.\nMeet the team, builders and ambassadors\nFood, Swags, Vibe & Networking\nAccess to exclusive Bengaluru SpaceXSI Community\n🎤 Want to present?\nGot a cool way you use Grok Bot at work or in life?\nWe'd love to have you share with our audience.\nReach out to me on X\nhttps://x.com/TheSuranaverse\n📅 Saturday, 27th December 2026 | ⏰ 5:00 PM to 8:00 PM IST\n📍 Bangalore (shared upon approval)\nSpots are limited and registrations are approval-based, so apply early.\nSee you there!\n🚀",
+    "v": 1
+   },
+   "evt-iDUfsWBIsJjZ93J": {
+    "expires": 1797753858,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "TGA AI Builder Summit\nUse Code: EARLYBIRD\nMain Stage Pass\nMain stage ideas and conversations, followed by an evening of food and new connections.\nAll main stage events, including keynotes and fireside chats\nSundowner event, high tea, and networking\nAll Access Pass\nAdd hands-on building to your day, with access to every workshop.\nAll main stage events, including keynotes and fireside chats\nAll hands-on workshops\nSundowner event, high tea, and networking\nThe Gen Academy certification as part of the workshops, built with support from OpenAI and other summit partners\nMore information: https://ai-builder-summit.thegenacademy.com/",
     "v": 1
    },
    "evt-jftmAzDLV1NKIi6": {
@@ -5269,7 +5269,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (3 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -8395,6 +8395,50 @@
    ],
    "url": "https://luma.com/wkfpjbpy"
   },
+  "luma:evt-iDUfsWBIsJjZ93J": {
+   "alerted": false,
+   "category": "Big-tech & networking",
+   "end": "2027-01-08T13:30:00+00:00",
+   "fee": "from $46",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "drinks",
+   "host": "Aishwarya srinivasan",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "luma:evt-iDUfsWBIsJjZ93J"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "BIEC"
+   },
+   "org": "Aishwarya srinivasan",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-01-08T02:30:00+00:00",
+   "summary": "TGA AI Builder Summit Use Code: EARLYBIRD Main Stage Pass Main stage ideas and conversations, followed by an evening of food and new connections. All main stage events, including keynotes and fireside chats Sundowner event, high tea, and networking All Access Pass Add hands-on…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI Builder Summit - BLR",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/r0fvd5xq"
+  },
   "luma:evt-iFTAlG2e9XENn6j": {
    "alerted": false,
    "category": "Other events",
@@ -9656,7 +9700,7 @@
    "queued": false,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (10 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -15239,7 +15283,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T01:31:31.506447+00:00",
+   "missing_checked": "2026-12-19T08:01:45.805838+00:00",
    "org": "Bharat Academix",
    "perks": "",
    "ppi": true,
@@ -15607,7 +15651,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T01:31:31.506447+00:00",
+   "missing_checked": "2026-12-19T08:01:45.805838+00:00",
    "org": "Infriqa",
    "perks": "3 months of free access to all OpenAI models + 1 year of Infriqa access. / 6 months of free Infriqa access and exclusive stickers. / Top 10 eligible candidates will be fast-tracked for interviews for a paid 6-month internship (with potential full-time conversion).",
    "ppi": false,
@@ -15863,7 +15907,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T02:01:45.506255+00:00",
+   "missing_checked": "2026-12-19T08:01:45.805838+00:00",
    "org": "ActTrident",
    "perks": "",
    "ppi": true,
@@ -16306,7 +16350,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T02:01:45.506255+00:00",
+   "missing_checked": "2026-12-19T08:01:45.805838+00:00",
    "org": "Ghanextech",
    "perks": "",
    "ppi": false,
@@ -18861,7 +18905,7 @@
     "team 1–2"
    ],
    "reg_deadline": "2027-01-19T17:28:00+05:30",
-   "rounds": "Join the WhatsApp group for kickoff reminders, mentor sessions and deadlines Bengaluru : https://chat.whatsapp.com/JqEhccjAt862YM88gycSFx Join the WhatsApp group for kickoff reminders, mentor sessions and deadlines Pune : https://chat.whatsapp.com/KJOykyiyEvWKVuvmrb42mi Join the WhatsApp group for kickoff reminders, mentor sessions and deadlines Indore : https://chat.whatsapp.com/HQtAjk89XRnEQiPK6uUUDl Registration and platform submission open by Monday on HiDevs: https://app.hidevs.xyz/hackatho",
+   "rounds": "Join the WhatsApp group for kickoff reminders, mentor sessions and deadlines Bengaluru : https://chat.whatsapp.com/JqEhccjAt862YM88gycSFx Join the WhatsApp group for kickoff reminders, mentor sessions and deadlines Pune : https://chat.whatsapp.com/KJOykyiyEvWKVuvmrb42mi Join the WhatsApp group for kickoff reminders, mentor sessions and deadlines Indore : https://chat.whatsapp.com/HQtAjk89XRnEQiPK6uUUDl Registration and platform submission done on Hidevs platfrom itself : https://app.hidevs.xyz/h",
    "score": 10.0,
    "sold_out": false,
    "source": "unstop",
@@ -18872,7 +18916,8 @@
    "tier": "DIGEST",
    "title": "Moss Inference Hackathon (Bengaluru Edition): Build Sub-200ms AI Agents.",
    "topics": [
-    "AI & Agents"
+    "AI & Agents",
+    "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/moss-inference-hackathon-bengaluru-edition-build-sub-200ms-ai-agents-moss-inference-hackathon-blr-hidevs-1856898"
   },
@@ -19634,7 +19679,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T01:31:31.506447+00:00",
+   "missing_checked": "2026-12-19T08:01:45.805838+00:00",
    "org": "Neta ji shuabsh university of technology",
    "perks": "",
    "ppi": false,
@@ -21033,6 +21078,7 @@
   "ai agentathon|2026-12-16": "devpost:32407",
   "ai alignment meetup|2026-12-19": "luma:evt-DAR9UhVvv2O5vMJ",
   "ai architecture artificial intillgence architecture|2026-12-19": "meetup:317545431",
+  "ai builder summit|2027-01-08": "luma:evt-iDUfsWBIsJjZ93J",
   "ai builders night join founders|2026-12-19": "luma:evt-Ofj6TotOJYnhk1G",
   "ai career lab by tencys|2026-12-26": "luma:evt-7iZUwWMdhIAAfOE",
   "ai codestorm 2026|2027-01-31": "unstop:1826401",
@@ -21551,8 +21597,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-19T07:31:32+00:00",
-  "last_usable": "2026-12-19T07:31:32+00:00",
+  "last_attempt": "2026-12-19T08:01:45+00:00",
+  "last_usable": "2026-12-19T08:01:45+00:00",
   "polls": [
    "2026-12-11T10:14:20+00:00",
    "2026-12-11T19:59:51+00:00",
@@ -21692,87 +21738,88 @@
    "2026-12-19T06:01:57+00:00",
    "2026-12-19T06:31:31+00:00",
    "2026-12-19T07:01:39+00:00",
-   "2026-12-19T07:31:32+00:00"
+   "2026-12-19T07:31:32+00:00",
+   "2026-12-19T08:01:45+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-19T07:31:32+00:00",
+    "last_usable": "2026-12-19T08:01:45+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-19T07:31:32+00:00",
+    "last_usable": "2026-12-19T08:01:45+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-19T07:31:32+00:00",
+    "last_usable": "2026-12-19T08:01:45+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 9,
-    "last_usable": "2026-12-19T07:31:32+00:00",
+    "last_usable": "2026-12-19T08:01:45+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-19T07:31:32+00:00",
+    "last_usable": "2026-12-19T08:01:45+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
-    "events": 0,
-    "last_usable": "2026-12-19T07:31:32+00:00",
+    "events": 5,
+    "last_usable": "2026-12-19T08:01:45+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-19T07:31:32+00:00",
+    "last_usable": "2026-12-19T08:01:45+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-19T07:31:32+00:00",
+    "last_usable": "2026-12-19T08:01:45+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-19T07:31:32+00:00",
+    "last_usable": "2026-12-19T08:01:45+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-19T07:31:32+00:00",
+    "last_usable": "2026-12-19T08:01:45+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-19T07:31:32+00:00",
+    "last_usable": "2026-12-19T08:01:45+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 22,
-    "last_usable": "2026-12-19T07:31:32+00:00",
+    "last_usable": "2026-12-19T08:01:45+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-19T07:31:32+00:00",
+    "last_usable": "2026-12-19T08:01:45+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-19T07:31:32+00:00",
+    "last_usable": "2026-12-19T08:01:45+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-19T07:31:32+00:00",
+    "last_usable": "2026-12-19T08:01:45+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-19T07:31:32+00:00",
+    "last_usable": "2026-12-19T08:01:45+00:00",
     "outcome": "complete"
    }
   },
@@ -26601,6 +26648,21 @@
    "when": "2026-12-20T07:00:00+05:30",
    "when_label": "Sun 20 Dec · 07:00 IST",
    "where": "Konark Kanteerva, Bangalore"
+  },
+  {
+   "category": "Big-tech & networking",
+   "id": "luma:evt-iDUfsWBIsJjZ93J",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "AI Builder Summit - BLR",
+   "url": "https://luma.com/r0fvd5xq",
+   "when": "2027-01-08T02:30:00+00:00",
+   "when_label": "Fri 8 Jan · 08:00 IST",
+   "where": "BIEC, Bengaluru"
   }
  ],
  "reminders": {},
