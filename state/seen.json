@@ -71,7 +71,7 @@
    "doubleslash5": {
     "city": "Bidhannagar",
     "desc": "Code. Commit. Push. IEEE Jadavpur University Student Branch Presents the 5th edition of our flagship hackathon - doubleSlash 5.0. Whether you are just a beginner, or a seasoned developer, // 5.0 provides you with one of the best hackathon environments, in one of the most premier institutes of the country. Register Now!",
-    "expires": 1797665478,
+    "expires": 1797687081,
     "location": "School of Mobile Computing & Communication, LB Block, Sector 3, Bidhannagar, Kolkata, West Bengal, India",
     "prize_inr": 48400,
     "rounds": "",
@@ -377,13 +377,6 @@
     "text": "Welcome to the Namma Bengaluru Startups Meetup a place where you feel at home with like-minded people.\nWhether you are starting your journey, running a business or just exploring ideas, you will find support, inspiration and real conversations here.\nEngage with industry leaders, gain insights from seasoned entrepreneurs and explore opportunities to collaborate with like-minded individuals.\nThis meetup provides a unique chance to learn from the experiences of others, share your challenges and discover innovative solutions to accelerate your journey.\nThis meetup is about more than business it’s about building real connections that last.",
     "v": 1
    },
-   "evt-BIlQFXTg8dXEgvI": {
-    "expires": 1797711637,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Welcome to the Enterprise AI Showcase in Bangalore, in collaboration with Snowflake, Paytm.\nJoin us for deep dive tech talks on AI, GenAI, LLMs and Agents, hands-on experiences on code labs, workshops, and networking with speakers and fellow developers.\nAgenda:\n* 10:00am~10:30am: Checkin\n* 10:30am~10:45am: Welcome and Intro\n* 10:45am~12:00pm: Tech talks and Q&A\n* 12:00pm~1:00pm: Networking and Snacks\nSpeakers/Topics:\nTech Talk 1: Building Agentic AI Workflow, by Divyansh Saxena, Snowflake Data Superhero.\nTech Talk 2:  AI native SDLC - Green Tests, Wrong Code.\nby Jeevan D C, Entain India.\nTech Talk 3: TBD\nWhether it is by offering venue spaces, providing food, or cash sponsorship.",
-    "v": 1
-   },
    "evt-DAR9UhVvv2O5vMJ": {
     "expires": 1797744467,
     "ppi": false,
@@ -396,6 +389,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "What does it actually look like to build in SF inside YC?\nJoin us for an honest evening about our time in Y Combinator's F26 batch in SF.\nWe'll talk about building hardware, what changed once we got into YC, and what we're still figuring out.\nantimattr is building a voice-first hardware interface to interact with your agents.\nA pair of earphones for voice and a ring for controlling agents.\n[what we'll cover]\nGetting into YC: the application, the interview, and what we'd do differently\nLife inside the batch: weekly rhythms, office hours, and the advice that changed our plans\nBuilding hardware in a software-first world: prototypes, supply chains, and shipping on a startup timeline",
+    "v": 1
+   },
+   "evt-F0vJH9Vsp5qXM9e": {
+    "expires": 1797754634,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Join Unsiloed for an intimate, invite-only dinner in Bengaluru, bringing together executives, founders, and technology leaders building and deploying AI across industries.\nAs AI moves from experimentation into real-world applications, the conversation is shifting from what's possible to what actually works in production.\nOver dinner, we'll bring together a small group of leaders for a candid conversation about where AI is creating meaningful impact, the challenges of deploying it at scale, and what the next generation of AI-powered enterprise workflows could look like.\nFrom legal and financial services to broader enterprise applications, we'll explore what's working, what isn't, and where the industry is headed.\nJust great food and thoughtful conversations with people at the forefront of AI adoption.",
     "v": 1
    },
    "evt-HTynFqAqwhMVtPN": {
@@ -5269,7 +5269,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -6295,7 +6295,7 @@
     "mode": "offline",
     "venue": "Bangalore Palace"
    },
-   "missing_checked": "2026-12-19T01:01:50.689948+00:00",
+   "missing_checked": "2026-12-19T07:31:32.394893+00:00",
    "org": "GAVS, Gowtham Abhimanyu",
    "perks": "",
    "ppi": false,
@@ -8300,50 +8300,6 @@
    ],
    "url": "https://luma.com/2a1s3ns5"
   },
-  "luma:evt-h09lGbsuy9cv9BQ": {
-   "alerted": false,
-   "category": "Hackathons",
-   "end": "2026-12-12T07:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-08",
-   "host": "Secure AI Futures Lab | SAFL",
-   "kind": "",
-   "last_seen": "2026-12-12",
-   "listing_ids": [
-    "luma:evt-h09lGbsuy9cv9BQ"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "KHB Games Village"
-   },
-   "org": "Secure AI Futures Lab | SAFL, Team SAFL",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "hackathon",
-    "team size not listed",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 15.0,
-   "sold_out": true,
-   "source": "luma",
-   "start": "2026-12-12T04:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "AI Buildathon for Economic Growth | Growth Teams x SAFL",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/uj0v0pm4"
-  },
   "luma:evt-hMFxPIMzgex30WE": {
    "alerted": true,
    "category": "Office visits",
@@ -9700,7 +9656,7 @@
    "queued": false,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (9 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -14606,7 +14562,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T01:01:50.689948+00:00",
+   "missing_checked": "2026-12-19T07:31:32.394893+00:00",
    "org": "AccioJob",
    "perks": "Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month. / Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month",
    "ppi": true,
@@ -14705,7 +14661,7 @@
     "mode": "offline",
     "venue": "St. Vincent Pallotti College of Engineering and Technology, Gavsi Manapur, Wardha Road, Nagpur"
    },
-   "missing_checked": "2026-12-19T01:01:50.689948+00:00",
+   "missing_checked": "2026-12-19T07:31:32.394893+00:00",
    "org": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
    "perks": "Cash Prize along with a chance to interview for a paid internship / Special Category awards and honours",
    "ppi": false,
@@ -14747,7 +14703,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T01:01:50.689948+00:00",
+   "missing_checked": "2026-12-19T07:31:32.394893+00:00",
    "org": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
    "perks": "Total Prize Pool including Cash Prizes , Goodies , Vouchers and Domains",
    "ppi": false,
@@ -15186,7 +15142,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T01:31:31.506447+00:00",
+   "missing_checked": "2026-12-19T07:31:32.394893+00:00",
    "org": "Invoqe",
    "perks": "Winners Certificate + Networking Opportunities + Open Source Recognition / 1st Runner up Certificate + Networking Opportunities + Open Source Recognition / 2nd Runner up Certificate + Networking Opportunities + Open Source Recognition / Certificate Of Merit",
    "ppi": false,
@@ -21077,7 +21033,6 @@
   "ai agentathon|2026-12-16": "devpost:32407",
   "ai alignment meetup|2026-12-19": "luma:evt-DAR9UhVvv2O5vMJ",
   "ai architecture artificial intillgence architecture|2026-12-19": "meetup:317545431",
-  "ai buildathon economic growth growth teams safl|2026-12-12": "luma:evt-h09lGbsuy9cv9BQ",
   "ai builders night join founders|2026-12-19": "luma:evt-Ofj6TotOJYnhk1G",
   "ai career lab by tencys|2026-12-26": "luma:evt-7iZUwWMdhIAAfOE",
   "ai codestorm 2026|2027-01-31": "unstop:1826401",
@@ -21596,8 +21551,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-19T07:01:39+00:00",
-  "last_usable": "2026-12-19T07:01:39+00:00",
+  "last_attempt": "2026-12-19T07:31:32+00:00",
+  "last_usable": "2026-12-19T07:31:32+00:00",
   "polls": [
    "2026-12-11T10:14:20+00:00",
    "2026-12-11T19:59:51+00:00",
@@ -21736,87 +21691,88 @@
    "2026-12-19T05:31:52+00:00",
    "2026-12-19T06:01:57+00:00",
    "2026-12-19T06:31:31+00:00",
-   "2026-12-19T07:01:39+00:00"
+   "2026-12-19T07:01:39+00:00",
+   "2026-12-19T07:31:32+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-19T07:01:39+00:00",
+    "last_usable": "2026-12-19T07:31:32+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-19T07:01:39+00:00",
+    "last_usable": "2026-12-19T07:31:32+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-19T07:01:39+00:00",
+    "last_usable": "2026-12-19T07:31:32+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 9,
-    "last_usable": "2026-12-19T07:01:39+00:00",
+    "last_usable": "2026-12-19T07:31:32+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-19T07:01:39+00:00",
+    "last_usable": "2026-12-19T07:31:32+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-19T07:01:39+00:00",
+    "last_usable": "2026-12-19T07:31:32+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-19T07:01:39+00:00",
+    "last_usable": "2026-12-19T07:31:32+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-19T07:01:39+00:00",
+    "last_usable": "2026-12-19T07:31:32+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-19T07:01:39+00:00",
+    "last_usable": "2026-12-19T07:31:32+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-19T07:01:39+00:00",
+    "last_usable": "2026-12-19T07:31:32+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-19T07:01:39+00:00",
+    "last_usable": "2026-12-19T07:31:32+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 22,
-    "last_usable": "2026-12-19T07:01:39+00:00",
+    "last_usable": "2026-12-19T07:31:32+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-19T07:01:39+00:00",
+    "last_usable": "2026-12-19T07:31:32+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-19T07:01:39+00:00",
+    "last_usable": "2026-12-19T07:31:32+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-19T07:01:39+00:00",
+    "last_usable": "2026-12-19T07:31:32+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-19T07:01:39+00:00",
+    "last_usable": "2026-12-19T07:31:32+00:00",
     "outcome": "complete"
    }
   },
@@ -23477,6 +23433,45 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/svr6zk1u"
+  },
+  "luma:evt-h09lGbsuy9cv9BQ": {
+   "category": "Hackathons",
+   "end": "2026-12-12T07:30:00+00:00",
+   "first_seen": "2026-12-08",
+   "host": "Secure AI Futures Lab | SAFL",
+   "kind": "",
+   "last_seen": "2026-12-12",
+   "listing_ids": [
+    "luma:evt-h09lGbsuy9cv9BQ"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "KHB Games Village"
+   },
+   "org": "Secure AI Futures Lab | SAFL, Team SAFL",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 15.0,
+   "source": "luma",
+   "start": "2026-12-12T04:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI Buildathon for Economic Growth | Growth Teams x SAFL",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/uj0v0pm4"
   },
   "luma:evt-hsDk7UWbeCdul5I": {
    "category": "Big-tech & networking",

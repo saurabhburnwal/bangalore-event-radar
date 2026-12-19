@@ -8467,7 +8467,7 @@
    "where": "Sahaj Software, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
@@ -8493,7 +8493,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 15.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -14407,7 +14407,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -21543,7 +21543,7 @@
    "prize_inr": 0,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (9 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -23267,13 +23267,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T07:01:39+00:00",
+ "last_usable": "2026-12-19T07:31:32+00:00",
  "stats": {
-  "active_events": 278,
+  "active_events": 276,
   "avg_prize_inr": 372785,
   "hackathons": 195,
-  "office_visits": 4,
-  "organizers": 206,
+  "office_visits": 3,
+  "organizers": 204,
   "total_events": 531,
   "total_prize_inr": 37278552
  },
