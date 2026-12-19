@@ -8512,7 +8512,7 @@
    "where": "KHB Games Village, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -8537,7 +8537,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma",
@@ -8735,6 +8735,50 @@
   {
    "archived": true,
    "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-12T08:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-05",
+   "food_drink": "",
+   "host": "Go Girl Community",
+   "id": "luma:evt-J7fogbjmtfTnghm",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Go Girl Community, Go Girl Community",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-12T05:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI Hour with Go Girl & Google for Developers",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/lhln4y38",
+   "venue": "World Trade Center",
+   "where": "World Trade Center, Bengaluru"
+  },
+  {
+   "archived": true,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": null,
@@ -8776,50 +8820,6 @@
    "url": "https://www.meetup.com/bangalore-kafka-data-ai/events/317603085/",
    "venue": "Zeliot, 3rd Floor, 4/4, First Main Road, Service Road, next to Premananda Convention hall, West Of Chord Road, Industrial Town, Rajajina",
    "where": "Zeliot, Bengaluru"
-  },
-  {
-   "archived": true,
-   "area": "",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-12T08:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-05",
-   "food_drink": "",
-   "host": "Go Girl Community",
-   "id": "luma:evt-J7fogbjmtfTnghm",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Go Girl Community, Go Girl Community",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-12T05:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "AI Hour with Go Girl & Google for Developers",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/lhln4y38",
-   "venue": "World Trade Center",
-   "where": "World Trade Center, Bengaluru"
   },
   {
    "archived": false,
@@ -20945,6 +20945,50 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2027-01-09T06:30:00+00:00",
+   "fee": "₹99",
+   "filling": true,
+   "first_seen": "2026-12-19",
+   "food_drink": "drinks",
+   "host": "Studio NAVAKA",
+   "id": "luma:evt-gsTVdB8K30FPHFd",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Studio NAVAKA, Harinath Pudipeddi, Megha Telkar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (7 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-09T04:30:00+00:00",
+   "summary": "ಚಿಂತನ ಮಂಥನ The Builders Roundtable Focused conversations on Product, Strategy and AI For generations, people in Karnataka's villages gathered on the katte under the banyan tree. They brought their problems, argued them out, and left with answers. Nobody gave a talk. People just…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "The Builders Roundtable - S1 E1",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://luma.com/ryzlr7c5",
+   "venue": "Cafe Coffee Day - The Square",
+   "where": "Cafe Coffee Day - The Square, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "HSR Layout",
    "category": "Other events",
    "city": "Bengaluru",
@@ -23312,14 +23356,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T08:31:31+00:00",
+ "last_usable": "2026-12-19T09:01:55+00:00",
  "stats": {
   "active_events": 275,
   "avg_prize_inr": 372785,
   "hackathons": 195,
   "office_visits": 3,
   "organizers": 203,
-  "total_events": 532,
+  "total_events": 533,
   "total_prize_inr": 37278552
  },
  "usd_inr": 88,

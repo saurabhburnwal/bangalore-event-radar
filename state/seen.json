@@ -419,13 +419,6 @@
     "text": "a house party for founders, builders and breakers\ndinner, drinks, music & games\nhosted by 8x, the human company.\nsat 19 dec.\nthe address goes out once you're approved.\ninvite only.",
     "v": 1
    },
-   "evt-Mb3t0kbtPg5sZhZ": {
-    "expires": 1797774012,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Startup Conclave 2026 by Global Accelerator Vision Summit in collaboration with CEDAT\nGAVS – Startup Conclave 2026 brings together startups, founders, investors, industry leaders and startup ecosystem enablers for two days of meaningful conversations, valuable connections and new possibilities.\nThe conclave invites startups and founders from across India to walk in and experience insightful panel discussions, keynote addresses and speaker sessions featuring experienced entrepreneurs, investors, business leaders and policymakers.\nExplore conversations around entrepreneurship, investments, business growth, innovation, artificial intelligence and the future of India's startup ecosystem.",
-    "v": 1
-   },
    "evt-Mchbb6fBOCnWgZe": {
     "expires": 1797739666,
     "ppi": false,
@@ -557,6 +550,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "Spend an evening connecting with peers, startup founders, swapping ideas, and sharing what’s on your mind over a delicious spread, with plenty of time to catch up, spark conversations, and enjoy the night.\nJoin us and come ready for good food and fresh perspectives.\n😁🤪",
+    "v": 1
+   },
+   "evt-gsTVdB8K30FPHFd": {
+    "expires": 1797759405,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "ಚಿಂತನ ಮಂಥನ\nThe Builders Roundtable\nFocused conversations on Product, Strategy and AI\nFor generations, people in Karnataka's villages gathered on the katte under the banyan tree.\nThey brought their problems, argued them out, and left with answers.\nNobody gave a talk.\nPeople just talked, as equals.\nThe Builders Roundtable brings that tradition to the people building India's next products.\nIt's India's first focused roundtable on Product, Strategy and AI: one table, 15 builders, and one hard problem each month.\nHow it works\nOne challenge per month.\nEach session works through a single \"gate\", a real decision point that product and business leaders face when building with AI.\nCoffee's on the table, and the conversation is the point.",
     "v": 1
    },
    "evt-hMFxPIMzgex30WE": {
@@ -692,13 +692,6 @@
     "text": "This isn’t your regular hackathon :)\nSaturday, December 19 | Crustdata office, Bengaluru | Application required\nContextCon Build is back!\n25 hand-picked builders take over our Bengaluru office for one day, to build the infra the world runs on.\nPrizes worth $6,500 go to the top three teams, and every builder gets 15,000 Crustdata API credits.\nA day packed with fun:\nRing the Bell for the whole room when your demo first works end to end\nRace everyone in the typing challenge after lunch\nHear tech talks from Crustdata’s engineers on crawling the live web and entity resolution\nPush-ups on stage while the judges decide, then karaoke before the winners are announced\nBreakfast, lunch and snacks are provided\nPrizes\n🥇 1st place: Prizes worth $4,000\n🥈 2nd place: Prizes worth $2,000\n🥉 3rd place: Prizes worth $500",
     "v": 1
    },
-   "evt-tmlWNJoyzyZF2mT": {
-    "expires": 1797744078,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "If you've followed tech news at all in the past few weeks/months, it has been full of security issues.\nRemote code execution flaws in PHP, Drupal, Rust, and other ecosystems are troubling developers everywhere.\nAll of us agree on one thing - open source software powers much of the technology we build and rely on today.\nAs the software ecosystem evolves, so do the security challenges around it.\nWhat is the future going to be like for this community?\nLet's get together to discuss this.\nWhen is it?\n19th Dec 2026, Saturday.\nDoors open at 10:30 am.\nWho is it for?\nEveryone.\nEspecially ―\nCISOs\nSecurity conscious CTOs",
-    "v": 1
-   },
    "evt-uNz78DPtI4jBBe8": {
     "expires": 1797709547,
     "ppi": false,
@@ -711,6 +704,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "A year-end Sunday brunch for India's top founders and operators building across the US-India corridor, co-hosted by Blackwing and The Founder Folks.\nWe spend most of the year on calls across two time zones.\nThis is a slow noon to unwind over amazing food, an open bar, and swap notes with people on the same journey.\nTo top it all off, Raunaq Rajani is flying in from Bombay to perform a stand-up set!\nWe're keeping it to 20 guests, and curating the table with care.\nWhat to expect\n12:00: Doors open\n12:30: Welcome, intros and brunch\n14:30: Wrap up\nWho it's for\nFounders and operators with a company, a team or customers on both sides of the US-India corridor.\nIf anyone pitches their product, they're buying the next round of drinks for everyone!",
+    "v": 1
+   },
+   "evt-vRhmuDw6rhx7Nua": {
+    "expires": 1797774806,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "NewSpace India (NSI) supported by Spaceport SARABHAI in collaboration with Genex Space is hosting the NewSpace Entrepreneurship Meetup in Bengaluru bringing together aspiring entrepreneurs, startup founders and experts from the Indian space industry.\nJoin us for an evening of expert insights, industry perspectives and networ king to explore emerging business opportunities and understand how to build and grow a venture in the space sector.\nGet an exclusive experience of Genex Space’s Space Experience Centre and explore the fascinating world of space through immersive, hands-on exhibits!\nAgenda:\n6:00 – 7:00 PM: In-formal networking & High Tea",
     "v": 1
    },
    "evt-yuDMLXZV7tL0fxX": {
@@ -2366,7 +2366,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T03:01:33.721074+00:00",
+   "missing_checked": "2026-12-19T09:01:55.415640+00:00",
    "org": "Binnovative",
    "perks": "",
    "ppi": false,
@@ -8251,6 +8251,55 @@
    ],
    "url": "https://luma.com/2a1s3ns5"
   },
+  "luma:evt-gsTVdB8K30FPHFd": {
+   "alerted": true,
+   "category": "Other events",
+   "correction_baseline": {
+    "listing": "luma:evt-gsTVdB8K30FPHFd",
+    "venue": {
+     "listing": "luma:evt-gsTVdB8K30FPHFd",
+     "value": "Cafe Coffee Day - The Square"
+    }
+   },
+   "end": "2027-01-09T06:30:00+00:00",
+   "fee": "₹99",
+   "filling": true,
+   "filling_alerted": true,
+   "first_seen": "2026-12-19",
+   "food_drink": "drinks",
+   "host": "Studio NAVAKA",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "luma:evt-gsTVdB8K30FPHFd"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Cafe Coffee Day - The Square"
+   },
+   "org": "Studio NAVAKA, Harinath Pudipeddi, Megha Telkar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": false,
+   "reasons": [
+    "filling fast (7 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-01-09T04:30:00+00:00",
+   "summary": "ಚಿಂತನ ಮಂಥನ The Builders Roundtable Focused conversations on Product, Strategy and AI For generations, people in Karnataka's villages gathered on the katte under the banyan tree. They brought their problems, argued them out, and left with answers. Nobody gave a talk. People just…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "The Builders Roundtable - S1 E1",
+   "topics": [],
+   "url": "https://luma.com/ryzlr7c5"
+  },
   "luma:evt-hMFxPIMzgex30WE": {
    "alerted": true,
    "category": "Office visits",
@@ -9519,51 +9568,6 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/7ezgb1yq"
-  },
-  "meetup:312819341": {
-   "alerted": false,
-   "category": "Big-tech & networking",
-   "end": "2026-12-12T09:00:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-11-21",
-   "host": "BangPypers",
-   "kind": "",
-   "last_seen": "2026-12-12",
-   "listing_ids": [
-    "luma:evt-VvqwXaeTPzUbWB9",
-    "meetup:312819341",
-    "meetup:317641708"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "DATAART TECHNOLOGIES INDIA PRIVATE LIMITED"
-   },
-   "org": "BangPypers",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "luma",
-   "start": "2026-12-12T05:00:00+00:00",
-   "summary": "**Venue:** [DataArt Bengaluru](https://www.dataart.com/contact-us/bengaluru) **Agenda**: 10:30-10:50 : Entry & Networking 10:50-11:00 : Intro 11:00-11:45 :[ ](https://github.com/bangpypers/meetup-talks/issues/107)[Extending the Reachy Mini with an arm for getting it to play…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "BangPypers X DataArt Meetup",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/96jftvx2"
   },
   "meetup:316292663": {
    "alerted": false,
@@ -16849,7 +16853,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T03:01:33.721074+00:00",
+   "missing_checked": "2026-12-19T09:01:55.415640+00:00",
    "org": "Anna University (AU), Chennai",
    "perks": "",
    "ppi": false,
@@ -17622,7 +17626,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T03:01:33.721074+00:00",
+   "missing_checked": "2026-12-19T09:01:55.415640+00:00",
    "org": "ScaleFox Media Private Limited",
    "perks": "",
    "ppi": false,
@@ -19298,7 +19302,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T03:01:33.721074+00:00",
+   "missing_checked": "2026-12-19T09:01:55.415640+00:00",
    "org": "Shree Venkateshwara Hi-Tech Engineering College",
    "perks": "Winner Certificate",
    "ppi": false,
@@ -21101,6 +21105,7 @@
   "build your own office ai coworkers hack hour by munder difflin|2026-12-12": "luma:evt-SInu6KcUtjj0EdY",
   "build2hire|2027-02-11": "unstop:1846985",
   "builders day out|2026-12-26": "meetup:317809375",
+  "builders roundtable s1 e1|2027-01-09": "luma:evt-gsTVdB8K30FPHFd",
   "buildfest 2026 national student hackathon|2026-12-28": "unstop:1814814",
   "building inside yc hosted by antimattr yc f26|2026-12-19": "luma:evt-EGIBFPe5fclq1Py",
   "buildoff 2026 autonomous garbage collecting robot challenge|2026-12-29": "unstop:1869836",
@@ -21418,7 +21423,6 @@
   "protocol zero boot hack ctf|2027-03-13": "unstop:1798676",
   "pulse quest|2026-12-24": "unstop:1845929",
   "pulse quest|2027-01-03": "unstop:1845929",
-  "python meetup|2026-12-19": "meetup:312819341",
   "quackathon 24 hour coding agent hackathon by produck|2027-01-06": "unstop:1864011",
   "quantfest|2027-02-07": "unstop:1868952",
   "quasar 5 0 36 hour international hackathon|2027-01-24": "unstop:1772406",
@@ -21547,8 +21551,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-19T08:31:31+00:00",
-  "last_usable": "2026-12-19T08:31:31+00:00",
+  "last_attempt": "2026-12-19T09:01:55+00:00",
+  "last_usable": "2026-12-19T09:01:55+00:00",
   "polls": [
    "2026-12-11T10:14:20+00:00",
    "2026-12-11T19:59:51+00:00",
@@ -21690,87 +21694,88 @@
    "2026-12-19T07:01:39+00:00",
    "2026-12-19T07:31:32+00:00",
    "2026-12-19T08:01:45+00:00",
-   "2026-12-19T08:31:31+00:00"
+   "2026-12-19T08:31:31+00:00",
+   "2026-12-19T09:01:55+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-19T08:31:31+00:00",
+    "last_usable": "2026-12-19T09:01:55+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-19T08:31:31+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-19T08:31:31+00:00",
+    "last_usable": "2026-12-19T09:01:55+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 10,
-    "last_usable": "2026-12-19T08:31:31+00:00",
+    "last_usable": "2026-12-19T09:01:55+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-19T08:31:31+00:00",
+    "last_usable": "2026-12-19T09:01:55+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 5,
-    "last_usable": "2026-12-19T08:31:31+00:00",
+    "last_usable": "2026-12-19T09:01:55+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-19T08:31:31+00:00",
+    "last_usable": "2026-12-19T09:01:55+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-19T08:31:31+00:00",
+    "last_usable": "2026-12-19T09:01:55+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-19T08:31:31+00:00",
+    "last_usable": "2026-12-19T09:01:55+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-19T08:31:31+00:00",
+    "last_usable": "2026-12-19T09:01:55+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-19T08:31:31+00:00",
+    "last_usable": "2026-12-19T09:01:55+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 22,
-    "last_usable": "2026-12-19T08:31:31+00:00",
+    "last_usable": "2026-12-19T09:01:55+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-19T08:31:31+00:00",
+    "last_usable": "2026-12-19T09:01:55+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-19T08:31:31+00:00",
+    "last_usable": "2026-12-19T09:01:55+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-19T08:31:31+00:00",
+    "last_usable": "2026-12-19T09:01:55+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-19T08:31:31+00:00",
+    "last_usable": "2026-12-19T09:01:55+00:00",
     "outcome": "complete"
    }
   },
@@ -24384,6 +24389,46 @@
    "title": "HTMD Conference 2026",
    "url": "https://www.meetup.com/htmdin/events/312771185/"
   },
+  "meetup:312819341": {
+   "category": "Big-tech & networking",
+   "end": "2026-12-12T09:00:00+00:00",
+   "first_seen": "2026-11-21",
+   "host": "BangPypers",
+   "kind": "",
+   "last_seen": "2026-12-12",
+   "listing_ids": [
+    "luma:evt-VvqwXaeTPzUbWB9",
+    "meetup:312819341",
+    "meetup:317641708"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "DATAART TECHNOLOGIES INDIA PRIVATE LIMITED"
+   },
+   "org": "BangPypers",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "luma",
+   "start": "2026-12-12T05:00:00+00:00",
+   "summary": "**Venue:** [DataArt Bengaluru](https://www.dataart.com/contact-us/bengaluru) **Agenda**: 10:30-10:50 : Entry & Networking 10:50-11:00 : Intro 11:00-11:45 :[ ](https://github.com/bangpypers/meetup-talks/issues/107)[Extending the Reachy Mini with an arm for getting it to play…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "BangPypers X DataArt Meetup",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/96jftvx2"
+  },
   "meetup:313629005": {
    "category": "Big-tech & networking",
    "end": null,
@@ -26661,7 +26706,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
