@@ -14407,7 +14407,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (8 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -14610,6 +14610,50 @@
   },
   {
    "archived": false,
+   "area": "Doopanahalli",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-19T12:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "both",
+   "host": "Sarvam Guild",
+   "id": "luma:evt-1aaOEwEyCQFtRfg",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Sarvam Guild, Arnav Singla, Ansh Satwani",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": true,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T10:30:00+00:00",
+   "summary": "Sarvam Guild is a small, in-person evening we run regularly for people building with AI. This one is for developers, who’ll get the first look at Sarvam Code. The team behind it will walk through how they built it, what it can do and what’s coming next. everyone in the room…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Sarvam Guild : Sarvam Code",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/ouxulji8",
+   "venue": "Doopanahalli",
+   "where": "Doopanahalli, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -14695,49 +14739,6 @@
    "url": "https://luma.com/cqfgpalx",
    "venue": "Hanto - Tranquil Centre",
    "where": "Hanto - Tranquil Centre, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "Doopanahalli",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-19T12:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-17",
-   "food_drink": "both",
-   "host": "Sarvam Guild",
-   "id": "luma:evt-1aaOEwEyCQFtRfg",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Sarvam Guild, Arnav Singla, Ansh Satwani",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T10:30:00+00:00",
-   "summary": "Sarvam Guild is a small, in-person evening we run regularly for people building with AI. This one is for developers, who’ll get the first look at Sarvam Code. The team behind it will walk through how they built it, what it can do and what’s coming next. everyone in the room…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Sarvam Guild : Sarvam Code",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/ouxulji8",
-   "venue": "Doopanahalli",
-   "where": "Doopanahalli, Bengaluru"
   },
   {
    "archived": false,
@@ -15815,7 +15816,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (10 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -21542,7 +21543,7 @@
    "prize_inr": 0,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (12 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -23266,13 +23267,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T06:31:31+00:00",
+ "last_usable": "2026-12-19T07:01:39+00:00",
  "stats": {
-  "active_events": 279,
+  "active_events": 278,
   "avg_prize_inr": 372785,
   "hackathons": 195,
   "office_visits": 4,
-  "organizers": 207,
+  "organizers": 206,
   "total_events": 531,
   "total_prize_inr": 37278552
  },
