@@ -9035,7 +9035,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
@@ -20398,7 +20398,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (4 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20686,6 +20686,49 @@
    "url": "https://luma.com/r0fvd5xq",
    "venue": "BIEC",
    "where": "BIEC, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2027-01-08T12:00:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "both",
+   "host": "IDTA",
+   "id": "luma:evt-UlYaEI0cuZqZGrA",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "IDTA, Ankit Harjai, Vatsal Srivastava, India Deep Tech Alliance (IDTA)",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-08T04:00:00+00:00",
+   "summary": "IDTA Space Tech Frontiers India 2027 brings together the founders building India's next generation of space technologies with the investors, policymakers, industry leaders, and institutions shaping the sector's future. With over 400 space startups emerging in India and the…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "IDTA Space Tech Frontiers India 2027",
+   "topics": [
+    "Robotics & IoT"
+   ],
+   "url": "https://luma.com/sii8xnij",
+   "venue": "",
+   "where": "Bengaluru"
   },
   {
    "archived": false,
@@ -21876,6 +21919,49 @@
    "url": "https://www.meetup.com/ksug-in/events/316324557/",
    "venue": "Hewlett Packard Enterprise, IWF Campus, White Field, IWF Campus - Bengaluru Survey.No.192, Whitefield Main Rd, B Narayanapura, Mahadevapura, Bengaluru, Karnataka 560016",
    "where": "Hewlett Packard Enterprise, Bengaluru (hybrid)"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2027-01-16T08:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Cysinfo",
+   "id": "luma:evt-mOzUbrqClFWAdJU",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Cysinfo",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-16T04:00:00+00:00",
+   "summary": "These are the proposed talks: 9:30-9:45 - Cysinfo Overview - Monnappa K A 9:45-10:30 - SWARM - Security Weakness Analyser for MQTT Reconnaissance and Mapping - Sanjay 10:30-11:15 - Artex Unleashed: Exploring the Future of AI-Powered Pentesting - Prerna Shankar & Dilip Sai…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Cysinfo Cyber Security Meetup",
+   "topics": [
+    "Cybersecurity"
+   ],
+   "url": "https://luma.com/uwjy8huc",
+   "venue": "Vemana Institute of Technology",
+   "where": "Vemana Institute of Technology, Bengaluru"
   },
   {
    "archived": false,
@@ -23577,15 +23663,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T13:01:48+00:00",
+ "last_usable": "2026-12-19T13:31:34+00:00",
  "stats": {
   "active_events": 268,
-  "avg_prize_inr": 372785,
+  "avg_prize_inr": 370773,
   "hackathons": 195,
   "office_visits": 3,
   "organizers": 195,
-  "total_events": 538,
-  "total_prize_inr": 37278552
+  "total_events": 540,
+  "total_prize_inr": 36706552
  },
  "usd_inr": 88,
  "version": 1
