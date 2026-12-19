@@ -301,7 +301,7 @@
     "v": 1
    },
    "evt-1JMysxafO71Vo7D": {
-    "expires": 1797706983,
+    "expires": 1797795168,
     "ppi": false,
     "prize_inr": 0,
     "text": "Just 10 spots available, so grab yours before they’re gone!\n🎄 Christmas is around the corner, and your little one deserves a festive plate of their own!\nNot sure what to put on it?\nWe’ve got you.\n✨ The Little Food Lab comes to Bangalore!\nJoin us for a live cook-along with Riddhi Verma, Founder of BLW India, Child Nutritionist & Behaviour Expert.\nCook everything from 6-month purées to toddler-ready bites, MasterChef-style, at your own station — including a special festive recipe!\n✅ Expect real recipes, real answers and a relaxed space to ask all your questions, as Riddhi walks you through each recipe live.",
@@ -382,13 +382,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "Starting a new series for Startup Founders in HSR, which will happen every Saturday at 6 PM.\nConcept - We will approve 10-15 Startup founders, and everyone can sit in and discuss about their Goals, Problems and the help they are seeking.\nThe goal is to provide a space where they can connect with each other and help each other.\nNote\nWe will not repeat founders in this.\nOnce we do 5 editions, we will make a WhatsApp group and add everyone who joins.\nIf someone gets approved and doesn't turn up without informing 12 hours in advance, they will be banned forever.\nNo walk-ins or +1s will be entertained.",
-    "v": 1
-   },
-   "evt-KBFfs5dKMGCdXH3": {
-    "expires": 1797707426,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "a house party for founders, builders and breakers\ndinner, drinks, music & games\nhosted by 8x, the human company.\nsat 19 dec.\nthe address goes out once you're approved.\ninvite only.",
     "v": 1
    },
    "evt-Mb3t0kbtPg5sZhZ": {
@@ -532,7 +525,7 @@
     "v": 1
    },
    "evt-hMFxPIMzgex30WE": {
-    "expires": 1797707495,
+    "expires": 1797795681,
     "ppi": false,
     "prize_inr": 0,
     "text": "The age of autonomous agents is here and Bangalore is already building it.\nJoin NVIDIA for a hands-on walkthrough of what autonomous agents can do today, from software agents that work while you sleep to physical AI systems that reason and act in the real world.\nAt this session you will build using the NVIDIA stack, try NVIDIA technology through  live demos, and see what’s possible.\nWhat you’ll see and build:\nLong agents in action: An agent that monitors your inbox, reasons, and delivers a daily briefing.\nRuns 24/7, no input needed.\nPhysical AI demos: Robots moving from demos to the real world, with long agents as the intelligence layer.\n| Lunch\n| Networking over high tea",
@@ -683,6 +676,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "NewSpace India (NSI) supported by Spaceport SARABHAI in collaboration with Genex Space is hosting the NewSpace Entrepreneurship Meetup in Bengaluru bringing together aspiring entrepreneurs, startup founders and experts from the Indian space industry.\nJoin us for an evening of expert insights, industry perspectives and networ king to explore emerging business opportunities and understand how to build and grow a venture in the space sector.\nGet an exclusive experience of Genex Space’s Space Experience Centre and explore the fascinating world of space through immersive, hands-on exhibits!\nAgenda:\n6:00 – 7:00 PM: In-formal networking & High Tea",
+    "v": 1
+   },
+   "evt-vvBtjDp5msg2or7": {
+    "expires": 1797811285,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Founders & Investors Xplore (FIX) by CEDAT, In partnership with Bengaluru Bioinnovation Center\nFIX is an exclusive event that brings together founders, investors, mentors, experts, enablers, operators, professionals & freelancers\nFIX also features a live startup pitch session, where selected founders will get the chance to present their startups directly to investors and enablers of the startup ecosystem\nFounders will get live feedback, valuable connections and potential funding opportunities for their startup.\nAlong with that, they can explore the startup ecosystems and communities through CEDAT for their startup journey",
     "v": 1
    },
    "evt-yuDMLXZV7tL0fxX": {
@@ -949,12 +949,6 @@
     "rounds": "Preliminary Round (online) → ICPC Style Team Contest (online) → Individual Contest (online)",
     "screen": true,
     "u": "2026-12-19T17:05:24+05:30",
-    "version": 1
-   },
-   "1798677": {
-    "rounds": "Round 1: Online Technical Proposal (FREE TO APPLY) (online) → Round 2: 24-Hour On-Campus Prototyping Finale (in person)",
-    "screen": true,
-    "u": "2026-12-16T18:56:44+05:30",
     "version": 1
    },
    "1799091": {
@@ -1459,6 +1453,12 @@
     "rounds": "Round 1: Resume and GitHub Shortlisting (in person) → Round 2: Offline 30-Hour Hackathon (in person)",
     "screen": false,
     "u": "2026-12-18T22:21:54+05:30",
+    "version": 1
+   },
+   "1874966": {
+    "rounds": "Round 1 – Online PPT Screening (online)",
+    "screen": true,
+    "u": "2026-12-20T00:41:34+05:30",
     "version": 1
    }
   }
@@ -8697,6 +8697,50 @@
    ],
    "url": "https://luma.com/f1ru037d"
   },
+  "luma:evt-vvBtjDp5msg2or7": {
+   "alerted": false,
+   "category": "Big-tech & networking",
+   "end": "2027-01-09T12:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "Founders & Investors Xplore (FIX)",
+   "kind": "",
+   "last_seen": "2026-12-20",
+   "listing_ids": [
+    "luma:evt-vvBtjDp5msg2or7"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Kaarya Shared Workspaces"
+   },
+   "org": "Founders & Investors Xplore (FIX), Akash Akku",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-01-09T09:30:00+00:00",
+   "summary": "Founders & Investors Xplore (FIX) by CEDAT, In partnership with Bengaluru Bioinnovation Center FIX is an exclusive event that brings together founders, investors, mentors, experts, enablers, operators, professionals & freelancers FIX also features a live startup pitch session…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Founders & Investors Xplore (FIX) by CEDAT",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/z1z7suq0"
+  },
   "luma:evt-xZVLDGpxnBE32YO": {
    "alerted": true,
    "category": "Other events",
@@ -8954,7 +8998,7 @@
    "food_drink": "",
    "host": "Indo-Japan Kai",
    "kind": "",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "listing_ids": [
     "meetup:316455880"
    ],
@@ -12963,7 +13007,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T12:31:42.758411+00:00",
+   "missing_checked": "2026-12-19T19:31:32.441084+00:00",
    "org": "Hoollow",
    "perks": ".xyz domain & Mobbin Subscription / .xyz domain and Mobbin Subscription / Mobbin Subscription / Participation Certificate",
    "ppi": false,
@@ -13007,7 +13051,7 @@
     "mode": "hybrid",
     "venue": "Dr. D. Y. Patil Institute of Technology"
    },
-   "missing_checked": "2026-12-19T12:31:42.758411+00:00",
+   "missing_checked": "2026-12-19T19:31:32.441084+00:00",
    "org": "Dr. DY Patil Institute of Technology",
    "perks": "Best overall solution, execution, impact and demo / Second-best overall project / Third-best overall project / AI & Agentic Systems track excellence / Cybersecurity & FinTech track excellence / GovTech track excellence / Smart Cities track excellence / Open Innovation, with extra weight on real, important problems",
    "ppi": false,
@@ -13116,7 +13160,7 @@
     "mode": "hybrid",
     "venue": "Indian Institute of Technology, Bhubaneswar"
    },
-   "missing_checked": "2026-12-19T12:31:42.758411+00:00",
+   "missing_checked": "2026-12-19T19:31:32.441084+00:00",
    "org": "Indian Institute of Technology (IIT), Bhubaneswar",
    "perks": "Shortlisted participants will be provided AI token for Round 2 / Swags, credits etc / Valid submissions from Round 1 will get Certificates",
    "ppi": false,
@@ -13300,7 +13344,7 @@
     "mode": "offline",
     "venue": "BMS Institute of Technology and Management (BMSITM), Bangalore"
    },
-   "missing_checked": "2026-12-19T12:31:42.758411+00:00",
+   "missing_checked": "2026-12-19T19:31:32.441084+00:00",
    "org": "BMS Institute of Technology and Management (BMSITM), Bangalore",
    "perks": "",
    "ppi": false,
@@ -13366,7 +13410,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T13:01:48.280342+00:00",
+   "missing_checked": "2026-12-19T19:31:32.441084+00:00",
    "org": "Learnix Labs",
    "perks": "National Winner Certificate, featured on Learnix Labs official social media platforms, and priority consideration for future Learnix Labs opportunities. / Excellence Certificate and featured on Learnix Labs official social media platforms. / Merit Certificate and mention on Learnix Labs official social media platforms. / Top Performer Certificate, a free .xyz domain for the first year (worth $15),",
    "ppi": false,
@@ -16714,7 +16758,7 @@
    "food_drink": "",
    "host": "R.V. College of Engineering (RVCE), Bangalore",
    "kind": "hackathon",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "listing_ids": [
     "unstop:1847407"
    ],
@@ -16732,7 +16776,7 @@
     "hackathon, ₹15,000 prizes",
     "team 1–3"
    ],
-   "reg_deadline": "2026-12-19T23:59:00+05:30",
+   "reg_deadline": "2026-12-20T12:00:00+05:30",
    "rounds": "Registrations are live: https://sherlockd.gdgrvce.club/ Discord server: https://discord.gg/yUwBZqG75X Event Structure: Sherlock'D will be conducted in two rounds: Round 1 – Online Qualifier: Date : 20 December 2026 Timings : 10 AM - 10 PM IST Mode : Online Participants will compete online through a series of cybersecurity challenges. At the end of Round 1, the Top 50 teams will qualify for the final round. Round 2 – Offline Finale: Date : 30 January 2027 Venue : RV College of Engineering, Bengal",
    "score": 10.8,
    "sold_out": false,
@@ -20062,6 +20106,59 @@
    ],
    "url": "https://unstop.com/hackathons/dsa-challenge-2026-sri-venkateswara-college-of-engineering-1874325"
   },
+  "unstop:1874819": {
+   "alerted": true,
+   "category": "Online events",
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1874819",
+     "value": "2027-01-20T07:30:48+00:00"
+    },
+    "listing": "unstop:1874819"
+   },
+   "end": "2027-01-22T16:14:07+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "HackWithPune",
+   "kind": "hackathon",
+   "last_seen": "2026-12-20",
+   "listing_ids": [
+    "unstop:1874819"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "HackWithPune",
+   "perks": "Paid internship and Incubation opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
+   "ppi": true,
+   "prize_inr": 0,
+   "queued": false,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–6"
+   ],
+   "reg_deadline": "2027-01-20T13:00:48+05:30",
+   "rounds": "Benefits and Opportunities: Top 3 teams: Paid internship opportunities Top 3 teams : 30,000 prize pool Every elligible participant: domain name Every participant: Verifiable digital certificate Rewards and benefits: 100+ recipients across the hackathon Format: No.of Rounds: 3 Mode: Completely online Team size: 1–6 members Track: Agentic AI, Full Stack Development Rules: Participants must submit original work within the deadline and follow all event guidelines. Process: Register for the event, jo",
+   "score": 110.0,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "Benefits and Opportunities: Top 3 teams: Paid internship opportunities Top 3 teams : 30,000 prize pool Every elligible participant: domain name Every participant: Verifiable digital certificate Rewards and benefits: 100+ recipients across the hackathon Format: No.of Rounds: 3…",
+   "team_max": 6,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "HackTheThrone Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/hackthethrone-hackathon-hackwithpune-1874819"
+  },
   "unstop:1874821": {
    "alerted": false,
    "category": "Online events",
@@ -20333,6 +20430,7 @@
   "founder s meetup|2026-12-19": "luma:evt-gFAaW5kAMXhtQo8",
   "founders day|2026-12-19": "luma:evt-uNz78DPtI4jBBe8",
   "founders day|2027-01-30": "luma:evt-uNz78DPtI4jBBe8",
+  "founders investors xplore fix by cedat|2027-01-09": "luma:evt-vvBtjDp5msg2or7",
   "founders night off|2026-12-18": "luma:evt-RHfdCGQxrBUilIB",
   "founders raising san francisco|2026-12-24": "luma:evt-Mchbb6fBOCnWgZe",
   "frontier 26|2026-12-04": "devpost:32093",
@@ -20387,6 +20485,7 @@
   "hackthedata|2026-12-22": "unstop:1864183",
   "hackthefashion global 26|2026-12-08": "devpost:32230",
   "hackthefuture hackathon|2027-01-04": "unstop:1839918",
+  "hackthethrone hackathon|2027-01-22": "unstop:1874819",
   "hacktron 2026|2027-02-06": "unstop:1860794",
   "hackz 26|2027-01-30": "unstop:1776729",
   "hands on workshop agentic development build ai agents|2026-12-14": "meetup:317618283",
@@ -20626,8 +20725,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-19T19:01:41+00:00",
-  "last_usable": "2026-12-19T19:01:41+00:00",
+  "last_attempt": "2026-12-19T19:31:32+00:00",
+  "last_usable": "2026-12-19T19:31:32+00:00",
   "polls": [
    "2026-12-11T19:59:51+00:00",
    "2026-12-12T03:27:21+00:00",
@@ -20791,87 +20890,88 @@
    "2026-12-19T17:31:26+00:00",
    "2026-12-19T18:01:45+00:00",
    "2026-12-19T18:31:35+00:00",
-   "2026-12-19T19:01:41+00:00"
+   "2026-12-19T19:01:41+00:00",
+   "2026-12-19T19:31:32+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-19T19:01:41+00:00",
+    "last_usable": "2026-12-19T19:31:32+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-19T19:01:41+00:00",
+    "last_usable": "2026-12-19T19:31:32+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-19T19:01:41+00:00",
+    "last_usable": "2026-12-19T19:31:32+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 9,
-    "last_usable": "2026-12-19T19:01:41+00:00",
+    "last_usable": "2026-12-19T19:31:32+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-19T19:01:41+00:00",
+    "last_usable": "2026-12-19T19:31:32+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 5,
-    "last_usable": "2026-12-19T19:01:41+00:00",
+    "last_usable": "2026-12-19T19:31:32+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-19T19:01:41+00:00",
+    "last_usable": "2026-12-19T19:31:32+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-19T19:01:41+00:00",
+    "last_usable": "2026-12-19T19:31:32+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-19T19:01:41+00:00",
+    "last_usable": "2026-12-19T19:31:32+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-19T19:01:41+00:00",
+    "last_usable": "2026-12-19T19:31:32+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 59,
-    "last_usable": "2026-12-19T19:01:41+00:00",
+    "last_usable": "2026-12-19T19:31:32+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 19,
-    "last_usable": "2026-12-19T19:01:41+00:00",
+    "events": 21,
+    "last_usable": "2026-12-19T19:31:32+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-19T19:01:41+00:00",
+    "last_usable": "2026-12-19T19:31:32+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-19T19:01:41+00:00",
+    "last_usable": "2026-12-19T19:31:32+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-19T19:01:41+00:00",
+    "last_usable": "2026-12-19T19:31:32+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 244,
-    "last_usable": "2026-12-19T19:01:41+00:00",
+    "events": 246,
+    "last_usable": "2026-12-19T19:31:32+00:00",
     "outcome": "complete"
    }
   },
@@ -27246,6 +27346,21 @@
    "when": "2027-01-28T23:59:00+05:30",
    "when_label": "apply by Thu 28 Jan · 23:59 IST",
    "where": "Online"
+  },
+  {
+   "category": "Big-tech & networking",
+   "id": "luma:evt-vvBtjDp5msg2or7",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "Founders & Investors Xplore (FIX) by CEDAT",
+   "url": "https://luma.com/z1z7suq0",
+   "when": "2027-01-09T09:30:00+00:00",
+   "when_label": "Sat 9 Jan · 15:00 IST",
+   "where": "Kaarya Shared Workspaces, Bengaluru"
   }
  ],
  "reminders": {},
