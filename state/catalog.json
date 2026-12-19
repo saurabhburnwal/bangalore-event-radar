@@ -11889,50 +11889,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-01-18T23:59:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-16",
-   "food_drink": "",
-   "host": "Artificial Intelligence Society",
-   "id": "devpost:32407",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Artificial Intelligence Society",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 33000,
-   "reasons": [
-    "hackathon, ₹33,000 prizes",
-    "team size not listed"
-   ],
-   "reg_deadline": "2027-01-18T23:59:00+05:30",
-   "rounds": "",
-   "score": 11.7,
-   "sold_out": false,
-   "source": "devpost",
-   "sources": [
-    "devpost"
-   ],
-   "start": "2026-12-16T00:00:00+05:30",
-   "summary": "Themes: Machine Learning/AI",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "AI-Agentathon",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://ai-agentathon-32407.devpost.com/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-18T19:30:00+00:00",
    "fee": "",
    "filling": false,
@@ -14871,6 +14827,51 @@
    "url": "https://luma.com/xgwkct7n",
    "venue": "ITI Layout",
    "where": "ITI Layout, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Software Architecture and System Design or Core Design",
+   "id": "meetup:317545431",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-19T17:00:00+05:30",
+   "summary": "Join us for an in-depth discussion on how ,AI Architecture Works for a key use case. Please forward this event to your friends, colleagues, WhatsApp groups,facebook-groups,etc,etc. We will discuss how AI Architecture scales to millions of users across the globe, how its core…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI Architecture (Artificial Intillgence Architecture)",
+   "topics": [
+    "AI & Agents",
+    "Open Source",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/software-architecture-and-system-design-or-core-design/events/317545431/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -22957,15 +22958,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T00:31:30+00:00",
+ "last_usable": "2026-12-19T01:01:50+00:00",
  "stats": {
   "active_events": 276,
-  "avg_prize_inr": 369421,
-  "hackathons": 194,
+  "avg_prize_inr": 372785,
+  "hackathons": 193,
   "office_visits": 5,
   "organizers": 204,
   "total_events": 524,
-  "total_prize_inr": 37311552
+  "total_prize_inr": 37278552
  },
  "usd_inr": 88,
  "version": 1

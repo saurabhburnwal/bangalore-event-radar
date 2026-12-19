@@ -308,7 +308,7 @@
     "v": 1
    },
    "evt-3mjgy1ikcZRSy7U": {
-    "expires": 1797640953,
+    "expires": 1797749589,
     "ppi": false,
     "prize_inr": 0,
     "text": "Small business owners wear every hat — but privacy doesn't have to be one you fumble.\nThis hands-on workshop helps you implement privacy-respecting practices in your operations, without enterprise budgets or a legal team on retainer.\nWhat you'll learn\nGDPR / CCPA / DPDP compliance basics — the laws that apply to your business and what they actually require\nPrivacy-friendly business tools — evaluating vendors and software that respect customer data\nTransparent data collection policies — writing clear, honest policies your customers can understand\nBuilding customer trust through privacy-first practices — turning good privacy into a competitive advantage\n​Venue Partner",
@@ -4048,11 +4048,13 @@
   "devpost:32407": {
    "alerted": false,
    "category": "Online events",
+   "dropped": true,
    "end": "2027-01-18T23:59:00+05:30",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-16",
    "food_drink": "",
+   "gone": true,
    "host": "Artificial Intelligence Society",
    "kind": "hackathon",
    "last_seen": "2026-12-17",
@@ -4064,13 +4066,13 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T18:31:38.028051+00:00",
-   "missing_count": 1,
+   "missing_checked": "2026-12-19T01:01:50.689948+00:00",
+   "missing_count": 2,
    "org": "Artificial Intelligence Society",
    "perks": "",
    "ppi": false,
    "prize_inr": 33000,
-   "queued": true,
+   "queued": false,
    "reasons": [
     "hackathon, ₹33,000 prizes",
     "team size not listed"
@@ -6294,7 +6296,7 @@
     "mode": "offline",
     "venue": "Bangalore Palace"
    },
-   "missing_checked": "2026-12-18T18:31:38.028051+00:00",
+   "missing_checked": "2026-12-19T01:01:50.689948+00:00",
    "org": "GAVS, Gowtham Abhimanyu",
    "perks": "",
    "ppi": false,
@@ -10448,6 +10450,52 @@
    "title": "SIS : Secret Identity Sunday",
    "topics": [],
    "url": "https://www.meetup.com/playhouseblr/events/317539057/"
+  },
+  "meetup:317545431": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Software Architecture and System Design or Core Design",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "meetup:317545431"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-19T17:00:00+05:30",
+   "summary": "Join us for an in-depth discussion on how ,AI Architecture Works for a key use case. Please forward this event to your friends, colleagues, WhatsApp groups,facebook-groups,etc,etc. We will discuss how AI Architecture scales to millions of users across the globe, how its core…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI Architecture (Artificial Intillgence Architecture)",
+   "topics": [
+    "AI & Agents",
+    "Open Source",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/software-architecture-and-system-design-or-core-design/events/317545431/"
   },
   "meetup:317547853": {
    "alerted": false,
@@ -14611,7 +14659,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T18:01:47.596372+00:00",
+   "missing_checked": "2026-12-19T01:01:50.689948+00:00",
    "org": "AccioJob",
    "perks": "Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month. / Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month",
    "ppi": true,
@@ -14710,7 +14758,7 @@
     "mode": "offline",
     "venue": "St. Vincent Pallotti College of Engineering and Technology, Gavsi Manapur, Wardha Road, Nagpur"
    },
-   "missing_checked": "2026-12-18T18:01:47.596372+00:00",
+   "missing_checked": "2026-12-19T01:01:50.689948+00:00",
    "org": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
    "perks": "Cash Prize along with a chance to interview for a paid internship / Special Category awards and honours",
    "ppi": false,
@@ -14752,7 +14800,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T18:31:38.028051+00:00",
+   "missing_checked": "2026-12-19T01:01:50.689948+00:00",
    "org": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
    "perks": "Total Prize Pool including Cash Prizes , Goodies , Vouchers and Domains",
    "ppi": false,
@@ -21082,6 +21130,7 @@
   "ai agent sprint hackathon|2026-12-27": "unstop:1867476",
   "ai agentathon|2026-12-16": "devpost:32407",
   "ai alignment meetup|2026-12-19": "luma:evt-DAR9UhVvv2O5vMJ",
+  "ai architecture artificial intillgence architecture|2026-12-19": "meetup:317545431",
   "ai buildathon economic growth growth teams safl|2026-12-12": "luma:evt-h09lGbsuy9cv9BQ",
   "ai builders night join founders|2026-12-19": "luma:evt-Ofj6TotOJYnhk1G",
   "ai career lab by tencys|2026-12-26": "luma:evt-7iZUwWMdhIAAfOE",
@@ -21600,8 +21649,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-19T00:31:30+00:00",
-  "last_usable": "2026-12-19T00:31:30+00:00",
+  "last_attempt": "2026-12-19T01:01:50+00:00",
+  "last_usable": "2026-12-19T01:01:50+00:00",
   "polls": [
    "2026-12-11T10:14:20+00:00",
    "2026-12-11T19:59:51+00:00",
@@ -21726,87 +21775,88 @@
    "2026-12-18T23:01:48+00:00",
    "2026-12-18T23:31:47+00:00",
    "2026-12-19T00:02:12+00:00",
-   "2026-12-19T00:31:30+00:00"
+   "2026-12-19T00:31:30+00:00",
+   "2026-12-19T01:01:50+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-19T00:31:30+00:00",
+    "last_usable": "2026-12-19T01:01:50+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-19T00:31:30+00:00",
+    "last_usable": "2026-12-19T01:01:50+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-19T00:31:30+00:00",
+    "last_usable": "2026-12-19T01:01:50+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-19T00:31:30+00:00",
+    "last_usable": "2026-12-19T01:01:50+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-19T00:31:30+00:00",
+    "last_usable": "2026-12-19T01:01:50+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-19T00:31:30+00:00",
+    "last_usable": "2026-12-19T01:01:50+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-19T00:31:30+00:00",
+    "last_usable": "2026-12-19T01:01:50+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-19T00:31:30+00:00",
+    "last_usable": "2026-12-19T01:01:50+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-19T00:31:30+00:00",
+    "last_usable": "2026-12-19T01:01:50+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-19T00:31:30+00:00",
+    "last_usable": "2026-12-19T01:01:50+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-19T00:31:30+00:00",
+    "last_usable": "2026-12-19T01:01:50+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 17,
-    "last_usable": "2026-12-19T00:31:30+00:00",
+    "events": 20,
+    "last_usable": "2026-12-19T01:01:50+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-19T00:31:30+00:00",
+    "last_usable": "2026-12-19T01:01:50+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-19T00:31:30+00:00",
+    "last_usable": "2026-12-19T01:01:50+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-19T00:31:30+00:00",
+    "last_usable": "2026-12-19T01:01:50+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-19T00:31:30+00:00",
+    "last_usable": "2026-12-19T01:01:50+00:00",
     "outcome": "complete"
    }
   },
@@ -26538,6 +26588,21 @@
    "url": "https://ovo-hack-48.devpost.com/",
    "when": "2026-12-18T00:00:00+05:30",
    "when_label": "Fri 18 Dec",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317545431",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "AI Architecture (Artificial Intillgence Architecture)",
+   "url": "https://www.meetup.com/software-architecture-and-system-design-or-core-design/events/317545431/",
+   "when": "2026-12-19T17:00:00+05:30",
+   "when_label": "Sat 19 Dec · 17:00 IST",
    "where": "Online"
   }
  ],
