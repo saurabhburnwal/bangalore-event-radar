@@ -8646,13 +8646,13 @@
    "where": "DATAART TECHNOLOGIES INDIA PRIVATE LIMITED, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Koramangala",
    "category": "Big-tech & networking",
    "city": "Bangalore",
    "end": null,
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-11-15",
    "food_drink": "both",
    "host": "Large Scale Production Engineering - India Forum",
@@ -8777,7 +8777,7 @@
    "where": "World Trade Center, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -8802,7 +8802,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "meetup",
    "sources": [
     "meetup"
@@ -17794,50 +17794,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-01-05T18:30:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-19",
-   "food_drink": "",
-   "host": "Delhi Technological University (DTU), New Delhi",
-   "id": "unstop:1870928",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Delhi Technological University (DTU), New Delhi",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 5000,
-   "reasons": [
-    "hackathon, ₹5,000 prizes",
-    "team 1–5"
-   ],
-   "reg_deadline": "2026-12-26T00:35:29+05:30",
-   "rounds": "Judging Criteria: Originality Theme Implementation Visuals & Asset Harmony Gameplay & Fun Factor Polish & Completeness Submission Process: Requires documentation including credits, assets, and the compiled game; upload a Git repository link including all necessary game files.",
-   "score": 10.2,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Presented by JoyStix (DTU's Video Game Development Society) — a week-long online game development challenge open to students and indie developers across India. Participants work solo or in teams to conceptualize, design, and build a complete game based on the announced jam…",
-   "team_max": 5,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "JoyStix Winter Game Jam",
-   "topics": [
-    "Design & Product"
-   ],
-   "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2027-01-06T10:00:45+05:30",
    "fee": "",
    "filling": false,
@@ -19139,6 +19095,50 @@
    "archived": false,
    "area": "",
    "category": "Online events",
+   "city": "",
+   "end": "2027-01-05T18:30:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Delhi Technological University (DTU), New Delhi",
+   "id": "unstop:1870928",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Delhi Technological University (DTU), New Delhi",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 5000,
+   "reasons": [
+    "hackathon, ₹5,000 prizes",
+    "team 1–5"
+   ],
+   "reg_deadline": "2026-12-31T00:35:29+05:30",
+   "rounds": "Judging Criteria: Originality Theme Implementation Visuals & Asset Harmony Gameplay & Fun Factor Polish & Completeness Submission Process: Requires documentation including credits, assets, and the compiled game; upload a Git repository link including all necessary game files.",
+   "score": 10.2,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Presented by JoyStix (DTU's Video Game Development Society) — a week-long online game development challenge open to students and indie developers across India. Participants work solo or in teams to conceptualize, design, and build a complete game based on the announced jam…",
+   "team_max": 5,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "JoyStix DTU Winter 2026 Game Jam",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
    "city": "Bhilai",
    "end": "2027-02-06T16:00:00+05:30",
    "fee": "₹299",
@@ -20214,7 +20214,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (16 spots left)"
+    "filling fast (13 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -23088,13 +23088,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T05:07:05+00:00",
+ "last_usable": "2026-12-19T05:31:52+00:00",
  "stats": {
-  "active_events": 275,
+  "active_events": 273,
   "avg_prize_inr": 372785,
-  "hackathons": 193,
+  "hackathons": 192,
   "office_visits": 4,
-  "organizers": 204,
+  "organizers": 202,
   "total_events": 527,
   "total_prize_inr": 37278552
  },

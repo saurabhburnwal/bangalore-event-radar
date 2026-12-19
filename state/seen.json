@@ -5130,7 +5130,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (16 spots left)"
+    "filling fast (13 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9613,55 +9613,6 @@
    ],
    "url": "https://luma.com/96jftvx2"
   },
-  "meetup:313629005": {
-   "alerted": true,
-   "category": "Big-tech & networking",
-   "correction_baseline": {
-    "listing": "meetup:313629005",
-    "venue": {
-     "listing": "meetup:313629005",
-     "value": "Yahoo!, Domlur, EGL, (Yahoo Software Development India Pvt Ltd).\"Torrey Pines\", EGL Business Park, Near Dell Office, Off Indiranagar- Koramangala"
-    }
-   },
-   "end": null,
-   "filling": true,
-   "filling_alerted": true,
-   "first_seen": "2026-11-15",
-   "host": "Large Scale Production Engineering - India Forum",
-   "kind": "",
-   "last_seen": "2026-12-12",
-   "listing_ids": [
-    "meetup:313629005"
-   ],
-   "location": {
-    "city": "Bangalore",
-    "mode": "offline",
-    "venue": "Yahoo!, Domlur, EGL, (Yahoo Software Development India Pvt Ltd).\"Torrey Pines\", EGL Business Park, Near Dell Office, Off Indiranagar- Koramangala"
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "filling fast (2 spots left)"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-12T10:45:00+05:30",
-   "summary": "Event Agenda and Speaker info 10:45 - Registration 11:00 - Tea 11:15 - Opening and keynote 11:30 - To be announced 12:15 - To be announced 1:00 - Lunch 2:00 - To be announced 3:00 - To be announced 3:45 - Open forum 4:00 onwards - Tea, snacks and networking. Parking directions…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "HIGH",
-   "title": "Quarterly Large Scale Production Engineering (LSPE) meet up",
-   "topics": [
-    "Cybersecurity"
-   ],
-   "url": "https://www.meetup.com/lspe-in/events/313629005/"
-  },
   "meetup:316292663": {
    "alerted": false,
    "category": "Online events",
@@ -10540,57 +10491,6 @@
     "AI & Agents"
    ],
    "url": "https://www.meetup.com/geekyants-events-meetup-group/events/317574640/"
-  },
-  "meetup:317603085": {
-   "alerted": true,
-   "category": "Big-tech & networking",
-   "correction_baseline": {
-    "listing": "meetup:317603085",
-    "venue": {
-     "listing": "meetup:317603085",
-     "value": "Zeliot, 3rd Floor, 4/4, First Main Road, Service Road, next to Premananda Convention hall, West Of Chord Road, Industrial Town, Rajajina"
-    }
-   },
-   "end": null,
-   "filling": false,
-   "filling_alerted": true,
-   "first_seen": "2026-11-30",
-   "host": "Bangalore Apache Kafka®, Data & AI",
-   "kind": "",
-   "last_seen": "2026-12-12",
-   "listing_ids": [
-    "meetup:317603085"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Zeliot, 3rd Floor, 4/4, First Main Road, Service Road, next to Premananda Convention hall, West Of Chord Road, Industrial Town, Rajajina"
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "meetup",
-   "start": "2026-12-12T11:00:00+05:30",
-   "summary": "Hello everyone! Join us for an IN PERSON Apache Kafka® meetup on Dec 12th from 11:00AM, hosted by Zeliot in Bangalore! **IMPORTANT!** **Please fill out the below form for expense purposes.** https://forms.gle/2c82ghAY2AJ1JB5s7 **📍 Venue:** Zeliot Connected Services, 3rd Floor…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "IN PERSON! Apache Kafka® Meetup Bangalore- Dec 2026",
-   "topics": [
-    "Data & Analytics",
-    "Startups & Founders"
-   ],
-   "url": "https://www.meetup.com/bangalore-kafka-data-ai/events/317603085/"
   },
   "meetup:317606744": {
    "alerted": false,
@@ -13119,7 +13019,7 @@
    "filling_alerted": false,
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-22",
-   "missing_checked": "2026-12-18T23:31:47.553052+00:00",
+   "missing_checked": "2026-12-19T05:31:52.019202+00:00",
    "queued": false,
    "reg_deadline": "2026-11-22T23:59:00+05:30",
    "source": "unstop",
@@ -13367,7 +13267,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T23:31:47.553052+00:00",
+   "missing_checked": "2026-12-19T05:31:52.019202+00:00",
    "org": "SCHOOL OF COMPUTERS , IPS ACADEMY , INDORE",
    "perks": "1st winner / 2nd winner / 3rd winner / PRIZE AMOUNT WILL BE ANNOUNCED SOON!! .... / PRIZE AMOUNT WILL BE ANNOUNCED SOON",
    "ppi": false,
@@ -13401,7 +13301,7 @@
    "filling_alerted": false,
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-22",
-   "missing_checked": "2026-12-18T23:31:47.553052+00:00",
+   "missing_checked": "2026-12-19T05:31:52.019202+00:00",
    "queued": true,
    "reg_deadline": "2026-11-22T23:59:40+05:30",
    "source": "unstop",
@@ -13423,7 +13323,7 @@
     "mode": "hybrid",
     "venue": "Shiv Nadar University, Chennai"
    },
-   "missing_checked": "2026-12-18T23:31:47.553052+00:00",
+   "missing_checked": "2026-12-19T05:31:52.019202+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T23:59:00+05:30",
    "source": "unstop",
@@ -13499,7 +13399,7 @@
     "mode": "hybrid",
     "venue": "Indira Gandhi Delhi Technical University for Women"
    },
-   "missing_checked": "2026-12-18T23:31:47.553052+00:00",
+   "missing_checked": "2026-12-19T05:31:52.019202+00:00",
    "org": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
    "perks": "Internship Opportunity + Exclusive Domain Credits + Goodies / Exclusive Domain Credits + Goodies",
    "ppi": false,
@@ -20904,7 +20804,7 @@
     "hackathon, ₹5,000 prizes",
     "team 1–5"
    ],
-   "reg_deadline": "2026-12-26T00:35:29+05:30",
+   "reg_deadline": "2026-12-31T00:35:29+05:30",
    "rounds": "Judging Criteria: Originality Theme Implementation Visuals & Asset Harmony Gameplay & Fun Factor Polish & Completeness Submission Process: Requires documentation including credits, assets, and the compiled game; upload a Git repository link including all necessary game files.",
    "score": 10.2,
    "sold_out": false,
@@ -20914,7 +20814,7 @@
    "team_max": 5,
    "team_min": 1,
    "tier": "DIGEST",
-   "title": "JoyStix Winter Game Jam",
+   "title": "JoyStix DTU Winter 2026 Game Jam",
    "topics": [
     "Design & Product"
    ],
@@ -21388,6 +21288,7 @@
   "january 2027 rustacean meetup january 2027 rustacean meetup|2027-01-23": "hasgeek:rustbangalore/january-2027-rustacean-meetup",
   "java training re exam|2026-12-12": "unstop:1849795",
   "java training re exam|2026-12-26": "unstop:1849795",
+  "joystix dtu winter 2026 game jam|2027-01-05": "unstop:1870928",
   "joystix winter game jam|2027-01-03": "unstop:1870928",
   "joystix winter game jam|2027-01-05": "unstop:1870928",
   "justcodeit hackathon|2026-12-31": "unstop:1850966",
@@ -21452,7 +21353,6 @@
   "paid ai training product owners pspo ai|2026-12-14": "meetup:317733077",
   "parallax hackathon 2026|2026-12-20": "unstop:1826157",
   "patram innovision hackathon by bharatgen|2026-12-18": "hackerearth:bharatgen-hackathon-2026",
-  "person apache kafka meetup dec 2026|2026-12-12": "meetup:317603085",
   "phystech 2027 physical activity technology hack day|2026-11-04": "devpost:31974",
   "pixels to prognosis|2027-01-04": "unstop:1781358",
   "platform engineering ai infrastructures|2026-12-19": "meetup:317302507",
@@ -21479,7 +21379,6 @@
   "python meetup|2026-12-19": "meetup:312819341",
   "quackathon 24 hour coding agent hackathon by produck|2027-01-06": "unstop:1864011",
   "quantfest|2027-02-07": "unstop:1868952",
-  "quarterly large scale production engineering lspe meet up|2026-12-12": "meetup:313629005",
   "quasar 5 0 36 hour international hackathon|2027-01-24": "unstop:1772406",
   "rabinjathon prime 1|2027-02-05": "unstop:1761846",
   "rabinjathon prime 1|2027-02-12": "unstop:1761846",
@@ -21604,8 +21503,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-19T05:07:05+00:00",
-  "last_usable": "2026-12-19T05:07:05+00:00",
+  "last_attempt": "2026-12-19T05:31:52+00:00",
+  "last_usable": "2026-12-19T05:31:52+00:00",
   "polls": [
    "2026-12-11T10:14:20+00:00",
    "2026-12-11T19:59:51+00:00",
@@ -21740,87 +21639,88 @@
    "2026-12-19T04:01:35+00:00",
    "2026-12-19T04:31:31+00:00",
    "2026-12-19T05:01:47+00:00",
-   "2026-12-19T05:07:05+00:00"
+   "2026-12-19T05:07:05+00:00",
+   "2026-12-19T05:31:52+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-19T05:07:05+00:00",
+    "last_usable": "2026-12-19T05:31:52+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-19T05:07:05+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-19T05:07:05+00:00",
+    "last_usable": "2026-12-19T05:31:52+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-19T05:07:05+00:00",
+    "last_usable": "2026-12-19T05:31:52+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-19T05:07:05+00:00",
+    "last_usable": "2026-12-19T05:31:52+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-19T05:07:05+00:00",
+    "last_usable": "2026-12-19T05:31:52+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-19T05:07:05+00:00",
+    "last_usable": "2026-12-19T05:31:52+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-19T05:07:05+00:00",
+    "last_usable": "2026-12-19T05:31:52+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-19T05:07:05+00:00",
+    "last_usable": "2026-12-19T05:31:52+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-19T05:07:05+00:00",
+    "last_usable": "2026-12-19T05:31:52+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-19T05:07:05+00:00",
+    "last_usable": "2026-12-19T05:31:52+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 20,
-    "last_usable": "2026-12-19T05:07:05+00:00",
+    "events": 17,
+    "last_usable": "2026-12-19T05:31:52+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-19T05:07:05+00:00",
+    "last_usable": "2026-12-19T05:31:52+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-19T05:07:05+00:00",
+    "last_usable": "2026-12-19T05:31:52+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-19T05:07:05+00:00",
+    "last_usable": "2026-12-19T05:31:52+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-19T05:07:05+00:00",
+    "last_usable": "2026-12-19T05:31:52+00:00",
     "outcome": "complete"
    }
   },
@@ -24357,6 +24257,43 @@
    "title": "HTMD Conference 2026",
    "url": "https://www.meetup.com/htmdin/events/312771185/"
   },
+  "meetup:313629005": {
+   "category": "Big-tech & networking",
+   "end": null,
+   "first_seen": "2026-11-15",
+   "host": "Large Scale Production Engineering - India Forum",
+   "kind": "",
+   "last_seen": "2026-12-12",
+   "listing_ids": [
+    "meetup:313629005"
+   ],
+   "location": {
+    "city": "Bangalore",
+    "mode": "offline",
+    "venue": "Yahoo!, Domlur, EGL, (Yahoo Software Development India Pvt Ltd).\"Torrey Pines\", EGL Business Park, Near Dell Office, Off Indiranagar- Koramangala"
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (2 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "source": "meetup",
+   "start": "2026-12-12T10:45:00+05:30",
+   "summary": "Event Agenda and Speaker info 10:45 - Registration 11:00 - Tea 11:15 - Opening and keynote 11:30 - To be announced 12:15 - To be announced 1:00 - Lunch 2:00 - To be announced 3:00 - To be announced 3:45 - Open forum 4:00 onwards - Tea, snacks and networking. Parking directions…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Quarterly Large Scale Production Engineering (LSPE) meet up",
+   "topics": [
+    "Cybersecurity"
+   ],
+   "url": "https://www.meetup.com/lspe-in/events/313629005/"
+  },
   "meetup:316428287": {
    "end": null,
    "first_seen": "2026-12-01",
@@ -25191,6 +25128,45 @@
    "start": "2026-12-01T09:00:00+05:30",
    "title": "🚀wHACKiest 2026 × CodeRIT × AWS SBG RIT",
    "url": "https://www.meetup.com/aws-sbg-at-ramaiah-institute-of-technology/events/317553352/"
+  },
+  "meetup:317603085": {
+   "category": "Big-tech & networking",
+   "end": null,
+   "first_seen": "2026-11-30",
+   "host": "Bangalore Apache Kafka®, Data & AI",
+   "kind": "",
+   "last_seen": "2026-12-12",
+   "listing_ids": [
+    "meetup:317603085"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Zeliot, 3rd Floor, 4/4, First Main Road, Service Road, next to Premananda Convention hall, West Of Chord Road, Industrial Town, Rajajina"
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "meetup",
+   "start": "2026-12-12T11:00:00+05:30",
+   "summary": "Hello everyone! Join us for an IN PERSON Apache Kafka® meetup on Dec 12th from 11:00AM, hosted by Zeliot in Bangalore! **IMPORTANT!** **Please fill out the below form for expense purposes.** https://forms.gle/2c82ghAY2AJ1JB5s7 **📍 Venue:** Zeliot Connected Services, 3rd Floor…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "IN PERSON! Apache Kafka® Meetup Bangalore- Dec 2026",
+   "topics": [
+    "Data & Analytics",
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/bangalore-kafka-data-ai/events/317603085/"
   },
   "meetup:317617213": {
    "category": "Online events",
@@ -26405,7 +26381,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
