@@ -15423,7 +15423,7 @@
    "kind": "hackathon",
    "mode": "offline",
    "office": false,
-   "org": "LocalHost Events, LocalHost, Hardeep Gambhir, Khushal Davesar, Vibhanshu Golia",
+   "org": "LocalHost Events, LocalHost, Hardeep Gambhir, Khushal Davesar, Vibhanshu Golia, Saikrishna Devendiran",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -20429,7 +20429,7 @@
    "city": "Bengaluru",
    "end": "2027-01-07T15:00:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-18",
    "food_drink": "both",
    "host": "Sherlock.sh",
@@ -20442,12 +20442,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (3 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -20456,7 +20457,7 @@
    "summary": "Hey fellow researchers! A few of us working on AI research are catching up in Bangalore on Jan 7 at the Sherlock.sh office in HSR. Whether you're training models, implementing papers, experimenting with post-training, RL, world models, or exploring something entirely new, we'd…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "AI Researchers Demo Night @ Sherlock.sh (Bangalore)",
    "topics": [
     "AI & Agents"
@@ -23836,13 +23837,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T17:01:29+00:00",
+ "last_usable": "2026-12-19T17:31:26+00:00",
  "stats": {
-  "active_events": 264,
+  "active_events": 263,
   "avg_prize_inr": 370773,
   "hackathons": 194,
   "office_visits": 3,
-  "organizers": 192,
+  "organizers": 191,
   "total_events": 544,
   "total_prize_inr": 36706552
  },
