@@ -15117,7 +15117,7 @@
     "team 1–3"
    ],
    "reg_deadline": "2026-12-19T23:59:00+05:30",
-   "rounds": "Registrations are live: https://sherlockd.gdgrvce.club/ Event Structure: Sherlock'D will be conducted in two rounds: Round 1 – Online Qualifier: Date : 20 December 2026 Timings : 10 AM - 10 PM IST Mode : Online Participants will compete online through a series of cybersecurity challenges. At the end of Round 1, the Top 50 teams will qualify for the final round. Round 2 – Offline Finale: Date : 30 January 2027 Venue : RV College of Engineering, Bengaluru Note : Round 2 Teams which get qualifed wi",
+   "rounds": "Registrations are live: https://sherlockd.gdgrvce.club/ Discord server: https://discord.gg/yUwBZqG75X Event Structure: Sherlock'D will be conducted in two rounds: Round 1 – Online Qualifier: Date : 20 December 2026 Timings : 10 AM - 10 PM IST Mode : Online Participants will compete online through a series of cybersecurity challenges. At the end of Round 1, the Top 50 teams will qualify for the final round. Round 2 – Offline Finale: Date : 30 January 2027 Venue : RV College of Engineering, Bengal",
    "score": 10.8,
    "sold_out": false,
    "source": "unstop",
@@ -17026,6 +17026,51 @@
     "Design & Product"
    ],
    "url": "https://www.meetup.com/manifold-ai-learning-meetup-group/events/317699470/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-23T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Sri Venkateswara College of Engineering",
+   "id": "unstop:1874325",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Sri Venkateswara College of Engineering",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-23T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "CyberHub Club, SVCE, is organizing an exciting online Data Structures and Algorithms Challenge 2026. Think you are good at problem-solving? Here's an opportunity to showcase your coding skills and logical thinking! What do you get? Certificates for participants. Recognition for…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "DSA CHALLENGE 2026",
+   "topics": [
+    "Cybersecurity",
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/dsa-challenge-2026-sri-venkateswara-college-of-engineering-1874325",
    "venue": "",
    "where": "Online"
   },
@@ -21793,7 +21838,7 @@
    "city": "Bengaluru",
    "end": null,
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-02",
    "food_drink": "food",
    "host": "KSUG.AI India",
@@ -21807,12 +21852,12 @@
    "prize_inr": 0,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (1 spots left)"
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
    "score": 130.0,
-   "sold_out": false,
+   "sold_out": true,
    "source": "meetup",
    "sources": [
     "meetup"
@@ -23532,14 +23577,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T12:31:42+00:00",
+ "last_usable": "2026-12-19T13:01:48+00:00",
  "stats": {
-  "active_events": 267,
+  "active_events": 268,
   "avg_prize_inr": 372785,
-  "hackathons": 194,
+  "hackathons": 195,
   "office_visits": 3,
-  "organizers": 194,
-  "total_events": 537,
+  "organizers": 195,
+  "total_events": 538,
   "total_prize_inr": 37278552
  },
  "usd_inr": 88,

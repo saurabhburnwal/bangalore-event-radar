@@ -1323,7 +1323,7 @@
    "1851287": {
     "rounds": "Submission through Unstop (online) → Evaluation (in person) → Offline Round (in person)",
     "screen": true,
-    "u": "2026-12-16T20:00:46+05:30",
+    "u": "2026-12-19T18:26:20+05:30",
     "version": 1
    },
    "1852166": {
@@ -8907,7 +8907,7 @@
    },
    "end": null,
    "fee": "",
-   "filling": true,
+   "filling": false,
    "filling_alerted": true,
    "first_seen": "2026-12-02",
    "food_drink": "food",
@@ -8934,12 +8934,12 @@
    "queued": false,
    "reasons": [
     "at Hewlett Packard Enterprise office",
-    "filling fast (1 spots left)"
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
    "score": 130.0,
-   "sold_out": false,
+   "sold_out": true,
    "source": "meetup",
    "start": "2027-01-16T09:00:00+05:30",
    "summary": "**One-Click to register now =>** [KSUG.AI/in-13](https://KSUG.AI/in-13) **<=** **Note:** we’re moving from Meetup to [KSUG.AI events](https://ksug.ai/events) and [Luma](https://lu.ma/ksug). 📣 Exclusive code **GLIDE26AI** to [Get 40% OFF LF Sitewide](https://dec.ksug.ai/)! We're…",
@@ -13423,7 +13423,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T07:01:39.709391+00:00",
+   "missing_checked": "2026-12-19T13:01:48.280342+00:00",
    "org": "Learnix Labs",
    "perks": "National Winner Certificate, featured on Learnix Labs official social media platforms, and priority consideration for future Learnix Labs opportunities. / Excellence Certificate and featured on Learnix Labs official social media platforms. / Merit Certificate and mention on Learnix Labs official social media platforms. / Top Performer Certificate, a free .xyz domain for the first year (worth $15),",
    "ppi": false,
@@ -13522,7 +13522,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T07:01:39.709391+00:00",
+   "missing_checked": "2026-12-19T13:01:48.280342+00:00",
    "org": "BuildX",
    "perks": "Paid Internship opportunities | Incubation Opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -13575,7 +13575,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T07:01:39.709391+00:00",
+   "missing_checked": "2026-12-19T13:01:48.280342+00:00",
    "org": "HackWithPune",
    "perks": "Paid internship and Incubation opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -13671,7 +13671,7 @@
    "filling_alerted": false,
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-23",
-   "missing_checked": "2026-12-19T07:01:39.709391+00:00",
+   "missing_checked": "2026-12-19T13:01:48.280342+00:00",
    "queued": true,
    "reg_deadline": "2026-11-23T21:00:00+05:30",
    "source": "unstop",
@@ -16874,7 +16874,7 @@
     "team 1–3"
    ],
    "reg_deadline": "2026-12-19T23:59:00+05:30",
-   "rounds": "Registrations are live: https://sherlockd.gdgrvce.club/ Event Structure: Sherlock'D will be conducted in two rounds: Round 1 – Online Qualifier: Date : 20 December 2026 Timings : 10 AM - 10 PM IST Mode : Online Participants will compete online through a series of cybersecurity challenges. At the end of Round 1, the Top 50 teams will qualify for the final round. Round 2 – Offline Finale: Date : 30 January 2027 Venue : RV College of Engineering, Bengaluru Note : Round 2 Teams which get qualifed wi",
+   "rounds": "Registrations are live: https://sherlockd.gdgrvce.club/ Discord server: https://discord.gg/yUwBZqG75X Event Structure: Sherlock'D will be conducted in two rounds: Round 1 – Online Qualifier: Date : 20 December 2026 Timings : 10 AM - 10 PM IST Mode : Online Participants will compete online through a series of cybersecurity challenges. At the end of Round 1, the Top 50 teams will qualify for the final round. Round 2 – Offline Finale: Date : 30 January 2027 Venue : RV College of Engineering, Bengal",
    "score": 10.8,
    "sold_out": false,
    "source": "unstop",
@@ -20150,6 +20150,52 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189"
+  },
+  "unstop:1874325": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2026-12-23T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Sri Venkateswara College of Engineering",
+   "kind": "hackathon",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "unstop:1874325"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Sri Venkateswara College of Engineering",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-23T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "CyberHub Club, SVCE, is organizing an exciting online Data Structures and Algorithms Challenge 2026. Think you are good at problem-solving? Here's an opportunity to showcase your coding skills and logical thinking! What do you get? Certificates for participants. Recognition for…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "DSA CHALLENGE 2026",
+   "topics": [
+    "Cybersecurity",
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/dsa-challenge-2026-sri-venkateswara-college-of-engineering-1874325"
   }
  },
  "fps": {
@@ -20345,6 +20391,7 @@
   "digital safety hackathon 2026 sample listing|2026-12-24": "unstop:1852528",
   "dry run dsa challenge|2026-12-12": "unstop:1829921",
   "dry run dsa challenge|2026-12-13": "unstop:1829921",
+  "dsa challenge 2026|2026-12-23": "unstop:1874325",
   "dsa war|2027-01-10": "unstop:1831784",
   "ebhigna 2k27 bug2gold|2026-12-25": "unstop:1856112",
   "ebhigna 2k27 bug2gold|2027-01-08": "unstop:1856112",
@@ -20670,8 +20717,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-19T12:31:42+00:00",
-  "last_usable": "2026-12-19T12:31:42+00:00",
+  "last_attempt": "2026-12-19T13:01:48+00:00",
+  "last_usable": "2026-12-19T13:01:48+00:00",
   "polls": [
    "2026-12-11T19:59:51+00:00",
    "2026-12-12T03:27:21+00:00",
@@ -20821,87 +20868,88 @@
    "2026-12-19T11:32:01+00:00",
    "2026-12-19T12:00:11+00:00",
    "2026-12-19T12:01:58+00:00",
-   "2026-12-19T12:31:42+00:00"
+   "2026-12-19T12:31:42+00:00",
+   "2026-12-19T13:01:48+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-19T12:31:42+00:00",
+    "last_usable": "2026-12-19T13:01:48+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-19T12:31:42+00:00",
+    "last_usable": "2026-12-19T13:01:48+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-19T12:31:42+00:00",
+    "last_usable": "2026-12-19T13:01:48+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 9,
-    "last_usable": "2026-12-19T12:31:42+00:00",
+    "last_usable": "2026-12-19T13:01:48+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-19T12:31:42+00:00",
+    "last_usable": "2026-12-19T13:01:48+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 5,
-    "last_usable": "2026-12-19T12:31:42+00:00",
+    "last_usable": "2026-12-19T13:01:48+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-19T12:31:42+00:00",
+    "last_usable": "2026-12-19T13:01:48+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-19T12:31:42+00:00",
+    "last_usable": "2026-12-19T13:01:48+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-19T12:31:42+00:00",
+    "last_usable": "2026-12-19T13:01:48+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-19T12:31:42+00:00",
+    "last_usable": "2026-12-19T13:01:48+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 62,
-    "last_usable": "2026-12-19T12:31:42+00:00",
+    "last_usable": "2026-12-19T13:01:48+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 22,
-    "last_usable": "2026-12-19T12:31:42+00:00",
+    "events": 20,
+    "last_usable": "2026-12-19T13:01:48+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-19T12:31:42+00:00",
+    "last_usable": "2026-12-19T13:01:48+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-19T12:31:42+00:00",
+    "last_usable": "2026-12-19T13:01:48+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-19T12:31:42+00:00",
+    "last_usable": "2026-12-19T13:01:48+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 247,
-    "last_usable": "2026-12-19T12:31:42+00:00",
+    "events": 248,
+    "last_usable": "2026-12-19T13:01:48+00:00",
     "outcome": "complete"
    }
   },
@@ -26773,6 +26821,22 @@
    "when": "2027-01-03T07:00:00+00:00",
    "when_label": "Sun 3 Jan · 12:30 IST",
    "where": "Tapas Reading Cafe, Bengaluru"
+  },
+  {
+   "category": "Online events",
+   "id": "unstop:1874325",
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-23T23:59:00+05:30",
+   "score": 10.0,
+   "source": "unstop",
+   "title": "DSA CHALLENGE 2026",
+   "url": "https://unstop.com/hackathons/dsa-challenge-2026-sri-venkateswara-college-of-engineering-1874325",
+   "when": "2026-12-23T23:59:00+05:30",
+   "when_label": "apply by Wed 23 Dec · 23:59 IST",
+   "where": "Online"
   }
  ],
  "reminders": {},
