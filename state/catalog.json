@@ -18244,6 +18244,50 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-30T00:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-16",
+   "food_drink": "",
+   "host": "Pravin Patil College of engineering and Technology Mira Bhayandar",
+   "id": "unstop:1867112",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Pravin Patil College of engineering and Technology Mira Bhayandar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-26T19:00:52+05:30",
+   "rounds": "Eligibility Open to frontend, backend and database builders Team of exactly 4: 1 admin and 3 members Inter-college teams allowed Inter-specialization teams allowed Problem statements (choose any 1) The Autonomous Future The Zero Congestion Challenge Trust Nothing, Verify Everything The Invisible Economy Predicting Tomorrow's Disasters The Education Revolution Timeline 16 Dec 2026: Registration opens 20 Dec 2026: Registration closes 22 Dec 2026: Selected teams announced 25 Dec 2026: Final 18-hour",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Mackathons Primus is a hackathon where dreamers gather and greatness begins. Form a team of 4, pick a problem statement and compete for a ₹70,000 prize pool. Eligibility Open to frontend, backend and database builders Team of exactly 4: 1 admin and 3 members Inter-college teams…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Mackathons Primus 2026 | ₹70,000 Prize Pool Hackathon",
+   "topics": [
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/mackathons-primus-2026-rs70000-prize-pool-hackathon-pravin-patil-college-of-engineering-and-technology-mira-b-1867112",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-27T23:59:00+05:30",
    "fee": "",
    "filling": false,
@@ -18871,50 +18915,6 @@
     "Startups & Founders"
    ],
    "url": "https://unstop.com/hackathons/clone-hackathon-hax-baby-1838869",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-30T00:00:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-16",
-   "food_drink": "",
-   "host": "Pravin Patil College of engineering and Technology Mira Bhayandar",
-   "id": "unstop:1867112",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Pravin Patil College of engineering and Technology Mira Bhayandar",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team 1–4"
-   ],
-   "reg_deadline": "2026-12-30T00:00:00+05:30",
-   "rounds": "Eligibility Open to frontend, backend and database builders Team of exactly 4: 1 admin and 3 members Inter-college teams allowed Inter-specialization teams allowed Problem statements (choose any 1) The Autonomous Future The Zero Congestion Challenge Trust Nothing, Verify Everything The Invisible Economy Predicting Tomorrow's Disasters The Education Revolution Timeline 16 Dec 2026: Registration opens 20 Dec 2026: Registration closes 22 Dec 2026: Selected teams announced 25 Dec 2026: Final 18-hour",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Mackathons Primus is a hackathon where dreamers gather and greatness begins. Form a team of 4, pick a problem statement and compete for a ₹70,000 prize pool. Eligibility Open to frontend, backend and database builders Team of exactly 4: 1 admin and 3 members Inter-college teams…",
-   "team_max": 4,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Mackathons Primus 2026 | ₹70,000 Prize Pool Hackathon",
-   "topics": [
-    "Web & Mobile"
-   ],
-   "url": "https://unstop.com/hackathons/mackathons-primus-2026-rs70000-prize-pool-hackathon-pravin-patil-college-of-engineering-and-technology-mira-b-1867112",
    "venue": "",
    "where": "Online"
   },
@@ -23663,7 +23663,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T13:31:34+00:00",
+ "last_usable": "2026-12-19T14:01:43+00:00",
  "stats": {
   "active_events": 268,
   "avg_prize_inr": 370773,
