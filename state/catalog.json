@@ -15643,7 +15643,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20468,6 +20468,49 @@
   },
   {
    "archived": false,
+   "area": "Whitefield",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2027-01-07T13:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "Collinear AI",
+   "id": "luma:evt-NA8CtuznrVXqloG",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Collinear AI, Shubham Vashist",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-07T10:30:00+00:00",
+   "summary": "A gathering hosted by Collinear for Bangalore's AI builders. Building more capable AI is only part of the road to AGI. How do we evaluate agents beyond benchmarks? What environments help them learn? And how do we make them reliable enough to work in the real world? These…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Collinear Bangalore: The Road to AGI",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/g5bu7n6l",
+   "venue": "WeWork Vista Earth Centre - Coworking & Office Space in Whitefield, Bangalore",
+   "where": "WeWork Vista Earth Centre - Coworking & Office Space in Whitefield, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -24014,14 +24057,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T23:31:36+00:00",
+ "last_usable": "2026-12-19T23:53:30+00:00",
  "stats": {
-  "active_events": 262,
+  "active_events": 263,
   "avg_prize_inr": 374628,
   "hackathons": 193,
   "office_visits": 3,
-  "organizers": 190,
-  "total_events": 548,
+  "organizers": 191,
+  "total_events": 549,
   "total_prize_inr": 36713552
  },
  "usd_inr": 88,

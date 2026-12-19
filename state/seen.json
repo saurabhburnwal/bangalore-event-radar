@@ -398,6 +398,13 @@
     "text": "Hey fellow founders!\nA bunch of SF x Bangalore based founders building for global markets and raising in SF are getting together at Sherlock.sh HQ in HSR.\nIf you're planning to raise from US investors, actively fundraising, or have raised in Silicon Valley before, come hang out.\nWe'll exchange notes on:\nRaising venture capital in SF as an Indian founder\nGetting in front of the right investors\nBuilding a compelling fundraising narrative\nNavigating the Silicon Valley founder ecosystem\nWhat's working and what isn't in fundraising right now\nNo formal panels.\nNo company pitches.\nJust candid founder-to-founder conversations, shared experiences, and hopefully a few meaningful connections.\nFood and drinks are on us!\n📍 Sherlock.sh HQ, HSR Layout, Bangalore.",
     "v": 1
    },
+   "evt-NA8CtuznrVXqloG": {
+    "expires": 1797819881,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "A gathering hosted by Collinear for Bangalore's AI builders.\nBuilding more capable AI is only part of the road to AGI.\nHow do we evaluate agents beyond benchmarks?\nWhat environments help them learn?\nAnd how do we make them reliable enough to work in the real world?\nThese questions bring together reinforcement learning, evaluations, engineering and security.\nThey are shared challenges for people turning AI research into systems that can be tested, improved and trusted.\nWe're bringing local founders, researchers, engineers and security practitioners together to exchange ideas, share perspectives and meet others building in AI.",
+    "v": 1
+   },
    "evt-NwXnWSFeNIXAmKn": {
     "expires": 1797792817,
     "ppi": false,
@@ -595,7 +602,7 @@
     "v": 1
    },
    "evt-nJWDONVAQwrBBId": {
-    "expires": 1797724018,
+    "expires": 1797829730,
     "ppi": false,
     "prize_inr": 0,
     "text": "Co-write with fellow writers 📝\nAre you passionate about writing, whether it’s a journal, a newsletter, a blog, a research paper, a book, or any other (long) form of written content?\nThe Writers' Room is a space for writers of all kinds to come together, work on their pieces in a focused environment, and enjoy a community lunch.\nThis meetup is for anyone who loves to write but often struggles to set aside time.\nBring your writing tool of choice.\nWe'll start with a few hours of quiet writing, then have lunch to connect, share ideas, and discuss your creative journey with fellow writers.\n📅 Date: Sunday, Dec 20th, 12:00 pm onwards",
@@ -6209,6 +6216,48 @@
    ],
    "url": "https://luma.com/luzk43ru"
   },
+  "luma:evt-NA8CtuznrVXqloG": {
+   "alerted": false,
+   "category": "Other events",
+   "end": "2027-01-07T13:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "Collinear AI",
+   "kind": "",
+   "last_seen": "2026-12-20",
+   "listing_ids": [
+    "luma:evt-NA8CtuznrVXqloG"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "WeWork Vista Earth Centre - Coworking & Office Space in Whitefield, Bangalore"
+   },
+   "org": "Collinear AI, Shubham Vashist",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-01-07T10:30:00+00:00",
+   "summary": "A gathering hosted by Collinear for Bangalore's AI builders. Building more capable AI is only part of the road to AGI. How do we evaluate agents beyond benchmarks? What environments help them learn? And how do we make them reliable enough to work in the real world? These…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Collinear Bangalore: The Road to AGI",
+   "topics": [],
+   "url": "https://luma.com/g5bu7n6l"
+  },
   "luma:evt-NcbDvM5lCnHnKxm": {
    "alerted": true,
    "category": "Big-tech & networking",
@@ -9785,7 +9834,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20349,6 +20398,7 @@
   "coding christmas|2026-12-26": "unstop:1868053",
   "coding christmas|2026-12-27": "unstop:1868053",
   "coffee clarity|2026-12-31": "meetup:317847755",
+  "collinear road to agi|2027-01-07": "luma:evt-NA8CtuznrVXqloG",
   "collzap college fest 26 hackathon|2026-12-20": "unstop:1821495",
   "comemor contributor challenge|2026-12-15": "unstop:1825938",
   "comminent presents hacker town|2026-12-13": "unstop:1844747",
@@ -20725,8 +20775,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-19T23:31:36+00:00",
-  "last_usable": "2026-12-19T23:31:36+00:00",
+  "last_attempt": "2026-12-19T23:53:30+00:00",
+  "last_usable": "2026-12-19T23:53:30+00:00",
   "polls": [
    "2026-12-12T03:27:21+00:00",
    "2026-12-12T18:48:48+00:00",
@@ -20899,12 +20949,13 @@
    "2026-12-19T22:01:38+00:00",
    "2026-12-19T22:31:26+00:00",
    "2026-12-19T23:01:44+00:00",
-   "2026-12-19T23:31:36+00:00"
+   "2026-12-19T23:31:36+00:00",
+   "2026-12-19T23:53:30+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-19T23:31:36+00:00",
+    "last_usable": "2026-12-19T23:53:30+00:00",
     "outcome": "complete"
    },
    "devfolio": {
@@ -20914,72 +20965,72 @@
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-19T23:31:36+00:00",
+    "last_usable": "2026-12-19T23:53:30+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 9,
-    "last_usable": "2026-12-19T23:31:36+00:00",
+    "last_usable": "2026-12-19T23:53:30+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-19T23:31:36+00:00",
+    "last_usable": "2026-12-19T23:53:30+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 5,
-    "last_usable": "2026-12-19T23:31:36+00:00",
+    "last_usable": "2026-12-19T23:53:30+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-19T23:31:36+00:00",
+    "last_usable": "2026-12-19T23:53:30+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-19T23:31:36+00:00",
+    "last_usable": "2026-12-19T23:53:30+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-19T23:31:36+00:00",
+    "last_usable": "2026-12-19T23:53:30+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-19T23:31:36+00:00",
+    "last_usable": "2026-12-19T23:53:30+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 59,
-    "last_usable": "2026-12-19T23:31:36+00:00",
+    "events": 60,
+    "last_usable": "2026-12-19T23:53:30+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 22,
-    "last_usable": "2026-12-19T23:31:36+00:00",
+    "last_usable": "2026-12-19T23:53:30+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-19T23:31:36+00:00",
+    "last_usable": "2026-12-19T23:53:30+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-19T23:31:36+00:00",
+    "last_usable": "2026-12-19T23:53:30+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-19T23:31:36+00:00",
+    "last_usable": "2026-12-19T23:53:30+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 245,
-    "last_usable": "2026-12-19T23:31:36+00:00",
+    "last_usable": "2026-12-19T23:53:30+00:00",
     "outcome": "complete"
    }
   },
@@ -27369,6 +27420,21 @@
    "when": "2027-01-09T09:30:00+00:00",
    "when_label": "Sat 9 Jan · 15:00 IST",
    "where": "Kaarya Shared Workspaces, Bengaluru"
+  },
+  {
+   "category": "Other events",
+   "id": "luma:evt-NA8CtuznrVXqloG",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "Collinear Bangalore: The Road to AGI",
+   "url": "https://luma.com/g5bu7n6l",
+   "when": "2027-01-07T10:30:00+00:00",
+   "when_label": "Thu 7 Jan · 16:00 IST",
+   "where": "WeWork Vista Earth Centre - Coworking & Office Space in Whitefield, Bengaluru"
   }
  ],
  "reminders": {},
@@ -27378,7 +27444,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "HTTP 403",
    "warned": false
   },
