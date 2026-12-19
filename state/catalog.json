@@ -806,7 +806,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "TERI, Bangalore and online",
@@ -3283,48 +3283,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-12T23:59:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-05",
-   "food_drink": "",
-   "host": "Westlake High School",
-   "id": "devpost:31767",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Westlake High School",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-12T23:59:00+05:30",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devpost",
-   "sources": [
-    "devpost"
-   ],
-   "start": "2026-12-05T00:00:00+05:30",
-   "summary": "Themes: Beginner Friendly, Low/No Code, Open Ended",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Westlake_Chaparrals_Hack",
-   "topics": [],
-   "url": "https://chaparrals.devpost.com/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-27T23:59:00+05:30",
    "fee": "",
    "filling": false,
@@ -3625,6 +3583,48 @@
     "Web & Mobile"
    ],
    "url": "https://unstop.com/hackathons/oblivion-the-ultimate-capture-the-flag-ctf-competition-indian-institute-of-technology-iit-ropar-1770730",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-12T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-05",
+   "food_drink": "",
+   "host": "Westlake High School",
+   "id": "devpost:31767",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Westlake High School",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-12T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-05T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Low/No Code, Open Ended",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Westlake_Chaparrals_Hack",
+   "topics": [],
+   "url": "https://chaparrals.devpost.com/",
    "venue": "",
    "where": "Online"
   },
@@ -8339,7 +8339,7 @@
    "where": "Bengaluru, Bangalore (hybrid)"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -10210,7 +10210,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -22761,6 +22761,51 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-01-28T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "Hirext Intelligence Private Limited",
+   "id": "unstop:1874279",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Hirext Intelligence Private Limited",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2027-01-28T23:59:00+05:30",
+   "rounds": "Participants will attempt 200 DSA questions during a 24-hour submission window. Event Schedule: Hackathon date: Saturday, 30 January 2027 Time: 12:00 AM to 11:59 PM IST (24-hour submission window) Mode: Completely online Participation: Individual participation only. Minimum qualification: 12th pass.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "HireXt DSA Dangal — 24-Hour DSA Hackathon 2027 About the Hackathon: HireXt presents the HireXt DSA Dangal — 24-Hour DSA Hackathon 2027, a completely online Data Structures and Algorithms (DSA) coding challenge. Participants will attempt 200 DSA questions during a 24-hour…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "HireXt DSA Dangal — 24-Hour DSA Hackathon 2027",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/hirext-dsa-dangal-24-hour-dsa-hackathon-2027-hirext-intelligence-private-limited-1874279",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-02-28T12:00:00+05:30",
    "fee": "₹300",
    "filling": false,
@@ -23881,15 +23926,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T18:01:45+00:00",
+ "last_usable": "2026-12-19T18:31:35+00:00",
  "stats": {
-  "active_events": 264,
-  "avg_prize_inr": 367365,
-  "hackathons": 195,
+  "active_events": 259,
+  "avg_prize_inr": 376428,
+  "hackathons": 191,
   "office_visits": 3,
-  "organizers": 192,
-  "total_events": 545,
-  "total_prize_inr": 36736552
+  "organizers": 188,
+  "total_events": 546,
+  "total_prize_inr": 36513552
  },
  "usd_inr": 88,
  "version": 1
