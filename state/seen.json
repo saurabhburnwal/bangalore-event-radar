@@ -321,6 +321,13 @@
     "text": "Shots by Taskies 4.0 💻\nCode.\nConnect.\nUnwind.\nNormal tech meetups have talks.\nWe’re doing things a little differently.\nJoin us for the 4th version of our event of live coding, friendly competition, drinks, food, and conversations with developers, builders, and curious minds across Bengaluru.\nThis time, we're bringing more challenges, more creative experiments, and more opportunities to build something cool together — with Taskies, the AI assistant by BhAI that lives on your laptop screen, helping bring ideas to life.\nWhat's in store?\n💻 Live coding challenges and creative problem-solving\n🏆 Friendly competition, unexpected twists, and bragging rights\n🍕 Food and non-alcoholic options",
     "v": 1
    },
+   "evt-4vhYRoaBGllStRT": {
+    "expires": 1797756570,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Hey fellow researchers!\nA few of us working on AI research are catching up in Bangalore on Jan 7 at the Sherlock.sh office in HSR.\nWhether you're training models, implementing papers, experimenting with post-training, RL, world models, or exploring something entirely new, we'd love to have you.\nYou don't need a published paper or a polished demo.\nWork in progress, weird experiments, and failed hypotheses are equally welcome.\nNo company pitches.\nJust good research, interesting people, and honest conversations.\nDemos by:\n@AbhishekKaushik - Diagnosing State validity in long horizon agent\nTBD\nTBD\nFood and drinks are on us.",
+    "v": 1
+   },
    "evt-5rISWxkSBr2h1bC": {
     "expires": 1797739686,
     "ppi": false,
@@ -417,13 +424,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "The software testing world is moving faster than shift-left can keep up with.\nAutomating more tests, earlier, is no longer enough.\nQuality and security need to become part of how software is designed, developed and delivered.\nJoin us for a practical session on building an AI-driven engineering ecosystem - connecting AI across the testing lifecycle, embedding security guardrails inside AI-assisted development, and evolving CI/CD pipelines from passive test reporting into enforceable, evidence-driven quality gates.\nWhat Will You Learn\nHow to apply AI across the software testing lifecycle, not just test generation",
-    "v": 1
-   },
-   "evt-Mb3t0kbtPg5sZhZ": {
-    "expires": 1797721824,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Startup Conclave 2026 by Global Accelerator Vision Summit in collaboration with CEDAT\nGAVS – Startup Conclave 2026 brings together startups, founders, investors, industry leaders and startup ecosystem enablers for two days of meaningful conversations, valuable connections and new possibilities.\nThe conclave invites startups and founders from across India to walk in and experience insightful panel discussions, keynote addresses and speaker sessions featuring experienced entrepreneurs, investors, business leaders and policymakers.\nExplore conversations around entrepreneurship, investments, business growth, innovation, artificial intelligence and the future of India's startup ecosystem.",
     "v": 1
    },
    "evt-Mchbb6fBOCnWgZe": {
@@ -5085,7 +5085,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (23 spots left)"
+    "filling fast (16 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -5223,7 +5223,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (6 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -5831,48 +5831,6 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/8cmdbayo"
-  },
-  "luma:evt-CP2qNvoFNU5p61V": {
-   "alerted": false,
-   "category": "Big-tech & networking",
-   "end": "2026-12-12T04:00:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-11-30",
-   "host": "Founders Running Club",
-   "kind": "",
-   "last_seen": "2026-12-12",
-   "listing_ids": [
-    "luma:evt-CP2qNvoFNU5p61V"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Agara Village"
-   },
-   "org": "Founders Running Club, Sandeep John, Mridul Agarwal, Aditi Maurya, Founders Running Club",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-12T01:15:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Founders Running Club :: Bengaluru",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/cvxvpdb9"
   },
   "luma:evt-CccSSvXi9NElQWT": {
    "alerted": false,
@@ -8749,13 +8707,12 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
+    "tech event in Bangalore"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
+   "score": 5.0,
+   "sold_out": false,
    "source": "luma",
    "start": "2026-12-19T04:30:00+00:00",
    "summary": "What happens when a caller interrupts your AI agent halfway through a sentence, changes their mind, or gives an answer it didn’t expect? Join WeMakeDevs and Bolna AI for a hands-on meetup in Bellandur. We’ll start with a live call, listen for where it goes off track, and tweak…",
@@ -8786,7 +8743,7 @@
     "mode": "offline",
     "venue": "HSR Layout"
    },
-   "missing_checked": "2026-12-18T21:31:36.938605+00:00",
+   "missing_checked": "2026-12-19T04:01:35.633864+00:00",
    "org": "AI Garage 🇮🇳, AI Garage, Shubham Mittal, Shipraa Shreyaa",
    "perks": "",
    "ppi": false,
@@ -8960,7 +8917,7 @@
     "mode": "offline",
     "venue": "Shanthala Nagar"
    },
-   "missing_checked": "2026-12-18T21:31:36.938605+00:00",
+   "missing_checked": "2026-12-19T04:01:35.633864+00:00",
    "org": "staaake, staaake",
    "perks": "",
    "ppi": false,
@@ -10265,49 +10222,6 @@
     "Cybersecurity"
    ],
    "url": "https://www.meetup.com/aumos-bengaluru-ai-builders-open-source/events/317480824/"
-  },
-  "meetup:317510480": {
-   "alerted": false,
-   "category": "Big-tech & networking",
-   "end": null,
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-11-24",
-   "host": "DevDay - Bangalore",
-   "kind": "",
-   "last_seen": "2026-12-10",
-   "listing_ids": [
-    "meetup:317510480"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Sahaj Software, 3rd Floor, Sulochana Building, 365, 1st Cross Rd, 3rd Block, Santhosapuram, Koramangala 3 Block, Koramangala, Bengaluru, Karnata"
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-12T09:30:00+05:30",
-   "summary": "**Note** **🚨Important Registration Information🚨** This is an **invite-only event with limited capacity.** To be considered for attendance, please register using the registration link provided in this Meetup description. Submitting an **RSVP on Meetup** alone **will not be…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Beyond Vibe Checks: A Hands On Workshop on Evaluating LLM Apps, RAG and Agents",
-   "topics": [
-    "AI & Agents",
-    "Design & Product"
-   ],
-   "url": "https://www.meetup.com/devday_bangalore/events/317510480/"
   },
   "meetup:317510607": {
    "alerted": false,
@@ -21255,7 +21169,6 @@
   "beyond launch new rules fintech|2027-01-16": "luma:evt-WvKqz41eXCujIP4",
   "beyond limits 2027|2027-02-01": "unstop:1844080",
   "beyond limits 2027|2027-04-24": "unstop:1844080",
-  "beyond vibe checks hands on workshop on evaluating llm apps rag agents|2026-12-12": "meetup:317510480",
   "beyond vibe coding hands on workshop on spec coding agentic engineering|2026-12-22": "meetup:316428283",
   "bharat academix global innovatex 2027|2027-01-03": "unstop:1826250",
   "big o battle|2027-02-25": "unstop:1854313",
@@ -21428,9 +21341,6 @@
   "founders day|2027-01-30": "luma:evt-uNz78DPtI4jBBe8",
   "founders night off|2026-12-18": "luma:evt-RHfdCGQxrBUilIB",
   "founders raising san francisco|2026-12-24": "luma:evt-Mchbb6fBOCnWgZe",
-  "founders running club|2026-12-06": "luma:evt-CP2qNvoFNU5p61V",
-  "founders running club|2026-12-12": "luma:evt-CP2qNvoFNU5p61V",
-  "founders running club|2026-12-13": "luma:evt-CP2qNvoFNU5p61V",
   "frontier 26|2026-12-04": "devpost:32093",
   "frontier|2026-12-17": "unstop:1842146",
   "frontier|2026-12-19": "unstop:1842146",
@@ -21735,8 +21645,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-19T03:31:28+00:00",
-  "last_usable": "2026-12-19T03:31:28+00:00",
+  "last_attempt": "2026-12-19T04:01:35+00:00",
+  "last_usable": "2026-12-19T04:01:35+00:00",
   "polls": [
    "2026-12-11T10:14:20+00:00",
    "2026-12-11T19:59:51+00:00",
@@ -21867,87 +21777,88 @@
    "2026-12-19T02:01:45+00:00",
    "2026-12-19T02:31:24+00:00",
    "2026-12-19T03:01:33+00:00",
-   "2026-12-19T03:31:28+00:00"
+   "2026-12-19T03:31:28+00:00",
+   "2026-12-19T04:01:35+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-19T03:31:28+00:00",
+    "last_usable": "2026-12-19T04:01:35+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-19T03:31:28+00:00",
+    "last_usable": "2026-12-19T04:01:35+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-19T03:31:28+00:00",
+    "last_usable": "2026-12-19T04:01:35+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-19T03:31:28+00:00",
+    "last_usable": "2026-12-19T04:01:35+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-19T03:31:28+00:00",
+    "last_usable": "2026-12-19T04:01:35+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-19T03:31:28+00:00",
+    "last_usable": "2026-12-19T04:01:35+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-19T03:31:28+00:00",
+    "last_usable": "2026-12-19T04:01:35+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-19T03:31:28+00:00",
+    "last_usable": "2026-12-19T04:01:35+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-19T03:31:28+00:00",
+    "last_usable": "2026-12-19T04:01:35+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-19T03:31:28+00:00",
+    "last_usable": "2026-12-19T04:01:35+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-19T03:31:28+00:00",
+    "last_usable": "2026-12-19T04:01:35+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 20,
-    "last_usable": "2026-12-19T03:31:28+00:00",
+    "events": 17,
+    "last_usable": "2026-12-19T04:01:35+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-19T03:31:28+00:00",
+    "last_usable": "2026-12-19T04:01:35+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-19T03:31:28+00:00",
+    "last_usable": "2026-12-19T04:01:35+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-19T03:31:28+00:00",
+    "last_usable": "2026-12-19T04:01:35+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-19T03:31:28+00:00",
+    "last_usable": "2026-12-19T04:01:35+00:00",
     "outcome": "complete"
    }
   },
@@ -23030,6 +22941,43 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/voiceaiday-bengaluru"
+  },
+  "luma:evt-CP2qNvoFNU5p61V": {
+   "category": "Big-tech & networking",
+   "end": "2026-12-12T04:00:00+00:00",
+   "first_seen": "2026-11-30",
+   "host": "Founders Running Club",
+   "kind": "",
+   "last_seen": "2026-12-12",
+   "listing_ids": [
+    "luma:evt-CP2qNvoFNU5p61V"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Agara Village"
+   },
+   "org": "Founders Running Club, Sandeep John, Mridul Agarwal, Aditi Maurya, Founders Running Club",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "luma",
+   "start": "2026-12-12T01:15:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Founders Running Club :: Bengaluru",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/cvxvpdb9"
   },
   "luma:evt-D0eRyZTAOgiWCuX": {
    "category": "Other events",
@@ -25077,6 +25025,44 @@
     "Design & Product"
    ],
    "url": "https://www.meetup.com/data-ai-forum/events/317450486/"
+  },
+  "meetup:317510480": {
+   "category": "Big-tech & networking",
+   "end": null,
+   "first_seen": "2026-11-24",
+   "host": "DevDay - Bangalore",
+   "kind": "",
+   "last_seen": "2026-12-10",
+   "listing_ids": [
+    "meetup:317510480"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Sahaj Software, 3rd Floor, Sulochana Building, 365, 1st Cross Rd, 3rd Block, Santhosapuram, Koramangala 3 Block, Koramangala, Bengaluru, Karnata"
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-12T09:30:00+05:30",
+   "summary": "**Note** **🚨Important Registration Information🚨** This is an **invite-only event with limited capacity.** To be considered for attendance, please register using the registration link provided in this Meetup description. Submitting an **RSVP on Meetup** alone **will not be…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Beyond Vibe Checks: A Hands On Workshop on Evaluating LLM Apps, RAG and Agents",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/devday_bangalore/events/317510480/"
   },
   "meetup:317510663": {
    "category": "Online events",
