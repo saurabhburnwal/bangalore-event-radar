@@ -13658,7 +13658,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (12 spots left)"
+    "filling fast (15 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -14410,7 +14410,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20023,6 +20023,49 @@
   {
    "archived": false,
    "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2027-01-06T15:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "both",
+   "host": "Modal",
+   "id": "luma:evt-nVcQXFCt3ZO3dVT",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Modal, Modal, Samarth Singal",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-06T12:30:00+00:00",
+   "summary": "Modal is coming to Bangalore 🇮🇳 Samarth Singal, our Member of Technical Staff is in town, so we're hosting our first-ever engineering meetup in India! Join AI engineers, researchers and founders from across Bangalore for an evening of short technical talks. Come hang out and…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Modal Bangalore AI Engineering Night",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/modal-bhbu",
+   "venue": "Kalyan Nagar",
+   "where": "Kalyan Nagar, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-13T12:01:00+05:30",
@@ -20327,6 +20370,50 @@
     "Climate & Health"
    ],
    "url": "https://unstop.com/hackathons/aethos-day-zero-together-we-solve-1730263",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Bangalore Startup Founder 101",
+   "id": "meetup:317827946",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2027-01-08T06:30:00+05:30",
+   "summary": "**Welcome to Startup Oasis in collaboration with Founder Institute!** We've made it to the **Champions League Grand Final**! In this specific meeting, we are featuring the founders who were voted the winners from our Division Championships. Everything else will function the…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Find a Cofounder, Help or Join a Tech Startup",
+   "topics": [
+    "Design & Product",
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/bangalore-startup-founder-101/events/317827946/",
    "venue": "",
    "where": "Online"
   },
@@ -22958,14 +23045,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-19T02:31:24+00:00",
+ "last_usable": "2026-12-19T03:01:33+00:00",
  "stats": {
-  "active_events": 276,
+  "active_events": 278,
   "avg_prize_inr": 372785,
   "hackathons": 193,
   "office_visits": 5,
-  "organizers": 204,
-  "total_events": 524,
+  "organizers": 206,
+  "total_events": 526,
   "total_prize_inr": 37278552
  },
  "usd_inr": 88,

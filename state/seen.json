@@ -321,13 +321,6 @@
     "text": "Shots by Taskies 4.0 💻\nCode.\nConnect.\nUnwind.\nNormal tech meetups have talks.\nWe’re doing things a little differently.\nJoin us for the 4th version of our event of live coding, friendly competition, drinks, food, and conversations with developers, builders, and curious minds across Bengaluru.\nThis time, we're bringing more challenges, more creative experiments, and more opportunities to build something cool together — with Taskies, the AI assistant by BhAI that lives on your laptop screen, helping bring ideas to life.\nWhat's in store?\n💻 Live coding challenges and creative problem-solving\n🏆 Friendly competition, unexpected twists, and bragging rights\n🍕 Food and non-alcoholic options",
     "v": 1
    },
-   "evt-4vhYRoaBGllStRT": {
-    "expires": 1797707964,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Hey fellow researchers!\nA few of us working on AI research are catching up in Bangalore on Jan 7 at the Sherlock.sh office in HSR.\nWhether you're training models, implementing papers, experimenting with post-training, RL, world models, or exploring something entirely new, we'd love to have you.\nYou don't need a published paper or a polished demo.\nWork in progress, weird experiments, and failed hypotheses are equally welcome.\nNo company pitches.\nJust good research, interesting people, and honest conversations.\nDemos by:\n@AbhishekKaushik - Diagnosing State validity in long horizon agent\nTBD\nTBD\nFood and drinks are on us.",
-    "v": 1
-   },
    "evt-5rISWxkSBr2h1bC": {
     "expires": 1797739686,
     "ppi": false,
@@ -655,6 +648,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "Future of Mobility\nA Speculative Design Fiction Workshop\nThe way we move is changing.\nElectric vehicles, autonomous systems, flying taxis, drones, AI-powered mobility, shared transportation, and new forms of urban infrastructure are already challenging our assumptions about how people and things move.\nAt the same time, cities are grappling with congestion, climate, accessibility, safety, and how we use public space.\nWhat happens when we stop trying to predict what comes next — and start playing with possible futures instead?\nIn this playful, speculative workshop, we’ll explore emerging shifts in mobility and use them as a springboard for imagining futures that could look very different from today.",
+    "v": 1
+   },
+   "evt-nVcQXFCt3ZO3dVT": {
+    "expires": 1797740674,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Modal is coming to Bangalore 🇮🇳\nSamarth Singal, our Member of Technical Staff is in town, so we're hosting our first-ever engineering meetup in India!\nJoin AI engineers, researchers and founders from across Bangalore for an evening of short technical talks.\nCome hang out and talk about what you're building with AI, and the challenges you're tackling.\nSpeakers\nSamarth Singal, Modal: Maude - a tour of building complex agents like Claude with Modal!\nShashank Srikant, Manana Labs & MIT CSAIL: Patterns from production ML/AI systems\nFlam AI: Topic to be announced soon\nSchedule\n6:00 PM: Doors open\n6:30 PM: Talks and Q&A\n7:30 PM: Food, drinks and hang",
     "v": 1
    },
    "evt-oAHMwptbDjFsuZG": {
@@ -2371,7 +2371,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T20:31:32.803716+00:00",
+   "missing_checked": "2026-12-19T03:01:33.721074+00:00",
    "org": "Binnovative",
    "perks": "",
    "ppi": false,
@@ -5228,7 +5228,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7984,7 +7984,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (12 spots left)"
+    "filling fast (15 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -8815,6 +8815,50 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/h69gqmg7"
+  },
+  "luma:evt-nVcQXFCt3ZO3dVT": {
+   "alerted": false,
+   "category": "Other events",
+   "end": "2027-01-06T15:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "both",
+   "host": "Modal",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "luma:evt-nVcQXFCt3ZO3dVT"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Kalyan Nagar"
+   },
+   "org": "Modal, Modal, Samarth Singal",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-01-06T12:30:00+00:00",
+   "summary": "Modal is coming to Bangalore 🇮🇳 Samarth Singal, our Member of Technical Staff is in town, so we're hosting our first-ever engineering meetup in India! Join AI engineers, researchers and founders from across Bangalore for an evening of short technical talks. Come hang out and…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Modal Bangalore AI Engineering Night",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/modal-bhbu"
   },
   "luma:evt-oFnefWBjRFhuUS9": {
    "alerted": false,
@@ -11744,6 +11788,51 @@
     "Design & Product"
    ],
    "url": "https://www.meetup.com/devday_bangalore/events/317820228/"
+  },
+  "meetup:317827946": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Bangalore Startup Founder 101",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "meetup:317827946"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2027-01-08T06:30:00+05:30",
+   "summary": "**Welcome to Startup Oasis in collaboration with Founder Institute!** We've made it to the **Champions League Grand Final**! In this specific meeting, we are featuring the founders who were voted the winners from our Division Championships. Everything else will function the…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Find a Cofounder, Help or Join a Tech Startup",
+   "topics": [
+    "Design & Product",
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/bangalore-startup-founder-101/events/317827946/"
   },
   "meetup:317833552": {
    "alerted": false,
@@ -16951,7 +17040,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T20:31:32.803716+00:00",
+   "missing_checked": "2026-12-19T03:01:33.721074+00:00",
    "org": "Anna University (AU), Chennai",
    "perks": "",
    "ppi": false,
@@ -17093,7 +17182,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T20:31:32.803716+00:00",
+   "missing_checked": "2026-12-19T03:01:33.721074+00:00",
    "org": "Frontend Arena",
    "perks": "",
    "ppi": true,
@@ -17724,7 +17813,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T20:31:32.803716+00:00",
+   "missing_checked": "2026-12-19T03:01:33.721074+00:00",
    "org": "ScaleFox Media Private Limited",
    "perks": "",
    "ppi": false,
@@ -19399,7 +19488,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-18T20:31:32.803716+00:00",
+   "missing_checked": "2026-12-19T03:01:33.721074+00:00",
    "org": "Shree Venkateshwara Hi-Tech Engineering College",
    "perks": "Winner Certificate",
    "ppi": false,
@@ -21332,6 +21421,7 @@
   "fifth elephant winter edition 2026 discover new ideas networks|2027-01-22": "hasgeek:fifthelephant/winter-2027",
   "finance game theory competition|2027-02-14": "unstop:1837310",
   "finance next hackathon 2026|2027-01-30": "unstop:1827472",
+  "find cofounder help or join tech startup|2027-01-08": "meetup:317827946",
   "find every exposure fix it keep it fixed hack hour by bugb|2026-12-12": "luma:evt-G2gsuDFtohU56cO",
   "find zero day exploitable vulnerabilities hiding your tech stack hack hour by kira|2026-12-12": "luma:evt-eLzFgtld6CSftD9",
   "first orbit build using kepler|2026-12-29": "unstop:1856637",
@@ -21462,6 +21552,7 @@
   "mca coding assessment|2026-12-22": "unstop:1872132",
   "meetandhack hackathon|2027-01-08": "unstop:1847820",
   "meltdown hacks|2026-12-10": "devpost:32339",
+  "modal ai engineering night|2027-01-06": "luma:evt-nVcQXFCt3ZO3dVT",
   "monthly meetup december 2026 ai business e commerce|2026-12-12": "meetup:317606744",
   "moonbrain online hour build your own ai office assistant|2026-12-15": "meetup:316676876",
   "moss inference hackathon edition build sub 200ms ai agents|2027-01-19": "unstop:1856898",
@@ -21649,8 +21740,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-19T02:31:24+00:00",
-  "last_usable": "2026-12-19T02:31:24+00:00",
+  "last_attempt": "2026-12-19T03:01:33+00:00",
+  "last_usable": "2026-12-19T03:01:33+00:00",
   "polls": [
    "2026-12-11T10:14:20+00:00",
    "2026-12-11T19:59:51+00:00",
@@ -21779,87 +21870,88 @@
    "2026-12-19T01:01:50+00:00",
    "2026-12-19T01:31:31+00:00",
    "2026-12-19T02:01:45+00:00",
-   "2026-12-19T02:31:24+00:00"
+   "2026-12-19T02:31:24+00:00",
+   "2026-12-19T03:01:33+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 5,
-    "last_usable": "2026-12-19T02:31:24+00:00",
+    "last_usable": "2026-12-19T03:01:33+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-19T02:31:24+00:00",
+    "last_usable": "2026-12-19T03:01:33+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-19T02:31:24+00:00",
+    "last_usable": "2026-12-19T03:01:33+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 11,
-    "last_usable": "2026-12-19T02:31:24+00:00",
+    "last_usable": "2026-12-19T03:01:33+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-19T02:31:24+00:00",
+    "last_usable": "2026-12-19T03:01:33+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-19T02:31:24+00:00",
+    "last_usable": "2026-12-19T03:01:33+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-19T02:31:24+00:00",
+    "last_usable": "2026-12-19T03:01:33+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 2,
-    "last_usable": "2026-12-19T02:31:24+00:00",
+    "last_usable": "2026-12-19T03:01:33+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-19T02:31:24+00:00",
+    "last_usable": "2026-12-19T03:01:33+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-19T02:31:24+00:00",
+    "last_usable": "2026-12-19T03:01:33+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-19T02:31:24+00:00",
+    "last_usable": "2026-12-19T03:01:33+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 20,
-    "last_usable": "2026-12-19T02:31:24+00:00",
+    "events": 19,
+    "last_usable": "2026-12-19T03:01:33+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-19T02:31:24+00:00",
+    "last_usable": "2026-12-19T03:01:33+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-19T02:31:24+00:00",
+    "last_usable": "2026-12-19T03:01:33+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-19T02:31:24+00:00",
+    "last_usable": "2026-12-19T03:01:33+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-19T02:31:24+00:00",
+    "last_usable": "2026-12-19T03:01:33+00:00",
     "outcome": "complete"
    }
   },
@@ -26606,6 +26698,36 @@
    "url": "https://www.meetup.com/software-architecture-and-system-design-or-core-design/events/317545431/",
    "when": "2026-12-19T17:00:00+05:30",
    "when_label": "Sat 19 Dec · 17:00 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Other events",
+   "id": "luma:evt-nVcQXFCt3ZO3dVT",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "Modal Bangalore AI Engineering Night",
+   "url": "https://luma.com/modal-bhbu",
+   "when": "2027-01-06T12:30:00+00:00",
+   "when_label": "Wed 6 Jan · 18:00 IST",
+   "where": "Kalyan Nagar, Bengaluru"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317827946",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "Find a Cofounder, Help or Join a Tech Startup",
+   "url": "https://www.meetup.com/bangalore-startup-founder-101/events/317827946/",
+   "when": "2027-01-08T06:30:00+05:30",
+   "when_label": "Fri 8 Jan · 06:30 IST",
    "where": "Online"
   }
  ],
