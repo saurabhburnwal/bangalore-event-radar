@@ -2536,7 +2536,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -15098,6 +15098,50 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-30T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "Hyperlattice",
+   "id": "devpost:30359",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Hyperlattice",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 29480,
+   "reasons": [
+    "hackathon, ₹29,480 prizes",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-30T23:59:00+05:30",
+   "rounds": "",
+   "score": 11.5,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-20T00:00:00+05:30",
+   "summary": "Themes: Education, Gaming, Web",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "CrackleHacks",
+   "topics": [
+    "Web & Mobile"
+   ],
+   "url": "https://cracklehacks.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-20T00:00:00+05:30",
    "fee": "",
    "filling": false,
@@ -24753,15 +24797,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T16:02:03+00:00",
+ "last_usable": "2026-12-20T16:31:35+00:00",
  "stats": {
-  "active_events": 262,
-  "avg_prize_inr": 382689,
-  "hackathons": 187,
+  "active_events": 263,
+  "avg_prize_inr": 379009,
+  "hackathons": 188,
   "office_visits": 3,
-  "organizers": 188,
-  "total_events": 565,
-  "total_prize_inr": 36355455
+  "organizers": 189,
+  "total_events": 566,
+  "total_prize_inr": 36384935
  },
  "usd_inr": 88,
  "version": 1
