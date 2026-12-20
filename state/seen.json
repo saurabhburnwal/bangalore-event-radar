@@ -560,7 +560,7 @@
     "v": 1
    },
    "evt-mOzUbrqClFWAdJU": {
-    "expires": 1797781233,
+    "expires": 1797876660,
     "ppi": false,
     "prize_inr": 0,
     "text": "These are the proposed talks:\n9:30-9:45 -  Cysinfo Overview - Monnappa K A\n9:45-10:30 - SWARM - Security Weakness Analyser for MQTT Reconnaissance and Mapping - Sanjay\n10:30-11:15 - Artex Unleashed: Exploring the Future of AI-Powered Pentesting - Prerna Shankar & Dilip Sai\n11:15-11:30 - Break\n11:30-13:15 - Agentic AI in Action: Malware Analysis, reverse engineering & Threat Hunting - Monnappa K A\n13:15-13:30 - Wrap-up\nJoin the Cysinfo Community: Stay in touch through our\n💬 WhatsApp Group: https://chat.whatsapp.com/LybelHfbIRC3Gt9iCanQGx\n📧 Mailing List: https://groups.google.com/forum/?fromgroups#!forum/cysinfo",
@@ -1440,6 +1440,12 @@
     "u": "2026-12-17T21:29:27+05:30",
     "version": 1
    },
+   "1874965": {
+    "rounds": "Round-1 (online) → Round-2 (Finals) (in person)",
+    "screen": true,
+    "u": "2026-12-20T21:19:27+05:30",
+    "version": 1
+   },
    "1874966": {
     "rounds": "Round 1 – Online PPT Screening (online)",
     "screen": true,
@@ -2279,7 +2285,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T10:01:43.423278+00:00",
+   "missing_checked": "2026-12-20T16:02:03.661080+00:00",
    "org": "Binnovative",
    "perks": "",
    "ppi": false,
@@ -2673,7 +2679,7 @@
   "devpost:32133": {
    "alerted": false,
    "category": "Online events",
-   "end": "2026-12-20T23:59:00+05:30",
+   "end": "2026-12-21T23:59:00+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -2699,7 +2705,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-20T23:59:00+05:30",
+   "reg_deadline": "2026-12-21T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -2719,7 +2725,7 @@
   "devpost:32134": {
    "alerted": false,
    "category": "Online events",
-   "end": "2026-12-20T23:59:00+05:30",
+   "end": "2026-12-21T23:59:00+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -2745,7 +2751,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-20T23:59:00+05:30",
+   "reg_deadline": "2026-12-21T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -13951,7 +13957,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T09:31:32.853452+00:00",
+   "missing_checked": "2026-12-20T16:02:03.661080+00:00",
    "org": "AccioJob",
    "perks": "Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month. / Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month",
    "ppi": true,
@@ -14586,7 +14592,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T10:01:43.423278+00:00",
+   "missing_checked": "2026-12-20T16:02:03.661080+00:00",
    "org": "Bharat Academix",
    "perks": "",
    "ppi": true,
@@ -15167,7 +15173,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T10:01:43.423278+00:00",
+   "missing_checked": "2026-12-20T16:02:03.661080+00:00",
    "org": "ActTrident",
    "perks": "",
    "ppi": true,
@@ -15617,7 +15623,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T10:01:43.423278+00:00",
+   "missing_checked": "2026-12-20T16:02:03.661080+00:00",
    "org": "Ghanextech",
    "perks": "",
    "ppi": false,
@@ -21010,8 +21016,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-20T15:31:26+00:00",
-  "last_usable": "2026-12-20T15:31:26+00:00",
+  "last_attempt": "2026-12-20T16:02:03+00:00",
+  "last_usable": "2026-12-20T16:02:03+00:00",
   "polls": [
    "2026-12-12T18:48:48+00:00",
    "2026-12-12T18:50:42+00:00",
@@ -21218,87 +21224,88 @@
    "2026-12-20T14:07:46+00:00",
    "2026-12-20T14:31:26+00:00",
    "2026-12-20T15:02:06+00:00",
-   "2026-12-20T15:31:26+00:00"
+   "2026-12-20T15:31:26+00:00",
+   "2026-12-20T16:02:03+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-20T15:31:26+00:00",
+    "last_usable": "2026-12-20T16:02:03+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-20T15:31:26+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-20T15:31:26+00:00",
+    "last_usable": "2026-12-20T16:02:03+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 9,
-    "last_usable": "2026-12-20T15:31:26+00:00",
+    "last_usable": "2026-12-20T16:02:03+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-20T15:31:26+00:00",
+    "last_usable": "2026-12-20T16:02:03+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-20T15:31:26+00:00",
+    "last_usable": "2026-12-20T16:02:03+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-20T15:31:26+00:00",
+    "last_usable": "2026-12-20T16:02:03+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-20T15:31:26+00:00",
+    "last_usable": "2026-12-20T16:02:03+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-20T15:31:26+00:00",
+    "last_usable": "2026-12-20T16:02:03+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-20T15:31:26+00:00",
+    "last_usable": "2026-12-20T16:02:03+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 56,
-    "last_usable": "2026-12-20T15:31:26+00:00",
+    "last_usable": "2026-12-20T16:02:03+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 22,
-    "last_usable": "2026-12-20T15:31:26+00:00",
+    "events": 21,
+    "last_usable": "2026-12-20T16:02:03+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-20T15:31:26+00:00",
+    "last_usable": "2026-12-20T16:02:03+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-20T15:31:26+00:00",
+    "last_usable": "2026-12-20T16:02:03+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-20T15:31:26+00:00",
+    "last_usable": "2026-12-20T16:02:03+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 247,
-    "last_usable": "2026-12-20T15:31:26+00:00",
+    "events": 248,
+    "last_usable": "2026-12-20T16:02:03+00:00",
     "outcome": "complete"
    }
   },
@@ -27971,7 +27978,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
