@@ -10475,7 +10475,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -10500,7 +10500,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 15.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -15778,7 +15778,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20439,7 +20439,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (16 spots left)"
+    "filling fast (13 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -22663,6 +22663,49 @@
   },
   {
    "archived": false,
+   "area": "Whitefield",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2027-01-16T13:00:00+00:00",
+   "fee": "",
+   "filling": true,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "BHIVE STARTUP LABS",
+   "id": "luma:evt-bhE94LuaYGn3xRJ",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "BHIVE STARTUP LABS, Ravindra M.K, Vijetha Shastry",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (20 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-16T08:30:00+00:00",
+   "summary": "Startup Day @ BHIVE: The Founders' Festival 🚀 | National Startup Day 2027 Date: Saturday, 16 January 2027 · 2 PM – 6:30 PM Location: BHIVE, Bengaluru Celebrating the builders. Backing the next ones. This National Startup Day, BHIVE is throwing a festival for Bengaluru's startup…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Startup Day @ BHIVE: The Founders' Festival 🚀",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/startup-day-2027",
+   "venue": "BHIVE Platinum Concorde Whitefield Campus",
+   "where": "BHIVE Platinum Concorde Whitefield Campus, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -24539,14 +24582,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T09:01:39+00:00",
+ "last_usable": "2026-12-20T09:31:32+00:00",
  "stats": {
   "active_events": 265,
   "avg_prize_inr": 384170,
   "hackathons": 190,
   "office_visits": 3,
   "organizers": 192,
-  "total_events": 560,
+  "total_events": 561,
   "total_prize_inr": 36112055
  },
  "usd_inr": 88,
