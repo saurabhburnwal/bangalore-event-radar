@@ -15821,7 +15821,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (5 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20438,7 +20438,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (23 spots left)"
+    "filling fast (22 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -21666,7 +21666,7 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
-    "filling fast (14 spots left)",
+    "filling fast (6 spots left)",
     "team size not listed"
    ],
    "reg_deadline": null,
@@ -23067,6 +23067,51 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-02-01T10:02:13+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "WeCodeCoders",
+   "id": "unstop:1874736",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "WeCodeCoders",
+   "perks": "2000$ Prize Pool | Paid Internship Opportunity | Incubation Opportunity / 2000$ Prize Pool | Paid Internships Opportunity | Incubation Opportunity / 2000$ Prize Pool |Paid Internships Opportunity | Incubation Opportunity / .xyz Domain | Verified Certificate | 700$ credits",
+   "ppi": true,
+   "prize_inr": 0,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-01-21T12:01:08+05:30",
+   "rounds": "Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary Domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Mode: Completely online Team size: 1–4 members Tracks: Agentic AI",
+   "score": 110.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary Domain Every participant: $100 in Inkloom AI…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "HackWithUs India 2026 – National Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/hackwithus-india-2026-national-hackathon-wecodecoders-1874736",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bangalore & hybrid",
    "end": "2027-01-24T00:00:00+05:30",
@@ -24449,14 +24494,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T06:31:44+00:00",
+ "last_usable": "2026-12-20T07:01:49+00:00",
  "stats": {
-  "active_events": 265,
+  "active_events": 266,
   "avg_prize_inr": 384170,
-  "hackathons": 189,
+  "hackathons": 190,
   "office_visits": 3,
   "organizers": 192,
-  "total_events": 558,
+  "total_events": 559,
   "total_prize_inr": 36112055
  },
  "usd_inr": 88,
