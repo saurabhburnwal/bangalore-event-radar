@@ -21037,6 +21037,49 @@
   {
    "archived": false,
    "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2027-01-08T15:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "The Startup Tales",
+   "id": "luma:evt-kfYcWGIaJlpK8LH",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "The Startup Tales, The Startup Tales, Rishav Agarwal",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-08T12:30:00+00:00",
+   "summary": "Bengaluru, join us for a free, invite-only meetup of Startup founders, technical builders, and investors shaping the next wave of innovation across AI, SaaS, D2C, and FinTech. This is more than a panel or pitch night - it’s a curated, hands-on format designed to spark real…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Bengaluru Pitch Circuit 10",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/xhjtd8nu",
+   "venue": "laksmipuram",
+   "where": "laksmipuram, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2027-01-08T14:30:00+00:00",
@@ -24098,14 +24141,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T01:01:55+00:00",
+ "last_usable": "2026-12-20T01:31:26+00:00",
  "stats": {
   "active_events": 264,
   "avg_prize_inr": 374628,
   "hackathons": 193,
   "office_visits": 3,
   "organizers": 192,
-  "total_events": 550,
+  "total_events": 551,
   "total_prize_inr": 36713552
  },
  "usd_inr": 88,
