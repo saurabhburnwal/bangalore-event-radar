@@ -18328,6 +18328,49 @@
   {
    "archived": false,
    "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-26T14:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "eChai Ventures",
+   "id": "luma:evt-ta8UEIzKno2LCGj",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "eChai Ventures, eChai Ventures",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-26T12:30:00+00:00",
+   "summary": "Where founders show what they're building. There are two eChai Startup Demo Days in Bengaluru on Saturday, 26 December, both from 6 pm to 8 pm: one at Founder Startup House Koramangala and one at Urban Vault 477 HSR Layout. Each has its own registration, so pick the venue that…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "eChai Startup Demo Day in Bengaluru : Koramangala Edition",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/va32ttxh",
+   "venue": "Founder Startup House Bangalore",
+   "where": "Founder Startup House Bangalore, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-30T00:00:00+05:30",
@@ -24186,14 +24229,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T04:31:26+00:00",
+ "last_usable": "2026-12-20T04:56:05+00:00",
  "stats": {
-  "active_events": 261,
+  "active_events": 262,
   "avg_prize_inr": 385390,
   "hackathons": 189,
   "office_visits": 3,
   "organizers": 189,
-  "total_events": 552,
+  "total_events": 553,
   "total_prize_inr": 36612055
  },
  "usd_inr": 88,
