@@ -853,7 +853,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-20T23:59:00+05:30",
+   "end": "2026-12-26T23:59:00+05:30",
    "fee": "",
    "filling": false,
    "first_seen": "2026-12-04",
@@ -871,7 +871,7 @@
     "hackathon, ₹4,400 prizes",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-20T23:59:00+05:30",
+   "reg_deadline": "2026-12-26T23:59:00+05:30",
    "rounds": "",
    "score": 10.2,
    "sold_out": false,
@@ -20290,7 +20290,7 @@
    "city": "Bengaluru",
    "end": "2027-01-03T10:00:00+00:00",
    "fee": "",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-19",
    "food_drink": "both",
    "host": "Aretaxia",
@@ -20303,11 +20303,11 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore"
+    "filling fast (25 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 105.0,
    "sold_out": false,
    "source": "luma",
    "sources": [
@@ -20317,7 +20317,7 @@
    "summary": "2026 made it easier than ever to spin up an app with AI. Going into 2027, the real shift isn't just about generating code anymore. It's about how we customize software for ourselves, maintain it, share it, and rethink the interfaces we use every day. Join us at Tapas Reading…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "The Curator: Software #1",
    "topics": [
     "AI & Agents"
@@ -22272,7 +22272,7 @@
    "area": "",
    "category": "Other events",
    "city": "Bangalore & Hybrid",
-   "end": "2027-01-16T00:00:00+05:30",
+   "end": "2027-01-17T00:00:00+05:30",
    "fee": "",
    "filling": false,
    "first_seen": "2026-12-13",
@@ -22297,7 +22297,7 @@
    "sources": [
     "hasgeek"
    ],
-   "start": "2027-01-15T00:00:00+05:30",
+   "start": "2027-01-16T00:00:00+05:30",
    "summary": "",
    "team_max": null,
    "team_min": null,
@@ -24273,7 +24273,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T05:31:45+00:00",
+ "last_usable": "2026-12-20T06:01:32+00:00",
  "stats": {
   "active_events": 262,
   "avg_prize_inr": 384170,
