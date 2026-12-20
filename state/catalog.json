@@ -10342,7 +10342,7 @@
    "where": "Shanthala Nagar, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -15778,12 +15778,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -20438,7 +20439,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (22 spots left)"
+    "filling fast (21 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -24477,11 +24478,11 @@
     "unstop"
    ],
    "start": null,
-   "summary": "CODEX BUILDATHON 2026 Think. Build. Innovate. Inspire. Organised by XEROX About the Event CODEX Buildathon 2026 is an international online innovation and technology challenge designed to bring together creative minds, aspiring developers, students, designers, entrepreneurs and…",
+   "summary": "CODEX BUILDATHON 2027 Think. Build. Innovate. Inspire. Organised by XEROX About the Event CODEX Buildathon 2026 is an international online innovation and technology challenge designed to bring together creative minds, aspiring developers, students, designers, entrepreneurs and…",
    "team_max": 5,
    "team_min": 1,
    "tier": "DIGEST",
-   "title": "CODEX Buildathon 2026",
+   "title": "CODEX Buildathon 2027",
    "topics": [
     "AI & Agents",
     "Cybersecurity",
@@ -24494,9 +24495,9 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T07:01:49+00:00",
+ "last_usable": "2026-12-20T07:31:29+00:00",
  "stats": {
-  "active_events": 266,
+  "active_events": 265,
   "avg_prize_inr": 384170,
   "hackathons": 190,
   "office_visits": 3,
