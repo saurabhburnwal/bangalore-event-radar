@@ -710,9 +710,9 @@
     "version": 1
    },
    "1755564": {
-    "rounds": "Build Your Team (online) → Idea PPT Submission (online) → Hackathon Day (in person)",
+    "rounds": "Team Leader Submission (online) → Idea PPT Submission (online) → Hackathon Day (in person)",
     "screen": true,
-    "u": "2026-12-18T17:29:34+05:30",
+    "u": "2026-12-20T19:51:27+05:30",
     "version": 1
    },
    "1759192": {
@@ -7316,7 +7316,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (11 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -21047,8 +21047,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-20T14:07:46+00:00",
-  "last_usable": "2026-12-20T14:07:46+00:00",
+  "last_attempt": "2026-12-20T14:31:26+00:00",
+  "last_usable": "2026-12-20T14:31:26+00:00",
   "polls": [
    "2026-12-12T18:48:48+00:00",
    "2026-12-12T18:50:42+00:00",
@@ -21252,87 +21252,88 @@
    "2026-12-20T12:31:37+00:00",
    "2026-12-20T13:01:43+00:00",
    "2026-12-20T13:31:48+00:00",
-   "2026-12-20T14:07:46+00:00"
+   "2026-12-20T14:07:46+00:00",
+   "2026-12-20T14:31:26+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-20T14:07:46+00:00",
+    "last_usable": "2026-12-20T14:31:26+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-20T14:07:46+00:00",
+    "last_usable": "2026-12-20T14:31:26+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-20T14:07:46+00:00",
+    "last_usable": "2026-12-20T14:31:26+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 9,
-    "last_usable": "2026-12-20T14:07:46+00:00",
+    "last_usable": "2026-12-20T14:31:26+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-20T14:07:46+00:00",
+    "last_usable": "2026-12-20T14:31:26+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-20T14:07:46+00:00",
+    "last_usable": "2026-12-20T14:31:26+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-20T14:07:46+00:00",
+    "last_usable": "2026-12-20T14:31:26+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-20T14:07:46+00:00",
+    "last_usable": "2026-12-20T14:31:26+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-20T14:07:46+00:00",
+    "last_usable": "2026-12-20T14:31:26+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-20T14:07:46+00:00",
+    "last_usable": "2026-12-20T14:31:26+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-20T14:07:46+00:00",
+    "last_usable": "2026-12-20T14:31:26+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-20T14:07:46+00:00",
+    "last_usable": "2026-12-20T14:31:26+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-20T14:07:46+00:00",
+    "last_usable": "2026-12-20T14:31:26+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-20T14:07:46+00:00",
+    "last_usable": "2026-12-20T14:31:26+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-20T14:07:46+00:00",
+    "last_usable": "2026-12-20T14:31:26+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 246,
-    "last_usable": "2026-12-20T14:07:46+00:00",
+    "last_usable": "2026-12-20T14:31:26+00:00",
     "outcome": "complete"
    }
   },
