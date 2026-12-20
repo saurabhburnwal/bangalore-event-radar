@@ -378,7 +378,7 @@
     "v": 1
    },
    "evt-Mb3t0kbtPg5sZhZ": {
-    "expires": 1797777625,
+    "expires": 1797883843,
     "ppi": false,
     "prize_inr": 0,
     "text": "Startup Conclave 2026 by Global Accelerator Vision Summit in collaboration with CEDAT\nGAVS – Startup Conclave 2026 brings together startups, founders, investors, industry leaders and startup ecosystem enablers for two days of meaningful conversations, valuable connections and new possibilities.\nThe conclave invites startups and founders from across India to walk in and experience insightful panel discussions, keynote addresses and speaker sessions featuring experienced entrepreneurs, investors, business leaders and policymakers.\nExplore conversations around entrepreneurship, investments, business growth, innovation, artificial intelligence and the future of India's startup ecosystem.",
@@ -461,15 +461,8 @@
     "text": "The alerts are fixed and the year is shipped.\nCome celebrate with the failproof ai team in Bengaluru.\nAll Systems: Festive is our Christmas party for people who build with AI agents: cake, and engineering conversations.\nNo talks, no slides.\nWhat to expect\nCake.\nWe cut it at 6:00 pm.\nEngineering conversations.\nSmall tables, real problems: what your agents broke this year, how you caught it, and what you'd build next.\nBring a war story.\nThe strangest thing an agent did to you in 2026.\nThe best ones get retold.\nWho should come\nEngineers building with coding agents every day\nFounders and teams running agents in production",
     "v": 1
    },
-   "evt-YBT1sWQ0jQUBFeU": {
-    "expires": 1797824638,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "The Hustle Band is back with a festive evening of music, laughter, and good company!\n❤️\nAs the year winds down, join us for the Hustle Band Christmas & Year End Jam, a cozy evening to sing, strum, and celebrate the season with fellow music lovers.\n📅 Date: Sunday, 20th December 2026\n⏰ Time: 5:30 PM – 8:30 PM\n📍 Venue: Canvas Workspace, HSR Layout, Bengaluru\n🎄 Festive vibes:\nExpect festive songs, feel-good classics, Bollywood favourites and a few surprises.\nOptional dress code\nCome dressed in Red, Green or White to blend into the Christmas celebrations.\n🎵 Musicians & Enthusiasts Welcome:\nWhether you're a seasoned musician, an occasional performer, or someone who just loves music, there's a place for you.",
-    "v": 1
-   },
    "evt-aJwVTSmN12oUzKc": {
-    "expires": 1797777292,
+    "expires": 1797872715,
     "ppi": false,
     "prize_inr": 0,
     "text": "The Next Beat: Music in the Age of AI\nAI is changing music.\nBut where is it actually taking the industry?\nFrom streaming and social platforms to generative AI, the music industry has gone through profound shifts over the past 15 years.\nSome changes have transformed the dominant way the industry works.\nOthers have opened up entirely new possibilities.\nIn this interactive session, we’ll step back from the latest AI headlines and look at the larger patterns of change shaping music and audio.\nTogether, we’ll trace major disruptions and inflection points from the past 15 years, unpack the forces that have driven these shifts, and look at the trends and signals emerging today.",
@@ -1333,6 +1326,12 @@
     "u": "2026-12-13T00:59:58+05:30",
     "version": 1
    },
+   "1857150": {
+    "rounds": "Hardware Domain Presentation Screening (online)",
+    "screen": false,
+    "u": "2026-12-20T20:07:07+05:30",
+    "version": 1
+   },
    "1858130": {
     "rounds": "Problem Validation & Technical Review (in person) → Final On-Campus Hackathon (in person)",
     "screen": false,
@@ -1450,13 +1449,13 @@
    "1874967": {
     "rounds": "OSINT SPRINT (online qualifier) (online) → CYBER GAUNTLET (offline final) (in person)",
     "screen": true,
-    "u": "2026-12-20T19:32:44+05:30",
+    "u": "2026-12-20T20:25:05+05:30",
     "version": 1
    },
    "1874969": {
     "rounds": "Online Screening (internal participants only) (online) → Offline Coding Contest (in person) → Knockout Stage (in person) → Grand Finale (in person)",
     "screen": true,
-    "u": "2026-12-20T19:34:40+05:30",
+    "u": "2026-12-20T20:21:38+05:30",
     "version": 1
    },
    "1875729": {
@@ -6042,7 +6041,7 @@
     "mode": "offline",
     "venue": "Bangalore Palace"
    },
-   "missing_checked": "2026-12-20T08:31:31.508517+00:00",
+   "missing_checked": "2026-12-20T15:02:06.157079+00:00",
    "org": "GAVS, Gowtham Abhimanyu",
    "perks": "",
    "ppi": false,
@@ -7085,48 +7084,6 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/k7kwpwbb"
-  },
-  "luma:evt-YXl6iZL1Vq6pub5": {
-   "alerted": false,
-   "category": "Other events",
-   "end": "2026-12-13T15:00:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-13",
-   "host": "OJone",
-   "kind": "",
-   "last_seen": "2026-12-13",
-   "listing_ids": [
-    "luma:evt-YXl6iZL1Vq6pub5"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "OJone"
-   },
-   "org": "OJone, OJone, Rakesh Kumar, AI House",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-13T11:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "The AI Traffic Jam: Building Open Scale-Up and Scale-Out Networks",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/e3ljlwhb"
   },
   "luma:evt-ZFKdcmDWYLfxOcw": {
    "alerted": false,
@@ -12921,7 +12878,7 @@
     "mode": "hybrid",
     "venue": "Indira Gandhi Delhi Technical University for Women"
    },
-   "missing_checked": "2026-12-20T08:31:31.508517+00:00",
+   "missing_checked": "2026-12-20T15:02:06.157079+00:00",
    "org": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
    "perks": "Internship Opportunity + Exclusive Domain Credits + Goodies / Exclusive Domain Credits + Goodies",
    "ppi": false,
@@ -13310,7 +13267,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T08:31:31.508517+00:00",
+   "missing_checked": "2026-12-20T15:02:06.157079+00:00",
    "org": "Hoollow",
    "perks": ".xyz domain & Mobbin Subscription / .xyz domain and Mobbin Subscription / Mobbin Subscription / Participation Certificate",
    "ppi": false,
@@ -13354,7 +13311,7 @@
     "mode": "hybrid",
     "venue": "Dr. D. Y. Patil Institute of Technology"
    },
-   "missing_checked": "2026-12-20T08:31:31.508517+00:00",
+   "missing_checked": "2026-12-20T15:02:06.157079+00:00",
    "org": "Dr. DY Patil Institute of Technology",
    "perks": "Best overall solution, execution, impact and demo / Second-best overall project / Third-best overall project / AI & Agentic Systems track excellence / Cybersecurity & FinTech track excellence / GovTech track excellence / Smart Cities track excellence / Open Innovation, with extra weight on real, important problems",
    "ppi": false,
@@ -13463,7 +13420,7 @@
     "mode": "hybrid",
     "venue": "Indian Institute of Technology, Bhubaneswar"
    },
-   "missing_checked": "2026-12-20T08:31:31.508517+00:00",
+   "missing_checked": "2026-12-20T15:02:06.157079+00:00",
    "org": "Indian Institute of Technology (IIT), Bhubaneswar",
    "perks": "Shortlisted participants will be provided AI token for Round 2 / Swags, credits etc / Valid submissions from Round 1 will get Certificates",
    "ppi": false,
@@ -15556,8 +15513,15 @@
    "url": "https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178"
   },
   "unstop:1832268": {
-   "alerted": false,
+   "alerted": true,
    "category": "Online events",
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1832268",
+     "value": "2027-01-30T18:30:00+00:00"
+    },
+    "listing": "unstop:1832268"
+   },
    "end": "2027-02-27T22:00:00+05:30",
    "fee": "",
    "filling": false,
@@ -15576,24 +15540,24 @@
     "venue": ""
    },
    "org": "Cyber HX",
-   "perks": "",
+   "perks": "Plus in-kind vouchers (to be announced) / Gifts for the top team of each region / Special gifts and selection for the Grand Finale",
    "ppi": false,
-   "prize_inr": 0,
+   "prize_inr": 158400,
    "queued": true,
    "reasons": [
-    "hackathon",
+    "₹1,58,400 prize pool",
     "team 1–4"
    ],
    "reg_deadline": "2027-01-31T00:00:00+05:30",
    "rounds": "Format: Jeopardy-style CTF Fully online, participate from anywhere in the world Categories: Web Exploitation, Cryptography, Forensics, Reverse Engineering, Binary Exploitation (Pwn), OSINT, Miscellaneous and special Space/Satellite security challenges Challenges range from beginner-friendly to advanced Eligibility: Open to everyone: school students, college students, freshers and working professionals Teams of 1 to 4 members Registration is completely FREE Rules: No attacking the CTF infrastruct",
-   "score": 10.0,
+   "score": 117.9,
    "sold_out": false,
    "source": "unstop",
    "start": null,
    "summary": "NullOrigin: Beyond the Earth CTF is CyberHX's International Space Cybersecurity Challenge 2027, a large-scale, space-themed Capture The Flag competition open to hackers, students and professionals worldwide. we are taking the game beyond the earth: satellites, ground stations…",
    "team_max": 4,
    "team_min": 1,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "NullOrigin: 24 hour International CTF 2027",
    "topics": [
     "Cybersecurity",
@@ -20558,7 +20522,6 @@
   "ai saas deeptech founders meetup whitefield|2026-12-16": "luma:evt-ACoSeK9BOalDX22",
   "ai saas deeptech founders meetup|2026-12-19": "luma:evt-5rISWxkSBr2h1bC",
   "ai sprouts winter hackathon|2026-12-12": "devpost:32272",
-  "ai traffic jam building open scale up scale out networks|2026-12-13": "luma:evt-YXl6iZL1Vq6pub5",
   "ai vibeathon 2026 24 hour ai hackathon|2026-12-20": "unstop:1789431",
   "aidatatech connect global virtual networking event ai data tech pros|2026-12-24": "meetup:316292663",
   "airwallex ai exchange sf|2027-01-19": "luma:evt-0YeW2NNEHSZl3HB",
@@ -21047,8 +21010,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-20T14:31:26+00:00",
-  "last_usable": "2026-12-20T14:31:26+00:00",
+  "last_attempt": "2026-12-20T15:02:06+00:00",
+  "last_usable": "2026-12-20T15:02:06+00:00",
   "polls": [
    "2026-12-12T18:48:48+00:00",
    "2026-12-12T18:50:42+00:00",
@@ -21253,87 +21216,88 @@
    "2026-12-20T13:01:43+00:00",
    "2026-12-20T13:31:48+00:00",
    "2026-12-20T14:07:46+00:00",
-   "2026-12-20T14:31:26+00:00"
+   "2026-12-20T14:31:26+00:00",
+   "2026-12-20T15:02:06+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-20T14:31:26+00:00",
+    "last_usable": "2026-12-20T15:02:06+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-20T14:31:26+00:00",
+    "last_usable": "2026-12-20T15:02:06+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-20T14:31:26+00:00",
+    "last_usable": "2026-12-20T15:02:06+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 9,
-    "last_usable": "2026-12-20T14:31:26+00:00",
+    "last_usable": "2026-12-20T15:02:06+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-20T14:31:26+00:00",
+    "last_usable": "2026-12-20T15:02:06+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-20T14:31:26+00:00",
+    "last_usable": "2026-12-20T15:02:06+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-20T14:31:26+00:00",
+    "last_usable": "2026-12-20T15:02:06+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-20T14:31:26+00:00",
+    "last_usable": "2026-12-20T15:02:06+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-20T14:31:26+00:00",
+    "last_usable": "2026-12-20T15:02:06+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-20T14:31:26+00:00",
+    "last_usable": "2026-12-20T15:02:06+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 57,
-    "last_usable": "2026-12-20T14:31:26+00:00",
+    "events": 56,
+    "last_usable": "2026-12-20T15:02:06+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-20T14:31:26+00:00",
+    "last_usable": "2026-12-20T15:02:06+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-20T14:31:26+00:00",
+    "last_usable": "2026-12-20T15:02:06+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-20T14:31:26+00:00",
+    "last_usable": "2026-12-20T15:02:06+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-20T14:31:26+00:00",
+    "last_usable": "2026-12-20T15:02:06+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 246,
-    "last_usable": "2026-12-20T14:31:26+00:00",
+    "events": 247,
+    "last_usable": "2026-12-20T15:02:06+00:00",
     "outcome": "complete"
    }
   },
@@ -23782,6 +23746,43 @@
    "start": "2026-12-12T05:30:00+00:00",
    "title": "Lovable Builders",
    "url": "https://luma.com/1mjcegf0"
+  },
+  "luma:evt-YXl6iZL1Vq6pub5": {
+   "category": "Other events",
+   "end": "2026-12-13T15:00:00+00:00",
+   "first_seen": "2026-12-13",
+   "host": "OJone",
+   "kind": "",
+   "last_seen": "2026-12-13",
+   "listing_ids": [
+    "luma:evt-YXl6iZL1Vq6pub5"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "OJone"
+   },
+   "org": "OJone, OJone, Rakesh Kumar, AI House",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "luma",
+   "start": "2026-12-13T11:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "The AI Traffic Jam: Building Open Scale-Up and Scale-Out Networks",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/e3ljlwhb"
   },
   "luma:evt-bvikkukaCu1klFl": {
    "category": "Other events",

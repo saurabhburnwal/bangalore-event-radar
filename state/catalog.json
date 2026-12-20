@@ -10688,7 +10688,7 @@
    "where": "Koramangala, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -23912,16 +23912,16 @@
    "mode": "online",
    "office": false,
    "org": "Cyber HX",
-   "perks": "",
+   "perks": "Plus in-kind vouchers (to be announced) / Gifts for the top team of each region / Special gifts and selection for the Grand Finale",
    "ppi": false,
-   "prize_inr": 0,
+   "prize_inr": 158400,
    "reasons": [
-    "hackathon",
+    "₹1,58,400 prize pool",
     "team 1–4"
    ],
    "reg_deadline": "2027-01-31T00:00:00+05:30",
    "rounds": "Format: Jeopardy-style CTF Fully online, participate from anywhere in the world Categories: Web Exploitation, Cryptography, Forensics, Reverse Engineering, Binary Exploitation (Pwn), OSINT, Miscellaneous and special Space/Satellite security challenges Challenges range from beginner-friendly to advanced Eligibility: Open to everyone: school students, college students, freshers and working professionals Teams of 1 to 4 members Registration is completely FREE Rules: No attacking the CTF infrastruct",
-   "score": 10.0,
+   "score": 117.9,
    "sold_out": false,
    "source": "unstop",
    "sources": [
@@ -23931,7 +23931,7 @@
    "summary": "NullOrigin: Beyond the Earth CTF is CyberHX's International Space Cybersecurity Challenge 2027, a large-scale, space-themed Capture The Flag competition open to hackers, students and professionals worldwide. we are taking the game beyond the earth: satellites, ground stations…",
    "team_max": 4,
    "team_min": 1,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "NullOrigin: 24 hour International CTF 2027",
    "topics": [
     "Cybersecurity",
@@ -24753,15 +24753,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T14:31:26+00:00",
+ "last_usable": "2026-12-20T15:02:06+00:00",
  "stats": {
   "active_events": 265,
-  "avg_prize_inr": 381053,
+  "avg_prize_inr": 378733,
   "hackathons": 190,
   "office_visits": 3,
   "organizers": 191,
   "total_events": 565,
-  "total_prize_inr": 36200055
+  "total_prize_inr": 36358455
  },
  "usd_inr": 88,
  "version": 1
