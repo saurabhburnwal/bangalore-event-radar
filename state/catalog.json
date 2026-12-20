@@ -369,48 +369,6 @@
    "where": "Online"
   },
   {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-13T23:59:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-04",
-   "food_drink": "",
-   "host": "Girls Who Code",
-   "id": "devpost:32072",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Girls Who Code",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-13T23:59:00+05:30",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devpost",
-   "sources": [
-    "devpost"
-   ],
-   "start": "2026-11-10T00:00:00+05:30",
-   "summary": "Themes: Beginner Friendly, Open Ended, Social Good",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "InnovateHER Hackathon: Girls Who Code",
-   "topics": [],
-   "url": "https://hackathon-girls-who-code.devpost.com/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
    "archived": true,
    "area": "",
    "category": "Online events",
@@ -449,6 +407,48 @@
    "title": "Peninsula Innovation Hackathon",
    "topics": [],
    "url": "https://peninsula-innovation-hackathon.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-13T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-04",
+   "food_drink": "",
+   "host": "Girls Who Code",
+   "id": "devpost:32072",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Girls Who Code",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-13T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-11-10T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Open Ended, Social Good",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "InnovateHER Hackathon: Girls Who Code",
+   "topics": [],
+   "url": "https://hackathon-girls-who-code.devpost.com/",
    "venue": "",
    "where": "Online"
   },
@@ -8202,7 +8202,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -8243,51 +8243,6 @@
     "Web & Mobile"
    ],
    "url": "https://ai-sprouts-winter-hackathon.devpost.com/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-13T23:59:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-13",
-   "food_drink": "",
-   "host": "IEEE RAS Studendent Branch at COMSAT ATD",
-   "id": "devpost:32378",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "IEEE RAS Studendent Branch at COMSAT ATD",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-13T23:59:00+05:30",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devpost",
-   "sources": [
-    "devpost"
-   ],
-   "start": "2026-12-12T00:00:00+05:30",
-   "summary": "Themes: Machine Learning/AI, Robotic Process Automation, Beginner Friendly",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Global AI and Robotics Hackathon 2026",
-   "topics": [
-    "AI & Agents",
-    "Robotics & IoT"
-   ],
-   "url": "https://aimlhacktathon2026.devpost.com/",
    "venue": "",
    "where": "Online"
   },
@@ -8336,6 +8291,51 @@
    "url": "https://unstop.com/hackathons/merry-shipmas-bengaluru-christmas-ai-hackathon-nerdconf-1820028",
    "venue": "Bengaluru, Karnataka, India (venue to be confirmed)",
    "where": "Bengaluru, Bangalore (hybrid)"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-13T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "food_drink": "",
+   "host": "IEEE RAS Studendent Branch at COMSAT ATD",
+   "id": "devpost:32378",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "IEEE RAS Studendent Branch at COMSAT ATD",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-13T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-12T00:00:00+05:30",
+   "summary": "Themes: Machine Learning/AI, Robotic Process Automation, Beginner Friendly",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Global AI and Robotics Hackathon 2026",
+   "topics": [
+    "AI & Agents",
+    "Robotics & IoT"
+   ],
+   "url": "https://aimlhacktathon2026.devpost.com/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": true,
@@ -10384,7 +10384,7 @@
    "where": "Founder Startup House Bangalore, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -16198,51 +16198,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-20T23:59:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-09",
-   "food_drink": "",
-   "host": "Indian Institute of Technology (IIT), Madras",
-   "id": "unstop:1849206",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Indian Institute of Technology (IIT), Madras",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team 1–4"
-   ],
-   "reg_deadline": "2026-12-20T23:59:00+05:30",
-   "rounds": "Important Dates: Registration and Submission Begins: 9 December 2026 Submission Closes: 20 December 2026 Shortlisting of Teams: 28 December 2026 Final Pitch: 9 January 2027 Prize Distribution: 9 January 2027 What to Submit: Idea submission (required for every registered applicant): a short description of your idea as a doc, PDF or PPT. Detailed submission guidelines will be in the document attached in the submission section Selection Process: Application & Submission (9–20 December 2026): shortl",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Build a solution that makes Indian roads safer. The Road Safety Innovation Challenge and Hackathon 2027 is open to students, startups, companies, professionals and researchers. Winners will be felicitated at the PanIIT Odisha Summit 2027, Mayfair Sanctuary, Bhubaneswar. Total…",
-   "team_max": 4,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Road Safety Hackathon 2027",
-   "topics": [
-    "Design & Product",
-    "Startups & Founders"
-   ],
-   "url": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-30T23:59:00+05:30",
    "fee": "",
    "filling": false,
@@ -16414,54 +16369,6 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/robotrix-ieee-hackathon-nitk-surathkal-1861419",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-21T00:00:05+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-11-11",
-   "food_drink": "",
-   "host": "Droidecks",
-   "id": "unstop:1786652",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Droidecks",
-   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
-   "ppi": false,
-   "prize_inr": 200000,
-   "reasons": [
-    "internship/PPO offer",
-    "₹2,00,000 prize pool",
-    "team 2–4"
-   ],
-   "reg_deadline": "2026-12-21T00:00:05+05:30",
-   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
-   "score": 125.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "HIGH",
-   "title": "VYTRON'26 Hackathon",
-   "topics": [
-    "AI & Agents",
-    "Cloud & DevOps",
-    "Web3 & Blockchain",
-    "Cybersecurity"
-   ],
-   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
    "venue": "",
    "where": "Online"
   },
@@ -16721,6 +16628,54 @@
    "title": "Hackathon/Codechallenges",
    "topics": [],
    "url": "https://unstop.com/hackathons/hackathoncodechallenges-axis-institute-of-technology-and-management-1850693",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-22T00:00:05+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-11-11",
+   "food_drink": "",
+   "host": "Droidecks",
+   "id": "unstop:1786652",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Droidecks",
+   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
+   "ppi": false,
+   "prize_inr": 200000,
+   "reasons": [
+    "internship/PPO offer",
+    "₹2,00,000 prize pool",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-22T00:00:05+05:30",
+   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
+   "score": 125.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "HIGH",
+   "title": "VYTRON'26 Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
+    "Web3 & Blockchain",
+    "Cybersecurity"
+   ],
+   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
    "venue": "",
    "where": "Online"
   },
@@ -18802,6 +18757,51 @@
    "url": "https://www.meetup.com/playhouseblr/events/317724752/",
    "venue": "Manifest by TMN, 5th floor SMR Annexe, Hosa Road, 1st Cross Rd, Kasavanahalli, Valliyamma Layout, Bengaluru, Karnataka 560035, India",
    "where": "Manifest by TMN, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-26T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-09",
+   "food_drink": "",
+   "host": "Indian Institute of Technology (IIT), Madras",
+   "id": "unstop:1849206",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Indian Institute of Technology (IIT), Madras",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-26T23:59:00+05:30",
+   "rounds": "Important Dates: Registration and Submission Begins: 9 December 2026 Submission Closes: 20 December 2026 Shortlisting of Teams: 28 December 2026 Final Pitch: 9 January 2027 Prize Distribution: 9 January 2027 What to Submit: Idea submission (required for every registered applicant): a short description of your idea as a doc, PDF or PPT. Detailed submission guidelines will be in the document attached in the submission section Selection Process: Application & Submission (9–20 December 2026): shortl",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Build a solution that makes Indian roads safer. The Road Safety Innovation Challenge and Hackathon 2027 is open to students, startups, companies, professionals and researchers. Winners will be felicitated at the PanIIT Odisha Summit 2027, Mayfair Sanctuary, Bhubaneswar. Total…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Road Safety Hackathon 2027",
+   "topics": [
+    "Design & Product",
+    "Startups & Founders"
+   ],
+   "url": "https://unstop.com/hackathons/road-safety-innovation-challenge-and-hackathon-2027-iit-madras-1849206",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -24971,15 +24971,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T18:01:42+00:00",
+ "last_usable": "2026-12-20T18:31:52+00:00",
  "stats": {
-  "active_events": 267,
-  "avg_prize_inr": 403136,
-  "hackathons": 191,
+  "active_events": 260,
+  "avg_prize_inr": 416855,
+  "hackathons": 184,
   "office_visits": 3,
-  "organizers": 190,
+  "organizers": 185,
   "total_events": 570,
-  "total_prize_inr": 39104223
+  "total_prize_inr": 38767583
  },
  "usd_inr": 88,
  "version": 1
