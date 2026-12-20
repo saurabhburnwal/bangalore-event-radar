@@ -511,7 +511,7 @@
     "v": 1
    },
    "evt-hMFxPIMzgex30WE": {
-    "expires": 1797795681,
+    "expires": 1797883895,
     "ppi": false,
     "prize_inr": 0,
     "text": "The age of autonomous agents is here and Bangalore is already building it.\nJoin NVIDIA for a hands-on walkthrough of what autonomous agents can do today, from software agents that work while you sleep to physical AI systems that reason and act in the real world.\nAt this session you will build using the NVIDIA stack, try NVIDIA technology through  live demos, and see what’s possible.\nWhat you’ll see and build:\nLong agents in action: An agent that monitors your inbox, reasons, and delivers a daily briefing.\nRuns 24/7, no input needed.\nPhysical AI demos: Robots moving from demos to the real world, with long agents as the intelligence layer.\n| Lunch\n| Networking over high tea",
@@ -8347,7 +8347,7 @@
    },
    "end": "2027-01-03T10:00:00+00:00",
    "fee": "",
-   "filling": false,
+   "filling": true,
    "filling_alerted": true,
    "first_seen": "2026-12-19",
    "food_drink": "both",
@@ -8368,18 +8368,18 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "tech event in Bangalore"
+    "filling fast (25 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 105.0,
    "sold_out": false,
    "source": "luma",
    "start": "2027-01-03T07:00:00+00:00",
    "summary": "2026 made it easier than ever to spin up an app with AI. Going into 2027, the real shift isn't just about generating code anymore. It's about how we customize software for ourselves, maintain it, share it, and rethink the interfaces we use every day. Join us at Tapas Reading…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "The Curator: Software #1",
    "topics": [],
    "url": "https://luma.com/11kwhmu8"
@@ -9225,7 +9225,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T13:31:48.534103+00:00",
+   "missing_checked": "2026-12-20T20:01:43.118023+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -10331,7 +10331,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T13:31:48.534103+00:00",
+   "missing_checked": "2026-12-20T20:01:43.118023+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -14064,7 +14064,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T13:31:48.534103+00:00",
+   "missing_checked": "2026-12-20T20:01:43.118023+00:00",
    "org": "Revat Crypto Fund",
    "perks": "",
    "ppi": true,
@@ -16373,7 +16373,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T13:31:48.534103+00:00",
+   "missing_checked": "2026-12-20T20:01:43.118023+00:00",
    "org": "Pune Institute Of Computer Technology (PICT) Pune",
    "perks": "total prize pool",
    "ppi": false,
@@ -21024,8 +21024,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-20T19:31:23+00:00",
-  "last_usable": "2026-12-20T19:31:23+00:00",
+  "last_attempt": "2026-12-20T20:01:43+00:00",
+  "last_usable": "2026-12-20T20:01:43+00:00",
   "polls": [
    "2026-12-13T07:47:57+00:00",
    "2026-12-13T18:17:40+00:00",
@@ -21239,87 +21239,88 @@
    "2026-12-20T18:01:42+00:00",
    "2026-12-20T18:31:52+00:00",
    "2026-12-20T19:01:42+00:00",
-   "2026-12-20T19:31:23+00:00"
+   "2026-12-20T19:31:23+00:00",
+   "2026-12-20T20:01:43+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-20T19:31:23+00:00",
+    "last_usable": "2026-12-20T20:01:43+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-20T19:31:23+00:00",
+    "last_usable": "2026-12-20T20:01:43+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-20T19:31:23+00:00",
+    "last_usable": "2026-12-20T20:01:43+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 7,
-    "last_usable": "2026-12-20T19:31:23+00:00",
+    "last_usable": "2026-12-20T20:01:43+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-20T19:31:23+00:00",
+    "last_usable": "2026-12-20T20:01:43+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-20T19:31:23+00:00",
+    "last_usable": "2026-12-20T20:01:43+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-20T19:31:23+00:00",
+    "last_usable": "2026-12-20T20:01:43+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-20T19:31:23+00:00",
+    "last_usable": "2026-12-20T20:01:43+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-20T19:31:23+00:00",
+    "last_usable": "2026-12-20T20:01:43+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-20T19:31:23+00:00",
+    "last_usable": "2026-12-20T20:01:43+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-20T19:31:23+00:00",
+    "last_usable": "2026-12-20T20:01:43+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-20T19:31:23+00:00",
+    "last_usable": "2026-12-20T20:01:43+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-20T19:31:23+00:00",
+    "last_usable": "2026-12-20T20:01:43+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-20T19:31:23+00:00",
+    "last_usable": "2026-12-20T20:01:43+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-20T19:31:23+00:00",
+    "last_usable": "2026-12-20T20:01:43+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 236,
-    "last_usable": "2026-12-20T19:31:23+00:00",
+    "last_usable": "2026-12-20T20:01:43+00:00",
     "outcome": "complete"
    }
   },
