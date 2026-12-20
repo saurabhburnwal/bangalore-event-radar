@@ -483,7 +483,7 @@
     "v": 1
    },
    "evt-dr41vTg1VtF9lRR": {
-    "expires": 1797787951,
+    "expires": 1797879764,
     "ppi": false,
     "prize_inr": 0,
     "text": "Agenda\neChai Ventures is hosting the next eChai Startup Demo Day in Bengaluru, HSR edition, for early-stage founders.\nWe start with quick introductions so everyone knows who is here.\nThen a few selected founders present one at a time, with their website or live product on screen.\nEach founder gets a few minutes, followed by questions and feedback from the group.\nHow many founders present depends on the turnout and how the conversation flows.\nIt is relaxed, open and free to attend.\nThere is also a Koramangala edition on the same day at Founder Startup House, with separate registration.\nKey details\nVenue: Urban Vault 477 HSR Layout, 477, 18th Cross Rd, Parangi Palaya, 1st Sector, HSR Layout, Bengaluru 560102",
@@ -14346,7 +14346,7 @@
   "unstop:1820870": {
    "alerted": false,
    "category": "Online events",
-   "end": "2026-12-25T23:59:00+05:30",
+   "end": "2026-12-31T23:59:00+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -20760,6 +20760,7 @@
   "aws frontier circle deeptech vc startup mixer|2027-01-11": "luma:evt-9qSesFzvxYI8ZAF",
   "aws student builder group aws sbg sjbit launch event|2026-12-14": "meetup:317768002",
   "aws winter league 2026|2026-12-25": "unstop:1820870",
+  "aws winter league 2026|2026-12-31": "unstop:1820870",
   "azure sql user group meeting dec 2026|2026-12-19": "meetup:317510607",
   "bad ideas only|2026-12-20": "unstop:1805107",
   "baloon national hackathon 2 0|2026-12-28": "unstop:1859127",
@@ -21236,8 +21237,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-20T17:31:48+00:00",
-  "last_usable": "2026-12-20T17:31:48+00:00",
+  "last_attempt": "2026-12-20T18:01:42+00:00",
+  "last_usable": "2026-12-20T18:01:42+00:00",
   "polls": [
    "2026-12-12T18:48:48+00:00",
    "2026-12-12T18:50:42+00:00",
@@ -21449,87 +21450,88 @@
    "2026-12-20T16:31:35+00:00",
    "2026-12-20T17:02:07+00:00",
    "2026-12-20T17:18:52+00:00",
-   "2026-12-20T17:31:48+00:00"
+   "2026-12-20T17:31:48+00:00",
+   "2026-12-20T18:01:42+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-20T17:31:48+00:00",
+    "last_usable": "2026-12-20T18:01:42+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-20T17:18:52+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-20T18:01:42+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-20T17:31:48+00:00",
+    "last_usable": "2026-12-20T18:01:42+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 9,
-    "last_usable": "2026-12-20T17:31:48+00:00",
+    "last_usable": "2026-12-20T18:01:42+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-20T17:31:48+00:00",
+    "last_usable": "2026-12-20T18:01:42+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-20T17:31:48+00:00",
+    "last_usable": "2026-12-20T18:01:42+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-20T17:31:48+00:00",
+    "last_usable": "2026-12-20T18:01:42+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-20T17:31:48+00:00",
+    "last_usable": "2026-12-20T18:01:42+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-20T17:31:48+00:00",
+    "last_usable": "2026-12-20T18:01:42+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-20T17:31:48+00:00",
+    "last_usable": "2026-12-20T18:01:42+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-20T17:31:48+00:00",
+    "last_usable": "2026-12-20T18:01:42+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 19,
-    "last_usable": "2026-12-20T17:31:48+00:00",
+    "events": 22,
+    "last_usable": "2026-12-20T18:01:42+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-20T17:31:48+00:00",
+    "last_usable": "2026-12-20T18:01:42+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-20T17:31:48+00:00",
+    "last_usable": "2026-12-20T18:01:42+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-20T17:31:48+00:00",
+    "last_usable": "2026-12-20T18:01:42+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-20T17:31:48+00:00",
+    "last_usable": "2026-12-20T18:01:42+00:00",
     "outcome": "complete"
    }
   },
@@ -28283,8 +28285,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
