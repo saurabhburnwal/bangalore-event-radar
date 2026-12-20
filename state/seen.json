@@ -969,7 +969,7 @@
    "1798284": {
     "rounds": "Preliminary Round (online) → ICPC Style Team Contest (online) → Individual Contest (online)",
     "screen": true,
-    "u": "2026-12-19T17:05:24+05:30",
+    "u": "2026-12-20T10:58:44+05:30",
     "version": 1
    },
    "1799091": {
@@ -1215,7 +1215,7 @@
    "1843390": {
     "rounds": "Round 2 - Idea Submission, Prototype & PPT (online) → Finale Round (in person)",
     "screen": true,
-    "u": "2026-12-10T09:35:27+05:30",
+    "u": "2026-12-20T10:47:00+05:30",
     "version": 1
    },
    "1844726": {
@@ -6807,7 +6807,7 @@
     "mode": "offline",
     "venue": ""
    },
-   "org": "IDTA, India Deep Tech Alliance (IDTA), Ankit Harjai, Vatsal Srivastava",
+   "org": "IDTA, Ankit Harjai, Vatsal Srivastava, India Deep Tech Alliance (IDTA)",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -8472,7 +8472,7 @@
     "mode": "offline",
     "venue": ""
    },
-   "org": "IDTA, India Deep Tech Alliance (IDTA), Ankit Harjai, Vatsal Srivastava",
+   "org": "IDTA, Ankit Harjai, Vatsal Srivastava, India Deep Tech Alliance (IDTA)",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -11858,7 +11858,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T23:31:36.671993+00:00",
+   "missing_checked": "2026-12-20T05:31:45.947900+00:00",
    "queued": true,
    "reg_deadline": "2026-12-01T00:01:00+05:30",
    "source": "unstop",
@@ -11961,7 +11961,7 @@
     "mode": "hybrid",
     "venue": "Parul University"
    },
-   "missing_checked": "2026-12-19T23:31:36.671993+00:00",
+   "missing_checked": "2026-12-20T05:31:45.947900+00:00",
    "org": "Parul University (PU), Vadodara",
    "perks": "Trophy + Certificate of Appreciation",
    "ppi": false,
@@ -20435,7 +20435,7 @@
   "unstop:1874821": {
    "alerted": false,
    "category": "Online events",
-   "end": "2027-01-09T22:33:00+05:30",
+   "end": "2027-01-19T10:43:00+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -20611,6 +20611,7 @@
   "codepulse 48 national hackathon|2026-12-29": "unstop:1827866",
   "codepulse 48 national hackathon|2027-01-06": "unstop:1827866",
   "coderrr hackathon 001 30 000 cash prize pool|2027-01-09": "unstop:1874821",
+  "coderrr hackathon 001 30 000 cash prize pool|2027-01-19": "unstop:1874821",
   "codesolstice|2026-12-30": "unstop:1866438",
   "codestorm|2027-01-20": "unstop:1854921",
   "codethecure winter hackathon advancing future oncology|2026-12-19": "devpost:32062",
@@ -21003,8 +21004,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-20T05:01:45+00:00",
-  "last_usable": "2026-12-20T05:01:45+00:00",
+  "last_attempt": "2026-12-20T05:31:45+00:00",
+  "last_usable": "2026-12-20T05:31:45+00:00",
   "polls": [
    "2026-12-12T18:48:48+00:00",
    "2026-12-12T18:50:42+00:00",
@@ -21189,12 +21190,13 @@
    "2026-12-20T04:01:46+00:00",
    "2026-12-20T04:31:26+00:00",
    "2026-12-20T04:56:05+00:00",
-   "2026-12-20T05:01:45+00:00"
+   "2026-12-20T05:01:45+00:00",
+   "2026-12-20T05:31:45+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-20T05:01:45+00:00",
+    "last_usable": "2026-12-20T05:31:45+00:00",
     "outcome": "complete"
    },
    "devfolio": {
@@ -21204,72 +21206,72 @@
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-20T05:01:45+00:00",
+    "last_usable": "2026-12-20T05:31:45+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 10,
-    "last_usable": "2026-12-20T05:01:45+00:00",
+    "last_usable": "2026-12-20T05:31:45+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-20T05:01:45+00:00",
+    "last_usable": "2026-12-20T05:31:45+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 5,
-    "last_usable": "2026-12-20T05:01:45+00:00",
+    "last_usable": "2026-12-20T05:31:45+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-20T05:01:45+00:00",
+    "last_usable": "2026-12-20T05:31:45+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-20T05:01:45+00:00",
+    "last_usable": "2026-12-20T05:31:45+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-20T05:01:45+00:00",
+    "last_usable": "2026-12-20T05:31:45+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-20T05:01:45+00:00",
+    "last_usable": "2026-12-20T05:31:45+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 62,
-    "last_usable": "2026-12-20T05:01:45+00:00",
+    "last_usable": "2026-12-20T05:31:45+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 22,
-    "last_usable": "2026-12-20T05:01:45+00:00",
+    "last_usable": "2026-12-20T05:31:45+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-20T05:01:45+00:00",
+    "last_usable": "2026-12-20T05:31:45+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-20T05:01:45+00:00",
+    "last_usable": "2026-12-20T05:31:45+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-20T05:01:45+00:00",
+    "last_usable": "2026-12-20T05:31:45+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 244,
-    "last_usable": "2026-12-20T05:01:45+00:00",
+    "last_usable": "2026-12-20T05:31:45+00:00",
     "outcome": "complete"
    }
   },
@@ -27408,7 +27410,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "HTTP 403",
    "warned": false
   },
