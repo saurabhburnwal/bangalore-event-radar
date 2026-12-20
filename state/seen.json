@@ -2,17 +2,6 @@
  "cache": {
   "devevents": {},
   "devfolio": {
-   "astrathon": {
-    "city": "Hamirpur",
-    "desc": "Beyond the Bounds of Possibility Astrathon is a 24-hour physics-based hackathon at NIT Hamirpur, organised by Team Abraxas under Nimbus 2027. Pick a real-world problem rooted in physics and build something that works before the clock runs out. It could be a quantum simulator, a low-cost sensor, an earthquake alert system or a tool that discovers planets in telescope data. Code it, solder it, train it or simulate it. Any technology goes, as long as the physics is real. Explore four tracks: Quantum and Emerging Technologies, Cosmos: Space and Astrophysics, Energy and Earth Systems, and Open Innovation in Physics. You'll have mentors to guide you, a jury of experts to impress and a targeted prize pool of upto ₹1,00,000. You don't have to be a physics student to participate, and first-time hackers are more than welcome. Registration is free and open to undergraduate and postgraduate students from any institution. **See you in NIT Hamirpur on 30–31 January 2027.** Join our WhatsApp community: https://chat.whatsapp.com/L6vHEnJjj3kCnzTfKrjOYZ",
-    "expires": 1797753692,
-    "location": "NIT Hamirpur, NIT, Hamirpur, Himachal Pradesh, India",
-    "prize_inr": 0,
-    "rounds": "How does the screening round work?. Once applications close on 24 January, we read all of them and shortlist teams. Details about stay and meals, including any charges, will be shared after shortlisting.",
-    "team_max": 4,
-    "team_min": 2,
-    "v": 2
-   },
    "chiangmai": {
     "city": "",
     "desc": "ETHChiangmai & Longevity Hackathon 2026 brings together builders from Web3, AI and Longevity in Chiang Mai on December 26–27. Over two days, teams of 1–4 will build real products for real people, from stablecoin payments used by local merchants to tools that help people sleep, move and live better. Total Prize Pool: 10,000 USDT across four tracks PayFi & RWA (3,000 USDT): bring stablecoins and onchain assets into everyday life: payments, crypto cards, merchant acceptance, remittances, real-world assets, and agentic payments. Longevity (3,000 USDT): an open, product-focused track with no Web3 requirement. Build around movement, sleep, biohacking and peptides, including AI health companions. Privacy & Data Sovereignty (3,000 USDT): give people real ownership of their data through ZK, FHE, private identity, health data sovereignty and private AI. Cosmo-Localism (Bonus, 1,000 USDT): build for real users in Southeast Asia. It can be combined with any other track. AI is welcome in every track, and any tech stack is welcome. Whether you’re a developer, designer, researcher or health enthusiast, come build with a global community in one of the world’s favourite cities for digital nomads. h",
@@ -203,10 +192,21 @@
    "minefesto2k27": {
     "city": "Kolkata",
     "desc": "Manifest The Unbuilt # MINEFESTO 2027: Manifest the Unbuilt **MINEFESTO 2027** is a 36-hour, student-led hackathon built for creators, innovators, and problem-solvers who believe every great idea deserves a chance to become reality. More than just a hackathon, **MINEFESTO** is a space where imagination meets technology, bold ideas turn into working prototypes, and passionate minds come together to build something meaningful. Bringing together developers, designers, and tech enthusiasts, MINEFESTO 2027 creates an environment driven by creativity, collaboration, experimentation, and innovation. With four exciting challenge tracks — **AI/ML, Web3, Game Development, and Open Innovation** — participants will explore emerging technologies, tackle real-world challenges, and push the boundaries of what's possible. At MINEFESTO 2027, you will get the opportunity to: - **Collaborate** – Connect with passionate developers, designers, and innovators who share your vision. - **Create** – Turn your ideas into functional prototypes and build solutions that matter. - **Explore** – Experiment with emerging technologies and discover new possibilities across diverse domains. - **Compete** – Put your ",
-    "expires": 1797737479,
+    "expires": 1797760897,
     "location": "Kolkata, West Bengal, India",
     "prize_inr": 0,
     "rounds": "The final venue details will be announced soon.",
+    "team_max": 4,
+    "team_min": 1,
+    "v": 2
+   },
+   "off-the-way": {
+    "city": "Mumbai",
+    "desc": "A two hackathon + Workshop event for youth aged 13-20 A two day workshop + Hackathon event for youth aged 13-20.The event is for beginners and newcomers to tech and loves to make stuff. Event is divided into two parts workshop and hackathon. Workshop will be conducted on the first day and the hackathon on the second.",
+    "expires": 1797760898,
+    "location": "Mumbai, Maharashtra, India",
+    "prize_inr": 0,
+    "rounds": "",
     "team_max": 4,
     "team_min": 1,
     "v": 2
@@ -236,7 +236,7 @@
    "startup-sengal-2026": {
     "city": "Chennai",
     "desc": "SRM SEAD Ramapuram's biggest hackathon yet **🚀 Calling All Innovators of SRMIST SEAD, Chennai Ramapuram!** *Have an idea? Turn it into reality! Take your first step into the startup ecosystem! 🌟* **Presenting Startup Sengal 2027; A 24-Hour Idea-Level Startup Hackathon!** *Open exclusively to students of SRM IST SEAD (1st to 5th Year), organised by SRM Chennai Ramapuram e-Cell.* *** **Startup Sengal 2027** is a 24-hour design and innovation hackathon organised by SRM Ramapuram e-Cell, exclusively for students of SRM IST SEAD (School of Environment, Architecture and Design), across all five years (1st–5th year). Focused on architecture, spatial design, and creative problem-solving, the hackathon aims to encourage students to explore innovative ideas and transform design concepts into practical, impactful solutions. The event will begin with a bootcamp and workshop, followed by 24 hours of continuous ideation, designing, development, and prototyping. Participants will work in teams of four to develop and present a Proof of Concept (PoC) or Minimum Viable Product (MVP), with guidance and mentorship from industry experts and faculty. **Participation is completely free of charge.** The w",
-    "expires": 1797735692,
+    "expires": 1797760896,
     "location": "SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India",
     "prize_inr": 32500,
     "rounds": "",
@@ -7030,7 +7030,7 @@
     "mode": "offline",
     "venue": "CMS Business School"
    },
-   "missing_checked": "2026-12-19T22:01:38.991134+00:00",
+   "missing_checked": "2026-12-20T04:01:46.178073+00:00",
    "queued": true,
    "reg_deadline": null,
    "source": "luma",
@@ -15594,7 +15594,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T21:14:54.007227+00:00",
+   "missing_checked": "2026-12-20T04:01:46.178073+00:00",
    "org": "PanIIT Alumni India",
    "perks": "2 complimentary passes for the PanIIT Odisha Summit 2027 for the winning team",
    "ppi": false,
@@ -16089,7 +16089,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T21:14:54.007227+00:00",
+   "missing_checked": "2026-12-20T04:01:46.178073+00:00",
    "org": "Anna University (AU), Chennai",
    "perks": "",
    "ppi": false,
@@ -16820,7 +16820,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T21:14:54.007227+00:00",
+   "missing_checked": "2026-12-20T04:01:46.178073+00:00",
    "org": "ScaleFox Media Private Limited",
    "perks": "",
    "ppi": false,
@@ -18455,7 +18455,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T21:14:54.007227+00:00",
+   "missing_checked": "2026-12-20T04:01:46.178073+00:00",
    "org": "Shree Venkateshwara Hi-Tech Engineering College",
    "perks": "Winner Certificate",
    "ppi": false,
@@ -20876,8 +20876,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-20T03:31:35+00:00",
-  "last_usable": "2026-12-20T03:31:35+00:00",
+  "last_attempt": "2026-12-20T04:01:46+00:00",
+  "last_usable": "2026-12-20T04:01:46+00:00",
   "polls": [
    "2026-12-12T18:48:48+00:00",
    "2026-12-12T18:50:42+00:00",
@@ -21058,87 +21058,88 @@
    "2026-12-20T02:01:40+00:00",
    "2026-12-20T02:31:21+00:00",
    "2026-12-20T03:01:45+00:00",
-   "2026-12-20T03:31:35+00:00"
+   "2026-12-20T03:31:35+00:00",
+   "2026-12-20T04:01:46+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-20T03:31:35+00:00",
+    "last_usable": "2026-12-20T04:01:46+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-20T02:31:21+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-20T04:01:46+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-20T03:31:35+00:00",
+    "last_usable": "2026-12-20T04:01:46+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 9,
-    "last_usable": "2026-12-20T03:31:35+00:00",
+    "last_usable": "2026-12-20T04:01:46+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-20T03:31:35+00:00",
+    "last_usable": "2026-12-20T04:01:46+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 5,
-    "last_usable": "2026-12-20T03:31:35+00:00",
+    "last_usable": "2026-12-20T04:01:46+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-20T03:31:35+00:00",
+    "last_usable": "2026-12-20T04:01:46+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-20T03:31:35+00:00",
+    "last_usable": "2026-12-20T04:01:46+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-20T03:31:35+00:00",
+    "last_usable": "2026-12-20T04:01:46+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-20T03:31:35+00:00",
+    "last_usable": "2026-12-20T04:01:46+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 62,
-    "last_usable": "2026-12-20T03:31:35+00:00",
+    "last_usable": "2026-12-20T04:01:46+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 22,
-    "last_usable": "2026-12-20T03:31:35+00:00",
+    "last_usable": "2026-12-20T04:01:46+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-20T03:31:35+00:00",
+    "last_usable": "2026-12-20T04:01:46+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-20T03:31:35+00:00",
+    "last_usable": "2026-12-20T04:01:46+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-20T03:31:35+00:00",
+    "last_usable": "2026-12-20T04:01:46+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 245,
-    "last_usable": "2026-12-20T03:31:35+00:00",
+    "last_usable": "2026-12-20T04:01:46+00:00",
     "outcome": "complete"
    }
   },
@@ -27230,8 +27231,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 2,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
