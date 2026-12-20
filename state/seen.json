@@ -287,7 +287,7 @@
   "hasgeek": {},
   "luma": {
    "evt-0YeW2NNEHSZl3HB": {
-    "expires": 1797792808,
+    "expires": 1797893583,
     "ppi": false,
     "prize_inr": 0,
     "text": "AI and Deeptech founders, investors, and operators\nSan Francisco and Bengaluru are two cornerstones of the global AI landscape.\nAirwallex is committed to bringing networks, investment, and practical cross-border financial support to startups.\nNetworks: Customer, VC, and collaborator connections on both sides of the corridor.\nInvestment: Capital49’s recently invested in Nava, a startup founded by Indian-origin founders.\nFinancial: Help cross-border startups optimize and consolidate their financial stack.\nEvent details\nDate: January 19, 2027 (working date)\nTime: 6PM\nLocation: Bengaluru, India (Koramangala)\nRSVP: Request an invitation; confirmed guests will receive venue details",
@@ -406,7 +406,7 @@
     "v": 1
    },
    "evt-NwXnWSFeNIXAmKn": {
-    "expires": 1797792817,
+    "expires": 1797890019,
     "ppi": false,
     "prize_inr": 0,
     "text": "Demo Room is a curated space for AI-native founders to demo their product live, in front of a small room of serious builders.\nThis is not a pitch competition.\nThis is not a networking mixer.\nThis is a room for peer-peer learning.\nMentor in the room: Harshit Agarwal, co-founded Appknox, where he's now working on AI-powered security testing.\nHe's a founder who has shipped, sold to enterprises and adapted as AI changed the game, and knows exactly where to poke at your product.\nWhat Makes Demo Room Different\nDemo Room is a curated showcase that is designed for actionable feedback.\nWe are deliberately structured to help you improve your product, not just showcase it.",
@@ -434,7 +434,7 @@
     "v": 1
    },
    "evt-UlYaEI0cuZqZGrA": {
-    "expires": 1797792045,
+    "expires": 1797898254,
     "ppi": false,
     "prize_inr": 0,
     "text": "IDTA Space Tech Frontiers India 2027 brings together the founders building India's next generation of space technologies with the investors, policymakers, industry leaders, and institutions shaping the sector's future.\nWith over 400 space startups emerging in India and the Government's ambition to build a $44 billion space economy by 2033, India's space sector presents significant opportunities across sovereign defence, earth observation, satellite and data systems, agriculture, marine operations, navigation (NavIC), and other applications with far-reaching socio-economic benefits.\nHosted by the India Deep Tech Alliance (IDTA) and Amazon Web Services (AWS), the event will examine what it takes to finance, commercialise, and scale the next generation of Indian space technology companies.\nNetworking over lunch, coffee, and evening cocktails with founders, investors, policymakers, and industry leaders",
@@ -1656,7 +1656,7 @@
    "food_drink": "",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "listing_ids": [
     "devfolio:hack-mas"
    ],
@@ -1782,7 +1782,7 @@
    "food_drink": "",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "listing_ids": [
     "devfolio:innerve-11"
    ],
@@ -1816,7 +1816,7 @@
    "food_drink": "",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "listing_ids": [
     "devfolio:makeathon-9"
    ],
@@ -1859,7 +1859,7 @@
    "food_drink": "",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "listing_ids": [
     "devfolio:skyvex"
    ],
@@ -11923,7 +11923,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T12:01:42.979735+00:00",
+   "missing_checked": "2026-12-20T19:01:42.284592+00:00",
    "queued": true,
    "reg_deadline": "2026-12-01T00:01:00+05:30",
    "source": "unstop",
@@ -12026,7 +12026,7 @@
     "mode": "hybrid",
     "venue": "Parul University"
    },
-   "missing_checked": "2026-12-20T12:01:42.979735+00:00",
+   "missing_checked": "2026-12-20T19:01:42.284592+00:00",
    "org": "Parul University (PU), Vadodara",
    "perks": "Trophy + Certificate of Appreciation",
    "ppi": false,
@@ -21024,11 +21024,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-20T18:31:52+00:00",
-  "last_usable": "2026-12-20T18:31:52+00:00",
+  "last_attempt": "2026-12-20T19:01:42+00:00",
+  "last_usable": "2026-12-20T19:01:42+00:00",
   "polls": [
-   "2026-12-12T18:48:48+00:00",
-   "2026-12-12T18:50:42+00:00",
    "2026-12-13T07:47:57+00:00",
    "2026-12-13T18:17:40+00:00",
    "2026-12-13T23:15:19+00:00",
@@ -21239,87 +21237,88 @@
    "2026-12-20T17:18:52+00:00",
    "2026-12-20T17:31:48+00:00",
    "2026-12-20T18:01:42+00:00",
-   "2026-12-20T18:31:52+00:00"
+   "2026-12-20T18:31:52+00:00",
+   "2026-12-20T19:01:42+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-20T18:31:52+00:00",
+    "last_usable": "2026-12-20T19:01:42+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-20T18:01:42+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-20T19:01:42+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-20T18:31:52+00:00",
+    "last_usable": "2026-12-20T19:01:42+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 7,
-    "last_usable": "2026-12-20T18:31:52+00:00",
+    "last_usable": "2026-12-20T19:01:42+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-20T18:31:52+00:00",
+    "last_usable": "2026-12-20T19:01:42+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-20T18:31:52+00:00",
+    "last_usable": "2026-12-20T19:01:42+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-20T18:31:52+00:00",
+    "last_usable": "2026-12-20T19:01:42+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-20T18:31:52+00:00",
+    "last_usable": "2026-12-20T19:01:42+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-20T18:31:52+00:00",
+    "last_usable": "2026-12-20T19:01:42+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-20T18:31:52+00:00",
+    "last_usable": "2026-12-20T19:01:42+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-20T18:31:52+00:00",
+    "last_usable": "2026-12-20T19:01:42+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-20T18:31:52+00:00",
+    "last_usable": "2026-12-20T19:01:42+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-20T18:31:52+00:00",
+    "last_usable": "2026-12-20T19:01:42+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-20T18:31:52+00:00",
+    "last_usable": "2026-12-20T19:01:42+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-20T18:31:52+00:00",
+    "last_usable": "2026-12-20T19:01:42+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 236,
-    "last_usable": "2026-12-20T18:31:52+00:00",
+    "last_usable": "2026-12-20T19:01:42+00:00",
     "outcome": "complete"
    }
   },
@@ -28226,8 +28225,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {

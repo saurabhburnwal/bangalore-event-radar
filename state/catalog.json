@@ -8249,6 +8249,51 @@
   {
    "archived": true,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-13T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "food_drink": "",
+   "host": "IEEE RAS Studendent Branch at COMSAT ATD",
+   "id": "devpost:32378",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "IEEE RAS Studendent Branch at COMSAT ATD",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-13T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-12T00:00:00+05:30",
+   "summary": "Themes: Machine Learning/AI, Robotic Process Automation, Beginner Friendly",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Global AI and Robotics Hackathon 2026",
+   "topics": [
+    "AI & Agents",
+    "Robotics & IoT"
+   ],
+   "url": "https://aimlhacktathon2026.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": true,
+   "area": "",
    "category": "Hackathons",
    "city": "Bangalore",
    "end": "2026-12-12T00:00:00+05:30",
@@ -8291,51 +8336,6 @@
    "url": "https://unstop.com/hackathons/merry-shipmas-bengaluru-christmas-ai-hackathon-nerdconf-1820028",
    "venue": "Bengaluru, Karnataka, India (venue to be confirmed)",
    "where": "Bengaluru, Bangalore (hybrid)"
-  },
-  {
-   "archived": true,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-13T23:59:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-13",
-   "food_drink": "",
-   "host": "IEEE RAS Studendent Branch at COMSAT ATD",
-   "id": "devpost:32378",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "IEEE RAS Studendent Branch at COMSAT ATD",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-13T23:59:00+05:30",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devpost",
-   "sources": [
-    "devpost"
-   ],
-   "start": "2026-12-12T00:00:00+05:30",
-   "summary": "Themes: Machine Learning/AI, Robotic Process Automation, Beginner Friendly",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Global AI and Robotics Hackathon 2026",
-   "topics": [
-    "AI & Agents",
-    "Robotics & IoT"
-   ],
-   "url": "https://aimlhacktathon2026.devpost.com/",
-   "venue": "",
-   "where": "Online"
   },
   {
    "archived": true,
@@ -24971,7 +24971,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T18:31:52+00:00",
+ "last_usable": "2026-12-20T19:01:42+00:00",
  "stats": {
   "active_events": 260,
   "avg_prize_inr": 416855,
