@@ -16685,6 +16685,50 @@
   {
    "archived": false,
    "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-22T12:00:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "OpenAI Student Collective at REVA University, Bengaluru",
+   "id": "luma:evt-AdBLM14gFqTjWSN",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "OpenAI Student Collective at REVA University, Bengaluru, Somesh.S.Talligeri, Sanjay S",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-22T11:30:00+00:00",
+   "summary": "Bring an idea. Make progress. Meet fellow builders. Join us for our studio session hosted by the OpenAI Student Collective at REVA University! Whether you're building a startup, working on a personal project, preparing for a hackathon, or simply exploring AI, this is your space…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Studio Session — Let's Build Together",
+   "topics": [
+    "AI & Agents",
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/rokhn9t0",
+   "venue": "REVA University",
+   "where": "REVA University, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-22T14:30:00+00:00",
@@ -22764,7 +22808,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (12 spots left)"
+    "filling fast (11 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -22909,7 +22953,7 @@
     "unstop"
    ],
    "start": null,
-   "summary": "Join group to receive all info : https://chat.whatsapp.com/FjIeCx41X7u4ncdtg8HNGB?s=cl&p=i&iam=2 A completely online hackathon. You can participate in 1-4 member . All participants receive Free domain and $500 in Adaption platform credits and a verifiable digital participation…",
+   "summary": "Join group to receive all info : https://chat.whatsapp.com/FjIeCx41X7u4ncdtg8HNGB?s=cl&p=i&iam=2 A completely online hackathon. Y ou can participate in 1-4 member . All participants receive Free domain and $500 in Adaption platform credits and a verifiable digital participation…",
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
@@ -24709,14 +24753,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T13:31:48+00:00",
+ "last_usable": "2026-12-20T14:07:46+00:00",
  "stats": {
-  "active_events": 264,
+  "active_events": 265,
   "avg_prize_inr": 381053,
   "hackathons": 190,
   "office_visits": 3,
-  "organizers": 190,
-  "total_events": 564,
+  "organizers": 191,
+  "total_events": 565,
   "total_prize_inr": 36200055
  },
  "usd_inr": 88,
