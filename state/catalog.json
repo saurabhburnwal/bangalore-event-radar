@@ -8117,7 +8117,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -10430,7 +10430,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -15629,6 +15629,96 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "MENA AI and Data Community",
+   "id": "meetup:317524757",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-20T12:00:00+04:00",
+   "summary": "Building an AI agent is easy. Building an AI agent that an enterprise can trust is an entirely different challenge. Join Decoding Data Science for a practical masterclass, part of our CPD UK-certified AI Accelerator Bootcamp, where we explore five critical fixes that help…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Agentic AI Masterclass: Five Fixes for Enterprise AI",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity",
+    "Data & Analytics",
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/aicommunity/events/317524757/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "AI for Everyone Bengaluru | Beginner to Expert · AumOS",
+   "id": "meetup:317480843",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-20T14:30:00+05:30",
+   "summary": "A live, interactive AumOS session, open to everyone. Level: engineering / open source & research. **What you will do:** Turn a technical question into a small, attributable and reproducible contribution proposal. **Prerequisites:** Bring a public issue, documentation problem or…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Open-source AI contribution clinic: reproduce, review and improve",
+   "topics": [
+    "AI & Agents",
+    "Open Source"
+   ],
+   "url": "https://www.meetup.com/aumos-bengaluru-ai-builders-open-source/events/317480843/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-20T11:30:00+00:00",
    "fee": "",
    "filling": false,
@@ -18243,6 +18333,51 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": null,
+   "fee": "₹1,000",
+   "filling": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "Bangalore Ethical Hacking Meetup",
+   "id": "meetup:317721101",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-26T12:00:00+05:30",
+   "summary": "If you are interested in ethical hacking and dont know where to start then this course is for you Following modules are covered 1. Intro to Ethical hacking 2. Network hacking 3. Wifi hacking 4. Mobile Hacking 5. Website Hacking 6. System Hacking 7. Data Privacy All the above…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Learn Ethical Hacking",
+   "topics": [
+    "Cybersecurity",
+    "Data & Analytics",
+    "Web & Mobile"
+   ],
+   "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317721101/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-27T20:00:00+05:30",
    "fee": "",
    "filling": false,
@@ -20303,7 +20438,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (25 spots left)"
+    "filling fast (23 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -22443,6 +22578,47 @@
   {
    "archived": false,
    "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bangalore",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "BangPypers - Bangalore Python Users Group",
+   "id": "meetup:315439158",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2027-01-16T10:30:00+05:30",
+   "summary": "Agenda: Note 1. RSVP opens 3 weeks before the even 2. The event is free of cos 3. Waitlisted participants will receive confirmation notification about a day before the even 4. If you aren't sure or have other important work to do, please UNRSVP and help others atten Follow us…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Python Meetup",
+   "topics": [],
+   "url": "https://www.meetup.com/bangpypers/events/315439158/",
+   "venue": "To Be Announced, Bangalore",
+   "where": "To Be Announced, Bangalore"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2027-01-16T12:30:00+00:00",
@@ -24273,14 +24449,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T06:01:32+00:00",
+ "last_usable": "2026-12-20T06:31:44+00:00",
  "stats": {
-  "active_events": 262,
+  "active_events": 265,
   "avg_prize_inr": 384170,
   "hackathons": 189,
   "office_visits": 3,
-  "organizers": 189,
-  "total_events": 554,
+  "organizers": 192,
+  "total_events": 558,
   "total_prize_inr": 36112055
  },
  "usd_inr": 88,

@@ -469,7 +469,7 @@
     "v": 1
    },
    "evt-X75odvjGrNOogdS": {
-    "expires": 1797746593,
+    "expires": 1797854605,
     "ppi": false,
     "prize_inr": 0,
     "text": "The alerts are fixed and the year is shipped.\nCome celebrate with the failproof ai team in Bengaluru.\nAll Systems: Festive is our Christmas party for people who build with AI agents: cake, and engineering conversations.\nNo talks, no slides.\nWhat to expect\nCake.\nWe cut it at 6:00 pm.\nEngineering conversations.\nSmall tables, real problems: what your agents broke this year, how you caught it, and what you'd build next.\nBring a war story.\nThe strangest thing an agent did to you in 2026.\nThe best ones get retold.\nWho should come\nEngineers building with coding agents every day\nFounders and teams running agents in production",
@@ -497,7 +497,7 @@
     "v": 1
    },
    "evt-bhFvfuNNEjAamsp": {
-    "expires": 1797746866,
+    "expires": 1797854878,
     "ppi": false,
     "prize_inr": 0,
     "text": "Starting a new series for Startup Founders in HSR, which will happen every Saturday at 6 PM.\nConcept - We will approve 10-15 Startup founders, and everyone can sit in and discuss about their Goals, Problems and the help they are seeking.\nThe goal is to provide a space where they can connect with each other and help each other.\nNote\nWe will not repeat founders in this.\nOnce we do 5 editions, we will make a WhatsApp group and add everyone who joins.\nIf someone gets approved and doesn't turn up without informing 12 hours in advance, they will be banned forever.\nNo walk-ins or +1s will be entertained.",
@@ -964,12 +964,6 @@
     "rounds": "Round 1: Idea Submission (online) → On-Ground Final Round (in person)",
     "screen": true,
     "u": "2026-12-02T21:08:47+05:30",
-    "version": 1
-   },
-   "1798284": {
-    "rounds": "Preliminary Round (online) → ICPC Style Team Contest (online) → Individual Contest (online)",
-    "screen": true,
-    "u": "2026-12-20T10:58:44+05:30",
     "version": 1
    },
    "1799091": {
@@ -1776,54 +1770,6 @@
    "title": "Hackfinity27",
    "topics": [],
    "url": "https://hackfinity27.devfolio.co/"
-  },
-  "devfolio:hackodisha-6a": {
-   "alerted": true,
-   "category": "Online events",
-   "correction_baseline": {
-    "deadline": {
-     "listing": "devfolio:hackodisha-6a",
-     "value": "2026-12-11T20:30:00+00:00"
-    },
-    "listing": "devfolio:hackodisha-6a"
-   },
-   "end": "2026-12-13T06:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-11-25",
-   "host": "",
-   "kind": "hackathon",
-   "last_seen": "2026-12-12",
-   "listing_ids": [
-    "devfolio:hackodisha-6a"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 546128,
-   "queued": true,
-   "reasons": [
-    "₹5,46,128 prize pool",
-    "team 1–5"
-   ],
-   "reg_deadline": "2026-12-11T20:30:00+00:00",
-   "rounds": "",
-   "score": 135,
-   "sold_out": false,
-   "source": "devfolio",
-   "start": "2026-12-11T18:30:00+00:00",
-   "summary": "Eastern India's one of the largest hackathon organized by Webwiz, NIT Rourkela. Welcome to HackOdisha 6.0 A 36-hour online hackathon organized by Webwiz, the official tech club of NIT Rourkela After five successful seasons, HackOdisha returns bigger and better uniting…",
-   "team_max": 5,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "hackodisha-6.0",
-   "topics": [],
-   "url": "https://hackodisha-6a.devfolio.co/"
   },
   "devfolio:innerve-11": {
    "alerted": false,
@@ -8261,7 +8207,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (25 spots left)"
+    "filling fast (23 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9088,6 +9034,48 @@
    ],
    "url": "https://luma.com/7ezgb1yq"
   },
+  "meetup:315439158": {
+   "alerted": false,
+   "category": "Big-tech & networking",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "BangPypers - Bangalore Python Users Group",
+   "kind": "",
+   "last_seen": "2026-12-20",
+   "listing_ids": [
+    "meetup:315439158"
+   ],
+   "location": {
+    "city": "Bangalore",
+    "mode": "offline",
+    "venue": "To Be Announced, Bangalore"
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2027-01-16T10:30:00+05:30",
+   "summary": "Agenda: Note 1. RSVP opens 3 weeks before the even 2. The event is free of cos 3. Waitlisted participants will receive confirmation notification about a day before the even 4. If you aren't sure or have other important work to do, please UNRSVP and help others atten Follow us…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Python Meetup",
+   "topics": [],
+   "url": "https://www.meetup.com/bangpypers/events/315439158/"
+  },
   "meetup:316292663": {
    "alerted": false,
    "category": "Online events",
@@ -9647,6 +9635,51 @@
    ],
    "url": "https://www.meetup.com/aumos-bengaluru-ai-builders-open-source/events/317480824/"
   },
+  "meetup:317480843": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "AI for Everyone Bengaluru | Beginner to Expert · AumOS",
+   "kind": "",
+   "last_seen": "2026-12-20",
+   "listing_ids": [
+    "meetup:317480843"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-20T14:30:00+05:30",
+   "summary": "A live, interactive AumOS session, open to everyone. Level: engineering / open source & research. **What you will do:** Turn a technical question into a small, attributable and reproducible contribution proposal. **Prerequisites:** Bring a public issue, documentation problem or…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Open-source AI contribution clinic: reproduce, review and improve",
+   "topics": [
+    "AI & Agents",
+    "Open Source"
+   ],
+   "url": "https://www.meetup.com/aumos-bengaluru-ai-builders-open-source/events/317480843/"
+  },
   "meetup:317510607": {
    "alerted": false,
    "category": "Big-tech & networking",
@@ -9735,6 +9768,53 @@
     "Startups & Founders"
    ],
    "url": "https://www.meetup.com/aicommunity/events/317524756/"
+  },
+  "meetup:317524757": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "MENA AI and Data Community",
+   "kind": "",
+   "last_seen": "2026-12-20",
+   "listing_ids": [
+    "meetup:317524757"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-20T12:00:00+04:00",
+   "summary": "Building an AI agent is easy. Building an AI agent that an enterprise can trust is an entirely different challenge. Join Decoding Data Science for a practical masterclass, part of our CPD UK-certified AI Accelerator Bootcamp, where we explore five critical fixes that help…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Agentic AI Masterclass: Five Fixes for Enterprise AI",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity",
+    "Data & Analytics",
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/aicommunity/events/317524757/"
   },
   "meetup:317539057": {
    "alerted": true,
@@ -9829,50 +9909,6 @@
     "Design & Product"
    ],
    "url": "https://www.meetup.com/software-architecture-and-system-design-or-core-design/events/317545431/"
-  },
-  "meetup:317547853": {
-   "alerted": false,
-   "category": "Online events",
-   "end": null,
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-13",
-   "host": "Bangalore Ethical Hacking Meetup",
-   "kind": "",
-   "last_seen": "2026-12-13",
-   "listing_ids": [
-    "meetup:317547853"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": false,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-13T12:00:00+05:30",
-   "summary": "If you are interested in ethical hacking and dont know where to start then this course is for you Following modules are covered 1. Intro to Ethical hacking 2. Network hacking 3. Wifi hacking 4. Mobile Hacking 5. Website Hacking 6. System Hacking 7. Data Privacy All the above…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Learn Ethical Hacking",
-   "topics": [
-    "Cybersecurity",
-    "Data & Analytics",
-    "Web & Mobile"
-   ],
-   "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317547853/"
   },
   "meetup:317574640": {
    "alerted": false,
@@ -10389,6 +10425,52 @@
    ],
    "url": "https://www.meetup.com/manifold-ai-learning-meetup-group/events/317699470/"
   },
+  "meetup:317721101": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "₹1,000",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "Bangalore Ethical Hacking Meetup",
+   "kind": "",
+   "last_seen": "2026-12-20",
+   "listing_ids": [
+    "meetup:317721101"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-26T12:00:00+05:30",
+   "summary": "If you are interested in ethical hacking and dont know where to start then this course is for you Following modules are covered 1. Intro to Ethical hacking 2. Network hacking 3. Wifi hacking 4. Mobile Hacking 5. Website Hacking 6. System Hacking 7. Data Privacy All the above…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Learn Ethical Hacking",
+   "topics": [
+    "Cybersecurity",
+    "Data & Analytics",
+    "Web & Mobile"
+   ],
+   "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317721101/"
+  },
   "meetup:317733077": {
    "alerted": false,
    "category": "Online events",
@@ -10628,7 +10710,7 @@
    "food_drink": "both",
    "host": "CAELORA: The Gathering",
    "kind": "",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "listing_ids": [
     "meetup:317771810"
    ],
@@ -12246,7 +12328,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T00:02:10.398974+00:00",
+   "missing_checked": "2026-12-20T06:31:44.678492+00:00",
    "org": "College of Engineering (CEG), Guindy, Anna University",
    "perks": "Rs.3000 per track",
    "ppi": false,
@@ -12293,7 +12375,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T00:02:10.398974+00:00",
+   "missing_checked": "2026-12-20T06:31:44.678492+00:00",
    "org": "Karma Enterprises",
    "perks": "Perks worth $2,150+ per member: winner certificates + exclusive Unstop goodies + $100 Fueler Premium + 2 months of OxCode Pro + $800 Fueler Digital Bundle + $1,250 Adaption credits + free .xyz domain + the biggest Rack'Em server discount + a feature on our site and socials / Winner certificates + 1 month of OxCode Pro + free .xyz domain + bigger Rack'Em server discount + $800 Fueler Digital Bundle",
    "ppi": false,
@@ -12336,7 +12418,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T00:02:10.398974+00:00",
+   "missing_checked": "2026-12-20T06:31:44.678492+00:00",
    "queued": true,
    "reg_deadline": "2026-12-03T00:00:00+05:30",
    "source": "unstop",
@@ -12362,7 +12444,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T00:02:10.398974+00:00",
+   "missing_checked": "2026-12-20T06:31:44.678492+00:00",
    "org": "Indian Institute of Technology (IIT), Madras",
    "perks": "",
    "ppi": false,
@@ -12403,7 +12485,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T00:02:10.398974+00:00",
+   "missing_checked": "2026-12-20T06:31:44.678492+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T20:00:00+05:30",
    "source": "unstop",
@@ -20496,6 +20578,7 @@
   "adaption dataset challenge|2026-12-15": "unstop:1799281",
   "aethos day zero|2027-02-04": "unstop:1730263",
   "agentic ai hackathon|2026-12-27": "unstop:1867330",
+  "agentic ai masterclass five fixes enterprise ai|2026-12-20": "meetup:317524757",
   "agentic architect accelerator india|": "hack2skill:agentic-architect-accelerator-in",
   "agentic product hackathon|2026-12-27": "unstop:1867451",
   "agentra 2k26|2026-12-04": "devpost:31641",
@@ -20761,8 +20844,6 @@
   "hacknexus|2026-12-31": "unstop:1746846",
   "hacknova 27 2 0|2027-02-07": "unstop:1772235",
   "hacknova national level innovation technology hackathon|2027-02-12": "unstop:1863062",
-  "hackodisha 6 0|2026-12-11": "devfolio:hackodisha-6a",
-  "hackodisha 6 0|2026-12-12": "devfolio:hackodisha-6a",
   "hackrush 2026|2026-11-25": "unstop:1799179",
   "hackrush 2026|2026-12-30": "unstop:1799179",
   "hacksmart 2 0 hackathon|2027-02-07": "unstop:1799091",
@@ -20814,9 +20895,9 @@
   "ksug ai india 13 meetup hpe|2026-12-19": "meetup:316324557",
   "ksug ai india 13 meetup hpe|2027-01-16": "meetup:316324557",
   "leaders catch up mylynk ai|2026-12-18": "luma:evt-Pqebmc8HxoDtQ6j",
-  "learn ethical hacking|2026-12-13": "meetup:317547853",
   "learn ethical hacking|2026-12-19": "meetup:317625551",
   "learn ethical hacking|2026-12-20": "meetup:317639909",
+  "learn ethical hacking|2026-12-26": "meetup:317721101",
   "lighthouse hackathon|2027-01-10": "unstop:1809486",
   "mackathons primus 2026 70 000 prize pool hackathon|2026-12-30": "unstop:1867112",
   "make agent safer to operate permissions tests traces|2026-12-13": "meetup:317480824",
@@ -20855,6 +20936,7 @@
   "ofed agent engineering hackathon 2027 data evals optimisation build measure ai agents|2027-01-27": "unstop:1840412",
   "ooty hacks|2026-12-17": "unstop:1768100",
   "open agentic web challenge|2026-11-11": "devpost:32026",
+  "open source ai contribution clinic reproduce review improve|2026-12-20": "meetup:317480843",
   "open source code camp 2 0 open source coding competition|2027-01-11": "unstop:1860594",
   "opencode 2026|2026-12-13": "unstop:1811349",
   "opencode 2026|2027-01-16": "unstop:1811349",
@@ -20887,6 +20969,7 @@
   "protocol zero boot hack ctf|2027-03-13": "unstop:1798676",
   "pulse quest|2026-12-24": "unstop:1845929",
   "pulse quest|2027-01-03": "unstop:1845929",
+  "python meetup|2027-01-16": "meetup:315439158",
   "quackathon 24 hour coding agent hackathon by produck|2027-01-06": "unstop:1864011",
   "quantfest|2027-02-07": "unstop:1868952",
   "quasar 5 0 36 hour international hackathon|2027-01-24": "unstop:1772406",
@@ -21012,8 +21095,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-20T06:01:32+00:00",
-  "last_usable": "2026-12-20T06:01:32+00:00",
+  "last_attempt": "2026-12-20T06:31:44+00:00",
+  "last_usable": "2026-12-20T06:31:44+00:00",
   "polls": [
    "2026-12-12T18:48:48+00:00",
    "2026-12-12T18:50:42+00:00",
@@ -21200,87 +21283,88 @@
    "2026-12-20T04:56:05+00:00",
    "2026-12-20T05:01:45+00:00",
    "2026-12-20T05:31:45+00:00",
-   "2026-12-20T06:01:32+00:00"
+   "2026-12-20T06:01:32+00:00",
+   "2026-12-20T06:31:44+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-20T06:01:32+00:00",
+    "last_usable": "2026-12-20T06:31:44+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-20T06:01:32+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-20T06:01:32+00:00",
+    "last_usable": "2026-12-20T06:31:44+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 10,
-    "last_usable": "2026-12-20T06:01:32+00:00",
+    "last_usable": "2026-12-20T06:31:44+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-20T06:01:32+00:00",
+    "last_usable": "2026-12-20T06:31:44+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 5,
-    "last_usable": "2026-12-20T06:01:32+00:00",
+    "last_usable": "2026-12-20T06:31:44+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-20T06:01:32+00:00",
+    "last_usable": "2026-12-20T06:31:44+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-20T06:01:32+00:00",
+    "last_usable": "2026-12-20T06:31:44+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-20T06:01:32+00:00",
+    "last_usable": "2026-12-20T06:31:44+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-20T06:01:32+00:00",
+    "last_usable": "2026-12-20T06:31:44+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 62,
-    "last_usable": "2026-12-20T06:01:32+00:00",
+    "last_usable": "2026-12-20T06:31:44+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 22,
-    "last_usable": "2026-12-20T06:01:32+00:00",
+    "last_usable": "2026-12-20T06:31:44+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-20T06:01:32+00:00",
+    "last_usable": "2026-12-20T06:31:44+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-20T06:01:32+00:00",
+    "last_usable": "2026-12-20T06:31:44+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-20T06:01:32+00:00",
+    "last_usable": "2026-12-20T06:31:44+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 243,
-    "last_usable": "2026-12-20T06:01:32+00:00",
+    "events": 241,
+    "last_usable": "2026-12-20T06:31:44+00:00",
     "outcome": "complete"
    }
   },
@@ -21289,6 +21373,42 @@
  "initialized": true,
  "last_digest_day": "2026-12-20",
  "past": {
+  "devfolio:hackodisha-6a": {
+   "category": "Online events",
+   "end": "2026-12-13T06:30:00+00:00",
+   "first_seen": "2026-11-25",
+   "host": "",
+   "kind": "hackathon",
+   "last_seen": "2026-12-12",
+   "listing_ids": [
+    "devfolio:hackodisha-6a"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 546128,
+   "reasons": [
+    "₹5,46,128 prize pool",
+    "team 1–5"
+   ],
+   "reg_deadline": "2026-12-11T20:30:00+00:00",
+   "rounds": "",
+   "score": 135,
+   "source": "devfolio",
+   "start": "2026-12-11T18:30:00+00:00",
+   "summary": "Eastern India's one of the largest hackathon organized by Webwiz, NIT Rourkela. Welcome to HackOdisha 6.0 A 36-hour online hackathon organized by Webwiz, the official tech club of NIT Rourkela After five successful seasons, HackOdisha returns bigger and better uniting…",
+   "team_max": 5,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "hackodisha-6.0",
+   "topics": [],
+   "url": "https://hackodisha-6a.devfolio.co/"
+  },
   "devfolio:promptwaves": {
    "category": "Online events",
    "end": "2026-12-10T14:30:00+00:00",
@@ -25837,6 +25957,45 @@
    ],
    "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317534757/"
   },
+  "meetup:317547853": {
+   "category": "Online events",
+   "end": null,
+   "first_seen": "2026-12-13",
+   "host": "Bangalore Ethical Hacking Meetup",
+   "kind": "",
+   "last_seen": "2026-12-13",
+   "listing_ids": [
+    "meetup:317547853"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-13T12:00:00+05:30",
+   "summary": "If you are interested in ethical hacking and dont know where to start then this course is for you Following modules are covered 1. Intro to Ethical hacking 2. Network hacking 3. Wifi hacking 4. Mobile Hacking 5. Website Hacking 6. System Hacking 7. Data Privacy All the above…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Learn Ethical Hacking",
+   "topics": [
+    "Cybersecurity",
+    "Data & Analytics",
+    "Web & Mobile"
+   ],
+   "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317547853/"
+  },
   "meetup:317548455": {
    "end": null,
    "first_seen": "2026-11-30",
@@ -27410,6 +27569,66 @@
    "when": "2026-12-20T00:00:00+05:30",
    "when_label": "Sun 20 Dec",
    "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317524757",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "Agentic AI Masterclass: Five Fixes for Enterprise AI",
+   "url": "https://www.meetup.com/aicommunity/events/317524757/",
+   "when": "2026-12-20T12:00:00+04:00",
+   "when_label": "Sun 20 Dec · 13:30 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317480843",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "Open-source AI contribution clinic: reproduce, review and improve",
+   "url": "https://www.meetup.com/aumos-bengaluru-ai-builders-open-source/events/317480843/",
+   "when": "2026-12-20T14:30:00+05:30",
+   "when_label": "Sun 20 Dec · 14:30 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Big-tech & networking",
+   "id": "meetup:315439158",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "Python Meetup",
+   "url": "https://www.meetup.com/bangpypers/events/315439158/",
+   "when": "2027-01-16T10:30:00+05:30",
+   "when_label": "Sat 16 Jan · 10:30 IST",
+   "where": "To Be Announced, Bangalore"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317721101",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "Learn Ethical Hacking",
+   "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317721101/",
+   "when": "2026-12-26T12:00:00+05:30",
+   "when_label": "Sat 26 Dec · 12:00 IST",
+   "where": "Online"
   }
  ],
  "reminders": {},
@@ -27419,7 +27638,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
