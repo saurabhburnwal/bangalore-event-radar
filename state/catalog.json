@@ -10606,13 +10606,13 @@
    "where": "7th Block, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-13T12:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-07",
    "food_drink": "",
    "host": "Explanet Events",
@@ -21525,7 +21525,7 @@
    "filling": false,
    "first_seen": "2026-12-18",
    "food_drink": "",
-   "host": "Rootconf",
+   "host": "rootconf",
    "id": "hasgeek:rootconf/platform-engineering-meet-up-jan-9",
    "kind": "event",
    "mode": "hybrid",
@@ -22764,7 +22764,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (14 spots left)"
+    "filling fast (13 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -23448,6 +23448,50 @@
    "url": "https://hasgeek.com/rustbangalore/january-2027-rustacean-meetup/",
    "venue": "Bengaluru",
    "where": "Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2027-01-23T14:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "Bitcoincierge",
+   "id": "luma:evt-9aYhJiCkNPHCbRv",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Bitcoincierge, Firefish, Bitshala Bitspace, Bitcoincierge",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-23T11:30:00+00:00",
+   "summary": "Bitcoin is no longer a niche computing experiment, it's a power market participant, a grid asset, and increasingly a financial primitive. For one afternoon in Bangalore, we're covering four subjects that are collapsing into one another: how power gets priced, how AI data…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Bangalore Compute & Energy Meetup",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics"
+   ],
+   "url": "https://luma.com/6kuc9a9w",
+   "venue": "Sector 6",
+   "where": "Sector 6, Bengaluru"
   },
   {
    "archived": false,
@@ -24665,14 +24709,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T12:09:51+00:00",
+ "last_usable": "2026-12-20T12:31:37+00:00",
  "stats": {
   "active_events": 265,
   "avg_prize_inr": 381053,
   "hackathons": 190,
   "office_visits": 3,
   "organizers": 191,
-  "total_events": 563,
+  "total_events": 564,
   "total_prize_inr": 36200055
  },
  "usd_inr": 88,
