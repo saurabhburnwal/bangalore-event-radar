@@ -15188,6 +15188,50 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-27T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "College of Engineering Vadakara",
+   "id": "fossunited:https://fossunited.org/c/college-of-engineering-vadakara/Doomsday-X-FOSS",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "fossunited",
+   "sources": [
+    "fossunited"
+   ],
+   "start": "2026-12-20T00:00:00+05:30",
+   "summary": "Type: Online Chapter: College of Engineering Vadakara Location: Online Start: 20 December 2026, 12:00 AM End: 27 December 2026, 11:59 PM ☠️ DOOMSDAY × FOSS – Meme Making Competition FOSS Club CEV presents DOOMSDAY × FOSS , an exciting online meme-making competition inspired by…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Doomsday X FOSS",
+   "topics": [
+    "AI & Agents",
+    "Open Source"
+   ],
+   "url": "https://fossunited.org/c/college-of-engineering-vadakara/Doomsday-X-FOSS",
+   "venue": "Online",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-20T00:01:00+05:30",
    "fee": "",
    "filling": false,
@@ -21386,7 +21430,7 @@
    "city": "Bengaluru",
    "end": "2027-01-10T09:30:00+00:00",
    "fee": "",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-19",
    "food_drink": "both",
    "host": "Sherlock.sh",
@@ -21400,11 +21444,12 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
+    "filling fast (14 spots left)",
     "team size not listed"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
+   "score": 115.0,
    "sold_out": false,
    "source": "luma",
    "sources": [
@@ -21414,7 +21459,7 @@
    "summary": "Most AI hackathons are about building applications on top of models. This one is about training the models themselves. We're bringing together AI researchers and ML engineers in Bangalore to train, fine-tune and experiment with V-JEPA - exploring how machines learn…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "World Models Overnight Hackathon",
    "topics": [
     "AI & Agents"
@@ -24141,14 +24186,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T04:01:46+00:00",
+ "last_usable": "2026-12-20T04:31:26+00:00",
  "stats": {
   "active_events": 261,
   "avg_prize_inr": 385390,
-  "hackathons": 190,
+  "hackathons": 189,
   "office_visits": 3,
   "organizers": 189,
-  "total_events": 551,
+  "total_events": 552,
   "total_prize_inr": 36612055
  },
  "usd_inr": 88,
