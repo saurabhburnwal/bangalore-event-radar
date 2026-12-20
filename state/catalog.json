@@ -20426,7 +20426,7 @@
    "city": "Bengaluru",
    "end": "2027-01-03T10:00:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-19",
    "food_drink": "both",
    "host": "Aretaxia",
@@ -20439,11 +20439,11 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (13 spots left)"
+    "tech event in Bangalore"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
+   "score": 5.0,
    "sold_out": false,
    "source": "luma",
    "sources": [
@@ -20453,7 +20453,7 @@
    "summary": "2026 made it easier than ever to spin up an app with AI. Going into 2027, the real shift isn't just about generating code anymore. It's about how we customize software for ourselves, maintain it, share it, and rethink the interfaces we use every day. Join us at Tapas Reading…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "The Curator: Software #1",
    "topics": [
     "AI & Agents"
@@ -24582,7 +24582,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T09:31:32+00:00",
+ "last_usable": "2026-12-20T10:01:43+00:00",
  "stats": {
   "active_events": 265,
   "avg_prize_inr": 384170,
