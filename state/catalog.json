@@ -10562,7 +10562,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -10587,7 +10587,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -18595,6 +18595,47 @@
   {
    "archived": false,
    "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "PlayHouse - Bengaluru",
+   "id": "meetup:317724752",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-26T21:00:00+05:30",
+   "summary": "**..** **🎭 Trust • Strategy • Betrayal** ***Follow InstaGram @HSRmeetups for help, updates & upcoming events.*** ***Multiple Rounds of Following games to be played:*** **1\\. The Werewolf** **2\\. Blood On The Clocktower** **3\\. Two Rooms & A Boom** **4\\. Secret Hitler** ***(You…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "SIS : Secret Identity Saturday, by HSRMEETUPS",
+   "topics": [],
+   "url": "https://www.meetup.com/playhouseblr/events/317724752/",
+   "venue": "Manifest by TMN, 5th floor SMR Annexe, Hosa Road, 1st Cross Rd, Kasavanahalli, Valliyamma Layout, Bengaluru, Karnataka 560035, India",
+   "where": "Manifest by TMN, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-27T23:59:00+05:30",
@@ -22723,7 +22764,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (20 spots left)"
+    "filling fast (15 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -24624,14 +24665,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T11:31:30+00:00",
+ "last_usable": "2026-12-20T12:01:42+00:00",
  "stats": {
-  "active_events": 264,
+  "active_events": 265,
   "avg_prize_inr": 381053,
   "hackathons": 190,
   "office_visits": 3,
-  "organizers": 190,
-  "total_events": 562,
+  "organizers": 191,
+  "total_events": 563,
   "total_prize_inr": 36200055
  },
  "usd_inr": 88,

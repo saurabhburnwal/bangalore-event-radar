@@ -2772,7 +2772,7 @@
    "food_drink": "",
    "host": "VidOpt LLC",
    "kind": "hackathon",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
    "listing_ids": [
     "devpost:32141"
    ],
@@ -6028,49 +6028,6 @@
    ],
    "url": "https://luma.com/0no5fqod"
   },
-  "luma:evt-GunIJJyAsomXZO4": {
-   "alerted": false,
-   "category": "Other events",
-   "end": "2026-12-13T12:00:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-13",
-   "host": "Harkirat (Rocket) Singh",
-   "kind": "",
-   "last_seen": "2026-12-13",
-   "listing_ids": [
-    "luma:evt-GunIJJyAsomXZO4"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "7th Block"
-   },
-   "org": "Harkirat (Rocket) Singh, Avirup Sarker",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "luma",
-   "start": "2026-12-13T10:00:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Product showcase Day: Project Shipyard Season 4",
-   "topics": [
-    "Design & Product"
-   ],
-   "url": "https://luma.com/nscqtyxu"
-  },
   "luma:evt-HTynFqAqwhMVtPN": {
    "alerted": false,
    "category": "Big-tech & networking",
@@ -7276,7 +7233,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (20 spots left)"
+    "filling fast (15 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -10377,6 +10334,48 @@
    ],
    "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317721101/"
   },
+  "meetup:317724752": {
+   "alerted": false,
+   "category": "Big-tech & networking",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "PlayHouse - Bengaluru",
+   "kind": "",
+   "last_seen": "2026-12-20",
+   "listing_ids": [
+    "meetup:317724752"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Manifest by TMN, 5th floor SMR Annexe, Hosa Road, 1st Cross Rd, Kasavanahalli, Valliyamma Layout, Bengaluru, Karnataka 560035, India"
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-26T21:00:00+05:30",
+   "summary": "**..** **🎭 Trust • Strategy • Betrayal** ***Follow InstaGram @HSRmeetups for help, updates & upcoming events.*** ***Multiple Rounds of Following games to be played:*** **1\\. The Werewolf** **2\\. Blood On The Clocktower** **3\\. Two Rooms & A Boom** **4\\. Secret Hitler** ***(You…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "SIS : Secret Identity Saturday, by HSRMEETUPS",
+   "topics": [],
+   "url": "https://www.meetup.com/playhouseblr/events/317724752/"
+  },
   "meetup:317733077": {
    "alerted": false,
    "category": "Online events",
@@ -11853,7 +11852,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T05:31:45.947900+00:00",
+   "missing_checked": "2026-12-20T12:01:42.979735+00:00",
    "queued": true,
    "reg_deadline": "2026-12-01T00:01:00+05:30",
    "source": "unstop",
@@ -11956,7 +11955,7 @@
     "mode": "hybrid",
     "venue": "Parul University"
    },
-   "missing_checked": "2026-12-20T05:31:45.947900+00:00",
+   "missing_checked": "2026-12-20T12:01:42.979735+00:00",
    "org": "Parul University (PU), Vadodara",
    "perks": "Trophy + Certificate of Appreciation",
    "ppi": false,
@@ -20917,7 +20916,6 @@
   "postponed bytebound ai mystery coding challenge|2027-01-11": "luma:evt-fEdSIIgQNy6fqWB",
   "product mixer 4 product reactor|2026-12-05": "luma:evt-1J5sVzP9ZLKuQ0C",
   "product mixer 4 product reactor|2027-02-06": "luma:evt-1J5sVzP9ZLKuQ0C",
-  "product showcase day project shipyard season 4|2026-12-13": "luma:evt-GunIJJyAsomXZO4",
   "project jupyter|2027-03-01": "unstop:1799762",
   "project jupyter|2027-03-10": "unstop:1799762",
   "project jupyter|2027-03-13": "unstop:1799762",
@@ -20960,6 +20958,7 @@
   "side quest s top founders builders reverse network meet|2027-01-08": "luma:evt-pFCCjfNoIKByx9z",
   "silicon valley buildathon|2026-11-08": "devpost:32060",
   "sis secret identity saturday by hsrmeetups|2026-12-18": "meetup:317539057",
+  "sis secret identity saturday by hsrmeetups|2026-12-26": "meetup:317724752",
   "skill hackathon 2027|2027-02-23": "unstop:1770707",
   "skillinf app design challenge 2026 design future skillinf|2026-12-20": "unstop:1849209",
   "skyvex 27|2026-12-15": "devfolio:skyvex",
@@ -21055,8 +21054,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-20T11:31:30+00:00",
-  "last_usable": "2026-12-20T11:31:30+00:00",
+  "last_attempt": "2026-12-20T12:01:42+00:00",
+  "last_usable": "2026-12-20T12:01:42+00:00",
   "polls": [
    "2026-12-12T18:48:48+00:00",
    "2026-12-12T18:50:42+00:00",
@@ -21254,87 +21253,88 @@
    "2026-12-20T10:01:43+00:00",
    "2026-12-20T10:31:28+00:00",
    "2026-12-20T11:01:42+00:00",
-   "2026-12-20T11:31:30+00:00"
+   "2026-12-20T11:31:30+00:00",
+   "2026-12-20T12:01:42+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-20T11:31:30+00:00",
+    "last_usable": "2026-12-20T12:01:42+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-20T11:31:30+00:00",
+    "last_usable": "2026-12-20T12:01:42+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-20T11:31:30+00:00",
+    "last_usable": "2026-12-20T12:01:42+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 10,
-    "last_usable": "2026-12-20T11:31:30+00:00",
+    "last_usable": "2026-12-20T12:01:42+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-20T11:31:30+00:00",
+    "last_usable": "2026-12-20T12:01:42+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-20T11:31:30+00:00",
+    "last_usable": "2026-12-20T12:01:42+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-20T11:31:30+00:00",
+    "last_usable": "2026-12-20T12:01:42+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-20T11:31:30+00:00",
+    "last_usable": "2026-12-20T12:01:42+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-20T11:31:30+00:00",
+    "last_usable": "2026-12-20T12:01:42+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-20T11:31:30+00:00",
+    "last_usable": "2026-12-20T12:01:42+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-20T11:31:30+00:00",
+    "last_usable": "2026-12-20T12:01:42+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 20,
-    "last_usable": "2026-12-20T11:31:30+00:00",
+    "events": 22,
+    "last_usable": "2026-12-20T12:01:42+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-20T11:31:30+00:00",
+    "last_usable": "2026-12-20T12:01:42+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-20T11:31:30+00:00",
+    "last_usable": "2026-12-20T12:01:42+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-20T11:31:30+00:00",
+    "last_usable": "2026-12-20T12:01:42+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 245,
-    "last_usable": "2026-12-20T11:31:30+00:00",
+    "last_usable": "2026-12-20T12:01:42+00:00",
     "outcome": "complete"
    }
   },
@@ -23088,6 +23088,44 @@
     "Climate & Health"
    ],
    "url": "https://luma.com/cp9wl9rr"
+  },
+  "luma:evt-GunIJJyAsomXZO4": {
+   "category": "Other events",
+   "end": "2026-12-13T12:00:00+00:00",
+   "first_seen": "2026-12-13",
+   "host": "Harkirat (Rocket) Singh",
+   "kind": "",
+   "last_seen": "2026-12-13",
+   "listing_ids": [
+    "luma:evt-GunIJJyAsomXZO4"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "7th Block"
+   },
+   "org": "Harkirat (Rocket) Singh, Avirup Sarker",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "luma",
+   "start": "2026-12-13T10:00:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Product showcase Day: Project Shipyard Season 4",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://luma.com/nscqtyxu"
   },
   "luma:evt-H3iQwNsr0IlKYEZ": {
    "end": "2026-12-04T15:30:00+00:00",
@@ -27815,6 +27853,21 @@
    "when": "2026-12-29T03:30:00+00:00",
    "when_label": "Tue 29 Dec · 09:00 IST",
    "where": "Online"
+  },
+  {
+   "category": "Big-tech & networking",
+   "id": "meetup:317724752",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "SIS : Secret Identity Saturday, by HSRMEETUPS",
+   "url": "https://www.meetup.com/playhouseblr/events/317724752/",
+   "when": "2026-12-26T21:00:00+05:30",
+   "when_label": "Sat 26 Dec · 21:00 IST",
+   "where": "Manifest by TMN, Bengaluru"
   }
  ],
  "reminders": {},
