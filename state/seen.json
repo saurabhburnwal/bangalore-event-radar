@@ -7476,48 +7476,6 @@
    ],
    "url": "https://luma.com/uwszaqi8"
   },
-  "luma:evt-eqSRJVrdcqalsje": {
-   "alerted": false,
-   "category": "Other events",
-   "end": "2026-12-13T11:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-13",
-   "host": "The Product Folks",
-   "kind": "",
-   "last_seen": "2026-12-13",
-   "listing_ids": [
-    "luma:evt-eqSRJVrdcqalsje"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Shanthala Nagar"
-   },
-   "org": "The Product Folks, The Product Folks 🚀",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-13T04:00:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Make it count | Stripe x The Product Folks",
-   "topics": [
-    "Design & Product"
-   ],
-   "url": "https://luma.com/wbf978ej"
-  },
   "luma:evt-fEdSIIgQNy6fqWB": {
    "alerted": false,
    "category": "Other events",
@@ -9400,53 +9358,6 @@
     "Startups & Founders"
    ],
    "url": "https://www.meetup.com/dubaidata/events/317272509/"
-  },
-  "meetup:317283095": {
-   "alerted": true,
-   "category": "Big-tech & networking",
-   "correction_baseline": {
-    "listing": "meetup:317283095",
-    "venue": {
-     "listing": "meetup:317283095",
-     "value": "Koramangala, Koramangala, Bengaluru, Karnataka, India"
-    }
-   },
-   "end": null,
-   "filling": true,
-   "filling_alerted": true,
-   "first_seen": "2026-12-13",
-   "host": "Indo-Japan Kai",
-   "kind": "",
-   "last_seen": "2026-12-13",
-   "listing_ids": [
-    "meetup:317283095"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Koramangala, Koramangala, Bengaluru, Karnataka, India"
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": false,
-   "reasons": [
-    "filling fast (16 spots left)"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-13T17:00:00+05:30",
-   "summary": "**Register your ticket here** - [https://rzp.io/rzp/ijk-dec-2026](https://rzp.io/rzp/ijk-dec-2026) **Note** \\- You will not be allowed entry unless you register on Razorpay\\. RSVP on Meetup does not count\\. \\-\\-\\- This will be the second in-person meet for Indo-Japan Kai and…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "HIGH",
-   "title": "IJK In-Person Meet | Bengaluru | Dec 2026 | Indo-Japan Kai",
-   "topics": [],
-   "url": "https://www.meetup.com/indo-japan-kai/events/317283095/"
   },
   "meetup:317302507": {
    "alerted": true,
@@ -20911,7 +20822,6 @@
   "ideathon futurex innovating global challenges|2026-12-19": "unstop:1803074",
   "idta space tech frontiers india 2027|2027-01-08": "luma:evt-UlYaEI0cuZqZGrA",
   "iit bombay founders mixer|2026-12-16": "luma:evt-8uhJfmyLvtqb6SL",
-  "ijk person meet dec 2026 indo japan kai|2026-12-13": "meetup:317283095",
   "inceptrix 3 0|2026-11-05": "devpost:32017",
   "inceptrix 3 0|2026-11-06": "devevents:inceptrix-3-0-qfewxceh",
   "inceptrix 3 0|2027-02-20": "unstop:1794479",
@@ -20952,7 +20862,6 @@
   "mackathons primus 2026 70 000 prize pool hackathon|2026-12-30": "unstop:1867112",
   "make agent safer to operate permissions tests traces|2026-12-13": "meetup:317480824",
   "make agent safer to operate permissions tests traces|2026-12-14": "meetup:317480824",
-  "make it count stripe product folks|2026-12-13": "luma:evt-eqSRJVrdcqalsje",
   "makeathon 9 0|2027-01-30": "devfolio:makeathon-9",
   "mappls world builder night build real world apps games experiences solutions|2026-12-22": "luma:evt-kqwrLObM9sLaC8q",
   "marketing mixer|2027-02-13": "luma:evt-A0hZTyGrgrVNZfy",
@@ -21146,8 +21055,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-20T11:01:42+00:00",
-  "last_usable": "2026-12-20T11:01:42+00:00",
+  "last_attempt": "2026-12-20T11:31:30+00:00",
+  "last_usable": "2026-12-20T11:31:30+00:00",
   "polls": [
    "2026-12-12T18:48:48+00:00",
    "2026-12-12T18:50:42+00:00",
@@ -21344,87 +21253,88 @@
    "2026-12-20T09:31:32+00:00",
    "2026-12-20T10:01:43+00:00",
    "2026-12-20T10:31:28+00:00",
-   "2026-12-20T11:01:42+00:00"
+   "2026-12-20T11:01:42+00:00",
+   "2026-12-20T11:31:30+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-20T11:01:42+00:00",
+    "last_usable": "2026-12-20T11:31:30+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-20T11:01:42+00:00",
+    "last_usable": "2026-12-20T11:31:30+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-20T11:01:42+00:00",
+    "last_usable": "2026-12-20T11:31:30+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 10,
-    "last_usable": "2026-12-20T11:01:42+00:00",
+    "last_usable": "2026-12-20T11:31:30+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-20T11:01:42+00:00",
+    "last_usable": "2026-12-20T11:31:30+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-20T11:01:42+00:00",
+    "last_usable": "2026-12-20T11:31:30+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-20T11:01:42+00:00",
+    "last_usable": "2026-12-20T11:31:30+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-20T11:01:42+00:00",
+    "last_usable": "2026-12-20T11:31:30+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-20T11:01:42+00:00",
+    "last_usable": "2026-12-20T11:31:30+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-20T11:01:42+00:00",
+    "last_usable": "2026-12-20T11:31:30+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-20T11:01:42+00:00",
+    "last_usable": "2026-12-20T11:31:30+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-20T11:01:42+00:00",
+    "last_usable": "2026-12-20T11:31:30+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-20T11:01:42+00:00",
+    "last_usable": "2026-12-20T11:31:30+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-20T11:01:42+00:00",
+    "last_usable": "2026-12-20T11:31:30+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-20T11:01:42+00:00",
+    "last_usable": "2026-12-20T11:31:30+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 245,
-    "last_usable": "2026-12-20T11:01:42+00:00",
+    "last_usable": "2026-12-20T11:31:30+00:00",
     "outcome": "complete"
    }
   },
@@ -24037,6 +23947,43 @@
    "topics": [],
    "url": "https://luma.com/MBsummit-kira"
   },
+  "luma:evt-eqSRJVrdcqalsje": {
+   "category": "Other events",
+   "end": "2026-12-13T11:30:00+00:00",
+   "first_seen": "2026-12-13",
+   "host": "The Product Folks",
+   "kind": "",
+   "last_seen": "2026-12-13",
+   "listing_ids": [
+    "luma:evt-eqSRJVrdcqalsje"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Shanthala Nagar"
+   },
+   "org": "The Product Folks, The Product Folks 🚀",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "luma",
+   "start": "2026-12-13T04:00:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Make it count | Stripe x The Product Folks",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://luma.com/wbf978ej"
+  },
   "luma:evt-h09lGbsuy9cv9BQ": {
    "category": "Hackathons",
    "end": "2026-12-12T07:30:00+00:00",
@@ -25548,6 +25495,41 @@
    "start": "2026-12-04T11:00:00+05:30",
    "title": "AnalyticsCLUB JobExpo Virtual Business, Data & Technology Job Expo",
    "url": "https://www.meetup.com/ai-hyd/events/317186641/"
+  },
+  "meetup:317283095": {
+   "category": "Big-tech & networking",
+   "end": null,
+   "first_seen": "2026-12-13",
+   "host": "Indo-Japan Kai",
+   "kind": "",
+   "last_seen": "2026-12-13",
+   "listing_ids": [
+    "meetup:317283095"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Koramangala, Koramangala, Bengaluru, Karnataka, India"
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (16 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "source": "meetup",
+   "start": "2026-12-13T17:00:00+05:30",
+   "summary": "**Register your ticket here** - [https://rzp.io/rzp/ijk-dec-2026](https://rzp.io/rzp/ijk-dec-2026) **Note** \\- You will not be allowed entry unless you register on Razorpay\\. RSVP on Meetup does not count\\. \\-\\-\\- This will be the second in-person meet for Indo-Japan Kai and…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "IJK In-Person Meet | Bengaluru | Dec 2026 | Indo-Japan Kai",
+   "topics": [],
+   "url": "https://www.meetup.com/indo-japan-kai/events/317283095/"
   },
   "meetup:317286669": {
    "category": "Big-tech & networking",

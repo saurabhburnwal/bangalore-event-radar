@@ -10299,7 +10299,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -10647,13 +10647,13 @@
    "where": "Explanet House, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Koramangala",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": null,
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-13",
    "food_drink": "",
    "host": "Indo-Japan Kai",
@@ -24624,13 +24624,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T11:01:42+00:00",
+ "last_usable": "2026-12-20T11:31:30+00:00",
  "stats": {
-  "active_events": 265,
+  "active_events": 264,
   "avg_prize_inr": 381053,
-  "hackathons": 191,
+  "hackathons": 190,
   "office_visits": 3,
-  "organizers": 191,
+  "organizers": 190,
   "total_events": 562,
   "total_prize_inr": 36200055
  },
