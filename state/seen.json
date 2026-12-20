@@ -4069,6 +4069,51 @@
    ],
    "url": "https://ai-agentathon-32407.devpost.com/"
   },
+  "devpost:32430": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-01-05T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "Devpost",
+   "kind": "hackathon",
+   "last_seen": "2026-12-20",
+   "listing_ids": [
+    "devpost:32430"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Devpost",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2027-01-05T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "start": "2026-12-20T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Databases, Gaming",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AQX Sports Analytics Data Bowl 5.0",
+   "topics": [
+    "Data & Analytics"
+   ],
+   "url": "https://aqxanalyticsfive.devpost.com/"
+  },
   "fossunited:https://fossunited.org/c/college-of-engineering-vadakara/Doomsday-X-FOSS": {
    "alerted": false,
    "category": "Online events",
@@ -20480,6 +20525,7 @@
   "all agents festive christmas party ai people|2026-12-21": "luma:evt-X75odvjGrNOogdS",
   "apex ctf|2026-12-20": "unstop:1820854",
   "api to agent turn your product s api into mcp server|2026-12-19": "meetup:317736305",
+  "aqx sports analytics data bowl 5 0|2026-12-20": "devpost:32430",
   "arcticathon|2027-01-31": "unstop:1759619",
   "asia hackathon|2027-01-03": "unstop:1859609",
   "aws ai your first step as student builder|2026-12-24": "meetup:317797714",
@@ -20957,8 +21003,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-20T04:56:05+00:00",
-  "last_usable": "2026-12-20T04:56:05+00:00",
+  "last_attempt": "2026-12-20T05:01:45+00:00",
+  "last_usable": "2026-12-20T05:01:45+00:00",
   "polls": [
    "2026-12-12T18:48:48+00:00",
    "2026-12-12T18:50:42+00:00",
@@ -21142,87 +21188,88 @@
    "2026-12-20T03:31:35+00:00",
    "2026-12-20T04:01:46+00:00",
    "2026-12-20T04:31:26+00:00",
-   "2026-12-20T04:56:05+00:00"
+   "2026-12-20T04:56:05+00:00",
+   "2026-12-20T05:01:45+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-20T04:56:05+00:00",
+    "last_usable": "2026-12-20T05:01:45+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-20T04:56:05+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-20T04:56:05+00:00",
+    "last_usable": "2026-12-20T05:01:45+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 10,
-    "last_usable": "2026-12-20T04:56:05+00:00",
+    "last_usable": "2026-12-20T05:01:45+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-20T04:56:05+00:00",
+    "last_usable": "2026-12-20T05:01:45+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 5,
-    "last_usable": "2026-12-20T04:56:05+00:00",
+    "last_usable": "2026-12-20T05:01:45+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-20T04:56:05+00:00",
+    "last_usable": "2026-12-20T05:01:45+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-20T04:56:05+00:00",
+    "last_usable": "2026-12-20T05:01:45+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-20T04:56:05+00:00",
+    "last_usable": "2026-12-20T05:01:45+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-20T04:56:05+00:00",
+    "last_usable": "2026-12-20T05:01:45+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 62,
-    "last_usable": "2026-12-20T04:56:05+00:00",
+    "last_usable": "2026-12-20T05:01:45+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 22,
-    "last_usable": "2026-12-20T04:56:05+00:00",
+    "last_usable": "2026-12-20T05:01:45+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-20T04:56:05+00:00",
+    "last_usable": "2026-12-20T05:01:45+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-20T04:56:05+00:00",
+    "last_usable": "2026-12-20T05:01:45+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-20T04:56:05+00:00",
+    "last_usable": "2026-12-20T05:01:45+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 244,
-    "last_usable": "2026-12-20T04:56:05+00:00",
+    "last_usable": "2026-12-20T05:01:45+00:00",
     "outcome": "complete"
    }
   },
@@ -27336,6 +27383,22 @@
    "when": "2026-12-26T12:30:00+00:00",
    "when_label": "Sat 26 Dec · 18:00 IST",
    "where": "Founder Startup House Bangalore, Bengaluru"
+  },
+  {
+   "category": "Online events",
+   "id": "devpost:32430",
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2027-01-05T23:59:00+05:30",
+   "score": 10.0,
+   "source": "devpost",
+   "title": "AQX Sports Analytics Data Bowl 5.0",
+   "url": "https://aqxanalyticsfive.devpost.com/",
+   "when": "2026-12-20T00:00:00+05:30",
+   "when_label": "Sun 20 Dec",
+   "where": "Online"
   }
  ],
  "reminders": {},
@@ -27345,7 +27408,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
