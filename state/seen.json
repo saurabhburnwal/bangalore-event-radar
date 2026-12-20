@@ -1258,7 +1258,7 @@
    "1850696": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-20T21:37:14+05:30",
+    "u": "2026-12-20T22:36:13+05:30",
     "version": 1
    },
    "1851287": {
@@ -1426,7 +1426,7 @@
    "1867333": {
     "rounds": "Project Submission Round (online) → Offline Hackathon at Microsoft Offices — Shortlisted Teams (in person)",
     "screen": true,
-    "u": "2026-12-18T09:08:08+05:30",
+    "u": "2026-12-20T22:39:32+05:30",
     "version": 1
    },
    "1867659": {
@@ -11909,7 +11909,7 @@
     "hackathon, ₹50,000 prizes",
     "team 2–4"
    ],
-   "reg_deadline": "2026-12-22T13:00:11+05:30",
+   "reg_deadline": "2026-12-31T22:39:27+05:30",
    "rounds": "Craft N Code – Tamil Nadu State Qualifier This State Round is exclusively for students studying in colleges across Tamil Nadu. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Tamil Nadu State Qualifier . This qualifier provides an opportunity for Tamil Nadu's talented student innovators to showcase their skills and compete for a chance to advance to the Craft N Code National Hackathon , hosted by IIIT Bhubaneswar. The Tamil Nadu State Qualifier will follo",
    "score": 12.5,
    "sold_out": false,
@@ -21236,8 +21236,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-20T17:02:07+00:00",
-  "last_usable": "2026-12-20T17:02:07+00:00",
+  "last_attempt": "2026-12-20T17:18:52+00:00",
+  "last_usable": "2026-12-20T17:18:52+00:00",
   "polls": [
    "2026-12-12T18:48:48+00:00",
    "2026-12-12T18:50:42+00:00",
@@ -21447,87 +21447,88 @@
    "2026-12-20T15:31:26+00:00",
    "2026-12-20T16:02:03+00:00",
    "2026-12-20T16:31:35+00:00",
-   "2026-12-20T17:02:07+00:00"
+   "2026-12-20T17:02:07+00:00",
+   "2026-12-20T17:18:52+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-20T17:02:07+00:00",
+    "last_usable": "2026-12-20T17:18:52+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-20T16:31:35+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-20T17:18:52+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-20T17:02:07+00:00",
+    "last_usable": "2026-12-20T17:18:52+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 9,
-    "last_usable": "2026-12-20T17:02:07+00:00",
+    "last_usable": "2026-12-20T17:18:52+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-20T17:02:07+00:00",
+    "last_usable": "2026-12-20T17:18:52+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-20T17:02:07+00:00",
+    "last_usable": "2026-12-20T17:18:52+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-20T17:02:07+00:00",
+    "last_usable": "2026-12-20T17:18:52+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-20T17:02:07+00:00",
+    "last_usable": "2026-12-20T17:18:52+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-20T17:02:07+00:00",
+    "last_usable": "2026-12-20T17:18:52+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-20T17:02:07+00:00",
+    "last_usable": "2026-12-20T17:18:52+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-20T17:02:07+00:00",
+    "last_usable": "2026-12-20T17:18:52+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-20T17:02:07+00:00",
+    "last_usable": "2026-12-20T17:18:52+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-20T17:02:07+00:00",
+    "last_usable": "2026-12-20T17:18:52+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-20T17:02:07+00:00",
+    "last_usable": "2026-12-20T17:18:52+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-20T17:02:07+00:00",
+    "last_usable": "2026-12-20T17:18:52+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 248,
-    "last_usable": "2026-12-20T17:02:07+00:00",
+    "last_usable": "2026-12-20T17:18:52+00:00",
     "outcome": "complete"
    }
   },
@@ -28281,8 +28282,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
