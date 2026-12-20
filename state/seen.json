@@ -10824,6 +10824,48 @@
    ],
    "url": "https://www.meetup.com/devday_bangalore/events/317820228/"
   },
+  "meetup:317822752": {
+   "alerted": false,
+   "category": "Other events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "India MongoDB and NoSql Group",
+   "kind": "",
+   "last_seen": "2026-12-20",
+   "listing_ids": [
+    "meetup:317822752"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Indiranagar"
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-20T19:00:00+05:30",
+   "summary": "I am making this meeting so that people interested in MogoDB and NoSQL techniques in Bangalore can join this group and later we can decide where we can meet and discuss things further",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Virtual Event for new members and discuss where and when we can meet",
+   "topics": [],
+   "url": "https://www.meetup.com/indiamongodb/events/317822752/"
+  },
   "meetup:317827946": {
    "alerted": false,
    "category": "Online events",
@@ -12015,7 +12057,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T18:01:45.706498+00:00",
+   "missing_checked": "2026-12-20T00:02:10.398974+00:00",
    "org": "College of Engineering (CEG), Guindy, Anna University",
    "perks": "Rs.3000 per track",
    "ppi": false,
@@ -12062,7 +12104,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T18:01:45.706498+00:00",
+   "missing_checked": "2026-12-20T00:02:10.398974+00:00",
    "org": "Karma Enterprises",
    "perks": "Perks worth $2,150+ per member: winner certificates + exclusive Unstop goodies + $100 Fueler Premium + 2 months of OxCode Pro + $800 Fueler Digital Bundle + $1,250 Adaption credits + free .xyz domain + the biggest Rack'Em server discount + a feature on our site and socials / Winner certificates + 1 month of OxCode Pro + free .xyz domain + bigger Rack'Em server discount + $800 Fueler Digital Bundle",
    "ppi": false,
@@ -12105,7 +12147,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T18:01:45.706498+00:00",
+   "missing_checked": "2026-12-20T00:02:10.398974+00:00",
    "queued": true,
    "reg_deadline": "2026-12-03T00:00:00+05:30",
    "source": "unstop",
@@ -12131,7 +12173,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T18:01:45.706498+00:00",
+   "missing_checked": "2026-12-20T00:02:10.398974+00:00",
    "org": "Indian Institute of Technology (IIT), Madras",
    "perks": "",
    "ppi": false,
@@ -12172,7 +12214,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-19T18:01:45.706498+00:00",
+   "missing_checked": "2026-12-20T00:02:10.398974+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T20:00:00+05:30",
    "source": "unstop",
@@ -20728,6 +20770,7 @@
   "versehack 1 0 open innovation hackathon|2027-01-06": "unstop:1845342",
   "versehack 1 0 open innovation hackathon|2027-01-10": "unstop:1845342",
   "very merry 3d christmas|2026-12-19": "luma:evt-kpJ95M8remQw5DE",
+  "virtual event new members discuss where when we can meet|2026-12-20": "meetup:317822752",
   "visas end to end work student startup family indo japan kai dec 2026|2026-12-20": "meetup:316455880",
   "visas end to end work student startup family indo japan kai dec 2026|2026-12-27": "meetup:316455880",
   "voice agent hackathon|2026-12-17": "luma:evt-3XOv6u9m2B2ONq6",
@@ -20775,8 +20818,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-19T23:53:30+00:00",
-  "last_usable": "2026-12-19T23:53:30+00:00",
+  "last_attempt": "2026-12-20T00:02:10+00:00",
+  "last_usable": "2026-12-20T00:02:10+00:00",
   "polls": [
    "2026-12-12T03:27:21+00:00",
    "2026-12-12T18:48:48+00:00",
@@ -20950,12 +20993,13 @@
    "2026-12-19T22:31:26+00:00",
    "2026-12-19T23:01:44+00:00",
    "2026-12-19T23:31:36+00:00",
-   "2026-12-19T23:53:30+00:00"
+   "2026-12-19T23:53:30+00:00",
+   "2026-12-20T00:02:10+00:00"
   ],
   "sources": {
    "devevents": {
-    "events": 5,
-    "last_usable": "2026-12-19T23:53:30+00:00",
+    "events": 4,
+    "last_usable": "2026-12-20T00:02:10+00:00",
     "outcome": "complete"
    },
    "devfolio": {
@@ -20965,72 +21009,72 @@
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-19T23:53:30+00:00",
+    "last_usable": "2026-12-20T00:02:10+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 9,
-    "last_usable": "2026-12-19T23:53:30+00:00",
+    "last_usable": "2026-12-20T00:02:10+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-19T23:53:30+00:00",
+    "last_usable": "2026-12-20T00:02:10+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 5,
-    "last_usable": "2026-12-19T23:53:30+00:00",
+    "last_usable": "2026-12-20T00:02:10+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-19T23:53:30+00:00",
+    "last_usable": "2026-12-20T00:02:10+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-19T23:53:30+00:00",
+    "last_usable": "2026-12-20T00:02:10+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-19T23:53:30+00:00",
+    "last_usable": "2026-12-20T00:02:10+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-19T23:53:30+00:00",
+    "last_usable": "2026-12-20T00:02:10+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 60,
-    "last_usable": "2026-12-19T23:53:30+00:00",
+    "last_usable": "2026-12-20T00:02:10+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 22,
-    "last_usable": "2026-12-19T23:53:30+00:00",
+    "last_usable": "2026-12-20T00:02:10+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-19T23:53:30+00:00",
+    "last_usable": "2026-12-20T00:02:10+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-19T23:53:30+00:00",
+    "last_usable": "2026-12-20T00:02:10+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-19T23:53:30+00:00",
+    "last_usable": "2026-12-20T00:02:10+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 245,
-    "last_usable": "2026-12-19T23:53:30+00:00",
+    "last_usable": "2026-12-20T00:02:10+00:00",
     "outcome": "complete"
    }
   },
@@ -27435,6 +27479,21 @@
    "when": "2027-01-07T10:30:00+00:00",
    "when_label": "Thu 7 Jan · 16:00 IST",
    "where": "WeWork Vista Earth Centre - Coworking & Office Space in Whitefield, Bengaluru"
+  },
+  {
+   "category": "Other events",
+   "id": "meetup:317822752",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "Virtual Event for new members and discuss where and when we can meet",
+   "url": "https://www.meetup.com/indiamongodb/events/317822752/",
+   "when": "2026-12-20T19:00:00+05:30",
+   "when_label": "Sun 20 Dec · 19:00 IST",
+   "where": "Indiranagar, Bengaluru"
   }
  ],
  "reminders": {},
@@ -27444,7 +27503,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "HTTP 403",
    "warned": false
   },
