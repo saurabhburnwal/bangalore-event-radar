@@ -10517,7 +10517,7 @@
    "where": "Starbucks - Vittal Mallya Road, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -15675,50 +15675,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": null,
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-20",
-   "food_drink": "",
-   "host": "AI for Everyone Bengaluru | Beginner to Expert · AumOS",
-   "id": "meetup:317480843",
-   "kind": "event",
-   "mode": "online",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "sources": [
-    "meetup"
-   ],
-   "start": "2026-12-20T14:30:00+05:30",
-   "summary": "A live, interactive AumOS session, open to everyone. Level: engineering / open source & research. **What you will do:** Turn a technical question into a small, attributable and reproducible contribution proposal. **Prerequisites:** Bring a public issue, documentation problem or…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Open-source AI contribution clinic: reproduce, review and improve",
-   "topics": [
-    "AI & Agents",
-    "Open Source"
-   ],
-   "url": "https://www.meetup.com/aumos-bengaluru-ai-builders-open-source/events/317480843/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-20T11:30:00+00:00",
    "fee": "",
    "filling": false,
@@ -16465,6 +16421,50 @@
    "url": "https://luma.com/k7kwpwbb",
    "venue": "1st Sector",
    "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "AI for Everyone Bengaluru | Beginner to Expert · AumOS",
+   "id": "meetup:317480843",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-21T19:00:00+05:30",
+   "summary": "A live, interactive AumOS session, open to everyone. Level: engineering / open source & research. **What you will do:** Turn a technical question into a small, attributable and reproducible contribution proposal. **Prerequisites:** Bring a public issue, documentation problem or…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Open-source AI contribution clinic: reproduce, review and improve",
+   "topics": [
+    "AI & Agents",
+    "Open Source"
+   ],
+   "url": "https://www.meetup.com/aumos-bengaluru-ai-builders-open-source/events/317480843/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -20439,7 +20439,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (21 spots left)"
+    "filling fast (20 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -24495,13 +24495,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T07:31:29+00:00",
+ "last_usable": "2026-12-20T08:01:34+00:00",
  "stats": {
-  "active_events": 265,
+  "active_events": 264,
   "avg_prize_inr": 384170,
   "hackathons": 190,
   "office_visits": 3,
-  "organizers": 192,
+  "organizers": 191,
   "total_events": 559,
   "total_prize_inr": 36112055
  },
