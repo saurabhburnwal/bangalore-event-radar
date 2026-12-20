@@ -315,7 +315,7 @@
     "v": 1
    },
    "evt-4vhYRoaBGllStRT": {
-    "expires": 1797756570,
+    "expires": 1797860966,
     "ppi": false,
     "prize_inr": 0,
     "text": "Hey fellow researchers!\nA few of us working on AI research are catching up in Bangalore on Jan 7 at the Sherlock.sh office in HSR.\nWhether you're training models, implementing papers, experimenting with post-training, RL, world models, or exploring something entirely new, we'd love to have you.\nYou don't need a published paper or a polished demo.\nWork in progress, weird experiments, and failed hypotheses are equally welcome.\nNo company pitches.\nJust good research, interesting people, and honest conversations.\nDemos by:\n@AbhishekKaushik - Diagnosing State validity in long horizon agent\nTBD\nTBD\nFood and drinks are on us.",
@@ -333,6 +333,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "AI Career Lab is a one-day, hands-on lab by TENCYS in Whitefield, Bengaluru.\nEvery great career has a day one.\nThis is a chance to see how an enterprise really works, and to build something real with AI.\nWhat you'll do\nSee how an enterprise runs: a TENCYS consultant walks you through a real business process, end to end\nSpot where AI adds value: find the step where work waits\nBuild it and demo it: build an AI agent with TENCYS AI engineers, then demo it to people who hire\nWho it's for\nLearners at any stage: students, fresh graduates and working professionals.\nBuilders write the code.\nThe business-and-process role needs no coding.\nRegistering is not a seat confirmation: our team reviews every registration, and approved learners get a confirmation email with the exact venue and a setup guide.",
+    "v": 1
+   },
+   "evt-9qSesFzvxYI8ZAF": {
+    "expires": 1797853670,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "AWS Bengaluru Frontier Circle - A Deeptech VC-Startup Mixer\n2027: New Beginnings.\nBold Ideas.\nStronger Connections.\nOver the last four years, India's deeptech ecosystem has evolved tremendously, with exciting developments across AI, semiconductors, space tech, robotics, advanced manufacturing, defence tech and more.\nAs we step into 2027, it's time to bring the community together, celebrate the momentum, exchange ideas and build meaningful connections for the road ahead.\nWe are hosting an evening of the AWS Bengaluru Frontier Circle, bringing together deeptech founders, investors, venture capitalists and ecosystem enablers from across Bengaluru.\nJust an evening of interesting conversations, new connections, good food, drinks and great company, on us!",
     "v": 1
    },
    "evt-A0hZTyGrgrVNZfy": {
@@ -676,13 +683,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "Take a project from your laptop to the internet.\nBuild a website, app or student project and publish it using GitHub and related tools, so anyone can open it with a link.\nWhat you'll do:\nOrganise a project in a GitHub repository\nPublish a site with GitHub Pages\nGet a first taste of automation with GitHub Actions\nBring: a laptop, and optionally a small project you'd like to put online.\nHosted by the GitHub Community Club, GITAM University Bengaluru.\nJoin our WhatsApp community for updates: https://chat.whatsapp.com/K1F5XOMfRavHEduanpxtSg\nMore about the club: https://githubcommunityblr.vercel.app",
-    "v": 1
-   },
-   "evt-v3NrVPFQCpsdT7S": {
-    "expires": 1797814230,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "A year-end Sunday brunch for India's top founders and operators building across the US-India corridor, co-hosted by Blackwing and The Founder Folks.\nWe spend most of the year on calls across two time zones.\nThis is a slow noon to unwind over amazing food, an open bar, and swap notes with people on the same journey.\nTo top it all off, Raunaq Rajani is flying in from Bombay to perform a stand-up set!\nWe're keeping it to 20 guests, and curating the table with care.\nWhat to expect\n12:00: Doors open\n12:30: Welcome, intros and brunch\n14:30: Wrap up\nWho it's for\nFounders and operators with a company, a team or customers on both sides of the US-India corridor.\nIf anyone pitches their product, they're buying the next round of drinks for everyone!",
     "v": 1
    },
    "evt-vRhmuDw6rhx7Nua": {
@@ -5365,6 +5365,51 @@
    ],
    "url": "https://luma.com/14pn1orq"
   },
+  "luma:evt-9qSesFzvxYI8ZAF": {
+   "alerted": false,
+   "category": "Big-tech & networking",
+   "end": "2027-01-11T16:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "both",
+   "host": "Ankit Harjai",
+   "kind": "",
+   "last_seen": "2026-12-20",
+   "listing_ids": [
+    "luma:evt-9qSesFzvxYI8ZAF"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": ""
+   },
+   "org": "Ankit Harjai, Vatsal Srivastava, Elevate Ecosystem",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-01-11T11:30:00+00:00",
+   "summary": "AWS Bengaluru Frontier Circle - A Deeptech VC-Startup Mixer 2027: New Beginnings. Bold Ideas. Stronger Connections. Over the last four years, India's deeptech ecosystem has evolved tremendously, with exciting developments across AI, semiconductors, space tech, robotics…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AWS Bengaluru Frontier Circle - A Deeptech VC-Startup Mixer",
+   "topics": [
+    "Cloud & DevOps",
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/k48qt98p"
+  },
   "luma:evt-A0hZTyGrgrVNZfy": {
    "alerted": false,
    "category": "Big-tech & networking",
@@ -8207,7 +8252,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (17 spots left)"
+    "filling fast (16 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9990,7 +10035,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (10 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13686,7 +13731,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T02:31:21.991051+00:00",
+   "missing_checked": "2026-12-20T09:01:39.477171+00:00",
    "org": "Learnix Labs",
    "perks": "National Winner Certificate, featured on Learnix Labs official social media platforms, and priority consideration for future Learnix Labs opportunities. / Excellence Certificate and featured on Learnix Labs official social media platforms. / Merit Certificate and mention on Learnix Labs official social media platforms. / Top Performer Certificate, a free .xyz domain for the first year (worth $15),",
    "ppi": false,
@@ -13785,7 +13830,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T02:31:21.991051+00:00",
+   "missing_checked": "2026-12-20T09:01:39.477171+00:00",
    "org": "BuildX",
    "perks": "Paid Internship opportunities | Incubation Opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -13838,7 +13883,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T02:31:21.991051+00:00",
+   "missing_checked": "2026-12-20T09:01:39.477171+00:00",
    "org": "HackWithPune",
    "perks": "Paid internship and Incubation opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -13934,7 +13979,7 @@
    "filling_alerted": false,
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-23",
-   "missing_checked": "2026-12-20T02:31:21.991051+00:00",
+   "missing_checked": "2026-12-20T09:01:39.477171+00:00",
    "queued": true,
    "reg_deadline": "2026-11-23T21:00:00+05:30",
    "source": "unstop",
@@ -20587,6 +20632,7 @@
   "asia hackathon|2027-01-03": "unstop:1859609",
   "aws ai your first step as student builder|2026-12-24": "meetup:317797714",
   "aws cloud explorer|2026-12-16": "meetup:317761057",
+  "aws frontier circle deeptech vc startup mixer|2027-01-11": "luma:evt-9qSesFzvxYI8ZAF",
   "aws student builder group aws sbg sjbit launch event|2026-12-14": "meetup:317768002",
   "aws winter league 2026|2026-12-25": "unstop:1820870",
   "azure sql user group meeting dec 2026|2026-12-19": "meetup:317510607",
@@ -21063,8 +21109,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-20T08:31:31+00:00",
-  "last_usable": "2026-12-20T08:31:31+00:00",
+  "last_attempt": "2026-12-20T09:01:39+00:00",
+  "last_usable": "2026-12-20T09:01:39+00:00",
   "polls": [
    "2026-12-12T18:48:48+00:00",
    "2026-12-12T18:50:42+00:00",
@@ -21256,87 +21302,88 @@
    "2026-12-20T07:01:49+00:00",
    "2026-12-20T07:31:29+00:00",
    "2026-12-20T08:01:34+00:00",
-   "2026-12-20T08:31:31+00:00"
+   "2026-12-20T08:31:31+00:00",
+   "2026-12-20T09:01:39+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-20T08:31:31+00:00",
+    "last_usable": "2026-12-20T09:01:39+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-20T08:31:31+00:00",
+    "last_usable": "2026-12-20T09:01:39+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-20T08:31:31+00:00",
+    "last_usable": "2026-12-20T09:01:39+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 10,
-    "last_usable": "2026-12-20T08:31:31+00:00",
+    "last_usable": "2026-12-20T09:01:39+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-20T08:31:31+00:00",
+    "last_usable": "2026-12-20T09:01:39+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-20T08:31:31+00:00",
+    "last_usable": "2026-12-20T09:01:39+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-20T08:31:31+00:00",
+    "last_usable": "2026-12-20T09:01:39+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-20T08:31:31+00:00",
+    "last_usable": "2026-12-20T09:01:39+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-20T08:31:31+00:00",
+    "last_usable": "2026-12-20T09:01:39+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2026-12-20T08:31:31+00:00",
+    "last_usable": "2026-12-20T09:01:39+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-20T08:31:31+00:00",
+    "last_usable": "2026-12-20T09:01:39+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 21,
-    "last_usable": "2026-12-20T08:31:31+00:00",
+    "last_usable": "2026-12-20T09:01:39+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-20T08:31:31+00:00",
+    "last_usable": "2026-12-20T09:01:39+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-20T08:31:31+00:00",
+    "last_usable": "2026-12-20T09:01:39+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-20T08:31:31+00:00",
+    "last_usable": "2026-12-20T09:01:39+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 243,
-    "last_usable": "2026-12-20T08:31:31+00:00",
+    "last_usable": "2026-12-20T09:01:39+00:00",
     "outcome": "complete"
    }
   },
@@ -27677,6 +27724,21 @@
    "when": "2026-12-26T12:00:00+05:30",
    "when_label": "Sat 26 Dec · 12:00 IST",
    "where": "Online"
+  },
+  {
+   "category": "Big-tech & networking",
+   "id": "luma:evt-9qSesFzvxYI8ZAF",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "AWS Bengaluru Frontier Circle - A Deeptech VC-Startup Mixer",
+   "url": "https://luma.com/k48qt98p",
+   "when": "2027-01-11T11:30:00+00:00",
+   "when_label": "Mon 11 Jan · 17:00 IST",
+   "where": "Bengaluru"
   }
  ],
  "reminders": {},

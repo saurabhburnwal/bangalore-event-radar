@@ -15778,7 +15778,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (10 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20439,7 +20439,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (17 spots left)"
+    "filling fast (16 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -22181,6 +22181,50 @@
    "url": "https://luma.com/gcawftnm",
    "venue": "Alliance University",
    "where": "Alliance University, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2027-01-11T16:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "both",
+   "host": "Ankit Harjai",
+   "id": "luma:evt-9qSesFzvxYI8ZAF",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Ankit Harjai, Vatsal Srivastava, Elevate Ecosystem",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-11T11:30:00+00:00",
+   "summary": "AWS Bengaluru Frontier Circle - A Deeptech VC-Startup Mixer 2027: New Beginnings. Bold Ideas. Stronger Connections. Over the last four years, India's deeptech ecosystem has evolved tremendously, with exciting developments across AI, semiconductors, space tech, robotics…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AWS Bengaluru Frontier Circle - A Deeptech VC-Startup Mixer",
+   "topics": [
+    "Cloud & DevOps",
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/k48qt98p",
+   "venue": "",
+   "where": "Bengaluru"
   },
   {
    "archived": false,
@@ -24495,14 +24539,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-20T08:31:31+00:00",
+ "last_usable": "2026-12-20T09:01:39+00:00",
  "stats": {
-  "active_events": 264,
+  "active_events": 265,
   "avg_prize_inr": 384170,
   "hackathons": 190,
   "office_visits": 3,
-  "organizers": 191,
-  "total_events": 559,
+  "organizers": 192,
+  "total_events": 560,
   "total_prize_inr": 36112055
  },
  "usd_inr": 88,
