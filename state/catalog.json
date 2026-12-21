@@ -20462,6 +20462,51 @@
    "archived": false,
    "area": "",
    "category": "Online events",
+   "city": "",
+   "end": "2026-12-31T18:29:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-21",
+   "food_drink": "",
+   "host": "Indian Institute of Information Technology (IIIT), Allahabad",
+   "id": "unstop:1878816",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Indian Institute of Information Technology (IIIT), Allahabad",
+   "perks": "Note: The Prize money is part of the OpenCode Subevent Prize Money",
+   "ppi": false,
+   "prize_inr": 5000,
+   "reasons": [
+    "hackathon, ₹5,000 prizes",
+    "team 1–2"
+   ],
+   "reg_deadline": "2026-12-31T18:29:00+05:30",
+   "rounds": "Date: 31 December 2026 Prize Pool: ₹5,000\\ Mode: Online · Asynchronous (PDF submission) Team Size: Individual or teams of up to 2 members About the Event: A logo is just a symbol - until a story gives it a soul. Final Submission: by 6:30 PM on 31 December. Upload the final PDF deck to Unstop. Rules & Guidelines: Slide-Only Evaluation: there is no live pitch round. Please confirm the official limit with the organizers before submission. They must not be used to generate the final logo, core brand",
+   "score": 10.2,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Date: 31 December 2026 Prize Pool: ₹5,000\\ Mode: Online · Asynchronous (PDF submission) Team Size: Individual or teams of up to 2 members About the Event: A logo is just a symbol - until a story gives it a soul. Brand Rebrand, hosted by the Design Wing, challenges you to step…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Brand Rebrand 2026",
+   "topics": [
+    "Design & Product",
+    "Startups & Founders"
+   ],
+   "url": "https://unstop.com/hackathons/brand-rebrand-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1878816",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
    "city": "Bhilai",
    "end": "2027-02-06T16:00:00+05:30",
    "fee": "₹299",
@@ -25505,15 +25550,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-21T15:31:40+00:00",
+ "last_usable": "2026-12-21T16:01:54+00:00",
  "stats": {
-  "active_events": 267,
-  "avg_prize_inr": 424515,
-  "hackathons": 191,
+  "active_events": 268,
+  "avg_prize_inr": 420234,
+  "hackathons": 192,
   "office_visits": 4,
   "organizers": 189,
-  "total_events": 582,
-  "total_prize_inr": 41178007
+  "total_events": 583,
+  "total_prize_inr": 41183007
  },
  "usd_inr": 88,
  "version": 1
