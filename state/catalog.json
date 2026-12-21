@@ -15492,50 +15492,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-27T23:59:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-20",
-   "food_drink": "",
-   "host": "College of Engineering Vadakara",
-   "id": "fossunited:https://fossunited.org/c/college-of-engineering-vadakara/Doomsday-X-FOSS",
-   "kind": "event",
-   "mode": "online",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "fossunited",
-   "sources": [
-    "fossunited"
-   ],
-   "start": "2026-12-20T00:00:00+05:30",
-   "summary": "Type: Online Chapter: College of Engineering Vadakara Location: Online Start: 20 December 2026, 12:00 AM End: 27 December 2026, 11:59 PM ☠️ DOOMSDAY × FOSS – Meme Making Competition FOSS Club CEV presents DOOMSDAY × FOSS , an exciting online meme-making competition inspired by…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Doomsday X FOSS",
-   "topics": [
-    "AI & Agents",
-    "Open Source"
-   ],
-   "url": "https://fossunited.org/c/college-of-engineering-vadakara/Doomsday-X-FOSS",
-   "venue": "Online",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-20T00:01:00+05:30",
    "fee": "",
    "filling": false,
@@ -16456,6 +16412,50 @@
    ],
    "url": "https://unstop.com/hackathons/robotrix-ieee-hackathon-nitk-surathkal-1861419",
    "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-28T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "College of Engineering Vadakara",
+   "id": "fossunited:https://fossunited.org/c/college-of-engineering-vadakara/Doomsday-X-FOSS",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "fossunited",
+   "sources": [
+    "fossunited"
+   ],
+   "start": "2026-12-21T00:00:00+05:30",
+   "summary": "Type: Online Chapter: College of Engineering Vadakara Location: Online Start: 21 December 2026, 12:00 AM End: 28 December 2026, 11:59 PM ☠️ DOOMSDAY × FOSS – Meme Making Competition FOSS Club CEV presents DOOMSDAY × FOSS , an exciting online meme-making competition inspired by…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Doomsday X FOSS",
+   "topics": [
+    "AI & Agents",
+    "Open Source"
+   ],
+   "url": "https://fossunited.org/c/college-of-engineering-vadakara/Doomsday-X-FOSS",
+   "venue": "Online",
    "where": "Online"
   },
   {
@@ -25234,7 +25234,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-21T10:31:36+00:00",
+ "last_usable": "2026-12-21T11:01:59+00:00",
  "stats": {
   "active_events": 264,
   "avg_prize_inr": 412430,
