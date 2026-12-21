@@ -321,13 +321,6 @@
     "text": "AI Career Lab is a one-day, hands-on lab by TENCYS in Whitefield, Bengaluru.\nEvery great career has a day one.\nThis is a chance to see how an enterprise really works, and to build something real with AI.\nWhat you'll do\nSee how an enterprise runs: a TENCYS consultant walks you through a real business process, end to end\nSpot where AI adds value: find the step where work waits\nBuild it and demo it: build an AI agent with TENCYS AI engineers, then demo it to people who hire\nWho it's for\nLearners at any stage: students, fresh graduates and working professionals.\nBuilders write the code.\nThe business-and-process role needs no coding.\nRegistering is not a seat confirmation: our team reviews every registration, and approved learners get a confirmation email with the exact venue and a setup guide.",
     "v": 1
    },
-   "evt-9qSesFzvxYI8ZAF": {
-    "expires": 1797853670,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "AWS Bengaluru Frontier Circle - A Deeptech VC-Startup Mixer\n2027: New Beginnings.\nBold Ideas.\nStronger Connections.\nOver the last four years, India's deeptech ecosystem has evolved tremendously, with exciting developments across AI, semiconductors, space tech, robotics, advanced manufacturing, defence tech and more.\nAs we step into 2027, it's time to bring the community together, celebrate the momentum, exchange ideas and build meaningful connections for the road ahead.\nWe are hosting an evening of the AWS Bengaluru Frontier Circle, bringing together deeptech founders, investors, venture capitalists and ecosystem enablers from across Bengaluru.\nJust an evening of interesting conversations, new connections, good food, drinks and great company, on us!",
-    "v": 1
-   },
    "evt-A0hZTyGrgrVNZfy": {
     "expires": 1797929477,
     "ppi": false,
@@ -452,6 +445,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "IDTA Space Tech Frontiers India 2027 brings together the founders building India's next generation of space technologies with the investors, policymakers, industry leaders, and institutions shaping the sector's future.\nWith over 400 space startups emerging in India and the Government's ambition to build a $44 billion space economy by 2033, India's space sector presents significant opportunities across sovereign defence, earth observation, satellite and data systems, agriculture, marine operations, navigation (NavIC), and other applications with far-reaching socio-economic benefits.\nHosted by the India Deep Tech Alliance (IDTA) and Amazon Web Services (AWS), the event will examine what it takes to finance, commercialise, and scale the next generation of Indian space technology companies.\nNetworking over lunch, coffee, and evening cocktails with founders, investors, policymakers, and industry leaders",
+    "v": 1
+   },
+   "evt-VY4zQOFM5zOh5B6": {
+    "expires": 1797934133,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Over December 2026, we flew in 18 exceptionally talented engineering students to build a semiconductor fab in Bangalore, in a program called Junction.\nOn 27th December, our participants will showcase their work at BIC in Indiranagar to fellow engineers, founders of deep tech and hardware companies, and the generally curious.\nJunction is made possible with the help of Crane (https://crane.vc) and other contributors\nSchedule:\n2:00 PM: Doors open\n2:30 PM: Main event\n3:30 PM: Exhibition",
     "v": 1
    },
    "evt-WNaCXtmZP2RjrCR": {
@@ -964,7 +964,7 @@
    "1806122": {
     "rounds": "Project Submission (online)",
     "screen": true,
-    "u": "2026-12-20T23:01:11+05:30",
+    "u": "2026-12-21T15:24:09+05:30",
     "version": 1
    },
    "1807596": {
@@ -1339,12 +1339,6 @@
     "u": "2026-12-15T22:46:46+05:30",
     "version": 1
    },
-   "1862660": {
-    "rounds": "Round 1 – AI Build Qualifier (online) → Round 2 – 18-Hour Offline Finale (in person)",
-    "screen": true,
-    "u": "2026-12-18T15:01:09+05:30",
-    "version": 1
-   },
    "1862838": {
     "rounds": "",
     "screen": null,
@@ -1373,6 +1367,12 @@
     "rounds": "Idea Submission Round (On Unstop) (online)",
     "screen": true,
     "u": "2026-12-19T20:58:57+05:30",
+    "version": 1
+   },
+   "1865683": {
+    "rounds": "Code Contest (online)",
+    "screen": true,
+    "u": "2026-12-15T21:30:09+05:30",
     "version": 1
    },
    "1866058": {
@@ -6261,7 +6261,7 @@
     "mode": "offline",
     "venue": "Bangalore Palace"
    },
-   "missing_checked": "2026-12-21T03:55:10.103322+00:00",
+   "missing_checked": "2026-12-21T10:01:42.907909+00:00",
    "org": "GAVS, Gowtham Abhimanyu",
    "perks": "",
    "ppi": false,
@@ -13150,7 +13150,7 @@
     "mode": "hybrid",
     "venue": "Indira Gandhi Delhi Technical University for Women"
    },
-   "missing_checked": "2026-12-21T03:55:10.103322+00:00",
+   "missing_checked": "2026-12-21T10:01:42.907909+00:00",
    "org": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
    "perks": "Internship Opportunity + Exclusive Domain Credits + Goodies / Exclusive Domain Credits + Goodies",
    "ppi": false,
@@ -13583,7 +13583,7 @@
     "mode": "hybrid",
     "venue": "Dr. D. Y. Patil Institute of Technology"
    },
-   "missing_checked": "2026-12-21T03:55:10.103322+00:00",
+   "missing_checked": "2026-12-21T10:01:42.907909+00:00",
    "org": "Dr. DY Patil Institute of Technology",
    "perks": "Best overall solution, execution, impact and demo / Second-best overall project / Third-best overall project / AI & Agentic Systems track excellence / Cybersecurity & FinTech track excellence / GovTech track excellence / Smart Cities track excellence / Open Innovation, with extra weight on real, important problems",
    "ppi": false,
@@ -13692,7 +13692,7 @@
     "mode": "hybrid",
     "venue": "Indian Institute of Technology, Bhubaneswar"
    },
-   "missing_checked": "2026-12-21T03:55:10.103322+00:00",
+   "missing_checked": "2026-12-21T10:01:42.907909+00:00",
    "org": "Indian Institute of Technology (IIT), Bhubaneswar",
    "perks": "Shortlisted participants will be provided AI token for Round 2 / Swags, credits etc / Valid submissions from Round 1 will get Certificates",
    "ppi": false,
@@ -13942,7 +13942,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T03:55:10.103322+00:00",
+   "missing_checked": "2026-12-21T10:01:42.907909+00:00",
    "org": "Learnix Labs",
    "perks": "National Winner Certificate, featured on Learnix Labs official social media platforms, and priority consideration for future Learnix Labs opportunities. / Excellence Certificate and featured on Learnix Labs official social media platforms. / Merit Certificate and mention on Learnix Labs official social media platforms. / Top Performer Certificate, a free .xyz domain for the first year (worth $15),",
    "ppi": false,
@@ -21243,8 +21243,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-21T09:31:26+00:00",
-  "last_usable": "2026-12-21T09:31:26+00:00",
+  "last_attempt": "2026-12-21T10:01:42+00:00",
+  "last_usable": "2026-12-21T10:01:42+00:00",
   "polls": [
    "2026-12-13T18:17:40+00:00",
    "2026-12-13T23:15:19+00:00",
@@ -21487,87 +21487,88 @@
    "2026-12-21T08:01:44+00:00",
    "2026-12-21T08:31:30+00:00",
    "2026-12-21T09:02:08+00:00",
-   "2026-12-21T09:31:26+00:00"
+   "2026-12-21T09:31:26+00:00",
+   "2026-12-21T10:01:42+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-21T09:31:26+00:00",
+    "last_usable": "2026-12-21T10:01:42+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-21T09:31:26+00:00",
+    "last_usable": "2026-12-21T10:01:42+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-21T09:31:26+00:00",
+    "last_usable": "2026-12-21T10:01:42+00:00",
     "outcome": "complete"
    },
    "fossunited": {
-    "events": 7,
-    "last_usable": "2026-12-21T09:31:26+00:00",
+    "events": 6,
+    "last_usable": "2026-12-21T10:01:42+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-21T09:31:26+00:00",
+    "last_usable": "2026-12-21T10:01:42+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-21T09:31:26+00:00",
+    "last_usable": "2026-12-21T10:01:42+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-21T09:31:26+00:00",
+    "last_usable": "2026-12-21T10:01:42+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-21T09:31:26+00:00",
+    "last_usable": "2026-12-21T10:01:42+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-21T09:31:26+00:00",
+    "last_usable": "2026-12-21T10:01:42+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-21T09:31:26+00:00",
+    "last_usable": "2026-12-21T10:01:42+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-21T09:31:26+00:00",
+    "last_usable": "2026-12-21T10:01:42+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-21T09:31:26+00:00",
+    "last_usable": "2026-12-21T10:01:42+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-21T09:31:26+00:00",
+    "last_usable": "2026-12-21T10:01:42+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-21T09:31:26+00:00",
+    "last_usable": "2026-12-21T10:01:42+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-21T09:31:26+00:00",
+    "last_usable": "2026-12-21T10:01:42+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 238,
-    "last_usable": "2026-12-21T09:31:26+00:00",
+    "last_usable": "2026-12-21T10:01:42+00:00",
     "outcome": "complete"
    }
   },
