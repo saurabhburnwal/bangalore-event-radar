@@ -17655,7 +17655,7 @@
    "city": "Bengaluru",
    "end": "2026-12-24T12:00:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-18",
    "food_drink": "",
    "host": "Param",
@@ -17668,12 +17668,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (8 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma",
@@ -17683,7 +17684,7 @@
    "summary": "**Curiosity Build: A LaserCube Build Jam** 📅 Thursday, 24 Dec 2026 ⏰ 3:30 PM – 5:30 PM 📍 Param Innovation, 4, Yuvapatha, 31st Cross Road, 16th Main, 4th Block, Jayanagar, Bengaluru 560011 🎟️ Free · Register: https://luma.com/zojyqlj3 There's a sealed box at Param Innovation.…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Curiosity Build:A LaserCube Build Jam",
    "topics": [],
    "url": "https://luma.com/zojyqlj3",
@@ -17911,6 +17912,49 @@
    "url": "https://unstop.com/hackathons/game-jam-elan-nvision-2027-iit-hyderabad-1845918",
    "venue": "",
    "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-24T14:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-21",
+   "food_drink": "",
+   "host": "Jyoti Prabha",
+   "id": "luma:evt-Df8u031Ud0Jx5o8",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Jyoti Prabha, Ravi, Armature AI Labs",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-24T13:00:00+00:00",
+   "summary": "The Robotics Colloquium: Read. Research. Discuss. Innovate. Join us for a weekly hybrid research exchange on Robotics, Physical AI and Embodied Intelligence. Each session picks one influential paper, has a presenter break it down, and then opens up for discussion with…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "The Robotic Colloquium",
+   "topics": [
+    "Robotics & IoT"
+   ],
+   "url": "https://luma.com/5msj9ijs",
+   "venue": "XP Robotics",
+   "where": "XP Robotics, Bengaluru"
   },
   {
    "archived": false,
@@ -20959,7 +21003,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (6 spots left)"
+    "filling fast (5 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -25146,14 +25190,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-21T07:01:46+00:00",
+ "last_usable": "2026-12-21T07:31:34+00:00",
  "stats": {
   "active_events": 263,
   "avg_prize_inr": 412430,
   "hackathons": 186,
   "office_visits": 3,
   "organizers": 187,
-  "total_events": 574,
+  "total_events": 575,
   "total_prize_inr": 38768463
  },
  "usd_inr": 88,
