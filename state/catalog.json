@@ -17893,7 +17893,7 @@
     "team 1–5"
    ],
    "reg_deadline": "2026-12-24T18:21:48+05:30",
-   "rounds": "Competitions Structure: Online Round: Each team has to write a report describing their game.",
+   "rounds": "Discord link -- Discord Competitions Structure: Online Round: Each team has to write a report describing their game.",
    "score": 11.0,
    "sold_out": false,
    "source": "unstop",
@@ -20990,7 +20990,7 @@
    "city": "Bengaluru",
    "end": "2027-01-03T10:00:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-19",
    "food_drink": "both",
    "host": "Aretaxia",
@@ -21003,12 +21003,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (1 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -21017,7 +21018,7 @@
    "summary": "2026 made it easier than ever to spin up an app with AI. Going into 2027, the real shift isn't just about generating code anymore. It's about how we customize software for ourselves, maintain it, share it, and rethink the interfaces we use every day. Join us at Tapas Reading…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "The Curator: Software #1",
    "topics": [
     "AI & Agents"
@@ -21353,7 +21354,7 @@
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "Collinear AI, Shubham Vashist",
+   "org": "Collinear AI, Shubham Vashist, Harsh Butani",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -25233,7 +25234,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-21T08:31:30+00:00",
+ "last_usable": "2026-12-21T09:02:08+00:00",
  "stats": {
   "active_events": 264,
   "avg_prize_inr": 412430,
