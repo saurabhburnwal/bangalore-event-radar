@@ -16,7 +16,7 @@
    "coderave-2": {
     "city": "",
     "desc": "CODE • COLLABORATE • INNOVATE - The SLIET Annual Hackathon. # CODERAVE 2.0 ## National-Level Hybrid Hackathon **Organized by Internwell SLIET Club** **Venue:** Sant Longowal Institute of Engineering and Technology (SLIET), Longowal, Punjab **Mode:** Hybrid — Online (All India) + Offline (SLIET Campus) ### About the Hackathon Coderave 2.0 is a national-level hybrid hackathon designed to bring together innovative minds, passionate developers, designers, and problem-solvers to transform ideas into impactful technology solutions. Organized by Internwell SLIET Club, this edition offers students an opportunity to demonstrate their creativity, technical expertise, teamwork, and problem-solving abilities through a competitive, time-bound development experience. The hackathon welcomes teams from colleges and universities across India through its online participation track, while SLIET students can participate in the offline campus track. Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. Whether you are interested in web development, app de",
-    "expires": 1797834690,
+    "expires": 1797858098,
     "location": "",
     "prize_inr": 0,
     "rounds": "Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. - A maximum of 20 teams(not confirm) will be shortlisted nationally for the online track. - Shortlisted teams will pitch their PPT to the judges through an online meeting platform or offline. - Shortlisted teams will present their PPT in person on campus on 13 February. - Teams will develop and ",
@@ -148,7 +148,7 @@
    "hacktonix-27": {
     "city": "Rajpur Sonarpur",
     "desc": "**Hacktonix** is a 24-hour live hackathon organised by Team XplOriCa at **Phoenix**, the annual techno-management fest of Future Institute of Engineering and Management. From brainstorming and coding to intense testing and pitching, Hacktonix is where creativity meets execution, all in a race against time. With mentorship from industry experts, exciting goodies, and a highly collaborative environment, it’s more of an adventure than just a competition. So techies, are you ready to take on the challenge at Hacktonix?",
-    "expires": 1797834689,
+    "expires": 1797858096,
     "location": "Future Institute of Engineering and Management, Sonarpur Station Road, Mission Pally, Narendrapur, Rajpur Sonarpur, West Bengal, India",
     "prize_inr": 0,
     "rounds": "",
@@ -314,18 +314,18 @@
     "text": "Hey fellow researchers!\nA few of us working on AI research are catching up in Bangalore on Jan 7 at the Sherlock.sh office in HSR.\nWhether you're training models, implementing papers, experimenting with post-training, RL, world models, or exploring something entirely new, we'd love to have you.\nYou don't need a published paper or a polished demo.\nWork in progress, weird experiments, and failed hypotheses are equally welcome.\nNo company pitches.\nJust good research, interesting people, and honest conversations.\nDemos by:\n@AbhishekKaushik - Diagnosing State validity in long horizon agent\nTBD\nTBD\nFood and drinks are on us.",
     "v": 1
    },
+   "evt-5CX055OgRkGnHdv": {
+    "expires": 1797940206,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "",
+    "v": 1
+   },
    "evt-7iZUwWMdhIAAfOE": {
     "expires": 1797873757,
     "ppi": false,
     "prize_inr": 0,
     "text": "AI Career Lab is a one-day, hands-on lab by TENCYS in Whitefield, Bengaluru.\nEvery great career has a day one.\nThis is a chance to see how an enterprise really works, and to build something real with AI.\nWhat you'll do\nSee how an enterprise runs: a TENCYS consultant walks you through a real business process, end to end\nSpot where AI adds value: find the step where work waits\nBuild it and demo it: build an AI agent with TENCYS AI engineers, then demo it to people who hire\nWho it's for\nLearners at any stage: students, fresh graduates and working professionals.\nBuilders write the code.\nThe business-and-process role needs no coding.\nRegistering is not a seat confirmation: our team reviews every registration, and approved learners get a confirmation email with the exact venue and a setup guide.",
-    "v": 1
-   },
-   "evt-9aYhJiCkNPHCbRv": {
-    "expires": 1797908412,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Bitcoin is no longer a niche computing experiment, it's a power market participant, a grid asset, and increasingly a financial primitive.\nFor one afternoon in Bangalore, we're covering four subjects that are collapsing into one another: how power gets priced, how AI data centers are rewriting load growth, what actually happens inside an AI HPC cluster, how Bitcoin mining monetizes stranded energy, and how to borrow against BTC without selling it.\nFour focused 30-minute sessions.\nNo hype, no price predictions; just mechanics, numbers, and open questions.\nAgenda\n5:00 PM - Session 1: Energy Markets & Where We Stand Today (30 min)\nThe full path from interconnection queue to GPU rack: campus loads, PPA structures, power density, interconnect, cooling, and utilization economics",
     "v": 1
    },
    "evt-9qSesFzvxYI8ZAF": {
@@ -2264,7 +2264,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T01:01:42.993580+00:00",
+   "missing_checked": "2026-12-21T07:01:46.601211+00:00",
    "org": "Teens in AI",
    "perks": "",
    "ppi": false,
@@ -2407,7 +2407,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T01:01:42.993580+00:00",
+   "missing_checked": "2026-12-21T07:01:46.601211+00:00",
    "org": "Cognizant",
    "perks": "",
    "ppi": false,
@@ -2540,7 +2540,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T01:01:42.993580+00:00",
+   "missing_checked": "2026-12-21T07:01:46.601211+00:00",
    "org": "LoveHack",
    "perks": "",
    "ppi": false,
@@ -2593,7 +2593,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T01:01:42.993580+00:00",
+   "missing_checked": "2026-12-21T07:01:46.601211+00:00",
    "org": "Syntax Hacks Team",
    "perks": "",
    "ppi": false,
@@ -5204,6 +5204,49 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/lptuxeux"
+  },
+  "luma:evt-5CX055OgRkGnHdv": {
+   "alerted": false,
+   "category": "Big-tech & networking",
+   "end": "2027-01-23T10:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-21",
+   "host": "Qdrant",
+   "kind": "",
+   "last_seen": "2026-12-21",
+   "listing_ids": [
+    "luma:evt-5CX055OgRkGnHdv"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": ""
+   },
+   "org": "Qdrant, Qdrant, Geek Room Team",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-01-23T04:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Search & Agents Meetup",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/search-blr"
   },
   "luma:evt-5rISWxkSBr2h1bC": {
    "alerted": false,
@@ -8470,7 +8513,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -10386,7 +10429,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T01:01:42.993580+00:00",
+   "missing_checked": "2026-12-21T07:01:46.601211+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -11396,7 +11439,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (8 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20988,6 +21031,7 @@
   "sarvam guild sarvam code|2026-12-19": "luma:evt-1aaOEwEyCQFtRfg",
   "scaleupcircuit no agenda founders meetup|2026-12-15": "luma:evt-NcbDvM5lCnHnKxm",
   "script wars 2026|2026-12-20": "unstop:1862855",
+  "search agents meetup|2027-01-23": "luma:evt-5CX055OgRkGnHdv",
   "seed hackathon 2026|2026-12-22": "unstop:1798287",
   "seed to scale physical ai applications|2026-12-16": "luma:evt-bOXDkZ9HkdFeGFB",
   "shaastra programming contest 2027|2027-01-04": "unstop:1782685",
@@ -21096,8 +21140,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-21T06:31:46+00:00",
-  "last_usable": "2026-12-21T06:31:46+00:00",
+  "last_attempt": "2026-12-21T07:01:46+00:00",
+  "last_usable": "2026-12-21T07:01:46+00:00",
   "polls": [
    "2026-12-13T07:47:57+00:00",
    "2026-12-13T18:17:40+00:00",
@@ -21335,87 +21379,88 @@
    "2026-12-21T05:31:44+00:00",
    "2026-12-21T05:35:20+00:00",
    "2026-12-21T06:01:41+00:00",
-   "2026-12-21T06:31:46+00:00"
+   "2026-12-21T06:31:46+00:00",
+   "2026-12-21T07:01:46+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-21T06:31:46+00:00",
+    "last_usable": "2026-12-21T07:01:46+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-21T06:01:41+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-21T07:01:46+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-21T06:31:46+00:00",
+    "last_usable": "2026-12-21T07:01:46+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 7,
-    "last_usable": "2026-12-21T06:31:46+00:00",
+    "last_usable": "2026-12-21T07:01:46+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-21T06:31:46+00:00",
+    "last_usable": "2026-12-21T07:01:46+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-21T06:31:46+00:00",
+    "last_usable": "2026-12-21T07:01:46+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-21T06:31:46+00:00",
+    "last_usable": "2026-12-21T07:01:46+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-21T06:31:46+00:00",
+    "last_usable": "2026-12-21T07:01:46+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-21T06:31:46+00:00",
+    "last_usable": "2026-12-21T07:01:46+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-21T06:31:46+00:00",
+    "last_usable": "2026-12-21T07:01:46+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-21T06:31:46+00:00",
+    "last_usable": "2026-12-21T07:01:46+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-21T06:31:46+00:00",
+    "last_usable": "2026-12-21T07:01:46+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-21T06:31:46+00:00",
+    "last_usable": "2026-12-21T07:01:46+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-21T06:31:46+00:00",
+    "last_usable": "2026-12-21T07:01:46+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-21T06:31:46+00:00",
+    "last_usable": "2026-12-21T07:01:46+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 237,
-    "last_usable": "2026-12-21T06:31:46+00:00",
+    "last_usable": "2026-12-21T07:01:46+00:00",
     "outcome": "complete"
    }
   },
@@ -28194,6 +28239,21 @@
    "when": "2026-12-21T17:00:00+05:30",
    "when_label": "Mon 21 Dec · 17:00 IST",
    "where": "Online"
+  },
+  {
+   "category": "Big-tech & networking",
+   "id": "luma:evt-5CX055OgRkGnHdv",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "Search & Agents Meetup",
+   "url": "https://luma.com/search-blr",
+   "when": "2027-01-23T04:30:00+00:00",
+   "when_label": "Sat 23 Jan · 10:00 IST",
+   "where": "Bengaluru"
   }
  ],
  "reminders": {},
@@ -28203,8 +28263,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {

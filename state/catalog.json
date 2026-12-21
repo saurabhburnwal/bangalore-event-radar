@@ -12110,6 +12110,48 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-02-14T18:29:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-21",
+   "food_drink": "",
+   "host": "",
+   "id": "hackerearth:forge-2027",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2027-02-14T18:29:00+00:00",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "hackerearth",
+   "sources": [
+    "hackerearth"
+   ],
+   "start": "2026-12-16T12:30:00+00:00",
+   "summary": "Unlike conventional hackathons that focus primarily on building a working prototype, ..",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "FORGE 2027",
+   "topics": [],
+   "url": "https://www.hackerearth.com/challenges/hackathon/forge-2027/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-16T15:30:00+00:00",
@@ -12150,48 +12192,6 @@
    "url": "https://luma.com/9vs6hvvk",
    "venue": "KG Halli",
    "where": "KG Halli, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2027-02-14T18:29:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-21",
-   "food_drink": "",
-   "host": "",
-   "id": "hackerearth:forge-2027",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2027-02-14T18:29:00+00:00",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "hackerearth",
-   "sources": [
-    "hackerearth"
-   ],
-   "start": "2026-12-16T12:30:00+00:00",
-   "summary": "Unlike conventional hackathons that focus primarily on building a working prototype, ..",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "FORGE 2027",
-   "topics": [],
-   "url": "https://www.hackerearth.com/challenges/hackathon/forge-2027/",
-   "venue": "",
-   "where": "Online"
   },
   {
    "archived": false,
@@ -17668,7 +17668,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (8 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20959,7 +20959,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -23891,6 +23891,49 @@
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
+   "end": "2027-01-23T10:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-21",
+   "food_drink": "",
+   "host": "Qdrant",
+   "id": "luma:evt-5CX055OgRkGnHdv",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Qdrant, Qdrant, Geek Room Team",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-23T04:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Search & Agents Meetup",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/search-blr",
+   "venue": "",
+   "where": "Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
    "end": "2027-01-23T14:30:00+00:00",
    "fee": "",
    "filling": false,
@@ -25103,14 +25146,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-21T06:31:46+00:00",
+ "last_usable": "2026-12-21T07:01:46+00:00",
  "stats": {
-  "active_events": 262,
+  "active_events": 263,
   "avg_prize_inr": 412430,
   "hackathons": 186,
   "office_visits": 3,
-  "organizers": 186,
-  "total_events": 573,
+  "organizers": 187,
+  "total_events": 574,
   "total_prize_inr": 38768463
  },
  "usd_inr": 88,
