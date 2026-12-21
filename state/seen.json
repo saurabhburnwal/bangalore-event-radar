@@ -602,7 +602,7 @@
     "v": 1
    },
    "evt-nKqundpndPX6CEE": {
-    "expires": 1797817946,
+    "expires": 1797913348,
     "ppi": false,
     "prize_inr": 0,
     "text": "Future of Mobility\nA Speculative Design Fiction Workshop\nThe way we move is changing.\nElectric vehicles, autonomous systems, flying taxis, drones, AI-powered mobility, shared transportation, and new forms of urban infrastructure are already challenging our assumptions about how people and things move.\nAt the same time, cities are grappling with congestion, climate, accessibility, safety, and how we use public space.\nWhat happens when we stop trying to predict what comes next — and start playing with possible futures instead?\nIn this playful, speculative workshop, we’ll explore emerging shifts in mobility and use them as a springboard for imagining futures that could look very different from today.",
@@ -8420,7 +8420,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (21 spots left)"
+    "filling fast (19 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -11226,6 +11226,50 @@
    ],
    "url": "https://www.meetup.com/bangalore-startup-founder-101/events/317827946/"
   },
+  "meetup:317831817": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-21",
+   "food_drink": "",
+   "host": "AWS SBG at Lalbhai Dalpatbhai College of Engineering",
+   "kind": "",
+   "last_seen": "2026-12-21",
+   "listing_ids": [
+    "meetup:317831817"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-21T09:00:00+05:30",
+   "summary": "🚀 **AWS Student Builder Group at LDCE \\| Technical Session** **☁️ AWS Beyond The Basics – From AWS Fundamentals to Real-World Cloud Architecture** 🎙️ **Speaker: [Jaymitkumar Bhoraniya](https://www.linkedin.com/in/jaymitb/)** * Staff Lead Serverless Engineer at Serverless Guru *…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AWS Beyond The Basics – From AWS Fundamentals to Real-World Cloud Architecture",
+   "topics": [
+    "Cloud & DevOps"
+   ],
+   "url": "https://www.meetup.com/aws-sbg-at-lalbhai-dalpatbhai-college-of-engineering/events/317831817/"
+  },
   "meetup:317833552": {
    "alerted": false,
    "category": "Online events",
@@ -12451,7 +12495,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T19:31:23.341625+00:00",
+   "missing_checked": "2026-12-21T02:01:38.002051+00:00",
    "org": "Indian Institute of Technology (IIT), Madras",
    "perks": "",
    "ppi": false,
@@ -12492,7 +12536,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T19:31:23.341625+00:00",
+   "missing_checked": "2026-12-21T02:01:38.002051+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T20:00:00+05:30",
    "source": "unstop",
@@ -20597,6 +20641,7 @@
   "arcticathon|2027-01-31": "unstop:1759619",
   "asia hackathon|2027-01-03": "unstop:1859609",
   "aws ai your first step as student builder|2026-12-24": "meetup:317797714",
+  "aws beyond basics from aws fundamentals to real world cloud architecture|2026-12-21": "meetup:317831817",
   "aws cloud explorer|2026-12-16": "meetup:317761057",
   "aws frontier circle deeptech vc startup mixer|2027-01-11": "luma:evt-9qSesFzvxYI8ZAF",
   "aws student builder group aws sbg sjbit launch event|2026-12-14": "meetup:317768002",
@@ -21077,8 +21122,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-21T01:31:26+00:00",
-  "last_usable": "2026-12-21T01:31:26+00:00",
+  "last_attempt": "2026-12-21T02:01:38+00:00",
+  "last_usable": "2026-12-21T02:01:38+00:00",
   "polls": [
    "2026-12-13T07:47:57+00:00",
    "2026-12-13T18:17:40+00:00",
@@ -21305,87 +21350,88 @@
    "2026-12-21T00:01:43+00:00",
    "2026-12-21T00:31:40+00:00",
    "2026-12-21T01:01:42+00:00",
-   "2026-12-21T01:31:26+00:00"
+   "2026-12-21T01:31:26+00:00",
+   "2026-12-21T02:01:38+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-21T01:31:26+00:00",
+    "last_usable": "2026-12-21T02:01:38+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-21T01:31:26+00:00",
+    "last_usable": "2026-12-21T02:01:38+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-21T01:31:26+00:00",
+    "last_usable": "2026-12-21T02:01:38+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 7,
-    "last_usable": "2026-12-21T01:31:26+00:00",
+    "last_usable": "2026-12-21T02:01:38+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-21T01:31:26+00:00",
+    "last_usable": "2026-12-21T02:01:38+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-21T01:31:26+00:00",
+    "last_usable": "2026-12-21T02:01:38+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-21T01:31:26+00:00",
+    "last_usable": "2026-12-21T02:01:38+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-21T01:31:26+00:00",
+    "last_usable": "2026-12-21T02:01:38+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-21T01:31:26+00:00",
+    "last_usable": "2026-12-21T02:01:38+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-21T01:31:26+00:00",
+    "last_usable": "2026-12-21T02:01:38+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-21T01:31:26+00:00",
+    "last_usable": "2026-12-21T02:01:38+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 21,
-    "last_usable": "2026-12-21T01:31:26+00:00",
+    "last_usable": "2026-12-21T02:01:38+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-21T01:31:26+00:00",
+    "last_usable": "2026-12-21T02:01:38+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-21T01:31:26+00:00",
+    "last_usable": "2026-12-21T02:01:38+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-21T01:31:26+00:00",
+    "last_usable": "2026-12-21T02:01:38+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 235,
-    "last_usable": "2026-12-21T01:31:26+00:00",
+    "last_usable": "2026-12-21T02:01:38+00:00",
     "outcome": "complete"
    }
   },
@@ -28298,6 +28344,21 @@
    "url": "https://civ-advent-mini-ctf-week.devpost.com/",
    "when": "2026-12-20T00:00:00+05:30",
    "when_label": "Sun 20 Dec",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317831817",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "AWS Beyond The Basics – From AWS Fundamentals to Real-World Cloud Architecture",
+   "url": "https://www.meetup.com/aws-sbg-at-lalbhai-dalpatbhai-college-of-engineering/events/317831817/",
+   "when": "2026-12-21T09:00:00+05:30",
+   "when_label": "Mon 21 Dec · 09:00 IST",
    "where": "Online"
   }
  ],
