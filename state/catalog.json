@@ -15406,6 +15406,50 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-26T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-21",
+   "food_drink": "",
+   "host": "CiV",
+   "id": "devpost:32435",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "CiV",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 880,
+   "reasons": [
+    "hackathon, ₹880 prizes",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-26T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-20T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Cybersecurity, Low/No Code",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "CiV Advent Mini-CTF Week",
+   "topics": [
+    "Cybersecurity"
+   ],
+   "url": "https://civ-advent-mini-ctf-week.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-27T23:59:00+05:30",
    "fee": "",
    "filling": false,
@@ -24971,15 +25015,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-21T01:01:42+00:00",
+ "last_usable": "2026-12-21T01:31:26+00:00",
  "stats": {
-  "active_events": 260,
-  "avg_prize_inr": 416855,
-  "hackathons": 184,
+  "active_events": 261,
+  "avg_prize_inr": 412430,
+  "hackathons": 185,
   "office_visits": 3,
-  "organizers": 185,
-  "total_events": 570,
-  "total_prize_inr": 38767583
+  "organizers": 186,
+  "total_events": 571,
+  "total_prize_inr": 38768463
  },
  "usd_inr": 88,
  "version": 1
