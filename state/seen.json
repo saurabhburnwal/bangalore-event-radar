@@ -314,13 +314,6 @@
     "text": "Hey fellow researchers!\nA few of us working on AI research are catching up in Bangalore on Jan 7 at the Sherlock.sh office in HSR.\nWhether you're training models, implementing papers, experimenting with post-training, RL, world models, or exploring something entirely new, we'd love to have you.\nYou don't need a published paper or a polished demo.\nWork in progress, weird experiments, and failed hypotheses are equally welcome.\nNo company pitches.\nJust good research, interesting people, and honest conversations.\nDemos by:\n@AbhishekKaushik - Diagnosing State validity in long horizon agent\nTBD\nTBD\nFood and drinks are on us.",
     "v": 1
    },
-   "evt-5CX055OgRkGnHdv": {
-    "expires": 1797940206,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "",
-    "v": 1
-   },
    "evt-7iZUwWMdhIAAfOE": {
     "expires": 1797873757,
     "ppi": false,
@@ -438,6 +431,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "We are excited to invite you to this edition of Morning Pitch Asia @India on 23rd December on Infrastructure and Environment impact Deep tech\nThis edition has 7 promising companies from the various sectors impacting Infrastructure and Environment presepting thier solutions.\nSchedule:\n10:30 ~ 11:00 (IST) - Venue opens.\n11:00 ~ 12:00 (IST) - Morning Pitch starts (Zoom webinar is open for online audience)\n11:00 ~ 11:05 (IST) - Morning Pitch India Introduction\n11:05 ~ 11:10 (IST) - Industry Overview\n11:10 ~ 12:00 (IST) - Pitches by the start-ups\n12:00 ~ 13:00 (IST) - Networking session with Lunch (Great opportunity for a face-to-face discussion with founders)",
+    "v": 1
+   },
+   "evt-TWoUw00js0bKEdb": {
+    "expires": 1797946293,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Learn from experts on how AI native brands are improving ROAS, revenue and delighting consumers\n12:30 – 1:30 PM: Registration & Lunch\n1:30 – 1:45 PM: Keynote by Sagepilot\n1:45 – 2:15 PM: Fireside chat with founders of Your Basil, TenXYou and a VC — Practical lessons of AI use across your organisation: what’s working and what’s not\n2:15 – 2:30 PM: Keynote by Meta\n2:30 – 3:30 PM: Demo of Sagepilot — Taking your AI coworkers live in 30 mins\n3:30 – 4:00 PM: Best practices & Q&A — Automating support & marketing, abandoned cart calls, improving ROAS, CSAT and other metrics that matter\n4:00 PM onwards: High Tea & Networking",
     "v": 1
    },
    "evt-U2iSUsLlGgCvtPP": {
@@ -712,7 +712,7 @@
    "1759192": {
     "rounds": "Submission through Unstop (online) → Screening round (online) → Offline Round (in person)",
     "screen": true,
-    "u": "2026-12-18T20:25:32+05:30",
+    "u": "2026-12-21T13:19:50+05:30",
     "version": 1
    },
    "1760483": {
@@ -1048,7 +1048,7 @@
    "1832179": {
     "rounds": "",
     "screen": false,
-    "u": "2026-12-18T23:01:08+05:30",
+    "u": "2026-12-21T13:05:47+05:30",
     "version": 1
    },
    "1832285": {
@@ -1114,7 +1114,7 @@
    "1839159": {
     "rounds": "Idea Submission through Unstop (online) → Offline Round — 24-Hour Hackathon (in person)",
     "screen": true,
-    "u": "2026-12-17T13:06:57+05:30",
+    "u": "2026-12-21T13:25:06+05:30",
     "version": 1
    },
    "1839990": {
@@ -1411,6 +1411,12 @@
     "u": "2026-12-18T18:35:21+05:30",
     "version": 1
    },
+   "1868499": {
+    "rounds": "Competitive Coding (online)",
+    "screen": true,
+    "u": "2026-12-20T15:39:10+05:30",
+    "version": 1
+   },
    "1868991": {
     "rounds": "Submission through Unstop (online) → Offline Round (in person)",
     "screen": true,
@@ -1426,7 +1432,7 @@
    "1873255": {
     "rounds": "Round 1: Resume and GitHub Shortlisting (in person) → Round 2: Offline 30-Hour Hackathon (in person)",
     "screen": false,
-    "u": "2026-12-21T12:57:16+05:30",
+    "u": "2026-12-21T13:10:04+05:30",
     "version": 1
    },
    "1874965": {
@@ -6922,6 +6928,62 @@
    ],
    "url": "https://luma.com/ywzs3j4p"
   },
+  "luma:evt-TWoUw00js0bKEdb": {
+   "alerted": true,
+   "category": "Office visits",
+   "correction_baseline": {
+    "listing": "luma:evt-TWoUw00js0bKEdb",
+    "venue": {
+     "listing": "luma:evt-TWoUw00js0bKEdb",
+     "value": "Meta Platforms"
+    }
+   },
+   "end": "2027-01-21T11:00:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-21",
+   "food_drink": "both",
+   "host": "Dev Ramnane",
+   "kind": "",
+   "last_seen": "2026-12-21",
+   "listing_ids": [
+    "luma:evt-TWoUw00js0bKEdb"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Meta Platforms"
+   },
+   "office": {
+    "when_label": "Thu 21 Jan · 12:00 IST",
+    "where": "Meta Platforms, Bengaluru",
+    "why": "at Meta office"
+   },
+   "org": "Dev Ramnane, Ashi, Rishab, Tanisha",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": false,
+   "reasons": [
+    "at Meta office"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 125.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-01-21T06:30:00+00:00",
+   "summary": "Learn from experts on how AI native brands are improving ROAS, revenue and delighting consumers 12:30 – 1:30 PM: Registration & Lunch 1:30 – 1:45 PM: Keynote by Sagepilot 1:45 – 2:15 PM: Fireside chat with founders of Your Basil, TenXYou and a VC — Practical lessons of AI use…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Agentic Commerce Bengaluru: How the best consumer brands put AI to work",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/yf4feo29"
+  },
   "luma:evt-TjFWYXwsopOcivy": {
    "alerted": true,
    "category": "Big-tech & networking",
@@ -8556,7 +8618,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (5 spots left)"
+    "filling fast (3 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12585,7 +12647,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T02:01:38.002051+00:00",
+   "missing_checked": "2026-12-21T08:01:44.423007+00:00",
    "org": "Indian Institute of Technology (IIT), Madras",
    "perks": "",
    "ppi": false,
@@ -12626,7 +12688,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T02:01:38.002051+00:00",
+   "missing_checked": "2026-12-21T08:01:44.423007+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T20:00:00+05:30",
    "source": "unstop",
@@ -20666,6 +20728,7 @@
   "agentic ai hackathon|2026-12-27": "unstop:1867330",
   "agentic ai masterclass five fixes enterprise ai|2026-12-20": "meetup:317524757",
   "agentic architect accelerator india|": "hack2skill:agentic-architect-accelerator-in",
+  "agentic commerce how best consumer brands put ai to work|2027-01-21": "luma:evt-TWoUw00js0bKEdb",
   "agentic product hackathon|2026-12-27": "unstop:1867451",
   "agentra 2k26|2026-12-04": "devpost:31641",
   "agents after hours exclusive dinner ai leaders|2026-12-16": "luma:evt-qi69ewSERIoEnqi",
@@ -21185,10 +21248,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-21T07:31:34+00:00",
-  "last_usable": "2026-12-21T07:31:34+00:00",
+  "last_attempt": "2026-12-21T08:01:44+00:00",
+  "last_usable": "2026-12-21T08:01:44+00:00",
   "polls": [
-   "2026-12-13T07:47:57+00:00",
    "2026-12-13T18:17:40+00:00",
    "2026-12-13T23:15:19+00:00",
    "2026-12-14T10:53:00+00:00",
@@ -21426,87 +21488,88 @@
    "2026-12-21T06:01:41+00:00",
    "2026-12-21T06:31:46+00:00",
    "2026-12-21T07:01:46+00:00",
-   "2026-12-21T07:31:34+00:00"
+   "2026-12-21T07:31:34+00:00",
+   "2026-12-21T08:01:44+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-21T07:31:34+00:00",
+    "last_usable": "2026-12-21T08:01:44+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-21T07:31:34+00:00",
+    "last_usable": "2026-12-21T08:01:44+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-21T07:31:34+00:00",
+    "last_usable": "2026-12-21T08:01:44+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 7,
-    "last_usable": "2026-12-21T07:31:34+00:00",
+    "last_usable": "2026-12-21T08:01:44+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-21T07:31:34+00:00",
+    "last_usable": "2026-12-21T08:01:44+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-21T07:31:34+00:00",
+    "last_usable": "2026-12-21T08:01:44+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-21T07:31:34+00:00",
+    "last_usable": "2026-12-21T08:01:44+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-21T07:31:34+00:00",
+    "last_usable": "2026-12-21T08:01:44+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-21T07:31:34+00:00",
+    "last_usable": "2026-12-21T08:01:44+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-21T07:31:34+00:00",
+    "last_usable": "2026-12-21T08:01:44+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-21T07:31:34+00:00",
+    "last_usable": "2026-12-21T08:01:44+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-21T07:31:34+00:00",
+    "last_usable": "2026-12-21T08:01:44+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-21T07:31:34+00:00",
+    "last_usable": "2026-12-21T08:01:44+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-21T07:31:34+00:00",
+    "last_usable": "2026-12-21T08:01:44+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-21T07:31:34+00:00",
+    "last_usable": "2026-12-21T08:01:44+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 238,
-    "last_usable": "2026-12-21T07:31:34+00:00",
+    "events": 239,
+    "last_usable": "2026-12-21T08:01:44+00:00",
     "outcome": "complete"
    }
   },

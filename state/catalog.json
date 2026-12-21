@@ -21003,7 +21003,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (5 spots left)"
+    "filling fast (3 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -23719,6 +23719,49 @@
   {
    "archived": false,
    "area": "",
+   "category": "Office visits",
+   "city": "Bengaluru",
+   "end": "2027-01-21T11:00:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-21",
+   "food_drink": "both",
+   "host": "Dev Ramnane",
+   "id": "luma:evt-TWoUw00js0bKEdb",
+   "kind": "event",
+   "mode": "offline",
+   "office": true,
+   "org": "Dev Ramnane, Ashi, Rishab, Tanisha",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "at Meta office"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 125.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-21T06:30:00+00:00",
+   "summary": "Learn from experts on how AI native brands are improving ROAS, revenue and delighting consumers 12:30 – 1:30 PM: Registration & Lunch 1:30 – 1:45 PM: Keynote by Sagepilot 1:45 – 2:15 PM: Fireside chat with founders of Your Basil, TenXYou and a VC — Practical lessons of AI use…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Agentic Commerce Bengaluru: How the best consumer brands put AI to work",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/yf4feo29",
+   "venue": "Meta Platforms",
+   "where": "Meta Platforms, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-02-01T10:02:13+05:30",
@@ -25190,14 +25233,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-21T07:31:34+00:00",
+ "last_usable": "2026-12-21T08:01:44+00:00",
  "stats": {
-  "active_events": 263,
+  "active_events": 264,
   "avg_prize_inr": 412430,
   "hackathons": 186,
-  "office_visits": 3,
-  "organizers": 187,
-  "total_events": 575,
+  "office_visits": 4,
+  "organizers": 188,
+  "total_events": 576,
   "total_prize_inr": 38768463
  },
  "usd_inr": 88,
