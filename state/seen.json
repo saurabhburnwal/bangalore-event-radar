@@ -609,7 +609,7 @@
     "v": 1
    },
    "evt-nVcQXFCt3ZO3dVT": {
-    "expires": 1797832459,
+    "expires": 1797924274,
     "ppi": false,
     "prize_inr": 0,
     "text": "Modal is coming to Bangalore 🇮🇳\nSamarth Singal, our Member of Technical Staff is in town, so we're hosting our first-ever engineering meetup in India!\nJoin AI engineers, researchers and founders from across Bangalore for an evening of short technical talks.\nCome hang out and talk about what you're building with AI, and the challenges you're tackling.\nSpeakers\nSamarth Singal, Modal: Maude - a tour of building complex agents like Claude with Modal!\nShashank Srikant, Manana Labs & MIT CSAIL: Patterns from production ML/AI systems\nFlam AI: Topic to be announced soon\nSchedule\n6:00 PM: Doors open\n6:30 PM: Talks and Q&A\n7:30 PM: Food, drinks and hang",
@@ -1146,6 +1146,12 @@
     "rounds": "Idea Submission (online) → Offline Hackathon (in person)",
     "screen": true,
     "u": "2026-12-17T10:13:51+05:30",
+    "version": 1
+   },
+   "1842576": {
+    "rounds": "Round 1: Online Evaluation (online) → Round 2: Grand Finale (Offline) (in person)",
+    "screen": true,
+    "u": "2026-12-21T11:19:49+05:30",
     "version": 1
    },
    "1842626": {
@@ -8421,7 +8427,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (10 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20999,8 +21005,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-21T05:35:20+00:00",
-  "last_usable": "2026-12-21T05:35:20+00:00",
+  "last_attempt": "2026-12-21T06:01:41+00:00",
+  "last_usable": "2026-12-21T06:01:41+00:00",
   "polls": [
    "2026-12-13T07:47:57+00:00",
    "2026-12-13T18:17:40+00:00",
@@ -21236,87 +21242,88 @@
    "2026-12-21T04:31:23+00:00",
    "2026-12-21T05:01:44+00:00",
    "2026-12-21T05:31:44+00:00",
-   "2026-12-21T05:35:20+00:00"
+   "2026-12-21T05:35:20+00:00",
+   "2026-12-21T06:01:41+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-21T05:35:20+00:00",
+    "last_usable": "2026-12-21T06:01:41+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-21T05:35:20+00:00",
+    "last_usable": "2026-12-21T06:01:41+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-21T05:35:20+00:00",
+    "last_usable": "2026-12-21T06:01:41+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 7,
-    "last_usable": "2026-12-21T05:35:20+00:00",
+    "last_usable": "2026-12-21T06:01:41+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-21T05:35:20+00:00",
+    "last_usable": "2026-12-21T06:01:41+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-21T05:35:20+00:00",
+    "last_usable": "2026-12-21T06:01:41+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-21T05:35:20+00:00",
+    "last_usable": "2026-12-21T06:01:41+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-21T05:35:20+00:00",
+    "last_usable": "2026-12-21T06:01:41+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-21T05:35:20+00:00",
+    "last_usable": "2026-12-21T06:01:41+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-21T05:35:20+00:00",
+    "last_usable": "2026-12-21T06:01:41+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-21T05:35:20+00:00",
+    "last_usable": "2026-12-21T06:01:41+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 21,
-    "last_usable": "2026-12-21T05:35:20+00:00",
+    "last_usable": "2026-12-21T06:01:41+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-21T05:35:20+00:00",
+    "last_usable": "2026-12-21T06:01:41+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-21T05:35:20+00:00",
+    "last_usable": "2026-12-21T06:01:41+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-21T05:35:20+00:00",
+    "last_usable": "2026-12-21T06:01:41+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 237,
-    "last_usable": "2026-12-21T05:35:20+00:00",
+    "events": 238,
+    "last_usable": "2026-12-21T06:01:41+00:00",
     "outcome": "complete"
    }
   },
