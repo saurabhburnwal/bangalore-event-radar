@@ -1043,7 +1043,7 @@
    "1830666": {
     "rounds": "Round 1 - Online (online) → Offline Round (in person)",
     "screen": true,
-    "u": "2026-12-20T09:33:05+05:30",
+    "u": "2026-12-21T09:17:19+05:30",
     "version": 1
    },
    "1832179": {
@@ -1445,33 +1445,21 @@
   }
  },
  "digest_delivery": {
-  "day": "2026-12-20",
+  "day": "2026-12-21",
   "keys": [
-   "closing:devpost:32132",
    "closing:devpost:32133",
    "closing:devpost:32134",
-   "closing:devpost:32161",
-   "closing:devpost:32218",
-   "closing:devpost:32261",
    "closing:unstop:1652247",
-   "closing:unstop:1746234",
    "closing:unstop:1786652",
-   "closing:unstop:1820715",
-   "closing:unstop:1820870",
-   "closing:unstop:1823604",
-   "closing:unstop:1845929",
-   "closing:unstop:1847407",
-   "closing:unstop:1849206",
+   "closing:unstop:1839918",
    "closing:unstop:1850229",
    "closing:unstop:1850693",
    "closing:unstop:1852528",
-   "closing:unstop:1860794",
-   "closing:unstop:1861419",
-   "closing:unstop:1862855",
-   "closing:unstop:1866438",
-   "closing:unstop:1867646",
-   "closing:unstop:1867890",
+   "closing:unstop:1854634",
+   "closing:unstop:1854919",
+   "closing:unstop:1866367",
    "closing:unstop:1872132",
+   "closing:unstop:1874325",
    "office:luma:evt-hMFxPIMzgex30WE",
    "office:meetup:316324557",
    "office:meetup:317809375"
@@ -6125,7 +6113,7 @@
     "mode": "offline",
     "venue": "Bangalore Palace"
    },
-   "missing_checked": "2026-12-20T21:31:26.012891+00:00",
+   "missing_checked": "2026-12-21T03:55:10.103322+00:00",
    "org": "GAVS, Gowtham Abhimanyu",
    "perks": "",
    "ppi": false,
@@ -8420,7 +8408,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (17 spots left)"
+    "filling fast (16 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9777,7 +9765,7 @@
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
-   "queued": true,
+   "queued": false,
    "reasons": [
     "online tech event"
    ],
@@ -11250,7 +11238,7 @@
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
-   "queued": true,
+   "queued": false,
    "reasons": [
     "online tech event"
    ],
@@ -11371,7 +11359,7 @@
    },
    "end": "2026-12-24T12:00:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "filling_alerted": true,
    "first_seen": "2026-12-18",
    "food_drink": "",
@@ -11393,18 +11381,19 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (7 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "start": "2026-12-24T10:00:00+00:00",
    "summary": "**Curiosity Build: A LaserCube Build Jam** 📅 Thursday, 24 Dec 2026 ⏰ 3:30 PM – 5:30 PM 📍 Param Innovation, 4, Yuvapatha, 31st Cross Road, 16th Main, 4th Block, Jayanagar, Bengaluru 560011 🎟️ Free · Register: https://luma.com/zojyqlj3 There's a sealed box at Param Innovation.…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Curiosity Build:A LaserCube Build Jam",
    "topics": [],
    "url": "https://luma.com/zojyqlj3"
@@ -13031,7 +13020,7 @@
     "mode": "hybrid",
     "venue": "Indira Gandhi Delhi Technical University for Women"
    },
-   "missing_checked": "2026-12-20T21:31:26.012891+00:00",
+   "missing_checked": "2026-12-21T03:55:10.103322+00:00",
    "org": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
    "perks": "Internship Opportunity + Exclusive Domain Credits + Goodies / Exclusive Domain Credits + Goodies",
    "ppi": false,
@@ -13464,7 +13453,7 @@
     "mode": "hybrid",
     "venue": "Dr. D. Y. Patil Institute of Technology"
    },
-   "missing_checked": "2026-12-20T21:31:26.012891+00:00",
+   "missing_checked": "2026-12-21T03:55:10.103322+00:00",
    "org": "Dr. DY Patil Institute of Technology",
    "perks": "Best overall solution, execution, impact and demo / Second-best overall project / Third-best overall project / AI & Agentic Systems track excellence / Cybersecurity & FinTech track excellence / GovTech track excellence / Smart Cities track excellence / Open Innovation, with extra weight on real, important problems",
    "ppi": false,
@@ -13573,7 +13562,7 @@
     "mode": "hybrid",
     "venue": "Indian Institute of Technology, Bhubaneswar"
    },
-   "missing_checked": "2026-12-20T21:31:26.012891+00:00",
+   "missing_checked": "2026-12-21T03:55:10.103322+00:00",
    "org": "Indian Institute of Technology (IIT), Bhubaneswar",
    "perks": "Shortlisted participants will be provided AI token for Round 2 / Swags, credits etc / Valid submissions from Round 1 will get Certificates",
    "ppi": false,
@@ -13823,7 +13812,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T21:31:26.012891+00:00",
+   "missing_checked": "2026-12-21T03:55:10.103322+00:00",
    "org": "Learnix Labs",
    "perks": "National Winner Certificate, featured on Learnix Labs official social media platforms, and priority consideration for future Learnix Labs opportunities. / Excellence Certificate and featured on Learnix Labs official social media platforms. / Merit Certificate and mention on Learnix Labs official social media platforms. / Top Performer Certificate, a free .xyz domain for the first year (worth $15),",
    "ppi": false,
@@ -21122,8 +21111,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-21T03:01:53+00:00",
-  "last_usable": "2026-12-21T03:01:53+00:00",
+  "last_attempt": "2026-12-21T03:55:10+00:00",
+  "last_usable": "2026-12-21T03:55:10+00:00",
   "polls": [
    "2026-12-13T07:47:57+00:00",
    "2026-12-13T18:17:40+00:00",
@@ -21353,94 +21342,95 @@
    "2026-12-21T01:31:26+00:00",
    "2026-12-21T02:01:38+00:00",
    "2026-12-21T02:31:31+00:00",
-   "2026-12-21T03:01:53+00:00"
+   "2026-12-21T03:01:53+00:00",
+   "2026-12-21T03:55:10+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-21T03:01:53+00:00",
+    "last_usable": "2026-12-21T03:55:10+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-21T03:01:53+00:00",
+    "last_usable": "2026-12-21T03:55:10+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-21T03:01:53+00:00",
+    "last_usable": "2026-12-21T03:55:10+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 7,
-    "last_usable": "2026-12-21T03:01:53+00:00",
+    "last_usable": "2026-12-21T03:55:10+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-21T03:01:53+00:00",
+    "last_usable": "2026-12-21T03:55:10+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-21T03:01:53+00:00",
+    "last_usable": "2026-12-21T03:55:10+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-21T03:01:53+00:00",
+    "last_usable": "2026-12-21T03:55:10+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-21T03:01:53+00:00",
+    "last_usable": "2026-12-21T03:55:10+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-21T03:01:53+00:00",
+    "last_usable": "2026-12-21T03:55:10+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-21T03:01:53+00:00",
+    "last_usable": "2026-12-21T03:55:10+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-21T03:01:53+00:00",
+    "last_usable": "2026-12-21T03:55:10+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 21,
-    "last_usable": "2026-12-21T03:01:53+00:00",
+    "last_usable": "2026-12-21T03:55:10+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-21T03:01:53+00:00",
+    "last_usable": "2026-12-21T03:55:10+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-21T03:01:53+00:00",
+    "last_usable": "2026-12-21T03:55:10+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-21T03:01:53+00:00",
+    "last_usable": "2026-12-21T03:55:10+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 235,
-    "last_usable": "2026-12-21T03:01:53+00:00",
+    "last_usable": "2026-12-21T03:55:10+00:00",
     "outcome": "complete"
    }
   },
   "started_at": "2026-11-25T12:52:05+00:00"
  },
  "initialized": true,
- "last_digest_day": "2026-12-20",
+ "last_digest_day": "2026-12-21",
  "past": {
   "devfolio:hackodisha-6a": {
    "category": "Online events",
@@ -28086,284 +28076,7 @@
    "url": "https://unstop.com/hackathons/code-club-online-assessment-for-first-year-students-mkssss-cummins-college-of-engineering-for-women-ccoew-pun-1852459"
   }
  },
- "queue": [
-  {
-   "category": "Online events",
-   "id": "fossunited:https://fossunited.org/c/college-of-engineering-vadakara/Doomsday-X-FOSS",
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "fossunited",
-   "title": "Doomsday X FOSS",
-   "url": "https://fossunited.org/c/college-of-engineering-vadakara/Doomsday-X-FOSS",
-   "when": "2026-12-20T00:00:00+05:30",
-   "when_label": "Sun 20 Dec",
-   "where": "Online"
-  },
-  {
-   "category": "Other events",
-   "id": "luma:evt-ta8UEIzKno2LCGj",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "eChai Startup Demo Day in Bengaluru : Koramangala Edition",
-   "url": "https://luma.com/va32ttxh",
-   "when": "2026-12-26T12:30:00+00:00",
-   "when_label": "Sat 26 Dec · 18:00 IST",
-   "where": "Founder Startup House Bangalore, Bengaluru"
-  },
-  {
-   "category": "Online events",
-   "id": "devpost:32430",
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2027-01-05T23:59:00+05:30",
-   "score": 10.0,
-   "source": "devpost",
-   "title": "AQX Sports Analytics Data Bowl 5.0",
-   "url": "https://aqxanalyticsfive.devpost.com/",
-   "when": "2026-12-20T00:00:00+05:30",
-   "when_label": "Sun 20 Dec",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "meetup:317524757",
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "Agentic AI Masterclass: Five Fixes for Enterprise AI",
-   "url": "https://www.meetup.com/aicommunity/events/317524757/",
-   "when": "2026-12-20T12:00:00+04:00",
-   "when_label": "Sun 20 Dec · 13:30 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "meetup:317480843",
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "Open-source AI contribution clinic: reproduce, review and improve",
-   "url": "https://www.meetup.com/aumos-bengaluru-ai-builders-open-source/events/317480843/",
-   "when": "2026-12-21T19:00:00+05:30",
-   "when_label": "Mon 21 Dec · 19:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Big-tech & networking",
-   "id": "meetup:315439158",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "Python Meetup",
-   "url": "https://www.meetup.com/bangpypers/events/315439158/",
-   "when": "2027-01-16T10:30:00+05:30",
-   "when_label": "Sat 16 Jan · 10:30 IST",
-   "where": "To Be Announced, Bangalore"
-  },
-  {
-   "category": "Online events",
-   "id": "meetup:317721101",
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "Learn Ethical Hacking",
-   "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317721101/",
-   "when": "2026-12-26T12:00:00+05:30",
-   "when_label": "Sat 26 Dec · 12:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Big-tech & networking",
-   "id": "luma:evt-9qSesFzvxYI8ZAF",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "AWS Bengaluru Frontier Circle - A Deeptech VC-Startup Mixer",
-   "url": "https://luma.com/k48qt98p",
-   "when": "2027-01-11T11:30:00+00:00",
-   "when_label": "Mon 11 Jan · 17:00 IST",
-   "where": "Bengaluru"
-  },
-  {
-   "category": "Online events",
-   "id": "devfolio:hack-mas",
-   "reasons": [
-    "hackathon, ₹88,000 prizes",
-    "team 2–3"
-   ],
-   "reg_deadline": "2026-12-29T03:30:00+00:00",
-   "score": 14.4,
-   "source": "devfolio",
-   "title": "hack-mas",
-   "url": "https://hack-mas.devfolio.co/",
-   "when": "2026-12-29T03:30:00+00:00",
-   "when_label": "Tue 29 Dec · 09:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Big-tech & networking",
-   "id": "meetup:317724752",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "SIS : Secret Identity Saturday, by HSRMEETUPS",
-   "url": "https://www.meetup.com/playhouseblr/events/317724752/",
-   "when": "2026-12-26T21:00:00+05:30",
-   "when_label": "Sat 26 Dec · 21:00 IST",
-   "where": "Manifest by TMN, Bengaluru"
-  },
-  {
-   "category": "Big-tech & networking",
-   "id": "luma:evt-9aYhJiCkNPHCbRv",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "Bangalore Compute & Energy Meetup",
-   "url": "https://luma.com/6kuc9a9w",
-   "when": "2027-01-23T11:30:00+00:00",
-   "when_label": "Sat 23 Jan · 17:00 IST",
-   "where": "Sector 6, Bengaluru"
-  },
-  {
-   "category": "Other events",
-   "id": "luma:evt-AdBLM14gFqTjWSN",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "Studio Session — Let's Build Together",
-   "url": "https://luma.com/rokhn9t0",
-   "when": "2026-12-22T11:30:00+00:00",
-   "when_label": "Tue 22 Dec · 17:00 IST",
-   "where": "REVA University, Bengaluru"
-  },
-  {
-   "category": "Online events",
-   "id": "devpost:30359",
-   "reasons": [
-    "hackathon, ₹29,480 prizes",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-30T23:59:00+05:30",
-   "score": 11.5,
-   "source": "devpost",
-   "title": "CrackleHacks",
-   "url": "https://cracklehacks.devpost.com/",
-   "when": "2026-12-20T00:00:00+05:30",
-   "when_label": "Sun 20 Dec",
-   "where": "Online"
-  },
-  {
-   "category": "Big-tech & networking",
-   "id": "luma:evt-diQrkQXluPnv4ol",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "Founders & Investors Xplore by CEDAT",
-   "url": "https://luma.com/dja0l68j",
-   "when": "2026-12-26T09:30:00+00:00",
-   "when_label": "Sat 26 Dec · 15:00 IST",
-   "where": "Kaarya Shared Workspaces, Bengaluru"
-  },
-  {
-   "category": "Online events",
-   "id": "devpost:32355",
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-27T23:59:00+05:30",
-   "score": 10.0,
-   "source": "devpost",
-   "title": "Global Mathematical Modeling & Innovation Challenge",
-   "url": "https://gil-math-modeling.devpost.com/",
-   "when": "2026-12-20T00:00:00+05:30",
-   "when_label": "Sun 20 Dec",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "devpost:32284",
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-27T23:59:00+05:30",
-   "score": 10.0,
-   "source": "devpost",
-   "title": "Global FinTech Innovation Challenge 2026",
-   "url": "https://global-fintech-2026.devpost.com/",
-   "when": "2026-12-20T00:00:00+05:30",
-   "when_label": "Sun 20 Dec",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "devpost:32435",
-   "reasons": [
-    "hackathon, ₹880 prizes",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-26T23:59:00+05:30",
-   "score": 10.0,
-   "source": "devpost",
-   "title": "CiV Advent Mini-CTF Week",
-   "url": "https://civ-advent-mini-ctf-week.devpost.com/",
-   "when": "2026-12-20T00:00:00+05:30",
-   "when_label": "Sun 20 Dec",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "meetup:317831817",
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "AWS Beyond The Basics – From AWS Fundamentals to Real-World Cloud Architecture",
-   "url": "https://www.meetup.com/aws-sbg-at-lalbhai-dalpatbhai-college-of-engineering/events/317831817/",
-   "when": "2026-12-21T09:00:00+05:30",
-   "when_label": "Mon 21 Dec · 09:00 IST",
-   "where": "Online"
-  }
- ],
+ "queue": [],
  "reminders": {},
  "sources": {
   "devevents": {
