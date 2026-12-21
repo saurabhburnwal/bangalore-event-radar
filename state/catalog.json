@@ -19162,6 +19162,94 @@
   {
    "archived": false,
    "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-27T07:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-21",
+   "food_drink": "",
+   "host": "eChai Ventures",
+   "id": "luma:evt-qqAHT75JEDkuGAt",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "eChai Ventures, eChai Ventures",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-27T05:30:00+00:00",
+   "summary": "Join us for eChai's Startup Open House in Bengaluru. An easy, informal gathering with founders and startup folks from across the city. Walk in, meet people building interesting things, and join the conversations. Whether you are starting up, scaling, or simply curious about the…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "eChai's Startup Open House in Bengaluru",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/l218pc0s",
+   "venue": "Founder Startup House Bangalore",
+   "where": "Founder Startup House Bangalore, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-03T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-21",
+   "food_drink": "",
+   "host": "Product Space",
+   "id": "unstop:1878413",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Product Space",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 150000,
+   "reasons": [
+    "₹1,50,000 prize pool",
+    "team 1–2"
+   ],
+   "reg_deadline": "2026-12-27T11:01:00+05:30",
+   "rounds": "Submission Checklist: To complete your submission, provide: Final analysis report or presentation. Participants must disclose the use of AI tools in their analysis or submission.",
+   "score": 117.5,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "This is a build-and-analysis-focused data analytics hackathon designed for students, aspiring analysts, data professionals, and problem-solvers who want to turn raw data into meaningful insights and actionable recommendations. Join the WhatsApp Group for All Hackathon Updates &…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "Data Analytics Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/data-analytics-hackathon-product-space-1878413",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-27T23:59:12+05:30",
@@ -21341,7 +21429,7 @@
   },
   {
    "archived": false,
-   "area": "Whitefield",
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2027-01-07T13:30:00+00:00",
@@ -21379,8 +21467,8 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/g5bu7n6l",
-   "venue": "WeWork Vista Earth Centre - Coworking & Office Space in Whitefield, Bangalore",
-   "where": "WeWork Vista Earth Centre - Coworking & Office Space in Whitefield, Bengaluru"
+   "venue": "EPIP Zone",
+   "where": "EPIP Zone, Bengaluru"
   },
   {
    "archived": false,
@@ -24202,6 +24290,50 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-02-07T10:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-21",
+   "food_drink": "",
+   "host": "Catalyst Crew Dev Community",
+   "id": "unstop:1877113",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Catalyst Crew Dev Community",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 2–4"
+   ],
+   "reg_deadline": "2027-01-29T00:00:00+05:30",
+   "rounds": "The Challenge AARAMBH follows a unique three-round structure: Round 1 – Idea Blueprint (Qualifier) Present your innovative idea through a structured PPT/PDF covering the problem statement, proposed solution, key features, technology stack and implementation plan. Round 2 – Mentorship & Feature Unlock Receive expert feedback on your idea and take on a surprise technical challenge! Each shortlisted team will receive a randomly assigned feature that must be integrated into its final project. Round ",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Imagine. Innovate. Build Beyond Limits. Organised by Catalyst Crew Dev Community Every great innovation begins with an idea. But can you turn that idea into a working solution when faced with an unexpected challenge? Welcome to AARAMBH, a national-level online hackathon…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "DIGEST",
+   "title": "आRAMBH",
+   "topics": [
+    "Climate & Health"
+   ],
+   "url": "https://unstop.com/hackathons/aarambh-catalyst-crew-dev-community-1877113",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2027-01-31T00:00:00+05:30",
@@ -25234,15 +25366,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-21T11:01:59+00:00",
+ "last_usable": "2026-12-21T11:32:02+00:00",
  "stats": {
-  "active_events": 264,
-  "avg_prize_inr": 412430,
-  "hackathons": 186,
+  "active_events": 266,
+  "avg_prize_inr": 409668,
+  "hackathons": 188,
   "office_visits": 4,
   "organizers": 188,
-  "total_events": 576,
-  "total_prize_inr": 38768463
+  "total_events": 579,
+  "total_prize_inr": 38918463
  },
  "usd_inr": 88,
  "version": 1

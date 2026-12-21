@@ -629,6 +629,13 @@
     "text": "You can't build an interesting company if you're not an interesting person.\nCreativity comes from new experiences, talking to different people and doing things that have nothing to do with your startup.\nWhen your life is narrow, your thinking is narrow.\nJoin Bengaluru's top founders and builders for a Side Quest.\nPlay some games, have fun and get to know each other beyond what we're building!\nOptional: Want to get matched ahead of time?\nClaim your staaake username on www.staaake.com, add what you’re looking for and offering, and start getting matched before the event.\nFounders and investors, join our lists used at events and major tech conferences worldwide:\nSkip endless coffee meetings and connect with multiple people at once.",
     "v": 1
    },
+   "evt-qqAHT75JEDkuGAt": {
+    "expires": 1797942378,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Join us for eChai's Startup Open House in Bengaluru.\nAn easy, informal gathering with founders and startup folks from across the city.\nWalk in, meet people building interesting things, and join the conversations.\nWhether you are starting up, scaling, or simply curious about the ecosystem, you will fit right in.\nCome say hello and share what you are working on.\nMore details: https://echai.ventures/events/echai-s-startup-open-house-in-bengaluru-dec-27-2026",
+    "v": 1
+   },
    "evt-rG5NU4GNxGQswnd": {
     "expires": 1797877302,
     "ppi": false,
@@ -669,13 +676,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "NewSpace India (NSI) supported by Spaceport SARABHAI in collaboration with Genex Space is hosting the NewSpace Entrepreneurship Meetup in Bengaluru bringing together aspiring entrepreneurs, startup founders and experts from the Indian space industry.\nJoin us for an evening of expert insights, industry perspectives and networ king to explore emerging business opportunities and understand how to build and grow a venture in the space sector.\nGet an exclusive experience of Genex Space’s Space Experience Centre and explore the fascinating world of space through immersive, hands-on exhibits!\nAgenda:\n6:00 – 7:00 PM: In-formal networking & High Tea",
-    "v": 1
-   },
-   "evt-vvBtjDp5msg2or7": {
-    "expires": 1797854481,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Founders & Investors Xplore (FIX) by CEDAT, In partnership with Bengaluru Bioinnovation Center\nFIX is an exclusive event that brings together founders, investors, mentors, experts, enablers, operators, professionals & freelancers\nFIX also features a live startup pitch session, where selected founders will get the chance to present their startups directly to investors and enablers of the startup ecosystem\nFounders will get live feedback, valuable connections and potential funding opportunities for their startup.\nAlong with that, they can explore the startup ecosystems and communities through CEDAT for their startup journey",
     "v": 1
    },
    "evt-zvujscZuz6ZBWP0": {
@@ -1048,7 +1048,7 @@
    "1832179": {
     "rounds": "",
     "screen": false,
-    "u": "2026-12-21T13:05:47+05:30",
+    "u": "2026-12-21T16:57:38+05:30",
     "version": 1
    },
    "1832285": {
@@ -6626,7 +6626,7 @@
    "location": {
     "city": "Bengaluru",
     "mode": "offline",
-    "venue": "WeWork Vista Earth Centre - Coworking & Office Space in Whitefield, Bangalore"
+    "venue": "EPIP Zone"
    },
    "org": "Collinear AI, Shubham Vashist, Harsh Butani",
    "perks": "",
@@ -7456,7 +7456,7 @@
     "mode": "offline",
     "venue": "1st Block Koramangala"
    },
-   "missing_checked": "2026-12-21T05:31:44.848344+00:00",
+   "missing_checked": "2026-12-21T11:32:02.012030+00:00",
    "org": "Tech Coach Circle, Tech Coach Circle, Vivek Ganesan, Kiran Kashyap, Kamal Raj Sekar",
    "perks": "",
    "ppi": false,
@@ -8953,6 +8953,50 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/wa2okkun"
+  },
+  "luma:evt-qqAHT75JEDkuGAt": {
+   "alerted": false,
+   "category": "Other events",
+   "end": "2026-12-27T07:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-21",
+   "food_drink": "",
+   "host": "eChai Ventures",
+   "kind": "",
+   "last_seen": "2026-12-21",
+   "listing_ids": [
+    "luma:evt-qqAHT75JEDkuGAt"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Founder Startup House Bangalore"
+   },
+   "org": "eChai Ventures, eChai Ventures",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2026-12-27T05:30:00+00:00",
+   "summary": "Join us for eChai's Startup Open House in Bengaluru. An easy, informal gathering with founders and startup folks from across the city. Walk in, meet people building interesting things, and join the conversations. Whether you are starting up, scaling, or simply curious about the…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "eChai's Startup Open House in Bengaluru",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/l218pc0s"
   },
   "luma:evt-rOPE68JkusrdQN9": {
    "alerted": false,
@@ -15904,7 +15948,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T05:31:44.848344+00:00",
+   "missing_checked": "2026-12-21T11:32:02.012030+00:00",
    "org": "PanIIT Alumni India",
    "perks": "2 complimentary passes for the PanIIT Odisha Summit 2027 for the winning team",
    "ppi": false,
@@ -16399,7 +16443,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T05:31:44.848344+00:00",
+   "missing_checked": "2026-12-21T11:32:02.012030+00:00",
    "org": "Anna University (AU), Chennai",
    "perks": "",
    "ppi": false,
@@ -17130,7 +17174,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T05:31:44.848344+00:00",
+   "missing_checked": "2026-12-21T11:32:02.012030+00:00",
    "org": "ScaleFox Media Private Limited",
    "perks": "",
    "ppi": false,
@@ -19097,7 +19141,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T05:31:44.848344+00:00",
+   "missing_checked": "2026-12-21T11:32:02.012030+00:00",
    "org": "Neta ji shuabsh university of technology",
    "perks": "",
    "ppi": false,
@@ -20714,6 +20758,104 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821"
+  },
+  "unstop:1877113": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-02-07T10:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-21",
+   "food_drink": "",
+   "host": "Catalyst Crew Dev Community",
+   "kind": "hackathon",
+   "last_seen": "2026-12-21",
+   "listing_ids": [
+    "unstop:1877113"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Catalyst Crew Dev Community",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team 2–4"
+   ],
+   "reg_deadline": "2027-01-29T00:00:00+05:30",
+   "rounds": "The Challenge AARAMBH follows a unique three-round structure: Round 1 – Idea Blueprint (Qualifier) Present your innovative idea through a structured PPT/PDF covering the problem statement, proposed solution, key features, technology stack and implementation plan. Round 2 – Mentorship & Feature Unlock Receive expert feedback on your idea and take on a surprise technical challenge! Each shortlisted team will receive a randomly assigned feature that must be integrated into its final project. Round ",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "Imagine. Innovate. Build Beyond Limits. Organised by Catalyst Crew Dev Community Every great innovation begins with an idea. But can you turn that idea into a working solution when faced with an unexpected challenge? Welcome to AARAMBH, a national-level online hackathon…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "DIGEST",
+   "title": "आRAMBH",
+   "topics": [
+    "Climate & Health"
+   ],
+   "url": "https://unstop.com/hackathons/aarambh-catalyst-crew-dev-community-1877113"
+  },
+  "unstop:1878413": {
+   "alerted": true,
+   "category": "Online events",
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1878413",
+     "value": "2026-12-27T05:31:00+00:00"
+    },
+    "listing": "unstop:1878413"
+   },
+   "end": "2027-01-03T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-21",
+   "food_drink": "",
+   "host": "Product Space",
+   "kind": "hackathon",
+   "last_seen": "2026-12-21",
+   "listing_ids": [
+    "unstop:1878413"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Product Space",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 150000,
+   "queued": false,
+   "reasons": [
+    "₹1,50,000 prize pool",
+    "team 1–2"
+   ],
+   "reg_deadline": "2026-12-27T11:01:00+05:30",
+   "rounds": "Submission Checklist: To complete your submission, provide: Final analysis report or presentation. Participants must disclose the use of AI tools in their analysis or submission.",
+   "score": 117.5,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "This is a build-and-analysis-focused data analytics hackathon designed for students, aspiring analysts, data professionals, and problem-solvers who want to turn raw data into meaningful insights and actionable recommendations. Join the WhatsApp Group for All Hackathon Updates &…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "Data Analytics Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/data-analytics-hackathon-product-space-1878413"
   }
  },
  "fps": {
@@ -20904,6 +21046,7 @@
   "cysinfo cyber security meetup|2027-01-16": "luma:evt-mOzUbrqClFWAdJU",
   "data analytics engineering case study business problems to signals|2026-12-19": "meetup:317670503",
   "data analytics engineering case study business problems to signals|2026-12-26": "meetup:317670503",
+  "data analytics hackathon|2027-01-03": "unstop:1878413",
   "data blitz 2026|2027-01-11": "unstop:1865172",
   "data rl meetup|2026-12-20": "luma:evt-dsXRhP74k7wi4kj",
   "deep tech fridays by java capital|2026-12-18": "luma:evt-10pJiChS6fyS0sZ",
@@ -20920,6 +21063,7 @@
   "ebhigna 2k27 bug2gold|2026-12-25": "unstop:1856112",
   "ebhigna 2k27 bug2gold|2027-01-08": "unstop:1856112",
   "echai s startup open house|2026-12-20": "luma:evt-7wiSAXAheAv9LAD",
+  "echai s startup open house|2026-12-27": "luma:evt-qqAHT75JEDkuGAt",
   "echai startup demo day hsr edition|2026-12-26": "luma:evt-dr41vTg1VtF9lRR",
   "echai startup demo day koramangala edition|2026-12-26": "luma:evt-ta8UEIzKno2LCGj",
   "ekam ai build sprint chatbot accuracy challenge|2026-12-28": "unstop:1870094",
@@ -21126,6 +21270,7 @@
   "rabinjathon prime 1|2027-02-05": "unstop:1761846",
   "rabinjathon prime 1|2027-02-12": "unstop:1761846",
   "rack it up 2026 48 hour online hackathon by rack em|2026-12-20": "unstop:1777639",
+  "rambh|2027-02-07": "unstop:1877113",
   "react meetup 111|2027-01-30": "devevents:react-meetup-111-317858357",
   "reality check pitch your idea to 10 real people d2c edition|2027-01-09": "luma:evt-m5FQuTffDaTSU3h",
   "reality check pitch your idea to 10 real people|2027-01-02": "luma:evt-WNaCXtmZP2RjrCR",
@@ -21250,8 +21395,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-21T11:01:59+00:00",
-  "last_usable": "2026-12-21T11:01:59+00:00",
+  "last_attempt": "2026-12-21T11:32:02+00:00",
+  "last_usable": "2026-12-21T11:32:02+00:00",
   "polls": [
    "2026-12-13T18:17:40+00:00",
    "2026-12-13T23:15:19+00:00",
@@ -21497,87 +21642,88 @@
    "2026-12-21T09:31:26+00:00",
    "2026-12-21T10:01:42+00:00",
    "2026-12-21T10:31:36+00:00",
-   "2026-12-21T11:01:59+00:00"
+   "2026-12-21T11:01:59+00:00",
+   "2026-12-21T11:32:02+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-21T11:01:59+00:00",
+    "last_usable": "2026-12-21T11:32:02+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-21T11:01:59+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-21T11:01:59+00:00",
+    "last_usable": "2026-12-21T11:32:02+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-21T11:01:59+00:00",
+    "last_usable": "2026-12-21T11:32:02+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-21T11:01:59+00:00",
+    "last_usable": "2026-12-21T11:32:02+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-21T11:01:59+00:00",
+    "last_usable": "2026-12-21T11:32:02+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-21T11:01:59+00:00",
+    "last_usable": "2026-12-21T11:32:02+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-21T11:01:59+00:00",
+    "last_usable": "2026-12-21T11:32:02+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-21T11:01:59+00:00",
+    "last_usable": "2026-12-21T11:32:02+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-21T11:01:59+00:00",
+    "last_usable": "2026-12-21T11:32:02+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-21T11:01:59+00:00",
+    "last_usable": "2026-12-21T11:32:02+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 20,
-    "last_usable": "2026-12-21T11:01:59+00:00",
+    "events": 19,
+    "last_usable": "2026-12-21T11:32:02+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-21T11:01:59+00:00",
+    "last_usable": "2026-12-21T11:32:02+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-21T11:01:59+00:00",
+    "last_usable": "2026-12-21T11:32:02+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-21T11:01:59+00:00",
+    "last_usable": "2026-12-21T11:32:02+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 239,
-    "last_usable": "2026-12-21T11:01:59+00:00",
+    "events": 241,
+    "last_usable": "2026-12-21T11:32:02+00:00",
     "outcome": "complete"
    }
   },
@@ -28386,6 +28532,37 @@
    "when": "2026-12-24T13:00:00+00:00",
    "when_label": "Thu 24 Dec · 18:30 IST",
    "where": "XP Robotics, Bengaluru"
+  },
+  {
+   "category": "Other events",
+   "id": "luma:evt-qqAHT75JEDkuGAt",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "eChai's Startup Open House in Bengaluru",
+   "url": "https://luma.com/l218pc0s",
+   "when": "2026-12-27T05:30:00+00:00",
+   "when_label": "Sun 27 Dec · 11:00 IST",
+   "where": "Founder Startup House Bangalore, Bengaluru"
+  },
+  {
+   "category": "Online events",
+   "id": "unstop:1877113",
+   "reasons": [
+    "hackathon",
+    "team 2–4"
+   ],
+   "reg_deadline": "2027-01-29T00:00:00+05:30",
+   "score": 10.0,
+   "source": "unstop",
+   "title": "आRAMBH",
+   "url": "https://unstop.com/hackathons/aarambh-catalyst-crew-dev-community-1877113",
+   "when": "2027-02-07T10:00:00+05:30",
+   "when_label": "apply by Fri 29 Jan · 00:00 IST",
+   "where": "Online"
   }
  ],
  "reminders": {},
@@ -28395,7 +28572,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
