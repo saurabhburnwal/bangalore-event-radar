@@ -11126,7 +11126,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -25505,7 +25505,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-21T14:31:37+00:00",
+ "last_usable": "2026-12-21T15:01:51+00:00",
  "stats": {
   "active_events": 268,
   "avg_prize_inr": 424515,

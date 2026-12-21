@@ -412,6 +412,13 @@
     "text": "Let's take a break from our screens and spend a fun morning outdoors!\n🌿\nAs we get ready to welcome 2027, AWS User Group Bangalore and JS Lovers Bangalore invite you to a different kind of community meetup – The Builders' Day Out!\nWe'll create vision boards, play games, reflect on our goals, meet new people and enjoy some quality time together.\nNo laptops, no presentations, no formal tech talks – just creativity, conversations and good company!\nAgenda\n8:00 - 8:15 AM: Meet & Greet\n8:15 - 8:35 AM: Fun Icebreaker - Human Bingo\n8:35 - 9:20 AM: Create Your 2027 Vision Board\n9:20 - 9:35 AM: Short Break & Casual Conversations\nFeel free to bring a water bottle and a small snack for yourself or to share with fellow community members.",
     "v": 1
    },
+   "evt-SFM3IHpDJWs1jBt": {
+    "expires": 1797964270,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Bangalore to Bay\nA roundtable dinner on how founders building in India can crack the US market today.\nJoin Nitin Sharma, Rohini Chakravarthy and Rebhav Bharadwaj for an intimate evening with founders who want to win in the US.\nThe discussion will focus on what it actually takes today to find PMF, land US customers and build real traction in the American market.\nMeet the Panelists\nNitin Sharma, Founding Partner, Antler India\nWith over 15 years of cross-border venture investing and operating experience across the US and India, Nitin has invested in more than 100 startups from inception to pre-IPO.\nSeats at the roundtable dinner are limited, and we review every application.",
+    "v": 1
+   },
    "evt-SHH6UmrBQfslaWM": {
     "expires": 1797890755,
     "ppi": false,
@@ -550,13 +557,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "What a large language model is to text, the Mappls World Model is to the real world.\nMappls World is a realistic 3D World of the whole Earth: from space down to a single street, at any hour and in any weather, with navigation inside it that feels closer to a driving video game than a line on a map.\nEverything the app is built on (maps, search, routing, navigation, transit and the 3D World) is available to builders with one key, with SDKs for JavaScript, Kotlin and Swift.\nIt is a self-serve platform and you can get started free at https://developers.mappls.world\nJoin the Mappls team at our Indiranagar office, or online from anywhere, for a hands-on evening of building on it.\n30 seats at our Indiranagar office, Bengaluru.\n6:30 PM · Doors open: check-in, refreshments, Wi-Fi and Mappls World access on your laptop\n8:45 PM · Demos (2 minutes per team, in the room and online) and prizes\n9:10 PM · Food and networking in the office, until 9:30 PM",
-    "v": 1
-   },
-   "evt-m5FQuTffDaTSU3h": {
-    "expires": 1797916806,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Building a consumer brand?\nBefore you spend more on product, packaging or ads, put it in front of real buyers.\nThis time, Reality Check by AI Garage returns with a special D2C Edition for founders building products people can discover, compare, try and buy.\nBring your product, prototype, samples, packaging, landing page or early brand.\nSit across from real consumers.\nFind out:\nWhat catches their attention\nWhat they think your product is\nWho they think it is for\nWhat they compare it with\nWhat feels trustworthy — or doesn't\nWhat they think it should cost\nWhat would stop them from buying\nWhat would make them try it today\nVenue partners\nRefreshment partners",
     "v": 1
    },
    "evt-mOzUbrqClFWAdJU": {
@@ -909,7 +909,7 @@
    "1792152": {
     "rounds": "Round 1: Abstract Submission (online) → Round 2: The 24-Hour Sprint (in person)",
     "screen": true,
-    "u": "2026-12-07T14:33:47+05:30",
+    "u": "2026-12-21T20:04:20+05:30",
     "version": 1
    },
    "1794479": {
@@ -1336,6 +1336,12 @@
     "rounds": "Round 1 (online) → Round 2 (in person)",
     "screen": true,
     "u": "2026-12-21T18:17:18+05:30",
+    "version": 1
+   },
+   "1858769": {
+    "rounds": "Round 1: Online Project Screening (online) → Round 2: Grand Finale and Project Expo (in person)",
+    "screen": true,
+    "u": "2026-12-21T20:30:13+05:30",
     "version": 1
    },
    "1859645": {
@@ -9894,49 +9900,6 @@
    "title": "Software Architects Meetup (in-person) on 19-December-2026",
    "topics": [],
    "url": "https://www.meetup.com/softwarearchitectsbangalore/events/317478246/"
-  },
-  "meetup:317480824": {
-   "alerted": false,
-   "category": "Online events",
-   "end": null,
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-13",
-   "host": "AI for Everyone Bengaluru | Beginner to Expert · AumOS",
-   "kind": "",
-   "last_seen": "2026-12-14",
-   "listing_ids": [
-    "meetup:317480824"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-14T20:30:00+05:30",
-   "summary": "A live, interactive AumOS session, open to everyone. Level: engineering / security / operations. **What you will do:** Understand how a tool-using workflow can fail and define explicit boundaries, tests and operator evidence. **Prerequisites:** Basic APIs or software workflow…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Make an agent safer to operate: permissions, tests and traces",
-   "topics": [
-    "AI & Agents",
-    "Cybersecurity"
-   ],
-   "url": "https://www.meetup.com/aumos-bengaluru-ai-builders-open-source/events/317480824/"
   },
   "meetup:317480843": {
    "alerted": false,
@@ -21246,8 +21209,6 @@
   "learn ethical hacking|2026-12-26": "meetup:317721101",
   "lighthouse hackathon|2027-01-10": "unstop:1809486",
   "mackathons primus 2026 70 000 prize pool hackathon|2026-12-30": "unstop:1867112",
-  "make agent safer to operate permissions tests traces|2026-12-13": "meetup:317480824",
-  "make agent safer to operate permissions tests traces|2026-12-14": "meetup:317480824",
   "makeathon 9 0|2027-01-30": "devfolio:makeathon-9",
   "mappls world builder night build real world apps games experiences solutions|2026-12-22": "luma:evt-kqwrLObM9sLaC8q",
   "marketing mixer|2027-02-13": "luma:evt-A0hZTyGrgrVNZfy",
@@ -21446,8 +21407,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-21T14:31:37+00:00",
-  "last_usable": "2026-12-21T14:31:37+00:00",
+  "last_attempt": "2026-12-21T15:01:51+00:00",
+  "last_usable": "2026-12-21T15:01:51+00:00",
   "polls": [
    "2026-12-13T18:17:40+00:00",
    "2026-12-13T23:15:19+00:00",
@@ -21700,87 +21661,88 @@
    "2026-12-21T13:01:47+00:00",
    "2026-12-21T13:31:38+00:00",
    "2026-12-21T14:01:51+00:00",
-   "2026-12-21T14:31:37+00:00"
+   "2026-12-21T14:31:37+00:00",
+   "2026-12-21T15:01:51+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-21T14:31:37+00:00",
+    "last_usable": "2026-12-21T15:01:51+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-21T14:31:37+00:00",
+    "last_usable": "2026-12-21T15:01:51+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-21T14:31:37+00:00",
+    "last_usable": "2026-12-21T15:01:51+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-21T14:31:37+00:00",
+    "last_usable": "2026-12-21T15:01:51+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-21T14:31:37+00:00",
+    "last_usable": "2026-12-21T15:01:51+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-21T14:31:37+00:00",
+    "last_usable": "2026-12-21T15:01:51+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-21T14:31:37+00:00",
+    "last_usable": "2026-12-21T15:01:51+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-21T14:31:37+00:00",
+    "last_usable": "2026-12-21T15:01:51+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-21T14:31:37+00:00",
+    "last_usable": "2026-12-21T15:01:51+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-21T14:31:37+00:00",
+    "last_usable": "2026-12-21T15:01:51+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 56,
-    "last_usable": "2026-12-21T14:31:37+00:00",
+    "last_usable": "2026-12-21T15:01:51+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 21,
-    "last_usable": "2026-12-21T14:31:37+00:00",
+    "last_usable": "2026-12-21T15:01:51+00:00",
     "outcome": "complete"
    },
    "mlh": {
-    "events": 4,
-    "last_usable": "2026-12-21T14:31:37+00:00",
+    "events": 5,
+    "last_usable": "2026-12-21T15:01:51+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-21T14:31:37+00:00",
+    "last_usable": "2026-12-21T15:01:51+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-21T14:31:37+00:00",
+    "last_usable": "2026-12-21T15:01:51+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 248,
-    "last_usable": "2026-12-21T14:31:37+00:00",
+    "events": 249,
+    "last_usable": "2026-12-21T15:01:51+00:00",
     "outcome": "complete"
    }
   },
@@ -26609,6 +26571,44 @@
     "Design & Product"
    ],
    "url": "https://www.meetup.com/data-ai-forum/events/317450486/"
+  },
+  "meetup:317480824": {
+   "category": "Online events",
+   "end": null,
+   "first_seen": "2026-12-13",
+   "host": "AI for Everyone Bengaluru | Beginner to Expert · AumOS",
+   "kind": "",
+   "last_seen": "2026-12-14",
+   "listing_ids": [
+    "meetup:317480824"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-14T20:30:00+05:30",
+   "summary": "A live, interactive AumOS session, open to everyone. Level: engineering / security / operations. **What you will do:** Understand how a tool-using workflow can fail and define explicit boundaries, tests and operator evidence. **Prerequisites:** Basic APIs or software workflow…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Make an agent safer to operate: permissions, tests and traces",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity"
+   ],
+   "url": "https://www.meetup.com/aumos-bengaluru-ai-builders-open-source/events/317480824/"
   },
   "meetup:317510480": {
    "category": "Big-tech & networking",
