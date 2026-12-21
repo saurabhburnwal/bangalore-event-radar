@@ -644,7 +644,7 @@
     "v": 1
    },
    "evt-ta8UEIzKno2LCGj": {
-    "expires": 1797840294,
+    "expires": 1797939622,
     "ppi": false,
     "prize_inr": 0,
     "text": "Where founders show what they're building.\nThere are two eChai Startup Demo Days in Bengaluru on Saturday, 26 December, both from 6 pm to 8 pm: one at Founder Startup House Koramangala and one at Urban Vault 477 HSR Layout.\nEach has its own registration, so pick the venue that suits you.\neChai Startup Demo Days happen every month, bringing together early-stage founders who are actively building.\nWe usually start with quick introductions so everyone knows who's around.\nAfter that, a few selected founders come up, one at a time, to walk everyone through what they're building, with their website or live product open on the screen.\nVenue: Founder Startup House Koramangala, No.384, 1st A Main Rd, 7th Block, Koramangala, Bengaluru, Karnataka 560095",
@@ -712,7 +712,7 @@
    "1759192": {
     "rounds": "Submission through Unstop (online) → Screening round (online) → Offline Round (in person)",
     "screen": true,
-    "u": "2026-12-21T13:19:50+05:30",
+    "u": "2026-12-21T13:39:12+05:30",
     "version": 1
    },
    "1760483": {
@@ -1300,7 +1300,7 @@
    "1856859": {
     "rounds": "Idea/PPT Submission (online) → Idea Evaluation & Shortlisting (online) → Online Presentation (online) → Grand Finale (in person)",
     "screen": true,
-    "u": "2026-12-21T12:52:07+05:30",
+    "u": "2026-12-21T13:46:54+05:30",
     "version": 1
    },
    "1856976": {
@@ -8618,7 +8618,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (3 spots left)"
+    "filling fast (1 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -21248,8 +21248,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-21T08:01:44+00:00",
-  "last_usable": "2026-12-21T08:01:44+00:00",
+  "last_attempt": "2026-12-21T08:31:30+00:00",
+  "last_usable": "2026-12-21T08:31:30+00:00",
   "polls": [
    "2026-12-13T18:17:40+00:00",
    "2026-12-13T23:15:19+00:00",
@@ -21489,87 +21489,88 @@
    "2026-12-21T06:31:46+00:00",
    "2026-12-21T07:01:46+00:00",
    "2026-12-21T07:31:34+00:00",
-   "2026-12-21T08:01:44+00:00"
+   "2026-12-21T08:01:44+00:00",
+   "2026-12-21T08:31:30+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-21T08:01:44+00:00",
+    "last_usable": "2026-12-21T08:31:30+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-21T08:01:44+00:00",
+    "last_usable": "2026-12-21T08:31:30+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-21T08:01:44+00:00",
+    "last_usable": "2026-12-21T08:31:30+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 7,
-    "last_usable": "2026-12-21T08:01:44+00:00",
+    "last_usable": "2026-12-21T08:31:30+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-21T08:01:44+00:00",
+    "last_usable": "2026-12-21T08:31:30+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-21T08:01:44+00:00",
+    "last_usable": "2026-12-21T08:31:30+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-21T08:01:44+00:00",
+    "last_usable": "2026-12-21T08:31:30+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-21T08:01:44+00:00",
+    "last_usable": "2026-12-21T08:31:30+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-21T08:01:44+00:00",
+    "last_usable": "2026-12-21T08:31:30+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-21T08:01:44+00:00",
+    "last_usable": "2026-12-21T08:31:30+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-21T08:01:44+00:00",
+    "last_usable": "2026-12-21T08:31:30+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-21T08:01:44+00:00",
+    "last_usable": "2026-12-21T08:31:30+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-21T08:01:44+00:00",
+    "last_usable": "2026-12-21T08:31:30+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-21T08:01:44+00:00",
+    "last_usable": "2026-12-21T08:31:30+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-21T08:01:44+00:00",
+    "last_usable": "2026-12-21T08:31:30+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 239,
-    "last_usable": "2026-12-21T08:01:44+00:00",
+    "last_usable": "2026-12-21T08:31:30+00:00",
     "outcome": "complete"
    }
   },
