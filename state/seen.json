@@ -322,7 +322,7 @@
     "v": 1
    },
    "evt-AQCAaP3FSVGjUGI": {
-    "expires": 1797866587,
+    "expires": 1797960185,
     "ppi": false,
     "prize_inr": 0,
     "text": "Welcome to the Namma Bengaluru Startups Meetup a place where you feel at home with like-minded people.\nWhether you are starting your journey, running a business or just exploring ideas, you will find support, inspiration and real conversations here.\nEngage with industry leaders, gain insights from seasoned entrepreneurs and explore opportunities to collaborate with like-minded individuals.\nThis meetup provides a unique chance to learn from the experiences of others, share your challenges and discover innovative solutions to accelerate your journey.\nThis meetup is about more than business it’s about building real connections that last.",
@@ -497,7 +497,7 @@
     "v": 1
    },
    "evt-fEdSIIgQNy6fqWB": {
-    "expires": 1797866070,
+    "expires": 1797961471,
     "ppi": false,
     "prize_inr": 0,
     "text": "POSTPONED: The December 14 session is not going ahead.\nThe new date, time and room will be announced once confirmed.\nThe problem stays secret until the live reveal.\nOnce the clock starts, you’ll have 60 minutes to code and test your solution.\nJoin the OpenAI Student Collective and Hack Club for ByteBound, a hands-on AI and coding event for students.\nWhat to expect\nExplore OpenAI tools through practical coding examples.\nFind out what you’ll be building when the hosts reveal the theme and explain the rules.\nAsk questions before the timer starts.\nPut your ideas to the test in a 60-minute coding challenge.",
@@ -637,7 +637,7 @@
     "v": 1
    },
    "evt-rsOQeRrphEuqaPf": {
-    "expires": 1797866128,
+    "expires": 1797959726,
     "ppi": false,
     "prize_inr": 0,
     "text": "SAGE cordially invites you to the Awards Ceremony of the SAGE RF, Microwave & Wireless Student Design Competition 2026.\nChief Guest: Ramu Srinivasaiah, Co-Founder and CEO, Lekha Wireless Solutions.\nFollowed by Lunch.\nChief Guest: Ramu Srinivasaiah, Co-Founder and CEO, Lekha Wireless Solutions, Pvt.\nLtd., Bangalore\nContact:\nMs.\nNeha A Kantikar: +91 90087 73252\nMr.\nVisvajit Ganesh: +91 90034 42081",
@@ -13013,7 +13013,7 @@
    "filling_alerted": false,
    "first_seen": "2026-11-11",
    "last_seen": "2026-11-22",
-   "missing_checked": "2026-12-21T09:31:26.006720+00:00",
+   "missing_checked": "2026-12-21T15:31:40.094149+00:00",
    "queued": true,
    "reg_deadline": "2026-11-22T23:59:40+05:30",
    "source": "unstop",
@@ -13035,7 +13035,7 @@
     "mode": "hybrid",
     "venue": "Shiv Nadar University, Chennai"
    },
-   "missing_checked": "2026-12-21T09:31:26.006720+00:00",
+   "missing_checked": "2026-12-21T15:31:40.094149+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T23:59:00+05:30",
    "source": "unstop",
@@ -19916,7 +19916,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T09:31:26.006720+00:00",
+   "missing_checked": "2026-12-21T15:31:40.094149+00:00",
    "org": "Dr.Virendra Swarup Institute of Computer Studies",
    "perks": "",
    "ppi": false,
@@ -21407,8 +21407,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-21T15:11:27+00:00",
-  "last_usable": "2026-12-21T15:11:27+00:00",
+  "last_attempt": "2026-12-21T15:31:40+00:00",
+  "last_usable": "2026-12-21T15:31:40+00:00",
   "polls": [
    "2026-12-13T18:17:40+00:00",
    "2026-12-13T23:15:19+00:00",
@@ -21663,87 +21663,88 @@
    "2026-12-21T14:01:51+00:00",
    "2026-12-21T14:31:37+00:00",
    "2026-12-21T15:01:51+00:00",
-   "2026-12-21T15:11:27+00:00"
+   "2026-12-21T15:11:27+00:00",
+   "2026-12-21T15:31:40+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-21T15:11:27+00:00",
+    "last_usable": "2026-12-21T15:31:40+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-21T15:11:27+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-21T15:11:27+00:00",
+    "last_usable": "2026-12-21T15:31:40+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-21T15:11:27+00:00",
+    "last_usable": "2026-12-21T15:31:40+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-21T15:11:27+00:00",
+    "last_usable": "2026-12-21T15:31:40+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-21T15:11:27+00:00",
+    "last_usable": "2026-12-21T15:31:40+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-21T15:11:27+00:00",
+    "last_usable": "2026-12-21T15:31:40+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-21T15:11:27+00:00",
+    "last_usable": "2026-12-21T15:31:40+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-21T15:11:27+00:00",
+    "last_usable": "2026-12-21T15:31:40+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-21T15:11:27+00:00",
+    "last_usable": "2026-12-21T15:31:40+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 56,
-    "last_usable": "2026-12-21T15:11:27+00:00",
+    "last_usable": "2026-12-21T15:31:40+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 21,
-    "last_usable": "2026-12-21T15:11:27+00:00",
+    "last_usable": "2026-12-21T15:31:40+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 5,
-    "last_usable": "2026-12-21T15:11:27+00:00",
+    "last_usable": "2026-12-21T15:31:40+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-21T15:11:27+00:00",
+    "last_usable": "2026-12-21T15:31:40+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-21T15:11:27+00:00",
+    "last_usable": "2026-12-21T15:31:40+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 249,
-    "last_usable": "2026-12-21T15:11:27+00:00",
+    "last_usable": "2026-12-21T15:31:40+00:00",
     "outcome": "complete"
    }
   },
@@ -28774,7 +28775,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
