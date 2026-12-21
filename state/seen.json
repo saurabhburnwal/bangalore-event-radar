@@ -1139,7 +1139,7 @@
    "1842005": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-15T15:31:15+05:30",
+    "u": "2026-12-21T11:45:22+05:30",
     "version": 1
    },
    "1842145": {
@@ -4446,6 +4446,49 @@
     "AI & Agents"
    ],
    "url": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/"
+  },
+  "hackerearth:forge-2027": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-02-14T18:29:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-21",
+   "food_drink": "",
+   "host": "",
+   "kind": "hackathon",
+   "last_seen": "2026-12-21",
+   "listing_ids": [
+    "hackerearth:forge-2027"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2027-02-14T18:29:00+00:00",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "hackerearth",
+   "start": "2026-12-16T12:30:00+00:00",
+   "summary": "Unlike conventional hackathons that focus primarily on building a working prototype, ..",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "FORGE 2027",
+   "topics": [],
+   "url": "https://www.hackerearth.com/challenges/hackathon/forge-2027/"
   },
   "hackerearth:forge-2027-2": {
    "alerted": false,
@@ -8427,7 +8470,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -10474,7 +10517,7 @@
    "food_drink": "",
    "host": "PlayHouse - Bengaluru",
    "kind": "",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-21",
    "listing_ids": [
     "meetup:317724752"
    ],
@@ -11094,6 +11137,53 @@
    "topics": [],
    "url": "https://www.meetup.com/indiamongodb/events/317822752/"
   },
+  "meetup:317827387": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-21",
+   "food_drink": "",
+   "host": "AWS SBG at Shri Ramswaroop Memorial College of Eng and Mgmt",
+   "kind": "",
+   "last_seen": "2026-12-21",
+   "listing_ids": [
+    "meetup:317827387"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-21T17:00:00+05:30",
+   "summary": "Curious about open-source software and want to discover how developers around the world collaborate to build the technologies we use every day? Join us for **Open Source 101**, an introductory online session organized by the **AWS Student Builder Group at SRMCEM, Lucknow**. ###…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Open Source 101",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
+    "Data & Analytics",
+    "Open Source"
+   ],
+   "url": "https://www.meetup.com/aws-sbg-at-shri-ramswaroop-memorial-college-of-eng-and-mgmt/events/317827387/"
+  },
   "meetup:317827946": {
    "alerted": false,
    "category": "Online events",
@@ -11284,7 +11374,7 @@
    },
    "end": "2026-12-24T12:00:00+00:00",
    "fee": "",
-   "filling": false,
+   "filling": true,
    "filling_alerted": true,
    "first_seen": "2026-12-18",
    "food_drink": "",
@@ -11306,19 +11396,18 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
+   "score": 105.0,
+   "sold_out": false,
    "source": "luma",
    "start": "2026-12-24T10:00:00+00:00",
    "summary": "**Curiosity Build: A LaserCube Build Jam** 📅 Thursday, 24 Dec 2026 ⏰ 3:30 PM – 5:30 PM 📍 Param Innovation, 4, Yuvapatha, 31st Cross Road, 16th Main, 4th Block, Jayanagar, Bengaluru 560011 🎟️ Free · Register: https://luma.com/zojyqlj3 There's a sealed box at Param Innovation.…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "Curiosity Build:A LaserCube Build Jam",
    "topics": [],
    "url": "https://luma.com/zojyqlj3"
@@ -18287,7 +18376,7 @@
     "solo only"
    ],
    "reg_deadline": "2027-01-03T00:00:00+05:30",
-   "rounds": "[ Join ] - https://chat.whatsapp.com/Dt87L7lU5SOBSfKDKuNS8s Key Details Registration: 13 December 2026 – 3 January 2027 Hackathon Date: Sunday, 3 January 2027 (results, and certificates on the same day) Mode: Online- totally free hackathon Participation: Individual only Format: Problem statement-based, 1 rounds Tech Stack: Open to all Pre-built projects: Not allowed Rounds Round 1: Build Your Project Problem statements are released on the day of the event. Round 2: Evaluation & Results Judges ev",
+   "rounds": "[ Join ] - https://chat.whatsapp.com/KydkCHznUHx1xHuiwPjzGf Key Details Registration: 13 December 2026 – 3 January 2027 Hackathon Date: Sunday, 3 January 2027 Mode: Online- totally free hackathon Participation: Individual only Format: Problem statement-based, 1 rounds Tech Stack: Open to all Pre-built projects: Not allowed Rounds Round 1: Build Your Project Problem statements are released on the day of the event. Round 2: Evaluation & Results Judges evaluate all submissions on innovation, techni",
    "score": 110.7,
    "sold_out": false,
    "source": "unstop",
@@ -20700,6 +20789,7 @@
   "flutter hackathon 2 0|2026-12-20": "meetup:317646252",
   "forge 2027 dec|2026-12-14": "hackerearth:forge-2027-2",
   "forge 2027|2026-12-14": "hackerearth:forge-2027-2",
+  "forge 2027|2026-12-16": "hackerearth:forge-2027",
   "forgehacks december 2026|2026-12-20": "devpost:32319",
   "forge|2027-01-12": "unstop:1787722",
   "founder s meetup|2026-12-19": "luma:evt-gFAaW5kAMXhtQo8",
@@ -20844,6 +20934,7 @@
   "ofed agent engineering hackathon 2027 data evals optimisation build measure ai agents|2027-01-27": "unstop:1840412",
   "ooty hacks|2026-12-17": "unstop:1768100",
   "open agentic web challenge|2026-11-11": "devpost:32026",
+  "open source 101|2026-12-21": "meetup:317827387",
   "open source ai contribution clinic reproduce review improve|2026-12-20": "meetup:317480843",
   "open source ai contribution clinic reproduce review improve|2026-12-21": "meetup:317480843",
   "open source code camp 2 0 open source coding competition|2027-01-11": "unstop:1860594",
@@ -21005,8 +21096,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-21T06:01:41+00:00",
-  "last_usable": "2026-12-21T06:01:41+00:00",
+  "last_attempt": "2026-12-21T06:31:46+00:00",
+  "last_usable": "2026-12-21T06:31:46+00:00",
   "polls": [
    "2026-12-13T07:47:57+00:00",
    "2026-12-13T18:17:40+00:00",
@@ -21243,87 +21334,88 @@
    "2026-12-21T05:01:44+00:00",
    "2026-12-21T05:31:44+00:00",
    "2026-12-21T05:35:20+00:00",
-   "2026-12-21T06:01:41+00:00"
+   "2026-12-21T06:01:41+00:00",
+   "2026-12-21T06:31:46+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-21T06:01:41+00:00",
+    "last_usable": "2026-12-21T06:31:46+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-21T06:01:41+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-21T06:01:41+00:00",
+    "last_usable": "2026-12-21T06:31:46+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 7,
-    "last_usable": "2026-12-21T06:01:41+00:00",
+    "last_usable": "2026-12-21T06:31:46+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-21T06:01:41+00:00",
+    "last_usable": "2026-12-21T06:31:46+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-21T06:01:41+00:00",
+    "last_usable": "2026-12-21T06:31:46+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-21T06:01:41+00:00",
+    "last_usable": "2026-12-21T06:31:46+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-21T06:01:41+00:00",
+    "last_usable": "2026-12-21T06:31:46+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-21T06:01:41+00:00",
+    "last_usable": "2026-12-21T06:31:46+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-21T06:01:41+00:00",
+    "last_usable": "2026-12-21T06:31:46+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-21T06:01:41+00:00",
+    "last_usable": "2026-12-21T06:31:46+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 21,
-    "last_usable": "2026-12-21T06:01:41+00:00",
+    "events": 20,
+    "last_usable": "2026-12-21T06:31:46+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-21T06:01:41+00:00",
+    "last_usable": "2026-12-21T06:31:46+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-21T06:01:41+00:00",
+    "last_usable": "2026-12-21T06:31:46+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-21T06:01:41+00:00",
+    "last_usable": "2026-12-21T06:31:46+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 238,
-    "last_usable": "2026-12-21T06:01:41+00:00",
+    "events": 237,
+    "last_usable": "2026-12-21T06:31:46+00:00",
     "outcome": "complete"
    }
   },
@@ -28071,7 +28163,39 @@
    "url": "https://unstop.com/hackathons/code-club-online-assessment-for-first-year-students-mkssss-cummins-college-of-engineering-for-women-ccoew-pun-1852459"
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "category": "Online events",
+   "id": "hackerearth:forge-2027",
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2027-02-14T18:29:00+00:00",
+   "score": 10.0,
+   "source": "hackerearth",
+   "title": "FORGE 2027",
+   "url": "https://www.hackerearth.com/challenges/hackathon/forge-2027/",
+   "when": "2026-12-16T12:30:00+00:00",
+   "when_label": "Wed 16 Dec · 18:00 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317827387",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "Open Source 101",
+   "url": "https://www.meetup.com/aws-sbg-at-shri-ramswaroop-memorial-college-of-eng-and-mgmt/events/317827387/",
+   "when": "2026-12-21T17:00:00+05:30",
+   "when_label": "Mon 21 Dec · 17:00 IST",
+   "where": "Online"
+  }
+ ],
  "reminders": {},
  "sources": {
   "devevents": {
@@ -28079,7 +28203,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
