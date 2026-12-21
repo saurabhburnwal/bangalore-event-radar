@@ -837,7 +837,7 @@
    "1770707": {
     "rounds": "Round 1 - PPT Submission (online) → Offline Grand Finale (in person)",
     "screen": true,
-    "u": "2026-11-28T09:26:34+05:30",
+    "u": "2026-12-21T22:06:41+05:30",
     "version": 1
    },
    "1771949": {
@@ -1371,7 +1371,7 @@
    "1863433": {
     "rounds": "PPT + Project Submission Round (online) → Grand Finale – The Ultimate Showdown (in person)",
     "screen": true,
-    "u": "2026-12-15T00:45:39+05:30",
+    "u": "2026-12-21T22:10:30+05:30",
     "version": 1
    },
    "1864049": {
@@ -1483,9 +1483,9 @@
     "version": 1
    },
    "1874969": {
-    "rounds": "Online Screening (internal participants only) (online) → Offline Coding Contest (in person) → Knockout Stage (in person) → Grand Finale (in person)",
+    "rounds": "Online Screening (online) → Offline Coding Contest (in person) → Knockout Stage (in person) → Grand Finale (in person)",
     "screen": true,
-    "u": "2026-12-21T12:29:30+05:30",
+    "u": "2026-12-21T22:21:37+05:30",
     "version": 1
    },
    "1875729": {
@@ -12801,34 +12801,6 @@
    "title": "Goa Buildathon 27",
    "url": "https://unstop.com/hackathons/goa-buildathon-27-goa-buildathon-1789849"
   },
-  "unstop:1792826": {
-   "alerted": true,
-   "correction_baseline": {
-    "deadline": {
-     "listing": "unstop:1792826",
-     "value": "2026-12-02T13:00:00+00:00"
-    },
-    "listing": "unstop:1792826"
-   },
-   "end": "2026-12-14T22:08:33+05:30",
-   "filling_alerted": false,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-02",
-   "listing_ids": [
-    "unstop:1792826"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "queued": false,
-   "reg_deadline": "2026-12-02T18:30:00+05:30",
-   "source": "unstop",
-   "start": null,
-   "title": "CodeCrafters India 2026 - National Hackathon",
-   "url": "https://unstop.com/hackathons/codecrafters-india-2026-national-hackathon-hackwithpune-1792826"
-  },
   "unstop:1794479": {
    "alerted": true,
    "category": "Hackathons",
@@ -21042,7 +21014,6 @@
   "codeatscale national hackathon|2027-01-07": "unstop:1830705",
   "codeatscale national hackathon|2027-01-08": "unstop:1830705",
   "codebuild 2 0|2027-01-16": "unstop:1772164",
-  "codecrafters india 2026 national hackathon|2026-12-14": "unstop:1792826",
   "codedreamer hackathon|2027-01-20": "unstop:1872189",
   "codeelitepune hack pune|2026-12-17": "unstop:1794522",
   "codeencoders india 2026 national hackathon|2026-12-09": "unstop:1823739",
@@ -21454,8 +21425,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-21T16:31:37+00:00",
-  "last_usable": "2026-12-21T16:31:37+00:00",
+  "last_attempt": "2026-12-21T17:01:51+00:00",
+  "last_usable": "2026-12-21T17:01:51+00:00",
   "polls": [
    "2026-12-13T18:17:40+00:00",
    "2026-12-13T23:15:19+00:00",
@@ -21713,87 +21684,88 @@
    "2026-12-21T15:11:27+00:00",
    "2026-12-21T15:31:40+00:00",
    "2026-12-21T16:01:54+00:00",
-   "2026-12-21T16:31:37+00:00"
+   "2026-12-21T16:31:37+00:00",
+   "2026-12-21T17:01:51+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-21T16:31:37+00:00",
+    "last_usable": "2026-12-21T17:01:51+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-21T16:31:37+00:00",
+    "last_usable": "2026-12-21T17:01:51+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-21T16:31:37+00:00",
+    "last_usable": "2026-12-21T17:01:51+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-21T16:31:37+00:00",
+    "last_usable": "2026-12-21T17:01:51+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-21T16:31:37+00:00",
+    "last_usable": "2026-12-21T17:01:51+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-21T16:31:37+00:00",
+    "last_usable": "2026-12-21T17:01:51+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-21T16:31:37+00:00",
+    "last_usable": "2026-12-21T17:01:51+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-21T16:31:37+00:00",
+    "last_usable": "2026-12-21T17:01:51+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-21T16:31:37+00:00",
+    "last_usable": "2026-12-21T17:01:51+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-21T16:31:37+00:00",
+    "last_usable": "2026-12-21T17:01:51+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 56,
-    "last_usable": "2026-12-21T16:31:37+00:00",
+    "last_usable": "2026-12-21T17:01:51+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 21,
-    "last_usable": "2026-12-21T16:31:37+00:00",
+    "last_usable": "2026-12-21T17:01:51+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 5,
-    "last_usable": "2026-12-21T16:31:37+00:00",
+    "last_usable": "2026-12-21T17:01:51+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-21T16:31:37+00:00",
+    "last_usable": "2026-12-21T17:01:51+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-21T16:31:37+00:00",
+    "last_usable": "2026-12-21T17:01:51+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 250,
-    "last_usable": "2026-12-21T16:31:37+00:00",
+    "last_usable": "2026-12-21T17:01:51+00:00",
     "outcome": "complete"
    }
   },
@@ -27661,6 +27633,24 @@
    "start": null,
    "title": "SupeRR Selector Season 2: Help Shape Rajasthan Royals' IPL 2027 Auction Strategy",
    "url": "https://unstop.com/hackathons/crp-superr-selector-season-2-help-shape-rajasthan-royals-ipl-2027-auction-strategy-rajasthan-royals-1792758"
+  },
+  "unstop:1792826": {
+   "end": "2026-12-14T22:08:33+05:30",
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-12-02",
+   "listing_ids": [
+    "unstop:1792826"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "reg_deadline": "2026-12-02T18:30:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "CodeCrafters India 2026 - National Hackathon",
+   "url": "https://unstop.com/hackathons/codecrafters-india-2026-national-hackathon-hackwithpune-1792826"
   },
   "unstop:1793341": {
    "end": "2026-12-06T23:59:00+05:30",
