@@ -1312,8 +1312,8 @@
    },
    "1857150": {
     "rounds": "Hardware Domain Presentation Screening (online)",
-    "screen": false,
-    "u": "2026-12-21T11:00:59+05:30",
+    "screen": true,
+    "u": "2026-12-21T11:01:52+05:30",
     "version": 1
    },
    "1858130": {
@@ -8421,7 +8421,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (11 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -18520,7 +18520,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-20T23:31:28.936599+00:00",
+   "missing_checked": "2026-12-21T05:35:20.113293+00:00",
    "org": "Shree Venkateshwara Hi-Tech Engineering College",
    "perks": "Winner Certificate",
    "ppi": false,
@@ -20999,8 +20999,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-21T05:31:44+00:00",
-  "last_usable": "2026-12-21T05:31:44+00:00",
+  "last_attempt": "2026-12-21T05:35:20+00:00",
+  "last_usable": "2026-12-21T05:35:20+00:00",
   "polls": [
    "2026-12-13T07:47:57+00:00",
    "2026-12-13T18:17:40+00:00",
@@ -21235,87 +21235,88 @@
    "2026-12-21T04:01:42+00:00",
    "2026-12-21T04:31:23+00:00",
    "2026-12-21T05:01:44+00:00",
-   "2026-12-21T05:31:44+00:00"
+   "2026-12-21T05:31:44+00:00",
+   "2026-12-21T05:35:20+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-21T05:31:44+00:00",
+    "last_usable": "2026-12-21T05:35:20+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-21T05:01:44+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-21T05:35:20+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-21T05:31:44+00:00",
+    "last_usable": "2026-12-21T05:35:20+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 7,
-    "last_usable": "2026-12-21T05:31:44+00:00",
+    "last_usable": "2026-12-21T05:35:20+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-21T05:31:44+00:00",
+    "last_usable": "2026-12-21T05:35:20+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-21T05:31:44+00:00",
+    "last_usable": "2026-12-21T05:35:20+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-21T05:31:44+00:00",
+    "last_usable": "2026-12-21T05:35:20+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-21T05:31:44+00:00",
+    "last_usable": "2026-12-21T05:35:20+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-21T05:31:44+00:00",
+    "last_usable": "2026-12-21T05:35:20+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-21T05:31:44+00:00",
+    "last_usable": "2026-12-21T05:35:20+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-21T05:31:44+00:00",
+    "last_usable": "2026-12-21T05:35:20+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 21,
-    "last_usable": "2026-12-21T05:31:44+00:00",
+    "last_usable": "2026-12-21T05:35:20+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-21T05:31:44+00:00",
+    "last_usable": "2026-12-21T05:35:20+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-21T05:31:44+00:00",
+    "last_usable": "2026-12-21T05:35:20+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-21T05:31:44+00:00",
+    "last_usable": "2026-12-21T05:35:20+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 237,
-    "last_usable": "2026-12-21T05:31:44+00:00",
+    "last_usable": "2026-12-21T05:35:20+00:00",
     "outcome": "complete"
    }
   },
@@ -28071,8 +28072,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
