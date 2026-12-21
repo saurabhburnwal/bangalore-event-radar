@@ -10907,7 +10907,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -10992,7 +10992,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -25410,7 +25410,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-21T12:02:02+00:00",
+ "last_usable": "2026-12-21T12:31:35+00:00",
  "stats": {
   "active_events": 267,
   "avg_prize_inr": 424515,

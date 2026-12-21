@@ -476,7 +476,7 @@
     "v": 1
    },
    "evt-bhFvfuNNEjAamsp": {
-    "expires": 1797854878,
+    "expires": 1797962869,
     "ppi": false,
     "prize_inr": 0,
     "text": "Starting a new series for Startup Founders in HSR, which will happen every Saturday at 6 PM.\nConcept - We will approve 10-15 Startup founders, and everyone can sit in and discuss about their Goals, Problems and the help they are seeking.\nThe goal is to provide a space where they can connect with each other and help each other.\nNote\nWe will not repeat founders in this.\nOnce we do 5 editions, we will make a WhatsApp group and add everyone who joins.\nIf someone gets approved and doesn't turn up without informing 12 hours in advance, they will be banned forever.\nNo walk-ins or +1s will be entertained.",
@@ -979,6 +979,12 @@
     "u": "2026-12-17T21:00:02+05:30",
     "version": 1
    },
+   "1810554": {
+    "rounds": "Round 1: Build with AI (Online) (online) → Round 2: AI Code Comprehension Challenge (In-person) (in person) → Round 3: Agentic Engineering Challenge (In-person) (in person)",
+    "screen": true,
+    "u": "2026-12-18T21:43:55+05:30",
+    "version": 1
+   },
    "1814983": {
     "rounds": "TIME CYCLE (online)",
     "screen": false,
@@ -1367,6 +1373,12 @@
     "rounds": "Idea Submission Round (On Unstop) (online)",
     "screen": true,
     "u": "2026-12-19T20:58:57+05:30",
+    "version": 1
+   },
+   "1865420": {
+    "rounds": "Submission through Unstop (online) → Offline Round (Delhi NCR) (in person)",
+    "screen": true,
+    "u": "2026-12-21T17:35:45+05:30",
     "version": 1
    },
    "1865683": {
@@ -7425,48 +7437,6 @@
    ],
    "url": "https://luma.com/k7kwpwbb"
   },
-  "luma:evt-ZFKdcmDWYLfxOcw": {
-   "alerted": false,
-   "category": "Big-tech & networking",
-   "end": "2026-12-14T12:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-09",
-   "host": "Roohi Kazi",
-   "kind": "",
-   "last_seen": "2026-12-14",
-   "listing_ids": [
-    "luma:evt-ZFKdcmDWYLfxOcw"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Sector 6"
-   },
-   "org": "Roohi Kazi, Pranav Pawar, Riten Debnath",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-14T11:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Podcast with Riten: Founder of Fueler",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/g3cvlkgs"
-  },
   "luma:evt-aUFxHKTs9SmODiU": {
    "alerted": false,
    "end": "2027-01-31T13:30:00+00:00",
@@ -10237,49 +10207,6 @@
     "AI & Agents"
    ],
    "url": "https://www.meetup.com/geekyants-events-meetup-group/events/317574640/"
-  },
-  "meetup:317618283": {
-   "alerted": false,
-   "category": "Online events",
-   "end": null,
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-14",
-   "host": "Lead With Tech Meetup Group",
-   "kind": "",
-   "last_seen": "2026-12-14",
-   "listing_ids": [
-    "meetup:317618283"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "online tech event",
-    "swag"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-14T18:00:00+05:30",
-   "summary": "Development agents for code generation, review, and refactoring Testing agents that write and maintain test suites CI/CD agents that automate your deployment pipeline A project structure with best practices baked in from Day 1 **✅ What's included** * A 2 Hour 6 PM IST – 8:30 PM…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Hands-on Workshop: Agentic Development — Build with AI Agents",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://www.meetup.com/lead-with-tech-meetup-group/events/317618283/"
   },
   "meetup:317625551": {
    "alerted": false,
@@ -21216,7 +21143,6 @@
   "hacktron 2026|2027-02-06": "unstop:1860794",
   "hackwithus india 2026 national hackathon|2027-02-01": "unstop:1874736",
   "hackz 26|2027-01-30": "unstop:1776729",
-  "hands on workshop agentic development build ai agents|2026-12-14": "meetup:317618283",
   "hands on workshop on evaluating llm apps rag agents|2027-01-09": "meetup:317820228",
   "hirext dsa dangal 24 hour dsa hackathon 2027|2027-01-28": "unstop:1874279",
   "hirist techground|2026-12-19": "luma:evt-7B0GrEt5MRcrJgh",
@@ -21311,7 +21237,6 @@
   "pixels to prognosis|2027-01-04": "unstop:1781358",
   "platform engineering ai infrastructures|2026-12-19": "meetup:317302507",
   "platform engineering meet up january 9 real systems real engineers real lessons|2027-01-09": "hasgeek:rootconf/platform-engineering-meet-up-jan-9",
-  "podcast riten founder fueler|2026-12-14": "luma:evt-ZFKdcmDWYLfxOcw",
   "postponed bytebound ai mystery coding challenge|2026-12-15": "luma:evt-fEdSIIgQNy6fqWB",
   "postponed bytebound ai mystery coding challenge|2026-12-17": "luma:evt-fEdSIIgQNy6fqWB",
   "postponed bytebound ai mystery coding challenge|2027-01-11": "luma:evt-fEdSIIgQNy6fqWB",
@@ -21460,8 +21385,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-21T12:02:02+00:00",
-  "last_usable": "2026-12-21T12:02:02+00:00",
+  "last_attempt": "2026-12-21T12:31:35+00:00",
+  "last_usable": "2026-12-21T12:31:35+00:00",
   "polls": [
    "2026-12-13T18:17:40+00:00",
    "2026-12-13T23:15:19+00:00",
@@ -21709,87 +21634,88 @@
    "2026-12-21T10:31:36+00:00",
    "2026-12-21T11:01:59+00:00",
    "2026-12-21T11:32:02+00:00",
-   "2026-12-21T12:02:02+00:00"
+   "2026-12-21T12:02:02+00:00",
+   "2026-12-21T12:31:35+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-21T12:02:02+00:00",
+    "last_usable": "2026-12-21T12:31:35+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-21T11:01:59+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-21T12:31:35+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-21T12:02:02+00:00",
+    "last_usable": "2026-12-21T12:31:35+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-21T12:02:02+00:00",
+    "last_usable": "2026-12-21T12:31:35+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-21T12:02:02+00:00",
+    "last_usable": "2026-12-21T12:31:35+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-21T12:02:02+00:00",
+    "last_usable": "2026-12-21T12:31:35+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-21T12:02:02+00:00",
+    "last_usable": "2026-12-21T12:31:35+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-21T12:02:02+00:00",
+    "last_usable": "2026-12-21T12:31:35+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-21T12:02:02+00:00",
+    "last_usable": "2026-12-21T12:31:35+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-21T12:02:02+00:00",
+    "last_usable": "2026-12-21T12:31:35+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-21T12:02:02+00:00",
+    "last_usable": "2026-12-21T12:31:35+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 21,
-    "last_usable": "2026-12-21T12:02:02+00:00",
+    "events": 19,
+    "last_usable": "2026-12-21T12:31:35+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-21T12:02:02+00:00",
+    "last_usable": "2026-12-21T12:31:35+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-21T12:02:02+00:00",
+    "last_usable": "2026-12-21T12:31:35+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-21T12:02:02+00:00",
+    "last_usable": "2026-12-21T12:31:35+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 242,
-    "last_usable": "2026-12-21T12:02:02+00:00",
+    "events": 244,
+    "last_usable": "2026-12-21T12:31:35+00:00",
     "outcome": "complete"
    }
   },
@@ -24390,6 +24316,43 @@
    ],
    "url": "https://luma.com/e3ljlwhb"
   },
+  "luma:evt-ZFKdcmDWYLfxOcw": {
+   "category": "Big-tech & networking",
+   "end": "2026-12-14T12:30:00+00:00",
+   "first_seen": "2026-12-09",
+   "host": "Roohi Kazi",
+   "kind": "",
+   "last_seen": "2026-12-14",
+   "listing_ids": [
+    "luma:evt-ZFKdcmDWYLfxOcw"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Sector 6"
+   },
+   "org": "Roohi Kazi, Pranav Pawar, Riten Debnath",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "luma",
+   "start": "2026-12-14T11:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Podcast with Riten: Founder of Fueler",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/g3cvlkgs"
+  },
   "luma:evt-bvikkukaCu1klFl": {
    "category": "Other events",
    "end": "2026-12-12T14:30:00+00:00",
@@ -26981,6 +26944,44 @@
    ],
    "url": "https://www.meetup.com/lead-with-tech-meetup-group/events/317617213/"
   },
+  "meetup:317618283": {
+   "category": "Online events",
+   "end": null,
+   "first_seen": "2026-12-14",
+   "host": "Lead With Tech Meetup Group",
+   "kind": "",
+   "last_seen": "2026-12-14",
+   "listing_ids": [
+    "meetup:317618283"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event",
+    "swag"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "meetup",
+   "start": "2026-12-14T18:00:00+05:30",
+   "summary": "Development agents for code generation, review, and refactoring Testing agents that write and maintain test suites CI/CD agents that automate your deployment pipeline A project structure with best practices baked in from Day 1 **✅ What's included** * A 2 Hour 6 PM IST – 8:30 PM…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Hands-on Workshop: Agentic Development — Build with AI Agents",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://www.meetup.com/lead-with-tech-meetup-group/events/317618283/"
+  },
   "meetup:317639892": {
    "category": "Other events",
    "end": null,
@@ -28638,8 +28639,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 2,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
