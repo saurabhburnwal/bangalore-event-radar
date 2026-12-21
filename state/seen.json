@@ -1012,7 +1012,7 @@
    "1825823": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-18T17:58:51+05:30",
+    "u": "2026-12-21T17:16:50+05:30",
     "version": 1
    },
    "1826867": {
@@ -1379,6 +1379,12 @@
     "rounds": "Level 1: Detection and Root Cause diagnosis (online) → Level 2: Complete Solution(Final Stage) (in person) → Final round (in person)",
     "screen": true,
     "u": "2026-12-19T18:54:23+05:30",
+    "version": 1
+   },
+   "1866684": {
+    "rounds": "Online Qualifier Round (online) → Offline Grand Finals (in person)",
+    "screen": true,
+    "u": "2026-12-21T17:08:56+05:30",
     "version": 1
    },
    "1866770": {
@@ -4047,6 +4053,58 @@
     "Robotics & IoT"
    ],
    "url": "https://moss-inference-hackathon-blb.devpost.com/"
+  },
+  "devpost:32395": {
+   "alerted": true,
+   "category": "Online events",
+   "correction_baseline": {
+    "deadline": {
+     "listing": "devpost:32395",
+     "value": "2026-12-27T18:29:00+00:00"
+    },
+    "listing": "devpost:32395"
+   },
+   "end": "2026-12-27T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-21",
+   "food_drink": "",
+   "host": "Checkpoint",
+   "kind": "hackathon",
+   "last_seen": "2026-12-21",
+   "listing_ids": [
+    "devpost:32395"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Checkpoint",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 2249544,
+   "queued": false,
+   "reasons": [
+    "₹22,49,544 prize pool",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-27T23:59:00+05:30",
+   "rounds": "",
+   "score": 135,
+   "sold_out": false,
+   "source": "devpost",
+   "start": "2026-12-21T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Machine Learning/AI, Open Ended",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "checkpoint x lineage — unfinished business",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://checkpoint-x-lineage.devpost.com/"
   },
   "devpost:32407": {
    "alerted": false,
@@ -9511,7 +9569,7 @@
    "food_drink": "",
    "host": "Chennai Artificial Intelligence Meetup Group",
    "kind": "",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-21",
    "listing_ids": [
     "meetup:316428283"
    ],
@@ -9520,7 +9578,6 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T09:02:08.937291+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -18809,7 +18866,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T05:35:20.113293+00:00",
+   "missing_checked": "2026-12-21T12:02:02.895610+00:00",
    "org": "Shree Venkateshwara Hi-Tech Engineering College",
    "perks": "Winner Certificate",
    "ppi": false,
@@ -20517,8 +20574,15 @@
    "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189"
   },
   "unstop:1874279": {
-   "alerted": false,
+   "alerted": true,
    "category": "Online events",
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1874279",
+     "value": "2027-01-28T18:29:00+00:00"
+    },
+    "listing": "unstop:1874279"
+   },
    "end": "2027-01-28T23:59:00+05:30",
    "fee": "",
    "filling": false,
@@ -20537,27 +20601,27 @@
     "venue": ""
    },
    "org": "Hirext Intelligence Private Limited",
-   "perks": "",
+   "perks": "Certificate + physical copy sent. Goodies + stickers. Internship, placement and mentorship opportunities for top candidates. / Goodies + stickers. Certificate of Participation. Top candidates get internship, placement and mentorship opportunities.",
    "ppi": false,
-   "prize_inr": 0,
+   "prize_inr": 10000,
    "queued": true,
    "reasons": [
-    "hackathon",
-    "solo only"
+    "internship/PPO offer",
+    "solo only",
+    "swag"
    ],
    "reg_deadline": "2027-01-28T23:59:00+05:30",
-   "rounds": "Participants will attempt 200 DSA questions during a 24-hour submission window. Event Schedule: Hackathon date: Saturday, 30 January 2027 Time: 12:00 AM to 11:59 PM IST (24-hour submission window) Mode: Completely online Participation: Individual participation only. Minimum qualification: 12th pass.",
-   "score": 10.0,
+   "rounds": "Event Schedule: Hackathon date: 30 January 2027 Time: 12:00 AM to 11:59 PM IST (24-hour submission window) Mode: Completely online Participation: Individual participation only. Minimum qualification: 12th pass.",
+   "score": 115.5,
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "HireXt DSA Dangal — 24-Hour DSA Hackathon 2027 About the Hackathon: HireXt presents the HireXt DSA Dangal — 24-Hour DSA Hackathon 2027, a completely online Data Structures and Algorithms (DSA) coding challenge. Participants will attempt 200 DSA questions during a 24-hour…",
+   "summary": "HireXt DSA Dangal — 24-Hour DSA Hackathon 2027 Prizes & Rewards Total prize pool: ₹10,000 cash — 1st ₹5,000, 2nd ₹3,000, 3rd ₹2,000. Certificate of Participation for all participants; the top 3 will also receive a physical copy sent to them. Top 50 participants get goodies +…",
    "team_max": 1,
    "team_min": 1,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "HireXt DSA Dangal — 24-Hour DSA Hackathon 2027",
    "topics": [
-    "AI & Agents",
     "Data & Analytics"
    ],
    "url": "https://unstop.com/hackathons/hirext-dsa-dangal-24-hour-dsa-hackathon-2027-hirext-intelligence-private-limited-1874279"
@@ -20961,6 +21025,7 @@
   "caffeinated hours security circle|2026-12-19": "luma:evt-oFnefWBjRFhuUS9",
   "chaiandcode hackathon|2027-01-19": "unstop:1849847",
   "chain forge|2026-12-18": "devfolio:chain-forge",
+  "checkpoint lineage unfinished business|2026-12-21": "devpost:32395",
   "circuitx|2026-12-20": "unstop:1811526",
   "civ advent mini ctf week|2026-12-20": "devpost:32435",
   "claude build challenge 2026|2026-12-25": "unstop:1821912",
@@ -21395,8 +21460,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-21T11:32:02+00:00",
-  "last_usable": "2026-12-21T11:32:02+00:00",
+  "last_attempt": "2026-12-21T12:02:02+00:00",
+  "last_usable": "2026-12-21T12:02:02+00:00",
   "polls": [
    "2026-12-13T18:17:40+00:00",
    "2026-12-13T23:15:19+00:00",
@@ -21643,12 +21708,13 @@
    "2026-12-21T10:01:42+00:00",
    "2026-12-21T10:31:36+00:00",
    "2026-12-21T11:01:59+00:00",
-   "2026-12-21T11:32:02+00:00"
+   "2026-12-21T11:32:02+00:00",
+   "2026-12-21T12:02:02+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-21T11:32:02+00:00",
+    "last_usable": "2026-12-21T12:02:02+00:00",
     "outcome": "complete"
    },
    "devfolio": {
@@ -21658,72 +21724,72 @@
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-21T11:32:02+00:00",
+    "last_usable": "2026-12-21T12:02:02+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-21T11:32:02+00:00",
+    "last_usable": "2026-12-21T12:02:02+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-21T11:32:02+00:00",
+    "last_usable": "2026-12-21T12:02:02+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-21T11:32:02+00:00",
+    "last_usable": "2026-12-21T12:02:02+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-21T11:32:02+00:00",
+    "last_usable": "2026-12-21T12:02:02+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-21T11:32:02+00:00",
+    "last_usable": "2026-12-21T12:02:02+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-21T11:32:02+00:00",
+    "last_usable": "2026-12-21T12:02:02+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-21T11:32:02+00:00",
+    "last_usable": "2026-12-21T12:02:02+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-21T11:32:02+00:00",
+    "last_usable": "2026-12-21T12:02:02+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 19,
-    "last_usable": "2026-12-21T11:32:02+00:00",
+    "events": 21,
+    "last_usable": "2026-12-21T12:02:02+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-21T11:32:02+00:00",
+    "last_usable": "2026-12-21T12:02:02+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-21T11:32:02+00:00",
+    "last_usable": "2026-12-21T12:02:02+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-21T11:32:02+00:00",
+    "last_usable": "2026-12-21T12:02:02+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 241,
-    "last_usable": "2026-12-21T11:32:02+00:00",
+    "events": 242,
+    "last_usable": "2026-12-21T12:02:02+00:00",
     "outcome": "complete"
    }
   },
@@ -28572,7 +28638,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
+   "fails": 2,
    "last_error": "HTTP 403",
    "warned": false
   },

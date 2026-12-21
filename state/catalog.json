@@ -16419,6 +16419,50 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-27T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-21",
+   "food_drink": "",
+   "host": "Checkpoint",
+   "id": "devpost:32395",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Checkpoint",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 2249544,
+   "reasons": [
+    "₹22,49,544 prize pool",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-27T23:59:00+05:30",
+   "rounds": "",
+   "score": 135,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-21T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Machine Learning/AI, Open Ended",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "checkpoint x lineage — unfinished business",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://checkpoint-x-lineage.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-28T23:59:00+05:30",
    "fee": "",
    "filling": false,
@@ -19119,49 +19163,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": null,
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-14",
-   "food_drink": "",
-   "host": "Indo-Japan Kai",
-   "id": "meetup:316455880",
-   "kind": "event",
-   "mode": "online",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "sources": [
-    "meetup"
-   ],
-   "start": "2026-12-27T11:00:00+05:30",
-   "summary": "**Namaste & Konnichiwa! 🇮🇳🇯🇵** Every month, at 11am IST on the third Sunday we hold our monthly meetup for IJK (Indo-Japan Kai). And if you wish to contribute to the topic of the month please suggest the topic in the IJK Lounge channel on our WhatsApp Community. **Topic for…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Visas, End to End: Work, Student, Startup & Family | Indo-Japan Kai | Dec 2026",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://www.meetup.com/indo-japan-kai/events/316455880/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-27T07:30:00+00:00",
@@ -19201,6 +19202,49 @@
    "url": "https://luma.com/l218pc0s",
    "venue": "Founder Startup House Bangalore",
    "where": "Founder Startup House Bangalore, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-14",
+   "food_drink": "",
+   "host": "Indo-Japan Kai",
+   "id": "meetup:316455880",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-27T11:00:00+05:30",
+   "summary": "**Namaste & Konnichiwa! 🇮🇳🇯🇵** Every month, at 11am IST on the third Sunday we hold our monthly meetup for IJK (Indo-Japan Kai). And if you wish to contribute to the topic of the month please suggest the topic in the IJK Lounge channel on our WhatsApp Community. **Topic for…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Visas, End to End: Work, Student, Startup & Family | Indo-Japan Kai | Dec 2026",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/indo-japan-kai/events/316455880/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -24211,29 +24255,29 @@
    "mode": "online",
    "office": false,
    "org": "Hirext Intelligence Private Limited",
-   "perks": "",
+   "perks": "Certificate + physical copy sent. Goodies + stickers. Internship, placement and mentorship opportunities for top candidates. / Goodies + stickers. Certificate of Participation. Top candidates get internship, placement and mentorship opportunities.",
    "ppi": false,
-   "prize_inr": 0,
+   "prize_inr": 10000,
    "reasons": [
-    "hackathon",
-    "solo only"
+    "internship/PPO offer",
+    "solo only",
+    "swag"
    ],
    "reg_deadline": "2027-01-28T23:59:00+05:30",
-   "rounds": "Participants will attempt 200 DSA questions during a 24-hour submission window. Event Schedule: Hackathon date: Saturday, 30 January 2027 Time: 12:00 AM to 11:59 PM IST (24-hour submission window) Mode: Completely online Participation: Individual participation only. Minimum qualification: 12th pass.",
-   "score": 10.0,
+   "rounds": "Event Schedule: Hackathon date: 30 January 2027 Time: 12:00 AM to 11:59 PM IST (24-hour submission window) Mode: Completely online Participation: Individual participation only. Minimum qualification: 12th pass.",
+   "score": 115.5,
    "sold_out": false,
    "source": "unstop",
    "sources": [
     "unstop"
    ],
    "start": null,
-   "summary": "HireXt DSA Dangal — 24-Hour DSA Hackathon 2027 About the Hackathon: HireXt presents the HireXt DSA Dangal — 24-Hour DSA Hackathon 2027, a completely online Data Structures and Algorithms (DSA) coding challenge. Participants will attempt 200 DSA questions during a 24-hour…",
+   "summary": "HireXt DSA Dangal — 24-Hour DSA Hackathon 2027 Prizes & Rewards Total prize pool: ₹10,000 cash — 1st ₹5,000, 2nd ₹3,000, 3rd ₹2,000. Certificate of Participation for all participants; the top 3 will also receive a physical copy sent to them. Top 50 participants get goodies +…",
    "team_max": 1,
    "team_min": 1,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "HireXt DSA Dangal — 24-Hour DSA Hackathon 2027",
    "topics": [
-    "AI & Agents",
     "Data & Analytics"
    ],
    "url": "https://unstop.com/hackathons/hirext-dsa-dangal-24-hour-dsa-hackathon-2027-hirext-intelligence-private-limited-1874279",
@@ -25366,15 +25410,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-21T11:32:02+00:00",
+ "last_usable": "2026-12-21T12:02:02+00:00",
  "stats": {
-  "active_events": 266,
-  "avg_prize_inr": 409668,
-  "hackathons": 188,
+  "active_events": 267,
+  "avg_prize_inr": 424515,
+  "hackathons": 189,
   "office_visits": 4,
-  "organizers": 188,
-  "total_events": 579,
-  "total_prize_inr": 38918463
+  "organizers": 189,
+  "total_events": 580,
+  "total_prize_inr": 41178007
  },
  "usd_inr": 88,
  "version": 1
