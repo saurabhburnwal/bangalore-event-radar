@@ -553,7 +553,7 @@
     "v": 1
    },
    "evt-kfYcWGIaJlpK8LH": {
-    "expires": 1797826273,
+    "expires": 1797923471,
     "ppi": false,
     "prize_inr": 0,
     "text": "Bengaluru, join us for a free, invite-only meetup of  Startup founders, technical builders, and investors shaping the next wave of innovation across AI, SaaS, D2C, and FinTech.\nThis is more than a panel or pitch night - it’s a curated, hands-on format designed to spark real conversations, candid feedback, and meaningful connections.\nWhat to Expect?\nInvestor Insights: Practical lessons from 4 seasoned investors actively backing startups.\nFounder Pitches: 5 selected founders will pitch their ideas live and get real-time feedback.\nCandid Conversations: Open discussions on startup/investment challenges, scaling, and fundraising.\nVenue Partner: BHIVE Workspace",
@@ -5565,13 +5565,14 @@
   "luma:evt-A0hZTyGrgrVNZfy": {
    "alerted": false,
    "category": "Big-tech & networking",
+   "dropped": true,
    "end": "2027-02-13T14:30:00+00:00",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-07",
    "food_drink": "",
-   "host": "Coffee with Founders",
+   "host": "Growth Signal",
    "kind": "",
    "last_seen": "2026-12-21",
    "listing_ids": [
@@ -5582,7 +5583,7 @@
     "mode": "offline",
     "venue": "7th Block"
    },
-   "org": "Coffee with Founders, Prabhakaran",
+   "org": "Growth Signal, Prabhakaran",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -8414,7 +8415,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (16 spots left)"
+    "filling fast (15 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12687,34 +12688,6 @@
    "team_min": 2,
    "title": "Goa Buildathon 27",
    "url": "https://unstop.com/hackathons/goa-buildathon-27-goa-buildathon-1789849"
-  },
-  "unstop:1791313": {
-   "alerted": true,
-   "correction_baseline": {
-    "deadline": {
-     "listing": "unstop:1791313",
-     "value": "2026-12-02T09:30:13+00:00"
-    },
-    "listing": "unstop:1791313"
-   },
-   "end": "2026-12-14T10:00:20+05:30",
-   "filling_alerted": false,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-02",
-   "listing_ids": [
-    "unstop:1791313"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "queued": false,
-   "reg_deadline": "2026-12-02T15:00:13+05:30",
-   "source": "unstop",
-   "start": null,
-   "title": "CodeAstra India 2026 – National Hackathon",
-   "url": "https://unstop.com/hackathons/codeastra-india-2026-national-hackathon-wecodecoders-1791313"
   },
   "unstop:1792826": {
    "alerted": true,
@@ -20705,7 +20678,6 @@
   "code guerra 2026|2027-01-08": "unstop:1863695",
   "code relay 5 0|2027-01-17": "unstop:1810370",
   "code vibes hackathon 2 0|2027-01-16": "unstop:1794889",
-  "codeastra india 2026 national hackathon|2026-12-14": "unstop:1791313",
   "codeathon 27|2026-12-07": "devpost:32309",
   "codeatscale national hackathon|2027-01-07": "unstop:1830705",
   "codeatscale national hackathon|2027-01-08": "unstop:1830705",
@@ -21117,8 +21089,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-21T04:01:42+00:00",
-  "last_usable": "2026-12-21T04:01:42+00:00",
+  "last_attempt": "2026-12-21T04:31:23+00:00",
+  "last_usable": "2026-12-21T04:31:23+00:00",
   "polls": [
    "2026-12-13T07:47:57+00:00",
    "2026-12-13T18:17:40+00:00",
@@ -21350,87 +21322,88 @@
    "2026-12-21T02:31:31+00:00",
    "2026-12-21T03:01:53+00:00",
    "2026-12-21T03:55:10+00:00",
-   "2026-12-21T04:01:42+00:00"
+   "2026-12-21T04:01:42+00:00",
+   "2026-12-21T04:31:23+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-21T04:01:42+00:00",
+    "last_usable": "2026-12-21T04:31:23+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-21T04:01:42+00:00",
+    "last_usable": "2026-12-21T04:31:23+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-21T04:01:42+00:00",
+    "last_usable": "2026-12-21T04:31:23+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 7,
-    "last_usable": "2026-12-21T04:01:42+00:00",
+    "last_usable": "2026-12-21T04:31:23+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-21T04:01:42+00:00",
+    "last_usable": "2026-12-21T04:31:23+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-21T04:01:42+00:00",
+    "last_usable": "2026-12-21T04:31:23+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-21T04:01:42+00:00",
+    "last_usable": "2026-12-21T04:31:23+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-21T04:01:42+00:00",
+    "last_usable": "2026-12-21T04:31:23+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2026-12-21T04:01:42+00:00",
+    "last_usable": "2026-12-21T04:31:23+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-21T04:01:42+00:00",
+    "last_usable": "2026-12-21T04:31:23+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-21T04:01:42+00:00",
+    "last_usable": "2026-12-21T04:31:23+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 21,
-    "last_usable": "2026-12-21T04:01:42+00:00",
+    "last_usable": "2026-12-21T04:31:23+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 3,
-    "last_usable": "2026-12-21T04:01:42+00:00",
+    "last_usable": "2026-12-21T04:31:23+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-21T04:01:42+00:00",
+    "last_usable": "2026-12-21T04:31:23+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-21T04:01:42+00:00",
+    "last_usable": "2026-12-21T04:31:23+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 236,
-    "last_usable": "2026-12-21T04:01:42+00:00",
+    "last_usable": "2026-12-21T04:31:23+00:00",
     "outcome": "complete"
    }
   },
@@ -27002,6 +26975,24 @@
    "start": null,
    "title": "National Online Hackathon 2026",
    "url": "https://unstop.com/hackathons/national-online-hackathon-2026-edxcellence-llp-1790680"
+  },
+  "unstop:1791313": {
+   "end": "2026-12-14T10:00:20+05:30",
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-12-02",
+   "listing_ids": [
+    "unstop:1791313"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "reg_deadline": "2026-12-02T15:00:13+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "CodeAstra India 2026 – National Hackathon",
+   "url": "https://unstop.com/hackathons/codeastra-india-2026-national-hackathon-wecodecoders-1791313"
   },
   "unstop:1792025": {
    "category": "Online events",

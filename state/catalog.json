@@ -1926,7 +1926,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -20872,7 +20872,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (16 spots left)"
+    "filling fast (15 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -24566,49 +24566,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2027-02-13T14:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-07",
-   "food_drink": "",
-   "host": "Coffee with Founders",
-   "id": "luma:evt-A0hZTyGrgrVNZfy",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Coffee with Founders, Prabhakaran",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2027-02-13T12:30:00+00:00",
-   "summary": "Bangalore's marketers, all in one room for one evening. Whether you run performance campaigns, shape brand stories, build communities, or lead a growth team, this mixer is for you. Meet peers from startups, agencies, and established brands across the city, and swap ideas, wins…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "BLR Marketing Mixer",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/n2d7jgou",
-   "venue": "7th Block",
-   "where": "7th Block, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-03-24T21:00:00+05:30",
@@ -25059,14 +25016,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-21T04:01:42+00:00",
+ "last_usable": "2026-12-21T04:31:23+00:00",
  "stats": {
-  "active_events": 261,
+  "active_events": 260,
   "avg_prize_inr": 412430,
   "hackathons": 185,
   "office_visits": 3,
-  "organizers": 186,
-  "total_events": 572,
+  "organizers": 185,
+  "total_events": 571,
   "total_prize_inr": 38768463
  },
  "usd_inr": 88,
