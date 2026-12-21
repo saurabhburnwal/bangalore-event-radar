@@ -11083,7 +11083,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -25411,13 +25411,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-21T13:01:47+00:00",
+ "last_usable": "2026-12-21T13:31:38+00:00",
  "stats": {
-  "active_events": 267,
+  "active_events": 266,
   "avg_prize_inr": 424515,
   "hackathons": 189,
   "office_visits": 4,
-  "organizers": 189,
+  "organizers": 188,
   "total_events": 580,
   "total_prize_inr": 41178007
  },

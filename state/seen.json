@@ -703,6 +703,12 @@
     "u": "2026-12-17T00:03:11+05:30",
     "version": 1
    },
+   "1747444": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-21T18:59:26+05:30",
+    "version": 1
+   },
    "1755564": {
     "rounds": "Team Leader Submission (online) → Idea PPT Submission (online) → Hackathon Day (in person)",
     "screen": true,
@@ -1192,7 +1198,7 @@
    "1845920": {
     "rounds": "Online Round (online) → Grand Finale (in person)",
     "screen": true,
-    "u": "2026-12-17T15:04:10+05:30",
+    "u": "2026-12-21T18:58:27+05:30",
     "version": 1
    },
    "1845922": {
@@ -1345,6 +1351,12 @@
     "u": "2026-12-15T22:46:46+05:30",
     "version": 1
    },
+   "1862660": {
+    "rounds": "Round 1 – AI Build Qualifier (online) → Round 2 – 18-Hour Offline Finale (in person)",
+    "screen": true,
+    "u": "2026-12-21T18:57:29+05:30",
+    "version": 1
+   },
    "1862838": {
     "rounds": "",
     "screen": null,
@@ -1378,7 +1390,7 @@
    "1865420": {
     "rounds": "Submission through Unstop (online) → Offline Round (Delhi NCR) (in person)",
     "screen": true,
-    "u": "2026-12-21T17:35:45+05:30",
+    "u": "2026-12-21T18:34:33+05:30",
     "version": 1
    },
    "1865683": {
@@ -11080,48 +11092,6 @@
    ],
    "url": "https://www.meetup.com/bitshala/events/317800884/"
   },
-  "meetup:317802901": {
-   "alerted": false,
-   "category": "Online events",
-   "end": null,
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-14",
-   "host": "AWS SBG at St Josephs College of Engineering and Technology",
-   "kind": "",
-   "last_seen": "2026-12-14",
-   "listing_ids": [
-    "meetup:317802901"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-14T19:00:00+05:30",
-   "summary": "What if learning AWS came with $579 worth of rewards? ☁️ AWS SBG SJCET presents CLOUD KICKOFF, an introductory session on the AWS Builder Center Student Rewards programme. Explore what you can unlock: 🎓 $449 \\| AWS Skill Builder Premium ☁️ $30 \\| AWS Credits 🏆 $100 \\|…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Cloud Kickoff",
-   "topics": [
-    "Cloud & DevOps"
-   ],
-   "url": "https://www.meetup.com/aws-sbg-at-st-josephs-college-engineering-technology-pailai/events/317802901/"
-  },
   "meetup:317809375": {
    "alerted": true,
    "category": "Office visits",
@@ -12201,7 +12171,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T07:31:34.707609+00:00",
+   "missing_checked": "2026-12-21T13:31:38.524715+00:00",
    "queued": true,
    "reg_deadline": "2026-12-01T00:01:00+05:30",
    "source": "unstop",
@@ -12304,7 +12274,7 @@
     "mode": "hybrid",
     "venue": "Parul University"
    },
-   "missing_checked": "2026-12-21T07:31:34.707609+00:00",
+   "missing_checked": "2026-12-21T13:31:38.524715+00:00",
    "org": "Parul University (PU), Vadodara",
    "perks": "Trophy + Certificate of Appreciation",
    "ppi": false,
@@ -12561,7 +12531,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T07:31:34.707609+00:00",
+   "missing_checked": "2026-12-21T13:31:38.524715+00:00",
    "org": "College of Engineering (CEG), Guindy, Anna University",
    "perks": "Rs.3000 per track",
    "ppi": false,
@@ -12651,7 +12621,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T07:31:34.707609+00:00",
+   "missing_checked": "2026-12-21T13:31:38.524715+00:00",
    "queued": true,
    "reg_deadline": "2026-12-03T00:00:00+05:30",
    "source": "unstop",
@@ -20960,7 +20930,6 @@
   "claude code skills hooks claude md build repeatable workflows live|2026-12-23": "meetup:317699470",
   "claude everyone|2026-12-19": "luma:evt-UAuXgaptoqYGH8G",
   "clone hackathon|2027-01-06": "unstop:1838869",
-  "cloud kickoff|2026-12-14": "meetup:317802901",
   "cloud9 jetbrains sky s limit hackathon 2026|2026-11-17": "devpost:31571",
   "codathon 1 global coding contest|2027-01-09": "unstop:1811016",
   "codathon 1 global coding contest|2027-01-23": "unstop:1811016",
@@ -21386,8 +21355,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-21T13:01:47+00:00",
-  "last_usable": "2026-12-21T13:01:47+00:00",
+  "last_attempt": "2026-12-21T13:31:38+00:00",
+  "last_usable": "2026-12-21T13:31:38+00:00",
   "polls": [
    "2026-12-13T18:17:40+00:00",
    "2026-12-13T23:15:19+00:00",
@@ -21637,87 +21606,88 @@
    "2026-12-21T11:32:02+00:00",
    "2026-12-21T12:02:02+00:00",
    "2026-12-21T12:31:35+00:00",
-   "2026-12-21T13:01:47+00:00"
+   "2026-12-21T13:01:47+00:00",
+   "2026-12-21T13:31:38+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-21T13:01:47+00:00",
+    "last_usable": "2026-12-21T13:31:38+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-21T13:01:47+00:00",
+    "last_usable": "2026-12-21T13:31:38+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-21T13:01:47+00:00",
+    "last_usable": "2026-12-21T13:31:38+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-21T13:01:47+00:00",
+    "last_usable": "2026-12-21T13:31:38+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-21T13:01:47+00:00",
+    "last_usable": "2026-12-21T13:31:38+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-21T13:01:47+00:00",
+    "last_usable": "2026-12-21T13:31:38+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-21T13:01:47+00:00",
+    "last_usable": "2026-12-21T13:31:38+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-21T13:01:47+00:00",
+    "last_usable": "2026-12-21T13:31:38+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-21T13:01:47+00:00",
+    "last_usable": "2026-12-21T13:31:38+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-21T13:01:47+00:00",
+    "last_usable": "2026-12-21T13:31:38+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-21T13:01:47+00:00",
+    "last_usable": "2026-12-21T13:31:38+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-21T13:01:47+00:00",
+    "last_usable": "2026-12-21T13:31:38+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-21T13:01:47+00:00",
+    "last_usable": "2026-12-21T13:31:38+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-21T13:01:47+00:00",
+    "last_usable": "2026-12-21T13:31:38+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-21T13:01:47+00:00",
+    "last_usable": "2026-12-21T13:31:38+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 244,
-    "last_usable": "2026-12-21T13:01:47+00:00",
+    "events": 246,
+    "last_usable": "2026-12-21T13:31:38+00:00",
     "outcome": "complete"
    }
   },
@@ -27308,6 +27278,43 @@
     "Cloud & DevOps"
    ],
    "url": "https://www.meetup.com/aws-sbg-at-sjb-institute-of-technology/events/317768002/"
+  },
+  "meetup:317802901": {
+   "category": "Online events",
+   "end": null,
+   "first_seen": "2026-12-14",
+   "host": "AWS SBG at St Josephs College of Engineering and Technology",
+   "kind": "",
+   "last_seen": "2026-12-14",
+   "listing_ids": [
+    "meetup:317802901"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-14T19:00:00+05:30",
+   "summary": "What if learning AWS came with $579 worth of rewards? ☁️ AWS SBG SJCET presents CLOUD KICKOFF, an introductory session on the AWS Builder Center Student Rewards programme. Explore what you can unlock: 🎓 $449 \\| AWS Skill Builder Premium ☁️ $30 \\| AWS Credits 🏆 $100 \\|…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Cloud Kickoff",
+   "topics": [
+    "Cloud & DevOps"
+   ],
+   "url": "https://www.meetup.com/aws-sbg-at-st-josephs-college-engineering-technology-pailai/events/317802901/"
   },
   "unstop:1762519": {
    "end": "2026-11-30T10:29:00+05:30",
