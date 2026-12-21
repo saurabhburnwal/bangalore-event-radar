@@ -16465,51 +16465,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-24T23:59:28+05:30",
-   "fee": "₹300",
-   "filling": false,
-   "first_seen": "2026-12-16",
-   "food_drink": "",
-   "host": "Indian Institute of Technology (IIT), Hyderabad",
-   "id": "unstop:1845929",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Indian Institute of Technology (IIT), Hyderabad",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 30000,
-   "reasons": [
-    "hackathon, ₹30,000 prizes",
-    "team 1–3"
-   ],
-   "reg_deadline": "2026-12-21T02:41:27+05:30",
-   "rounds": "General Details: Online Team Size: 1-3 members per team Submission: Participants are also required to submit a .csv file containing the predictions which will be tested against a private test dataset. Participants are required to submit a .ipynb notebook that was used to experiment, train, and/or fine-tune the model that was used to produce the leaderboard submission results. The decisions of the organizers will be final and binding. No additional members may be added to teams within the final 5",
-   "score": 11.5,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "A machine learning competition where participants develop and deploy machine learning models to solve specific tasks or challenges, demonstrating their proficiency in data analysis, model building, and deployment. General Details: Online Team Size: 1-3 members per team…",
-   "team_max": 3,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Pulse Quest",
-   "topics": [
-    "AI & Agents",
-    "Data & Analytics"
-   ],
-   "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": null,
    "fee": "",
    "filling": false,
@@ -19875,6 +19830,51 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/buildoff-2026-autonomous-garbage-collecting-robot-challenge-centre-of-excellence-on-biologically-inspired-rob-1869836",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-29T01:20:55+05:30",
+   "fee": "₹300",
+   "filling": false,
+   "first_seen": "2026-12-16",
+   "food_drink": "",
+   "host": "Indian Institute of Technology (IIT), Hyderabad",
+   "id": "unstop:1845929",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Indian Institute of Technology (IIT), Hyderabad",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 30000,
+   "reasons": [
+    "hackathon, ₹30,000 prizes",
+    "team 1–3"
+   ],
+   "reg_deadline": "2026-12-29T01:20:55+05:30",
+   "rounds": "General Details: Online Team Size: 1-3 members per team Submission: Participants are also required to submit a .csv file containing the predictions which will be tested against a private test dataset. Participants are required to submit a .ipynb notebook that was used to experiment, train, and/or fine-tune the model that was used to produce the leaderboard submission results. The decisions of the organizers will be final and binding. No additional members may be added to teams within the final 5",
+   "score": 11.5,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "A machine learning competition where participants develop and deploy machine learning models to solve specific tasks or challenges, demonstrating their proficiency in data analysis, model building, and deployment. General Details: Online Team Size: 1-3 members per team…",
+   "team_max": 3,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Pulse Quest",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
    "venue": "",
    "where": "Online"
   },
@@ -25639,7 +25639,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-21T19:31:30+00:00",
+ "last_usable": "2026-12-21T20:02:00+00:00",
  "stats": {
   "active_events": 269,
   "avg_prize_inr": 420234,
