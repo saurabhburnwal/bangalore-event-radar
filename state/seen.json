@@ -103,13 +103,13 @@
    },
    "hack-mas": {
     "city": "",
-    "desc": "# HACKMAS ### Code. Create. Celebrate. **The holiday season is here. It's time to build something extraordinary.** Presented by **jsmyn.labs**, hackmas is a two-day hackathon bringing together ambitious developers, designers, innovators, and problem-solvers to turn bold ideas into meaningful solutions. Scheduled for **29–30 December 2026**, hackmas is more than just another hackathon. It is an opportunity to experiment, collaborate, challenge conventional thinking, and push the boundaries of what can be created with technology. Over the course of two days, participants will come together to ideate, develop, and build innovative solutions to real-world challenges. Whether you're exploring emerging technologies, developing an application, solving a complex problem, or bringing an entirely new concept to life, this is your space to make it happen. From first-time builders to experienced innovators, hackmas welcomes individuals and teams who are driven by curiosity, creativity, and the desire to build something that matters. And what's a celebration without a little reward? With a **prize pool worth ₹1,00,000**, exciting opportunities, and plenty of surprises in store, there's even mor",
-    "expires": 1797943320,
+    "desc": "# HACKMAS ### Code. Create. Celebrate. **The holiday season is here. It's time to build something extraordinary.** Presented by **jsmyn.labs**, hackmas is a two-day hackathon for students bringing together ambitious developers, designers, innovators, and problem-solvers to turn bold ideas into meaningful solutions. Scheduled for **30-31 December 2026**, hackmas is more than just another hackathon. It is an opportunity to experiment, collaborate, challenge conventional thinking, and push the boundaries of what can be created with technology. With a **prize pool worth ₹1,00,000**, exciting opportunities, and plenty of surprises in store, there's even more reason to bring your best ideas to the table. As the year comes to a close, we're bringing the builder community together for one final opportunity to create, compete, and celebrate innovation. ### WHAT TO EXPECT - **₹1,00,000 Prize Pool:** Compete for exciting rewards and recognition. - **A Community of Builders:** Connect, collaborate, and learn alongside talented innovators. - **Creative Freedom:** Explore ideas, experiment with technologies, and build solutions without limits. - **Recognition & Opportunities:** Showcase your wor",
+    "expires": 1797967883,
     "location": "",
     "prize_inr": 88000,
-    "rounds": "As the year comes to a close, we're bringing the builder community together for one final opportunity to create, compete, and celebrate innovation. As the year comes to a close, we're bringing the builder community together for one final opportunity to create, compete, and celebrate innovation.",
-    "team_max": 3,
-    "team_min": 2,
+    "rounds": "As the year comes to a close, we're bringing the builder community together for one final opportunity to create, compete, and celebrate innovation.",
+    "team_max": 5,
+    "team_min": 1,
     "v": 2
    },
    "hack-nexus": {
@@ -192,7 +192,7 @@
    "minefesto2k27": {
     "city": "Kolkata",
     "desc": "Manifest The Unbuilt # MINEFESTO 2027: Manifest the Unbuilt **MINEFESTO 2027** is a 36-hour, student-led hackathon built for creators, innovators, and problem-solvers who believe every great idea deserves a chance to become reality. More than just a hackathon, **MINEFESTO** is a space where imagination meets technology, bold ideas turn into working prototypes, and passionate minds come together to build something meaningful. Bringing together developers, designers, and tech enthusiasts, MINEFESTO 2027 creates an environment driven by creativity, collaboration, experimentation, and innovation. With four exciting challenge tracks — **AI/ML, Web3, Game Development, and Open Innovation** — participants will explore emerging technologies, tackle real-world challenges, and push the boundaries of what's possible. At MINEFESTO 2027, you will get the opportunity to: - **Collaborate** – Connect with passionate developers, designers, and innovators who share your vision. - **Create** – Turn your ideas into functional prototypes and build solutions that matter. - **Explore** – Experiment with emerging technologies and discover new possibilities across diverse domains. - **Compete** – Put your ",
-    "expires": 1797943323,
+    "expires": 1797967886,
     "location": "Kolkata, West Bengal, India",
     "prize_inr": 0,
     "rounds": "The final venue details will be announced soon.",
@@ -203,7 +203,7 @@
    "off-the-way": {
     "city": "Mumbai",
     "desc": "A two hackathon + Workshop event for youth aged 13-20 A two day workshop + Hackathon event for youth aged 13-20.The event is for beginners and newcomers to tech and loves to make stuff. Event is divided into two parts workshop and hackathon. Workshop will be conducted on the first day and the hackathon on the second.",
-    "expires": 1797943324,
+    "expires": 1797967887,
     "location": "Mumbai, Maharashtra, India",
     "prize_inr": 0,
     "rounds": "",
@@ -236,7 +236,7 @@
    "startup-sengal-2026": {
     "city": "Chennai",
     "desc": "SRM SEAD Ramapuram's biggest hackathon yet **🚀 Calling All Innovators of SRMIST SEAD, Chennai Ramapuram!** *Have an idea? Turn it into reality! Take your first step into the startup ecosystem! 🌟* **Presenting Startup Sengal 2027; A 24-Hour Idea-Level Startup Hackathon!** *Open exclusively to students of SRM IST SEAD (1st to 5th Year), organised by SRM Chennai Ramapuram e-Cell.* *** **Startup Sengal 2027** is a 24-hour design and innovation hackathon organised by SRM Ramapuram e-Cell, exclusively for students of SRM IST SEAD (School of Environment, Architecture and Design), across all five years (1st–5th year). Focused on architecture, spatial design, and creative problem-solving, the hackathon aims to encourage students to explore innovative ideas and transform design concepts into practical, impactful solutions. The event will begin with a bootcamp and workshop, followed by 24 hours of continuous ideation, designing, development, and prototyping. Participants will work in teams of four to develop and present a Proof of Concept (PoC) or Minimum Viable Product (MVP), with guidance and mentorship from industry experts and faculty. **Participation is completely free of charge.** The w",
-    "expires": 1797943321,
+    "expires": 1797967885,
     "location": "SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India",
     "prize_inr": 32500,
     "rounds": "",
@@ -319,6 +319,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "AI Career Lab is a one-day, hands-on lab by TENCYS in Whitefield, Bengaluru.\nEvery great career has a day one.\nThis is a chance to see how an enterprise really works, and to build something real with AI.\nWhat you'll do\nSee how an enterprise runs: a TENCYS consultant walks you through a real business process, end to end\nSpot where AI adds value: find the step where work waits\nBuild it and demo it: build an AI agent with TENCYS AI engineers, then demo it to people who hire\nWho it's for\nLearners at any stage: students, fresh graduates and working professionals.\nBuilders write the code.\nThe business-and-process role needs no coding.\nRegistering is not a seat confirmation: our team reviews every registration, and approved learners get a confirmation email with the exact venue and a setup guide.",
+    "v": 1
+   },
+   "evt-9Z3EFPpOATPSASl": {
+    "expires": 1798039992,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Panasonic IGNITION Connect | Bengaluru\nDiscover the possibilities of Hyperspectral Camera (HSC) technology and explore opportunities to collaborate with Panasonic.\nIvyCap Ventures, in partnership with Panasonic, and Strategic Partner Karnataka Digital Economy Mission (KDEM), invites startups, innovators, researchers and system integrators to Panasonic IGNITION Connect – Bengaluru.\nPanasonic, in partnership with IvyCap Ventures, has launched Panasonic IGNITION Challenge 2.0 to collaborate on solutions leveraging Hyperspectral Camera (HSC) Technology.\nThe session will provide an opportunity to:\nUnderstand potential applications across Healthcare, Industrial Inspection, DroneTech, Agritech & Food, SpaceTech, Energy and beyond.",
     "v": 1
    },
    "evt-A0hZTyGrgrVNZfy": {
@@ -473,13 +480,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "The Next Beat: Music in the Age of AI\nAI is changing music.\nBut where is it actually taking the industry?\nFrom streaming and social platforms to generative AI, the music industry has gone through profound shifts over the past 15 years.\nSome changes have transformed the dominant way the industry works.\nOthers have opened up entirely new possibilities.\nIn this interactive session, we’ll step back from the latest AI headlines and look at the larger patterns of change shaping music and audio.\nTogether, we’ll trace major disruptions and inflection points from the past 15 years, unpack the forces that have driven these shifts, and look at the trends and signals emerging today.",
-    "v": 1
-   },
-   "evt-bhFvfuNNEjAamsp": {
-    "expires": 1797962869,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Starting a new series for Startup Founders in HSR, which will happen every Saturday at 6 PM.\nConcept - We will approve 10-15 Startup founders, and everyone can sit in and discuss about their Goals, Problems and the help they are seeking.\nThe goal is to provide a space where they can connect with each other and help each other.\nNote\nWe will not repeat founders in this.\nOnce we do 5 editions, we will make a WhatsApp group and add everyone who joins.\nIf someone gets approved and doesn't turn up without informing 12 hours in advance, they will be banned forever.\nNo walk-ins or +1s will be entertained.",
     "v": 1
    },
    "evt-diQrkQXluPnv4ol": {
@@ -1174,7 +1174,7 @@
    "1845920": {
     "rounds": "Online Round (online) → Grand Finale (in person)",
     "screen": true,
-    "u": "2026-12-22T16:19:17+05:30",
+    "u": "2026-12-22T19:00:12+05:30",
     "version": 1
    },
    "1845922": {
@@ -1300,7 +1300,7 @@
    "1857150": {
     "rounds": "Hardware Domain Initial Screening (online)",
     "screen": true,
-    "u": "2026-12-22T15:01:52+05:30",
+    "u": "2026-12-22T19:01:00+05:30",
     "version": 1
    },
    "1858130": {
@@ -1736,17 +1736,17 @@
    "queued": true,
    "reasons": [
     "hackathon, ₹88,000 prizes",
-    "team 2–3"
+    "team 1–5"
    ],
    "reg_deadline": "2026-12-30T03:30:00+00:00",
-   "rounds": "As the year comes to a close, we're bringing the builder community together for one final opportunity to create, compete, and celebrate innovation. As the year comes to a close, we're bringing the builder community together for one final opportunity to create, compete, and celebrate innovation.",
+   "rounds": "As the year comes to a close, we're bringing the builder community together for one final opportunity to create, compete, and celebrate innovation.",
    "score": 14.4,
    "sold_out": false,
    "source": "devfolio",
    "start": "2026-12-30T03:30:00+00:00",
-   "summary": "# HACKMAS ### Code. Create. Celebrate. **The holiday season is here. It's time to build something extraordinary.** Presented by **jsmyn.labs**, hackmas is a two-day hackathon bringing together ambitious developers, designers, innovators, and problem-solvers to turn bold ideas…",
-   "team_max": 3,
-   "team_min": 2,
+   "summary": "# HACKMAS ### Code. Create. Celebrate. **The holiday season is here. It's time to build something extraordinary.** Presented by **jsmyn.labs**, hackmas is a two-day hackathon for students bringing together ambitious developers, designers, innovators, and problem-solvers to turn…",
+   "team_max": 5,
+   "team_min": 1,
    "tier": "DIGEST",
    "title": "hack-mas",
    "topics": [],
@@ -2120,7 +2120,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T07:01:54.739107+00:00",
+   "missing_checked": "2026-12-22T13:31:38.094887+00:00",
    "org": "Cloud9",
    "perks": "",
    "ppi": false,
@@ -7566,7 +7566,7 @@
     "mode": "offline",
     "venue": "1st Block Koramangala"
    },
-   "missing_checked": "2026-12-22T06:42:14.109695+00:00",
+   "missing_checked": "2026-12-22T13:31:38.094887+00:00",
    "org": "Tech Coach Circle, Tech Coach Circle, Vivek Ganesan, Kiran Kashyap, Kamal Raj Sekar",
    "perks": "",
    "ppi": false,
@@ -15943,7 +15943,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T06:42:14.109695+00:00",
+   "missing_checked": "2026-12-22T13:31:38.094887+00:00",
    "org": "PanIIT Alumni India",
    "perks": "2 complimentary passes for the PanIIT Odisha Summit 2027 for the winning team",
    "ppi": false,
@@ -16395,7 +16395,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T06:42:14.109695+00:00",
+   "missing_checked": "2026-12-22T13:31:38.094887+00:00",
    "org": "Anna University (AU), Chennai",
    "perks": "",
    "ppi": false,
@@ -17126,7 +17126,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T06:42:14.109695+00:00",
+   "missing_checked": "2026-12-22T13:31:38.094887+00:00",
    "org": "ScaleFox Media Private Limited",
    "perks": "",
    "ppi": false,
@@ -20519,9 +20519,16 @@
    "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189"
   },
   "unstop:1874207": {
-   "alerted": false,
+   "alerted": true,
    "category": "Online events",
-   "end": "2026-12-25T02:00:00+05:30",
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1874207",
+     "value": "2027-01-02T18:29:00+00:00"
+    },
+    "listing": "unstop:1874207"
+   },
+   "end": "2027-01-04T01:00:00+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -20539,31 +20546,26 @@
     "venue": ""
    },
    "org": "YSecCyber Institute",
-   "perks": "1 year free recharge / 6 months free recharge / 3 months free recharge",
+   "perks": "₹50,000 cash / ₹35,000 cash / ₹20,000 cash",
    "ppi": false,
-   "prize_inr": 0,
+   "prize_inr": 105000,
    "queued": true,
    "reasons": [
-    "hackathon",
+    "₹1,05,000 prize pool",
     "solo only"
    ],
-   "reg_deadline": "2026-12-24T18:00:00+05:30",
-   "rounds": "Tie-break by submission time.",
-   "score": 10.0,
+   "reg_deadline": "2027-01-02T23:59:00+05:30",
+   "rounds": "No qualifier, no elimination, no score reset. - Tie-break order: final net score, then most Legendary solves, then most Expert solves, then earliest attainment of the final net score, then a supervised fresh puzzle.",
+   "score": 115.2,
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "Training by industry professionals. Beginner-friendly but competitive. Event Details: Challenges: 20 beginner challenges across web, crypto, forensics, OSINT, password, network, linux, reverse, and phishing, worth 1220 points in total. Duration: one night, 8 hours, from 24…",
+   "summary": "YSEC ARENA 2027 25 challenges. 10 categories. One scoreboard. YSecCyber Institute presents YSEC ARENA 2027 — a 10-hour solo Capture The Flag championship, played live on CTFd. All 25 challenges open together. You choose your order. Highest verified net score wins. No qualifier…",
    "team_max": 1,
    "team_min": 1,
-   "tier": "DIGEST",
-   "title": "YSecCyber Beginner CTF — 20 Challenges, One Night",
-   "topics": [
-    "Web3 & Blockchain",
-    "Cybersecurity",
-    "Web & Mobile",
-    "Open Source"
-   ],
+   "tier": "HIGH",
+   "title": "YSEC ARENA 2027 — 10-Hour Capture The Flag Championship",
+   "topics": [],
    "url": "https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207"
   },
   "unstop:1874279": {
@@ -21286,7 +21288,7 @@
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "XYRON FLAGFALL 2027 is an international online Capture The Flag (CTF) cybersecurity competition, a CTF competition 2027 with free registration. This online jeopardy CTF covers Web Exploitation, Cryptography, Forensics, OSINT and AI Hacking, with a ₹2,30,000 prize pool and Top…",
+   "summary": "OFFICIAL WHATSAPP GROUP - JOIN HERE: https://chat.whatsapp.com/EW4o4OCVPt3DT2L0WcI3w4?s=cl&p=a&iam=2 (All announcements and platform access details will be shared in this group. Join after registering.) XYRON FLAGFALL 2027 is an international online Capture The Flag (CTF)…",
    "team_max": 2,
    "team_min": 1,
    "tier": "HIGH",
@@ -21893,6 +21895,7 @@
   "world models overnight hackathon|2027-01-09": "luma:evt-mqTvxhe6rF4iYsT",
   "wth is quantum computing circles quantum edition|2027-01-09": "luma:evt-anw5tqOEcpp8lUp",
   "xyron flagfall 2027|2027-01-27": "unstop:1881178",
+  "ysec arena 2027 10 hour capture flag championship|2027-01-04": "unstop:1874207",
   "yseccyber beginner ctf 20 challenges one night|2026-12-25": "unstop:1874207",
   "z kei jam|2026-12-24": "unstop:1865177",
   "zero to rust practical kickoff developers|2027-01-23": "devevents:zero-to-rust-a-practical-kickoff-for-developers-317773395",
@@ -21900,8 +21903,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-22T13:02:10+00:00",
-  "last_usable": "2026-12-22T13:02:10+00:00",
+  "last_attempt": "2026-12-22T13:31:38+00:00",
+  "last_usable": "2026-12-22T13:31:38+00:00",
   "polls": [
    "2026-12-14T19:55:11+00:00",
    "2026-12-15T08:09:51+00:00",
@@ -22199,87 +22202,88 @@
    "2026-12-22T11:31:32+00:00",
    "2026-12-22T12:01:51+00:00",
    "2026-12-22T12:31:34+00:00",
-   "2026-12-22T13:02:10+00:00"
+   "2026-12-22T13:02:10+00:00",
+   "2026-12-22T13:31:38+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-22T13:02:10+00:00",
+    "last_usable": "2026-12-22T13:31:38+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-22T12:31:34+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-22T13:31:38+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-22T13:02:10+00:00",
+    "last_usable": "2026-12-22T13:31:38+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-22T13:02:10+00:00",
+    "last_usable": "2026-12-22T13:31:38+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-22T13:02:10+00:00",
+    "last_usable": "2026-12-22T13:31:38+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-22T13:02:10+00:00",
+    "last_usable": "2026-12-22T13:31:38+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-22T13:02:10+00:00",
+    "last_usable": "2026-12-22T13:31:38+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-22T13:02:10+00:00",
+    "last_usable": "2026-12-22T13:31:38+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-22T13:02:10+00:00",
+    "last_usable": "2026-12-22T13:31:38+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-22T13:02:10+00:00",
+    "last_usable": "2026-12-22T13:31:38+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-22T13:02:10+00:00",
+    "last_usable": "2026-12-22T13:31:38+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-22T13:02:10+00:00",
+    "last_usable": "2026-12-22T13:31:38+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-22T13:02:10+00:00",
+    "last_usable": "2026-12-22T13:31:38+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-22T13:02:10+00:00",
+    "last_usable": "2026-12-22T13:31:38+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-22T13:02:10+00:00",
+    "last_usable": "2026-12-22T13:31:38+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 256,
-    "last_usable": "2026-12-22T13:02:10+00:00",
+    "last_usable": "2026-12-22T13:31:38+00:00",
     "outcome": "complete"
    }
   },
@@ -29446,8 +29450,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
