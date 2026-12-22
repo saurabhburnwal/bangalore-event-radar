@@ -350,7 +350,7 @@
     "v": 1
    },
    "evt-Df8u031Ud0Jx5o8": {
-    "expires": 1797924746,
+    "expires": 1798012976,
     "ppi": false,
     "prize_inr": 0,
     "text": "The Robotics Colloquium:\nRead.\nResearch.\nDiscuss.\nInnovate.\nJoin us for a weekly hybrid research exchange on Robotics, Physical AI and Embodied Intelligence.\nEach session picks one influential paper, has a presenter break it down, and then opens up for discussion with researchers, students and industry professionals.\nPresenter: Sairaj Khope\nThis week's paper: WRAP Fixtureless Wrench-aware Multi-Robot Assembly Planning\nHere is the paper reference: https://arxiv.org/pdf/2609.29407\nWhat to expect (90 mins):\nPaper context and technical walkthrough\nOpen Q&A and interactive discussion\nAcademic and industry perspectives on real-world applications\nFor Offline Visitor: Once registration is approved, the venue location will be visible.",
@@ -881,7 +881,7 @@
    "1773246": {
     "rounds": "Online Pitch & Presentation (online) → Offline Finale at IIIT Bhubaneswar (in person)",
     "screen": true,
-    "u": "2026-12-17T00:03:11+05:30",
+    "u": "2026-12-22T13:31:58+05:30",
     "version": 1
    },
    "1778597": {
@@ -924,12 +924,6 @@
     "rounds": "Round 1: Idea Submission (online) → On-Ground Final Round (in person)",
     "screen": true,
     "u": "2026-12-02T21:08:47+05:30",
-    "version": 1
-   },
-   "1798284": {
-    "rounds": "Preliminary Round (online) → ICPC Style Team Contest (online) → Individual Contest (online)",
-    "screen": true,
-    "u": "2026-12-20T13:17:34+05:30",
     "version": 1
    },
    "1799091": {
@@ -2318,7 +2312,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T02:01:41.819474+00:00",
+   "missing_checked": "2026-12-22T08:02:05.343991+00:00",
    "org": "Teens in AI",
    "perks": "",
    "ppi": false,
@@ -2461,7 +2455,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T02:01:41.819474+00:00",
+   "missing_checked": "2026-12-22T08:02:05.343991+00:00",
    "org": "Cognizant",
    "perks": "",
    "ppi": false,
@@ -2594,7 +2588,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T02:01:41.819474+00:00",
+   "missing_checked": "2026-12-22T08:02:05.343991+00:00",
    "org": "LoveHack",
    "perks": "",
    "ppi": false,
@@ -2647,7 +2641,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T02:01:41.819474+00:00",
+   "missing_checked": "2026-12-22T08:02:05.343991+00:00",
    "org": "Syntax Hacks Team",
    "perks": "",
    "ppi": false,
@@ -3361,13 +3355,13 @@
    "sold_out": false,
    "source": "devpost",
    "start": "2026-12-01T00:00:00+05:30",
-   "summary": "Themes: AR/VR, Design, Education",
+   "summary": "Themes: Beginner Friendly, Machine Learning/AI, Social Good",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
    "title": "UrbanForge: Engineering Tomorrow's Cities",
    "topics": [
-    "Design & Product"
+    "AI & Agents"
    ],
    "url": "https://urbanforge.devpost.com/"
   },
@@ -3644,7 +3638,7 @@
    "sold_out": false,
    "source": "devpost",
    "start": "2026-12-05T00:00:00+05:30",
-   "summary": "Themes: Beginner Friendly, COVID-19, Education",
+   "summary": "Themes: Beginner Friendly, Education, Health",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -3689,13 +3683,14 @@
    "sold_out": false,
    "source": "devpost",
    "start": "2026-12-05T00:00:00+05:30",
-   "summary": "Themes: Databases, Design",
+   "summary": "Themes: Beginner Friendly, Health, Machine Learning/AI",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
    "title": "NeuroQuest - Exploring the Science of the Mind",
    "topics": [
-    "Design & Product"
+    "Climate & Health",
+    "AI & Agents"
    ],
    "url": "https://neuro-quest.devpost.com/"
   },
@@ -3734,12 +3729,14 @@
    "sold_out": false,
    "source": "devpost",
    "start": "2026-12-05T00:00:00+05:30",
-   "summary": "Themes: AR/VR, Beginner Friendly, Education",
+   "summary": "Themes: Beginner Friendly, Education, Health",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
    "title": "GenomeX: Decoding the Blueprint of Life",
-   "topics": [],
+   "topics": [
+    "Climate & Health"
+   ],
    "url": "https://genomex.devpost.com/"
   },
   "devpost:32339": {
@@ -3953,12 +3950,14 @@
    "sold_out": false,
    "source": "devpost",
    "start": "2026-12-10T00:00:00+05:30",
-   "summary": "Themes: Beginner Friendly, Education, Low/No Code",
+   "summary": "Themes: Beginner Friendly, Education, Machine Learning/AI",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
    "title": "Computational Science Challenge",
-   "topics": [],
+   "topics": [
+    "AI & Agents"
+   ],
    "url": "https://computational-science.devpost.com/"
   },
   "devpost:32370": {
@@ -3996,14 +3995,13 @@
    "sold_out": false,
    "source": "devpost",
    "start": "2026-12-10T00:00:00+05:30",
-   "summary": "Themes: Beginner Friendly, Design, DevOps",
+   "summary": "Themes: Beginner Friendly, Design, Education",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
    "title": "Future Materials",
    "topics": [
-    "Design & Product",
-    "Cloud & DevOps"
+    "Design & Product"
    ],
    "url": "https://future-materials.devpost.com/"
   },
@@ -4042,12 +4040,14 @@
    "sold_out": false,
    "source": "devpost",
    "start": "2026-12-10T00:00:00+05:30",
-   "summary": "Themes: Beginner Friendly, Education, Low/No Code",
+   "summary": "Themes: Beginner Friendly, IoT, Social Good",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
    "title": "Smart Infrastructure",
-   "topics": [],
+   "topics": [
+    "Robotics & IoT"
+   ],
    "url": "https://smart-infrastructure.devpost.com/"
   },
   "devpost:32377": {
@@ -19858,7 +19858,7 @@
     "team 1–3"
    ],
    "reg_deadline": "2027-01-11T23:59:17+05:30",
-   "rounds": "The competition will consist of two stages: an online zonal preliminary round followed by a hybrid live market trading finale hosted by IIIT Bhubaneswar. Timeline Stage 1 (Zonal Round): Online Zone-wise Competition | 12 January 2026 Stage 2 (Final Round): Hybrid (On-site at IIIT Bhubaneswar / Online) | Registration Deadline: 11 January 2026 Eligibility Criteria Open to all full-time Undergraduate (UG) and Postgraduate (PG) students (including B.Tech, B.E., B.Sc., M.Tech, M.Sc., and Integrated Du",
+   "rounds": "The competition will consist of two stages: an online zonal preliminary round followed by a hybrid live market trading finale hosted by IIIT Bhubaneswar. Timeline Stage 1 (Zonal Round): Online Zone-wise Competition | 12 January 2026 Stage 2 (Final Round): Hybrid (On-site at IIIT Bhubaneswar / Online) | 5 February 2026 Registration Deadline: 11 January 2026 Eligibility Criteria Open to all full-time Undergraduate (UG) and Postgraduate (PG) students (including B.Tech, B.E., B.Sc., M.Tech, M.Sc., a",
    "score": 10.8,
    "sold_out": false,
    "source": "unstop",
@@ -21575,8 +21575,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-22T07:31:52+00:00",
-  "last_usable": "2026-12-22T07:31:52+00:00",
+  "last_attempt": "2026-12-22T08:02:05+00:00",
+  "last_usable": "2026-12-22T08:02:05+00:00",
   "polls": [
    "2026-12-14T10:53:00+00:00",
    "2026-12-14T19:55:11+00:00",
@@ -21864,12 +21864,13 @@
    "2026-12-22T06:31:39+00:00",
    "2026-12-22T06:42:14+00:00",
    "2026-12-22T07:01:54+00:00",
-   "2026-12-22T07:31:52+00:00"
+   "2026-12-22T07:31:52+00:00",
+   "2026-12-22T08:02:05+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-22T07:31:52+00:00",
+    "last_usable": "2026-12-22T08:02:05+00:00",
     "outcome": "complete"
    },
    "devfolio": {
@@ -21879,72 +21880,72 @@
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-22T07:31:52+00:00",
+    "last_usable": "2026-12-22T08:02:05+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-22T07:31:52+00:00",
+    "last_usable": "2026-12-22T08:02:05+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-22T07:31:52+00:00",
+    "last_usable": "2026-12-22T08:02:05+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-22T07:31:52+00:00",
+    "last_usable": "2026-12-22T08:02:05+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-22T07:31:52+00:00",
+    "last_usable": "2026-12-22T08:02:05+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-22T07:31:52+00:00",
+    "last_usable": "2026-12-22T08:02:05+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-22T07:31:52+00:00",
+    "last_usable": "2026-12-22T08:02:05+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-22T07:31:52+00:00",
+    "last_usable": "2026-12-22T08:02:05+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-22T07:31:52+00:00",
+    "last_usable": "2026-12-22T08:02:05+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 21,
-    "last_usable": "2026-12-22T07:31:52+00:00",
+    "last_usable": "2026-12-22T08:02:05+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-22T07:31:52+00:00",
+    "last_usable": "2026-12-22T08:02:05+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-22T07:31:52+00:00",
+    "last_usable": "2026-12-22T08:02:05+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-22T07:31:52+00:00",
+    "last_usable": "2026-12-22T08:02:05+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 247,
-    "last_usable": "2026-12-22T07:31:52+00:00",
+    "events": 246,
+    "last_usable": "2026-12-22T08:02:05+00:00",
     "outcome": "complete"
    }
   },
@@ -29010,7 +29011,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 2,
+   "fails": 3,
    "last_error": "HTTP 403",
    "warned": false
   },
