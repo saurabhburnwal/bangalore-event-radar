@@ -1174,7 +1174,7 @@
    "1845920": {
     "rounds": "Online Round (online) → Grand Finale (in person)",
     "screen": true,
-    "u": "2026-12-22T19:00:12+05:30",
+    "u": "2026-12-22T22:01:22+05:30",
     "version": 1
    },
    "1845922": {
@@ -4535,6 +4535,48 @@
    ],
    "url": "https://hack2skill.com/event/agentic-architect-accelerator-in"
   },
+  "hackbriven:build-with-code-x-live-online-workshop": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-01-02T10:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-22",
+   "food_drink": "",
+   "host": "Lex Fortis Ventures",
+   "kind": "",
+   "last_seen": "2026-12-22",
+   "listing_ids": [
+    "hackbriven:build-with-code-x-live-online-workshop"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": "Online"
+   },
+   "org": "Lex Fortis Ventures",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": "2027-01-01T06:30:00+00:00",
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "hackbriven",
+   "start": "2027-01-02T08:30:00+00:00",
+   "summary": "Join Lex Fortis Ventures in collaboration with CertifyiX for Build with Code X — a live, hands-on online technical workshop designed for students, developers, and aspiring tech professionals looking to strengthen practical coding and problem-solving skills. What You’ll Gain •…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Build with Code X — Live Online Workshop",
+   "topics": [],
+   "url": "https://hackbriven.com/events/build-with-code-x-live-online-workshop"
+  },
   "hackbriven:cyber-security-workshop7c7cf445": {
    "alerted": false,
    "category": "Online events",
@@ -4579,6 +4621,52 @@
     "Cybersecurity"
    ],
    "url": "https://hackbriven.com/events/cyber-security-workshop7c7cf445"
+  },
+  "hackbriven:hack-the-future-2027-cyber-security-workshop": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-01-16T10:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-22",
+   "food_drink": "",
+   "host": "Lex Fortis Ventures",
+   "kind": "",
+   "last_seen": "2026-12-22",
+   "listing_ids": [
+    "hackbriven:hack-the-future-2027-cyber-security-workshop"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": "Online"
+   },
+   "org": "Lex Fortis Ventures",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2027-01-15T18:30:00+00:00",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "hackbriven",
+   "start": "2027-01-16T08:30:00+00:00",
+   "summary": "Learn • Explore • Secure Join Lex Fortis Ventures in collaboration with CertifyiX for HACK THE FUTURE 2027 — a hands-on online Cyber Security Workshop designed for students, beginners, and aspiring tech professionals looking to build practical, real-world security skills. What…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "HACK THE FUTURE 2027 — Cyber Security Workshop",
+   "topics": [
+    "Cybersecurity",
+    "Web & Mobile"
+   ],
+   "url": "https://hackbriven.com/events/hack-the-future-2027-cyber-security-workshop"
   },
   "hackerearth:bharatgen-hackathon-2026": {
    "alerted": false,
@@ -19852,7 +19940,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T10:31:35.450057+00:00",
+   "missing_checked": "2026-12-22T16:43:34.643558+00:00",
    "org": "Dr.Virendra Swarup Institute of Computer Studies",
    "perks": "",
    "ppi": false,
@@ -21286,6 +21374,7 @@
   "build agents omega|2027-01-08": "luma:evt-onVWx4DzQncQE0s",
   "build ai pico space program|2026-11-18": "devpost:31886",
   "build claw|2027-01-13": "luma:evt-hMFxPIMzgex30WE",
+  "build code live online workshop|2027-01-02": "hackbriven:build-with-code-x-live-online-workshop",
   "build hired sprint|2026-12-19": "unstop:1844651",
   "build nova 2 0|2026-12-24": "unstop:1854919",
   "build setu 2026 national prototype ai hackathon|2027-01-08": "unstop:1837448",
@@ -21470,6 +21559,7 @@
   "hack day|2027-02-25": "unstop:1855031",
   "hack devengers 3 0|2027-01-23": "unstop:1869532",
   "hack devengers 3 0|2027-01-24": "unstop:1857389",
+  "hack future 2027 cyber security workshop|2027-01-16": "hackbriven:hack-the-future-2027-cyber-security-workshop",
   "hack hardware|2026-12-20": "unstop:1820851",
   "hack mas|2026-12-29": "devfolio:hack-mas",
   "hack mas|2026-12-30": "devfolio:hack-mas",
@@ -21750,8 +21840,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-22T16:31:39+00:00",
-  "last_usable": "2026-12-22T16:31:39+00:00",
+  "last_attempt": "2026-12-22T16:43:34+00:00",
+  "last_usable": "2026-12-22T16:43:34+00:00",
   "polls": [
    "2026-12-14T19:55:11+00:00",
    "2026-12-15T08:09:51+00:00",
@@ -22056,87 +22146,88 @@
    "2026-12-22T15:01:48+00:00",
    "2026-12-22T15:31:56+00:00",
    "2026-12-22T16:01:43+00:00",
-   "2026-12-22T16:31:39+00:00"
+   "2026-12-22T16:31:39+00:00",
+   "2026-12-22T16:43:34+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-22T16:31:39+00:00",
+    "last_usable": "2026-12-22T16:43:34+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-22T16:31:39+00:00",
+    "last_usable": "2026-12-22T16:43:34+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-22T16:31:39+00:00",
+    "last_usable": "2026-12-22T16:43:34+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-22T16:31:39+00:00",
+    "last_usable": "2026-12-22T16:43:34+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-22T16:31:39+00:00",
+    "last_usable": "2026-12-22T16:43:34+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-22T16:31:39+00:00",
+    "last_usable": "2026-12-22T16:43:34+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-22T16:31:39+00:00",
+    "last_usable": "2026-12-22T16:43:34+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
-    "events": 1,
-    "last_usable": "2026-12-22T16:31:39+00:00",
+    "events": 3,
+    "last_usable": "2026-12-22T16:43:34+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-22T16:31:39+00:00",
+    "last_usable": "2026-12-22T16:43:34+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-22T16:31:39+00:00",
+    "last_usable": "2026-12-22T16:43:34+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-22T16:31:39+00:00",
+    "last_usable": "2026-12-22T16:43:34+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 21,
-    "last_usable": "2026-12-22T16:31:39+00:00",
+    "last_usable": "2026-12-22T16:43:34+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-22T16:31:39+00:00",
+    "last_usable": "2026-12-22T16:43:34+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-22T16:31:39+00:00",
+    "last_usable": "2026-12-22T16:43:34+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-22T16:31:39+00:00",
+    "last_usable": "2026-12-22T16:43:34+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 258,
-    "last_usable": "2026-12-22T16:31:39+00:00",
+    "last_usable": "2026-12-22T16:43:34+00:00",
     "outcome": "complete"
    }
   },
@@ -29480,6 +29571,37 @@
    "url": "https://unstop.com/hackathons/placement-readiness-challenge-quantitative-aptitude-logical-reasoning-unsaidtalks-education-1718550",
    "when": "2027-01-05T00:01:00+05:30",
    "when_label": "apply by Tue 5 Jan · 00:01 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "hackbriven:hack-the-future-2027-cyber-security-workshop",
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2027-01-15T18:30:00+00:00",
+   "score": 10.0,
+   "source": "hackbriven",
+   "title": "HACK THE FUTURE 2027 — Cyber Security Workshop",
+   "url": "https://hackbriven.com/events/hack-the-future-2027-cyber-security-workshop",
+   "when": "2027-01-16T08:30:00+00:00",
+   "when_label": "Sat 16 Jan · 14:00 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "hackbriven:build-with-code-x-live-online-workshop",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": "2027-01-01T06:30:00+00:00",
+   "score": 5.0,
+   "source": "hackbriven",
+   "title": "Build with Code X — Live Online Workshop",
+   "url": "https://hackbriven.com/events/build-with-code-x-live-online-workshop",
+   "when": "2027-01-02T08:30:00+00:00",
+   "when_label": "Sat 2 Jan · 14:00 IST",
    "where": "Online"
   }
  ],
