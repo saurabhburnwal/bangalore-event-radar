@@ -1506,6 +1506,12 @@
     "screen": null,
     "u": "2026-12-22T19:52:44+05:30",
     "version": 1
+   },
+   "1882172": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-22T20:56:19+05:30",
+    "version": 1
    }
   }
  },
@@ -8839,7 +8845,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (20 spots left)"
+    "filling fast (19 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12287,7 +12293,7 @@
     "mode": "hybrid",
     "venue": "Parul University"
    },
-   "missing_checked": "2026-12-22T08:31:31.992523+00:00",
+   "missing_checked": "2026-12-22T15:31:56.208456+00:00",
    "org": "Parul University (PU), Vadodara",
    "perks": "Trophy + Certificate of Appreciation",
    "ppi": false,
@@ -12544,7 +12550,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T08:31:31.992523+00:00",
+   "missing_checked": "2026-12-22T15:31:56.208456+00:00",
    "org": "College of Engineering (CEG), Guindy, Anna University",
    "perks": "Rs.3000 per track",
    "ppi": false,
@@ -12634,7 +12640,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T09:02:01.010870+00:00",
+   "missing_checked": "2026-12-22T15:31:56.208456+00:00",
    "queued": true,
    "reg_deadline": "2026-12-03T00:00:00+05:30",
    "source": "unstop",
@@ -12660,7 +12666,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T09:02:01.010870+00:00",
+   "missing_checked": "2026-12-22T15:31:56.208456+00:00",
    "org": "Indian Institute of Technology (IIT), Madras",
    "perks": "",
    "ppi": false,
@@ -18644,7 +18650,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T08:31:31.992523+00:00",
+   "missing_checked": "2026-12-22T15:31:56.208456+00:00",
    "org": "Shree Venkateshwara Hi-Tech Engineering College",
    "perks": "Winner Certificate",
    "ppi": false,
@@ -20442,13 +20448,14 @@
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "₹1,05,000 GUARANTEED CASH PRIZE POOL Cash Prizes • LinkedIn Premium • Mobile Recharge • Digital Certificates FREE REGISTRATION | GLOBAL PARTICIPATION | SOLO COMPETITION YSEC ARENA 2027 25 challenges. 10 categories. One scoreboard. YSecCyber Institute presents YSEC ARENA 2027 —…",
+   "summary": "1. EVENT INTRODUCTION ₹1,05,000 GUARANTEED CASH PRIZE POOL Cash Prizes • LinkedIn Premium • Mobile Recharge • Digital Certificates FREE REGISTRATION | GLOBAL PARTICIPATION | SOLO COMPETITION YSEC ARENA 2027 25 challenges. 10 categories. One scoreboard. YSecCyber Institute…",
    "team_max": 1,
    "team_min": 1,
    "tier": "HIGH",
    "title": "YSEC ARENA 2027 | International CTF | ₹1,05,000 Cash Prize Pool",
    "topics": [
     "Cybersecurity",
+    "Fintech",
     "Web & Mobile"
    ],
    "url": "https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207"
@@ -21787,8 +21794,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-22T15:01:48+00:00",
-  "last_usable": "2026-12-22T15:01:48+00:00",
+  "last_attempt": "2026-12-22T15:31:56+00:00",
+  "last_usable": "2026-12-22T15:31:56+00:00",
   "polls": [
    "2026-12-14T19:55:11+00:00",
    "2026-12-15T08:09:51+00:00",
@@ -22090,87 +22097,88 @@
    "2026-12-22T13:31:38+00:00",
    "2026-12-22T14:01:42+00:00",
    "2026-12-22T14:31:39+00:00",
-   "2026-12-22T15:01:48+00:00"
+   "2026-12-22T15:01:48+00:00",
+   "2026-12-22T15:31:56+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-22T15:01:48+00:00",
+    "last_usable": "2026-12-22T15:31:56+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-22T15:01:48+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-22T15:01:48+00:00",
+    "last_usable": "2026-12-22T15:31:56+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-22T15:01:48+00:00",
+    "last_usable": "2026-12-22T15:31:56+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-22T15:01:48+00:00",
+    "last_usable": "2026-12-22T15:31:56+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-22T15:01:48+00:00",
+    "last_usable": "2026-12-22T15:31:56+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-22T15:01:48+00:00",
+    "last_usable": "2026-12-22T15:31:56+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-22T15:01:48+00:00",
+    "last_usable": "2026-12-22T15:31:56+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-22T15:01:48+00:00",
+    "last_usable": "2026-12-22T15:31:56+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-22T15:01:48+00:00",
+    "last_usable": "2026-12-22T15:31:56+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-22T15:01:48+00:00",
+    "last_usable": "2026-12-22T15:31:56+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-22T15:01:48+00:00",
+    "last_usable": "2026-12-22T15:31:56+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-22T15:01:48+00:00",
+    "last_usable": "2026-12-22T15:31:56+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-22T15:01:48+00:00",
+    "last_usable": "2026-12-22T15:31:56+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-22T15:01:48+00:00",
+    "last_usable": "2026-12-22T15:31:56+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 257,
-    "last_usable": "2026-12-22T15:01:48+00:00",
+    "events": 258,
+    "last_usable": "2026-12-22T15:31:56+00:00",
     "outcome": "complete"
    }
   },
@@ -29487,7 +29495,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
