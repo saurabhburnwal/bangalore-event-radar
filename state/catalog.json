@@ -11667,7 +11667,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -16689,6 +16689,51 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-01-25T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-22",
+   "food_drink": "",
+   "host": "Devpost",
+   "id": "devpost:32423",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Devpost",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 220000,
+   "reasons": [
+    "₹2,20,000 prize pool",
+    "team size not listed"
+   ],
+   "reg_deadline": "2027-01-25T23:59:00+05:30",
+   "rounds": "",
+   "score": 121.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-22T00:00:00+05:30",
+   "summary": "Themes: AR/VR, Machine Learning/AI, Design",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Learn AR with SPECS",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://learn-specs.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-22T23:59:00+05:30",
    "fee": "",
    "filling": false,
@@ -21235,7 +21280,7 @@
     "solo only"
    ],
    "reg_deadline": "2027-01-02T23:59:00+05:30",
-   "rounds": "No qualifier, no elimination, no score reset. - Tie-break order: final net score, then most Legendary solves, then most Expert solves, then earliest attainment of the final net score, then a supervised fresh puzzle.",
+   "rounds": "No qualifier, no elimination, no score reset. - Tie-break order: final net score, then most Legendary solves, then most Expert solves, then earliest attainment of the final net score, then a supervised fresh puzzle. Final results will be announced after verification and resolution of appeals.",
    "score": 115.2,
    "sold_out": false,
    "source": "unstop",
@@ -21243,12 +21288,13 @@
     "unstop"
    ],
    "start": null,
-   "summary": "YSEC ARENA 2027 25 challenges. 10 categories. One scoreboard. YSecCyber Institute presents YSEC ARENA 2027 — a 10-hour solo Capture The Flag championship, played live on CTFd. All 25 challenges open together. You choose your order. Highest verified net score wins. No qualifier…",
+   "summary": "₹1,05,000 GUARANTEED CASH PRIZE POOL Cash Prizes • LinkedIn Premium • Mobile Recharge • Digital Certificates FREE REGISTRATION | GLOBAL PARTICIPATION | SOLO COMPETITION YSEC ARENA 2027 25 challenges. 10 categories. One scoreboard. YSecCyber Institute presents YSEC ARENA 2027 —…",
    "team_max": 1,
    "team_min": 1,
    "tier": "HIGH",
-   "title": "YSEC ARENA 2027 — 10-Hour Capture The Flag Championship",
+   "title": "YSEC ARENA 2027 | International CTF | ₹1,05,000 Cash Prize Pool",
    "topics": [
+    "Cybersecurity",
     "Web & Mobile"
    ],
    "url": "https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207",
@@ -21622,7 +21668,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-12-24T01:59:34+05:30",
+   "end": "2027-01-03T23:59:09+05:30",
    "fee": "₹300",
    "filling": false,
    "first_seen": "2026-12-16",
@@ -21862,7 +21908,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (21 spots left)"
+    "filling fast (20 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -26095,15 +26141,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-22T14:31:39+00:00",
+ "last_usable": "2026-12-22T15:01:48+00:00",
  "stats": {
-  "active_events": 270,
-  "avg_prize_inr": 406765,
-  "hackathons": 198,
+  "active_events": 271,
+  "avg_prize_inr": 404969,
+  "hackathons": 199,
   "office_visits": 4,
   "organizers": 188,
-  "total_events": 595,
-  "total_prize_inr": 41896807
+  "total_events": 596,
+  "total_prize_inr": 42116807
  },
  "usd_inr": 88,
  "version": 1

@@ -1054,7 +1054,7 @@
    "1832285": {
     "rounds": "Round 1: Quiz Round (online) → Round 2 — Abstract Submission (Via Unstop) (online) → Round 3 : Offline Round (in person)",
     "screen": true,
-    "u": "2026-12-22T14:49:34+05:30",
+    "u": "2026-12-22T20:02:40+05:30",
     "version": 1
    },
    "1833609": {
@@ -1282,7 +1282,7 @@
    "1855669": {
     "rounds": "Idea Submission Starts (in person)",
     "screen": false,
-    "u": "2026-12-20T22:55:29+05:30",
+    "u": "2026-12-22T20:23:49+05:30",
     "version": 1
    },
    "1856859": {
@@ -1486,7 +1486,7 @@
    "1876816": {
     "rounds": "Round 1: Online Screening (PPT Submission) (online) → 24-Hour Offline Hackathon (in person)",
     "screen": true,
-    "u": "2026-12-22T20:00:09+05:30",
+    "u": "2026-12-22T20:21:01+05:30",
     "version": 1
    },
    "1878358": {
@@ -2466,7 +2466,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T08:02:05.343991+00:00",
+   "missing_checked": "2026-12-22T15:01:48.155988+00:00",
    "org": "Cognizant",
    "perks": "",
    "ppi": false,
@@ -2599,7 +2599,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T08:02:05.343991+00:00",
+   "missing_checked": "2026-12-22T15:01:48.155988+00:00",
    "org": "LoveHack",
    "perks": "",
    "ppi": false,
@@ -2652,7 +2652,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T08:02:05.343991+00:00",
+   "missing_checked": "2026-12-22T15:01:48.155988+00:00",
    "org": "Syntax Hacks Team",
    "perks": "",
    "ppi": false,
@@ -4252,6 +4252,59 @@
     "AI & Agents"
    ],
    "url": "https://ai-agentathon-32407.devpost.com/"
+  },
+  "devpost:32423": {
+   "alerted": true,
+   "category": "Online events",
+   "correction_baseline": {
+    "deadline": {
+     "listing": "devpost:32423",
+     "value": "2027-01-25T18:29:00+00:00"
+    },
+    "listing": "devpost:32423"
+   },
+   "end": "2027-01-25T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-22",
+   "food_drink": "",
+   "host": "Devpost",
+   "kind": "hackathon",
+   "last_seen": "2026-12-22",
+   "listing_ids": [
+    "devpost:32423"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Devpost",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 220000,
+   "queued": false,
+   "reasons": [
+    "₹2,20,000 prize pool",
+    "team size not listed"
+   ],
+   "reg_deadline": "2027-01-25T23:59:00+05:30",
+   "rounds": "",
+   "score": 121.0,
+   "sold_out": false,
+   "source": "devpost",
+   "start": "2026-12-22T00:00:00+05:30",
+   "summary": "Themes: AR/VR, Machine Learning/AI, Design",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Learn AR with SPECS",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://learn-specs.devpost.com/"
   },
   "devpost:32430": {
    "alerted": false,
@@ -8786,7 +8839,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (21 spots left)"
+    "filling fast (20 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -10440,7 +10493,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T08:31:31.992523+00:00",
+   "missing_checked": "2026-12-22T15:01:48.155988+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -10739,49 +10792,6 @@
     "Web & Mobile"
    ],
    "url": "https://www.meetup.com/aws-sbg-at-indian-institute-of-technology-goa/events/317742890/"
-  },
-  "meetup:317745169": {
-   "alerted": false,
-   "category": "Online events",
-   "end": null,
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-15",
-   "host": "AI Engineering Lab – Bengaluru",
-   "kind": "",
-   "last_seen": "2026-12-15",
-   "listing_ids": [
-    "meetup:317745169"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-15T20:30:00+05:30",
-   "summary": "In this free, hands-on workshop, we will explore **Function Calling and Tool Calling**, two closely related concepts that form the foundation of modern AI applications and AI agents. Instead of relying on AI frameworks, we will build a working application from scratch using…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "AI Function Calling & Tool Calling: Build AI That Takes Action",
-   "topics": [
-    "AI & Agents",
-    "Design & Product"
-   ],
-   "url": "https://www.meetup.com/ai-engineering-lab-bengaluru/events/317745169/"
   },
   "meetup:317761057": {
    "alerted": false,
@@ -12174,7 +12184,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T08:31:31.992523+00:00",
+   "missing_checked": "2026-12-22T15:01:48.155988+00:00",
    "queued": true,
    "reg_deadline": "2026-12-01T00:01:00+05:30",
    "source": "unstop",
@@ -16752,7 +16762,7 @@
   "unstop:1845849": {
    "alerted": false,
    "category": "Online events",
-   "end": "2027-12-24T01:59:34+05:30",
+   "end": "2027-01-03T23:59:09+05:30",
    "fee": "₹300",
    "filling": false,
    "filling_alerted": false,
@@ -20427,17 +20437,18 @@
     "solo only"
    ],
    "reg_deadline": "2027-01-02T23:59:00+05:30",
-   "rounds": "No qualifier, no elimination, no score reset. - Tie-break order: final net score, then most Legendary solves, then most Expert solves, then earliest attainment of the final net score, then a supervised fresh puzzle.",
+   "rounds": "No qualifier, no elimination, no score reset. - Tie-break order: final net score, then most Legendary solves, then most Expert solves, then earliest attainment of the final net score, then a supervised fresh puzzle. Final results will be announced after verification and resolution of appeals.",
    "score": 115.2,
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "YSEC ARENA 2027 25 challenges. 10 categories. One scoreboard. YSecCyber Institute presents YSEC ARENA 2027 — a 10-hour solo Capture The Flag championship, played live on CTFd. All 25 challenges open together. You choose your order. Highest verified net score wins. No qualifier…",
+   "summary": "₹1,05,000 GUARANTEED CASH PRIZE POOL Cash Prizes • LinkedIn Premium • Mobile Recharge • Digital Certificates FREE REGISTRATION | GLOBAL PARTICIPATION | SOLO COMPETITION YSEC ARENA 2027 25 challenges. 10 categories. One scoreboard. YSecCyber Institute presents YSEC ARENA 2027 —…",
    "team_max": 1,
    "team_min": 1,
    "tier": "HIGH",
-   "title": "YSEC ARENA 2027 — 10-Hour Capture The Flag Championship",
+   "title": "YSEC ARENA 2027 | International CTF | ₹1,05,000 Cash Prize Pool",
    "topics": [
+    "Cybersecurity",
     "Web & Mobile"
    ],
    "url": "https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207"
@@ -21263,7 +21274,6 @@
   "ai dlc practice|2026-12-18": "meetup:317367143",
   "ai finance investing financial decisions|2026-12-10": "devpost:32343",
   "ai founders demo night sherlock sh|2026-12-17": "luma:evt-AxUEJFF2zftivoQ",
-  "ai function calling tool calling build ai that takes action|2026-12-15": "meetup:317745169",
   "ai humanity|2026-12-05": "devpost:32285",
   "ai product buildathon|2026-12-27": "unstop:1867352",
   "ai researchers demo night sherlock sh|2027-01-07": "luma:evt-4vhYRoaBGllStRT",
@@ -21446,6 +21456,7 @@
   "ekam ai build sprint chatbot accuracy challenge|2027-01-04": "unstop:1870094",
   "elu build|2026-12-25": "unstop:1811493",
   "engineering leaders mixer notes from on agents production|2026-12-17": "luma:evt-CnRccv6O4iUTQAf",
+  "enigma ctf|2027-01-03": "unstop:1845849",
   "enigma ctf|2027-01-05": "unstop:1845849",
   "enigma ctf|2027-12-24": "unstop:1845849",
   "enterprise ai meetup december edition|2026-12-19": "meetup:317653072",
@@ -21567,6 +21578,7 @@
   "ksug ai india 13 meetup hpe|2027-01-16": "meetup:316324557",
   "larpathon|2026-12-22": "devpost:32390",
   "leaders catch up mylynk ai|2026-12-18": "luma:evt-Pqebmc8HxoDtQ6j",
+  "learn ar specs|2026-12-22": "devpost:32423",
   "learn ethical hacking|2026-12-19": "meetup:317625551",
   "learn ethical hacking|2026-12-20": "meetup:317639909",
   "learn ethical hacking|2026-12-26": "meetup:317721101",
@@ -21767,6 +21779,7 @@
   "wth is quantum computing circles quantum edition|2027-01-09": "luma:evt-anw5tqOEcpp8lUp",
   "xyron flagfall 2027|2027-01-27": "unstop:1881178",
   "ysec arena 2027 10 hour capture flag championship|2027-01-04": "unstop:1874207",
+  "ysec arena 2027 international ctf 1 05 000 cash prize pool|2027-01-04": "unstop:1874207",
   "yseccyber beginner ctf 20 challenges one night|2026-12-25": "unstop:1874207",
   "z kei jam|2026-12-24": "unstop:1865177",
   "zero to rust practical kickoff developers|2027-01-23": "devevents:zero-to-rust-a-practical-kickoff-for-developers-317773395",
@@ -21774,8 +21787,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-22T14:31:39+00:00",
-  "last_usable": "2026-12-22T14:31:39+00:00",
+  "last_attempt": "2026-12-22T15:01:48+00:00",
+  "last_usable": "2026-12-22T15:01:48+00:00",
   "polls": [
    "2026-12-14T19:55:11+00:00",
    "2026-12-15T08:09:51+00:00",
@@ -22076,87 +22089,88 @@
    "2026-12-22T13:02:10+00:00",
    "2026-12-22T13:31:38+00:00",
    "2026-12-22T14:01:42+00:00",
-   "2026-12-22T14:31:39+00:00"
+   "2026-12-22T14:31:39+00:00",
+   "2026-12-22T15:01:48+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-22T14:31:39+00:00",
+    "last_usable": "2026-12-22T15:01:48+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-22T14:31:39+00:00",
+    "last_usable": "2026-12-22T15:01:48+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-22T14:31:39+00:00",
+    "last_usable": "2026-12-22T15:01:48+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-22T14:31:39+00:00",
+    "last_usable": "2026-12-22T15:01:48+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-22T14:31:39+00:00",
+    "last_usable": "2026-12-22T15:01:48+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-22T14:31:39+00:00",
+    "last_usable": "2026-12-22T15:01:48+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-22T14:31:39+00:00",
+    "last_usable": "2026-12-22T15:01:48+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-22T14:31:39+00:00",
+    "last_usable": "2026-12-22T15:01:48+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-22T14:31:39+00:00",
+    "last_usable": "2026-12-22T15:01:48+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-22T14:31:39+00:00",
+    "last_usable": "2026-12-22T15:01:48+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-22T14:31:39+00:00",
+    "last_usable": "2026-12-22T15:01:48+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-22T14:31:39+00:00",
+    "last_usable": "2026-12-22T15:01:48+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-22T14:31:39+00:00",
+    "last_usable": "2026-12-22T15:01:48+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-22T14:31:39+00:00",
+    "last_usable": "2026-12-22T15:01:48+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-22T14:31:39+00:00",
+    "last_usable": "2026-12-22T15:01:48+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 257,
-    "last_usable": "2026-12-22T14:31:39+00:00",
+    "last_usable": "2026-12-22T15:01:48+00:00",
     "outcome": "complete"
    }
   },
@@ -27896,6 +27910,44 @@
     "Startups & Founders"
    ],
    "url": "https://www.meetup.com/bangalore-startup-founder-101/events/317735921/"
+  },
+  "meetup:317745169": {
+   "category": "Online events",
+   "end": null,
+   "first_seen": "2026-12-15",
+   "host": "AI Engineering Lab – Bengaluru",
+   "kind": "",
+   "last_seen": "2026-12-15",
+   "listing_ids": [
+    "meetup:317745169"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-15T20:30:00+05:30",
+   "summary": "In this free, hands-on workshop, we will explore **Function Calling and Tool Calling**, two closely related concepts that form the foundation of modern AI applications and AI agents. Instead of relying on AI frameworks, we will build a working application from scratch using…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI Function Calling & Tool Calling: Build AI That Takes Action",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/ai-engineering-lab-bengaluru/events/317745169/"
   },
   "meetup:317768002": {
    "category": "Big-tech & networking",
