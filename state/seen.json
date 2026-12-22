@@ -973,6 +973,12 @@
     "u": "2026-12-17T21:00:02+05:30",
     "version": 1
    },
+   "1810554": {
+    "rounds": "Round 1: Build with AI (Online) (online) → Round 2: AI Code Comprehension Challenge (In-person) (in person) → Round 3: Agentic Engineering Challenge (In-person) (in person)",
+    "screen": true,
+    "u": "2026-12-22T18:28:43+05:30",
+    "version": 1
+   },
    "1814983": {
     "rounds": "TIME CYCLE (online)",
     "screen": false,
@@ -2356,7 +2362,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T06:31:39.754133+00:00",
+   "missing_checked": "2026-12-22T13:02:10.049580+00:00",
    "org": "Binnovative",
    "perks": "",
    "ppi": false,
@@ -7527,7 +7533,7 @@
     "mode": "offline",
     "venue": "CMS Business School"
    },
-   "missing_checked": "2026-12-22T06:31:39.754133+00:00",
+   "missing_checked": "2026-12-22T13:02:10.049580+00:00",
    "queued": true,
    "reg_deadline": null,
    "source": "luma",
@@ -8752,7 +8758,7 @@
    },
    "end": "2027-01-10T09:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "filling_alerted": true,
    "first_seen": "2026-12-19",
    "food_drink": "both",
@@ -8774,19 +8780,19 @@
    "queued": true,
    "reasons": [
     "hackathon",
-    "filling fast (5 spots left)",
-    "team size not listed"
+    "team size not listed",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 115.0,
-   "sold_out": false,
+   "score": 15.0,
+   "sold_out": true,
    "source": "luma",
    "start": "2027-01-09T06:30:00+00:00",
    "summary": "Most AI hackathons are about building applications on top of models. This one is about training the models themselves. We're bringing together AI researchers and ML engineers in Bangalore to train, fine-tune and experiment with V-JEPA - exploring how machines learn…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "World Models Overnight Hackathon",
    "topics": [],
    "url": "https://luma.com/2y5hhotz"
@@ -9702,48 +9708,6 @@
     "Startups & Founders"
    ],
    "url": "https://www.meetup.com/indo-japan-kai/events/316455880/"
-  },
-  "meetup:316676876": {
-   "alerted": false,
-   "category": "Online events",
-   "end": null,
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-15",
-   "host": "MoonBrain: Build a Second Income with AI",
-   "kind": "",
-   "last_seen": "2026-12-15",
-   "listing_ids": [
-    "meetup:316676876"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-15T17:00:00+04:00",
-   "summary": "One hour, online, every two weeks. In this session: I show the AI setup that sorts my mail, turns messages into a task list and drafts the replies, running on my own laptop with Obsidian and Claude. You see what it handles now and where it went wrong first. Then your questions…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "MoonBrain Online Hour: build your own AI office assistant",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://www.meetup.com/moonlighters-build-a-second-income-with-ai/events/316676876/"
   },
   "meetup:317272509": {
    "alerted": false,
@@ -14346,7 +14310,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T06:31:39.754133+00:00",
+   "missing_checked": "2026-12-22T13:02:10.049580+00:00",
    "org": "AccioJob",
    "perks": "Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month. / Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month",
    "ppi": true,
@@ -14939,7 +14903,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T06:31:39.754133+00:00",
+   "missing_checked": "2026-12-22T13:02:10.049580+00:00",
    "org": "Bharat Academix",
    "perks": "",
    "ppi": true,
@@ -15926,7 +15890,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T06:31:39.754133+00:00",
+   "missing_checked": "2026-12-22T13:02:10.049580+00:00",
    "org": "Ghanextech",
    "perks": "",
    "ppi": false,
@@ -21741,7 +21705,6 @@
   "meetandhack hackathon|2027-01-08": "unstop:1847820",
   "meltdown hacks|2026-12-10": "devpost:32339",
   "modal ai engineering night|2027-01-06": "luma:evt-nVcQXFCt3ZO3dVT",
-  "moonbrain online hour build your own ai office assistant|2026-12-15": "meetup:316676876",
   "moss inference hackathon edition build sub 200ms ai agents|2027-01-19": "unstop:1856898",
   "moss inference hackathon edition|2027-01-13": "devpost:32377",
   "namma startups meetup|2026-12-22": "luma:evt-AQCAaP3FSVGjUGI",
@@ -21937,8 +21900,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-22T12:31:34+00:00",
-  "last_usable": "2026-12-22T12:31:34+00:00",
+  "last_attempt": "2026-12-22T13:02:10+00:00",
+  "last_usable": "2026-12-22T13:02:10+00:00",
   "polls": [
    "2026-12-14T19:55:11+00:00",
    "2026-12-15T08:09:51+00:00",
@@ -22235,87 +22198,88 @@
    "2026-12-22T11:01:48+00:00",
    "2026-12-22T11:31:32+00:00",
    "2026-12-22T12:01:51+00:00",
-   "2026-12-22T12:31:34+00:00"
+   "2026-12-22T12:31:34+00:00",
+   "2026-12-22T13:02:10+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-22T12:31:34+00:00",
+    "last_usable": "2026-12-22T13:02:10+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-22T12:31:34+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-22T12:31:34+00:00",
+    "last_usable": "2026-12-22T13:02:10+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-22T12:31:34+00:00",
+    "last_usable": "2026-12-22T13:02:10+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-22T12:31:34+00:00",
+    "last_usable": "2026-12-22T13:02:10+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-22T12:31:34+00:00",
+    "last_usable": "2026-12-22T13:02:10+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-22T12:31:34+00:00",
+    "last_usable": "2026-12-22T13:02:10+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-22T12:31:34+00:00",
+    "last_usable": "2026-12-22T13:02:10+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-22T12:31:34+00:00",
+    "last_usable": "2026-12-22T13:02:10+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-22T12:31:34+00:00",
+    "last_usable": "2026-12-22T13:02:10+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-22T12:31:34+00:00",
+    "last_usable": "2026-12-22T13:02:10+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-22T12:31:34+00:00",
+    "last_usable": "2026-12-22T13:02:10+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-22T12:31:34+00:00",
+    "last_usable": "2026-12-22T13:02:10+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-22T12:31:34+00:00",
+    "last_usable": "2026-12-22T13:02:10+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-22T12:31:34+00:00",
+    "last_usable": "2026-12-22T13:02:10+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 255,
-    "last_usable": "2026-12-22T12:31:34+00:00",
+    "events": 256,
+    "last_usable": "2026-12-22T13:02:10+00:00",
     "outcome": "complete"
    }
   },
@@ -26500,6 +26464,43 @@
    ],
    "url": "https://www.meetup.com/chennai-artificial-intelligence-meetup-group/events/316428288/"
   },
+  "meetup:316676876": {
+   "category": "Online events",
+   "end": null,
+   "first_seen": "2026-12-15",
+   "host": "MoonBrain: Build a Second Income with AI",
+   "kind": "",
+   "last_seen": "2026-12-15",
+   "listing_ids": [
+    "meetup:316676876"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-15T17:00:00+04:00",
+   "summary": "One hour, online, every two weeks. In this session: I show the AI setup that sorts my mail, turns messages into a task list and drafts the replies, running on my own laptop with Obsidian and Claude. You see what it handles now and where it went wrong first. Then your questions…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "MoonBrain Online Hour: build your own AI office assistant",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://www.meetup.com/moonlighters-build-a-second-income-with-ai/events/316676876/"
+  },
   "meetup:316892990": {
    "end": null,
    "first_seen": "2026-11-25",
@@ -29445,7 +29446,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
