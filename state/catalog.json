@@ -16421,7 +16421,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-28T23:59:00+05:30",
+   "end": "2026-12-27T23:59:00+05:30",
    "fee": "",
    "filling": false,
    "first_seen": "2026-12-20",
@@ -16447,7 +16447,7 @@
     "fossunited"
    ],
    "start": "2026-12-21T00:00:00+05:30",
-   "summary": "Type: Online Chapter: College of Engineering Vadakara Location: Online Start: 21 December 2026, 12:00 AM End: 28 December 2026, 11:59 PM ☠️ DOOMSDAY × FOSS – Meme Making Competition FOSS Club CEV presents DOOMSDAY × FOSS , an exciting online meme-making competition inspired by…",
+   "summary": "Type: Online Chapter: College of Engineering Vadakara Location: Online Start: 21 December 2026, 12:00 AM End: 27 December 2026, 11:59 PM ☠️ DOOMSDAY × FOSS – Meme Making Competition FOSS Club CEV presents DOOMSDAY × FOSS , an exciting online meme-making competition inspired by…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -16883,7 +16883,7 @@
     "unstop"
    ],
    "start": null,
-   "summary": "Welcome to the MCA - Coding Assessment - by Aditya University! Take on an online hackathon focused on the MCA - Coding Assessment. About the Opportunity: Aditya University presents the MCA - Coding Assessment, an online coding challenge in a hackathon format. With team…",
+   "summary": "Welcome to the MCA - Coding Assessment - by Department of Computer Application , Aditya University! Take on an online hackathon focused on the MCA - Coding Assessment. About the Opportunity: Aditya University presents the MCA - Coding Assessment, an online coding challenge in a…",
    "team_max": 1,
    "team_min": 1,
    "tier": "DIGEST",
@@ -17697,7 +17697,7 @@
    "city": "Bengaluru",
    "end": "2026-12-24T12:00:00+00:00",
    "fee": "",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-18",
    "food_drink": "",
    "host": "Param",
@@ -17710,13 +17710,12 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
+    "filling fast (3 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
+   "score": 105.0,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma",
@@ -17726,7 +17725,7 @@
    "summary": "**Curiosity Build: A LaserCube Build Jam** 📅 Thursday, 24 Dec 2026 ⏰ 3:30 PM – 5:30 PM 📍 Param Innovation, 4, Yuvapatha, 31st Cross Road, 16th Main, 4th Block, Jayanagar, Bengaluru 560011 🎟️ Free · Register: https://luma.com/zojyqlj3 There's a sealed box at Param Innovation.…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "Curiosity Build:A LaserCube Build Jam",
    "topics": [],
    "url": "https://luma.com/zojyqlj3",
@@ -25640,7 +25639,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-22T04:31:29+00:00",
+ "last_usable": "2026-12-22T05:01:36+00:00",
  "stats": {
   "active_events": 268,
   "avg_prize_inr": 422120,
