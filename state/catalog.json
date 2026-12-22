@@ -11445,7 +11445,7 @@
    "where": "Halasuru, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -11470,7 +11470,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -21227,7 +21227,7 @@
    "mode": "online",
    "office": false,
    "org": "YSecCyber Institute",
-   "perks": "₹50,000 cash / ₹35,000 cash / ₹20,000 cash",
+   "perks": "₹50,000 cash + LinkedIn Premium (3 Months) + 1 Year Mobile Recharge / ₹35,000 cash + LinkedIn Premium (3 Months) + 6 Month Mobile Recharge / ₹20,000 cash + LinkedIn Premium (3 Months) + 3 Month Mobile Recharge / LinkedIn Premium (3 Months Each)",
    "ppi": false,
    "prize_inr": 105000,
    "reasons": [
@@ -21248,7 +21248,9 @@
    "team_min": 1,
    "tier": "HIGH",
    "title": "YSEC ARENA 2027 — 10-Hour Capture The Flag Championship",
-   "topics": [],
+   "topics": [
+    "Web & Mobile"
+   ],
    "url": "https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207",
    "venue": "",
    "where": "Online"
@@ -26093,13 +26095,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-22T13:31:38+00:00",
+ "last_usable": "2026-12-22T14:01:42+00:00",
  "stats": {
-  "active_events": 273,
+  "active_events": 272,
   "avg_prize_inr": 406765,
   "hackathons": 198,
   "office_visits": 4,
-  "organizers": 191,
+  "organizers": 190,
   "total_events": 595,
   "total_prize_inr": 41896807
  },

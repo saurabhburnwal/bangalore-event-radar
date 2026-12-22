@@ -307,13 +307,6 @@
     "text": "Hey fellow researchers!\nA few of us working on AI research are catching up in Bangalore on Jan 7 at the Sherlock.sh office in HSR.\nWhether you're training models, implementing papers, experimenting with post-training, RL, world models, or exploring something entirely new, we'd love to have you.\nYou don't need a published paper or a polished demo.\nWork in progress, weird experiments, and failed hypotheses are equally welcome.\nNo company pitches.\nJust good research, interesting people, and honest conversations.\nDemos by:\n@AbhishekKaushik - Diagnosing State validity in long horizon agent\nTBD\nTBD\nFood and drinks are on us.",
     "v": 1
    },
-   "evt-5CX055OgRkGnHdv": {
-    "expires": 1798044610,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "",
-    "v": 1
-   },
    "evt-7iZUwWMdhIAAfOE": {
     "expires": 1797972401,
     "ppi": false,
@@ -501,6 +494,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "Six seats.\nOne table.\nNo agenda.\nAn evening of strategy, bluffing and good conversation for a small group of leaders from India's tech ecosystem.\nHosted by Aditya Agarwal, aka 'Game master Gogo' and Vitthal Dhingra, \"Rookie-in-Residence\".\nThe evening:\n6.30 | Drinks and introductions\n7:00 | A quick warm-up game (rules take 2 minutes)\n8:15 | Dinner\n9:00 | The main game: Azul, Splendor\n10:00 | Open conversation\nGood to know:\nNo board game experience needed.\nAditya will walk everyone through the rules.\nNo pitches, no panels, no name tags.\nJust six interesting people around a table.\nSeats are limited, so please register only if you can make it.\nDinner and drinks are on us.",
+    "v": 1
+   },
+   "evt-epyuxtdgsXz2mSM": {
+    "expires": 1798040864,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Manus Maker Space | Bengaluru\n50 Makers.\n10,000 Credits Each.\nOne Day of Innovation.\nManus Maker Space is a hands-on innovation and experimentation space bringing together 50 young, curious minds from the Manus Community to explore emerging technologies, collaborate and build real-world solutions.\nThe day will unfold across four exciting experiences:\n1.\nExplore: Emerging Technologies\nThe day begins with live demonstrations and hands-on exposure to VR/AR, drones, 3D printing, robotics and other emerging technologies, facilitated by professional trainers.\nParticipants will discover what these technologies can do, how they work and the possibilities they unlock for solving real-world problems.\nThe winning team will receive a special Manus goodie bag and a prize from Manus!\nThe day concludes with conversations and a healthy dinner, alongside unlimited tea, coffee and cookies.\n🏆 Winning Team: Prize",
     "v": 1
    },
    "evt-fEdSIIgQNy6fqWB": {
@@ -2218,7 +2218,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T07:01:54.739107+00:00",
+   "missing_checked": "2026-12-22T14:01:42.921839+00:00",
    "org": "XR Bootcamp",
    "perks": "",
    "ppi": false,
@@ -2824,7 +2824,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T07:01:54.739107+00:00",
+   "missing_checked": "2026-12-22T14:01:42.921839+00:00",
    "org": "VidOpt LLC",
    "perks": "",
    "ppi": false,
@@ -6801,56 +6801,6 @@
    "topics": [],
    "url": "https://luma.com/g5bu7n6l"
   },
-  "luma:evt-NcbDvM5lCnHnKxm": {
-   "alerted": true,
-   "category": "Big-tech & networking",
-   "correction_baseline": {
-    "listing": "luma:evt-NcbDvM5lCnHnKxm",
-    "venue": {
-     "listing": "luma:evt-NcbDvM5lCnHnKxm",
-     "value": "Garden Layout"
-    }
-   },
-   "end": "2026-12-15T14:00:00+00:00",
-   "filling": false,
-   "filling_alerted": true,
-   "first_seen": "2026-12-13",
-   "host": "Merstra Foundation",
-   "kind": "",
-   "last_seen": "2026-12-15",
-   "listing_ids": [
-    "luma:evt-NcbDvM5lCnHnKxm"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Garden Layout"
-   },
-   "org": "Merstra Foundation",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "luma",
-   "start": "2026-12-15T12:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "scaleupCIRCUIT Bengaluru: No Agenda Founders Meetup",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/daowlqh0"
-  },
   "luma:evt-Ofj6TotOJYnhk1G": {
    "alerted": false,
    "category": "Big-tech & networking",
@@ -7659,7 +7609,7 @@
     "mode": "offline",
     "venue": "BHIVE Platinum Concorde Whitefield Campus"
    },
-   "missing_checked": "2026-12-22T07:01:54.739107+00:00",
+   "missing_checked": "2026-12-22T14:01:42.921839+00:00",
    "org": "BHIVE STARTUP LABS, Ravindra M.K, Vijetha Shastry",
    "perks": "",
    "ppi": false,
@@ -14499,7 +14449,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T07:01:54.739107+00:00",
+   "missing_checked": "2026-12-22T14:01:42.921839+00:00",
    "org": "Rajiv Gandhi University of Knowledge Technologies (RGUKT), Nuzvid",
    "perks": "",
    "ppi": false,
@@ -14698,7 +14648,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T07:31:52.050431+00:00",
+   "missing_checked": "2026-12-22T14:01:42.921839+00:00",
    "org": "Makers Need More (MnM)",
    "perks": "",
    "ppi": false,
@@ -20546,7 +20496,7 @@
     "venue": ""
    },
    "org": "YSecCyber Institute",
-   "perks": "₹50,000 cash / ₹35,000 cash / ₹20,000 cash",
+   "perks": "₹50,000 cash + LinkedIn Premium (3 Months) + 1 Year Mobile Recharge / ₹35,000 cash + LinkedIn Premium (3 Months) + 6 Month Mobile Recharge / ₹20,000 cash + LinkedIn Premium (3 Months) + 3 Month Mobile Recharge / LinkedIn Premium (3 Months Each)",
    "ppi": false,
    "prize_inr": 105000,
    "queued": true,
@@ -20565,7 +20515,9 @@
    "team_min": 1,
    "tier": "HIGH",
    "title": "YSEC ARENA 2027 — 10-Hour Capture The Flag Championship",
-   "topics": [],
+   "topics": [
+    "Web & Mobile"
+   ],
    "url": "https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207"
   },
   "unstop:1874279": {
@@ -21787,7 +21739,6 @@
   "safl ai research symposium 2027|2027-01-16": "luma:evt-iyMibWHknFmupqw",
   "sarvam guild document ai|2026-12-17": "luma:evt-8hRNOLtv3XqKsp3",
   "sarvam guild sarvam code|2026-12-19": "luma:evt-1aaOEwEyCQFtRfg",
-  "scaleupcircuit no agenda founders meetup|2026-12-15": "luma:evt-NcbDvM5lCnHnKxm",
   "script wars 2026|2026-12-20": "unstop:1862855",
   "search agents meetup|2027-01-23": "luma:evt-5CX055OgRkGnHdv",
   "seed hackathon 2026|2026-12-22": "unstop:1798287",
@@ -21903,8 +21854,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-22T13:31:38+00:00",
-  "last_usable": "2026-12-22T13:31:38+00:00",
+  "last_attempt": "2026-12-22T14:01:42+00:00",
+  "last_usable": "2026-12-22T14:01:42+00:00",
   "polls": [
    "2026-12-14T19:55:11+00:00",
    "2026-12-15T08:09:51+00:00",
@@ -22203,87 +22154,88 @@
    "2026-12-22T12:01:51+00:00",
    "2026-12-22T12:31:34+00:00",
    "2026-12-22T13:02:10+00:00",
-   "2026-12-22T13:31:38+00:00"
+   "2026-12-22T13:31:38+00:00",
+   "2026-12-22T14:01:42+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-22T13:31:38+00:00",
+    "last_usable": "2026-12-22T14:01:42+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-22T13:31:38+00:00",
+    "last_usable": "2026-12-22T14:01:42+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-22T13:31:38+00:00",
+    "last_usable": "2026-12-22T14:01:42+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-22T13:31:38+00:00",
+    "last_usable": "2026-12-22T14:01:42+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-22T13:31:38+00:00",
+    "last_usable": "2026-12-22T14:01:42+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-22T13:31:38+00:00",
+    "last_usable": "2026-12-22T14:01:42+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-22T13:31:38+00:00",
+    "last_usable": "2026-12-22T14:01:42+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-22T13:31:38+00:00",
+    "last_usable": "2026-12-22T14:01:42+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-22T13:31:38+00:00",
+    "last_usable": "2026-12-22T14:01:42+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-22T13:31:38+00:00",
+    "last_usable": "2026-12-22T14:01:42+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-22T13:31:38+00:00",
+    "last_usable": "2026-12-22T14:01:42+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 20,
-    "last_usable": "2026-12-22T13:31:38+00:00",
+    "events": 19,
+    "last_usable": "2026-12-22T14:01:42+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-22T13:31:38+00:00",
+    "last_usable": "2026-12-22T14:01:42+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-22T13:31:38+00:00",
+    "last_usable": "2026-12-22T14:01:42+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-22T13:31:38+00:00",
+    "last_usable": "2026-12-22T14:01:42+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 256,
-    "last_usable": "2026-12-22T13:31:38+00:00",
+    "last_usable": "2026-12-22T14:01:42+00:00",
     "outcome": "complete"
    }
   },
@@ -24449,6 +24401,44 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/MBsummit-memro"
+  },
+  "luma:evt-NcbDvM5lCnHnKxm": {
+   "category": "Big-tech & networking",
+   "end": "2026-12-15T14:00:00+00:00",
+   "first_seen": "2026-12-13",
+   "host": "Merstra Foundation",
+   "kind": "",
+   "last_seen": "2026-12-15",
+   "listing_ids": [
+    "luma:evt-NcbDvM5lCnHnKxm"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Garden Layout"
+   },
+   "org": "Merstra Foundation",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "luma",
+   "start": "2026-12-15T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "scaleupCIRCUIT Bengaluru: No Agenda Founders Meetup",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/daowlqh0"
   },
   "luma:evt-OCsAVoe0aQO5ShE": {
    "end": "2026-11-28T08:00:00+00:00",
