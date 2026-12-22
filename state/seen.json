@@ -329,7 +329,7 @@
     "v": 1
    },
    "evt-BHWGVdKOFSYjwsX": {
-    "expires": 1797953593,
+    "expires": 1798047187,
     "ppi": false,
     "prize_inr": 0,
     "text": "We're back!\n🚀\nThis time, AI Dev Circle is collaborating with ZopDev to bring together developers, AI engineers, founders, and tech enthusiasts for an exciting afternoon of learning, discussions, and networking.\nAI is moving beyond traditional chat interfaces.\nFrom conversational voice agents and autonomous systems to multimodal applications and intelligent workflows, we're witnessing a fundamental shift in how we build and interact with technology.\nBut what does it actually take to build these next-generation AI experiences?\nWhat are the engineering challenges, emerging technologies, and opportunities shaping this space?\nDelicious food and refreshments!\n📍 Venue: ZopDev Office, Bengaluru",
@@ -552,11 +552,11 @@
     "text": "Bengaluru, join us for a free, invite-only meetup of  Startup founders, technical builders, and investors shaping the next wave of innovation across AI, SaaS, D2C, and FinTech.\nThis is more than a panel or pitch night - it’s a curated, hands-on format designed to spark real conversations, candid feedback, and meaningful connections.\nWhat to Expect?\nInvestor Insights: Practical lessons from 4 seasoned investors actively backing startups.\nFounder Pitches: 5 selected founders will pitch their ideas live and get real-time feedback.\nCandid Conversations: Open discussions on startup/investment challenges, scaling, and fundraising.\nVenue Partner: BHIVE Workspace",
     "v": 1
    },
-   "evt-kqwrLObM9sLaC8q": {
-    "expires": 1798039281,
+   "evt-m5FQuTffDaTSU3h": {
+    "expires": 1798062618,
     "ppi": false,
     "prize_inr": 0,
-    "text": "In-person spots sold out?\nYou can still join online: choose the Online (Google Meet) ticket and join using the link shared with your registration.\nWhat a large language model is to text, the Mappls World Model is to the real world.\nMappls World is a realistic 3D World of the whole Earth: from space down to a single street, at any hour and in any weather, with navigation inside it that feels closer to a driving video game than a line on a map.\nEverything the app is built on (maps, search, routing, navigation, transit and the 3D World) is available to builders with one key, with SDKs for JavaScript, Kotlin and Swift.\nJoin the Mappls team at our Indiranagar office, or online from anywhere, for a hands-on evening of building on it.\n30 seats at our Indiranagar office, Bengaluru.\n6:30 PM · Doors open: check-in, refreshments, Wi-Fi and Mappls World access on your laptop\n8:45 PM · Demos (2 minutes per team, in the room and online) and prizes\n9:10 PM · Food and networking in the office, until 9:30 PM",
+    "text": "Building a consumer brand?\nBefore you spend more on product, packaging or ads, put it in front of real buyers.\nThis time, Reality Check by AI Garage returns with a special D2C Edition for founders building products people can discover, compare, try and buy.\nBring your product, prototype, samples, packaging, landing page or early brand.\nSit across from real consumers.\nFind out:\nWhat catches their attention\nWhat they think your product is\nWho they think it is for\nWhat they compare it with\nWhat feels trustworthy — or doesn't\nWhat they think it should cost\nWhat would stop them from buying\nWhat would make them try it today\nVenue partners\nRefreshment partners",
     "v": 1
    },
    "evt-mOzUbrqClFWAdJU": {
@@ -8634,7 +8634,7 @@
    "food_drink": "both",
    "host": "AI Garage 🇮🇳",
    "kind": "",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "listing_ids": [
     "luma:evt-m5FQuTffDaTSU3h"
    ],
@@ -10934,48 +10934,6 @@
    ],
    "url": "https://www.meetup.com/bitshala/events/317773490/"
   },
-  "meetup:317792368": {
-   "alerted": false,
-   "category": "Online events",
-   "end": null,
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-12",
-   "host": "Microsoft Reactor Bengaluru",
-   "kind": "",
-   "last_seen": "2026-12-15",
-   "listing_ids": [
-    "meetup:317792368"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-15T21:30:00+05:30",
-   "summary": "Join us live to see how GitHub Copilot keeps your work moving from idea to merge, using Copilot Fusion to choose the right models for each task and automations to run the work that repeats, so you can focus on what ships. Then try the workflows yourself. What you’ll explore at…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "GitHub Copilot Day",
-   "topics": [
-    "Design & Product"
-   ],
-   "url": "https://www.meetup.com/microsoft-reactor-bengaluru/events/317792368/"
-  },
   "meetup:317797714": {
    "alerted": false,
    "category": "Online events",
@@ -12707,7 +12665,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T09:02:01.010870+00:00",
+   "missing_checked": "2026-12-22T16:01:43.276968+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T20:00:00+05:30",
    "source": "unstop",
@@ -21504,7 +21462,6 @@
   "genisys|2026-12-10": "unstop:1833609",
   "genomex decoding blueprint life|2026-12-05": "devpost:32337",
   "ghanex end year buildathon 2026|2026-12-28": "unstop:1836017",
-  "github copilot day|2026-12-15": "meetup:317792368",
   "global fintech innovation challenge 2026|2026-12-20": "devpost:32284",
   "global mathematical modeling innovation challenge|2026-12-20": "devpost:32355",
   "global open source competition elite coders winter code|2026-11-29": "devpost:32267",
@@ -21794,8 +21751,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-22T15:31:56+00:00",
-  "last_usable": "2026-12-22T15:31:56+00:00",
+  "last_attempt": "2026-12-22T16:01:43+00:00",
+  "last_usable": "2026-12-22T16:01:43+00:00",
   "polls": [
    "2026-12-14T19:55:11+00:00",
    "2026-12-15T08:09:51+00:00",
@@ -22098,87 +22055,88 @@
    "2026-12-22T14:01:42+00:00",
    "2026-12-22T14:31:39+00:00",
    "2026-12-22T15:01:48+00:00",
-   "2026-12-22T15:31:56+00:00"
+   "2026-12-22T15:31:56+00:00",
+   "2026-12-22T16:01:43+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-22T15:31:56+00:00",
+    "last_usable": "2026-12-22T16:01:43+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-22T15:01:48+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-22T16:01:43+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-22T15:31:56+00:00",
+    "last_usable": "2026-12-22T16:01:43+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-22T15:31:56+00:00",
+    "last_usable": "2026-12-22T16:01:43+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-22T15:31:56+00:00",
+    "last_usable": "2026-12-22T16:01:43+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-22T15:31:56+00:00",
+    "last_usable": "2026-12-22T16:01:43+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-22T15:31:56+00:00",
+    "last_usable": "2026-12-22T16:01:43+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-22T15:31:56+00:00",
+    "last_usable": "2026-12-22T16:01:43+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-22T15:31:56+00:00",
+    "last_usable": "2026-12-22T16:01:43+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-22T15:31:56+00:00",
+    "last_usable": "2026-12-22T16:01:43+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 57,
-    "last_usable": "2026-12-22T15:31:56+00:00",
+    "last_usable": "2026-12-22T16:01:43+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-22T15:31:56+00:00",
+    "last_usable": "2026-12-22T16:01:43+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-22T15:31:56+00:00",
+    "last_usable": "2026-12-22T16:01:43+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-22T15:31:56+00:00",
+    "last_usable": "2026-12-22T16:01:43+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-22T15:31:56+00:00",
+    "last_usable": "2026-12-22T16:01:43+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 258,
-    "last_usable": "2026-12-22T15:31:56+00:00",
+    "last_usable": "2026-12-22T16:01:43+00:00",
     "outcome": "complete"
    }
   },
@@ -27995,6 +27953,43 @@
    ],
    "url": "https://www.meetup.com/aws-sbg-at-sjb-institute-of-technology/events/317768002/"
   },
+  "meetup:317792368": {
+   "category": "Online events",
+   "end": null,
+   "first_seen": "2026-12-12",
+   "host": "Microsoft Reactor Bengaluru",
+   "kind": "",
+   "last_seen": "2026-12-15",
+   "listing_ids": [
+    "meetup:317792368"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-15T21:30:00+05:30",
+   "summary": "Join us live to see how GitHub Copilot keeps your work moving from idea to merge, using Copilot Fusion to choose the right models for each task and automations to run the work that repeats, so you can focus on what ships. Then try the workflows yourself. What you’ll explore at…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "GitHub Copilot Day",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/microsoft-reactor-bengaluru/events/317792368/"
+  },
   "meetup:317802901": {
    "category": "Online events",
    "end": null,
@@ -29495,8 +29490,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
