@@ -24,6 +24,17 @@
     "team_min": 3,
     "v": 2
    },
+   "convergence2027": {
+    "city": "Kalyani",
+    "desc": "More than a hackathon. Titan-level mission. # **Welcome to Convergence 1.0** More than a hackathon. A Titan-level mission. Convergence 1.0 is the flagship 36-hour in-person hackathon organized by the **Coding Club JISCE** at **JIS College of Engineering, Kalyani**. Inspired by the bold, high-energy world of the Teen Titans, Convergence 1.0 brings together builders, designers, hackers, and creators under one roof to collaborate, ideate, and ship production-ready solutions. Assemble your squad, push your limits through the night, and turn wild ideas into real products. 36 hours on the clock. Mentors in your corner. The Tower awaits your arrival. --- ## Mission Intel * Event Dates: February 5th – 6th, 2027 * Duration: 36 Hours of Non-Stop Hacking * Mode: In-Person * Venue: JIS College of Engineering, Kalyani, West Bengal * Cost: Free for all accepted participants (meals, workspace, midnight fuel, and swag included) --- ## What Awaits You * The Arena: 36 continuous hours of building alongside the sharpest minds from campuses across the region. * Veteran Mentorship: Round-the-clock guidance from seasoned engineers, founders, and industry leaders to unblock, review, and elevate your buil",
+    "expires": 1797949880,
+    "location": "JIS College of Engineering, Barrackpore - Kalyani Expressway, Block A5, Block A, Kalyani, West Bengal, India",
+    "prize_inr": 0,
+    "rounds": "Veteran Mentorship: Round-the-clock guidance from seasoned engineers, founders, and industry leaders to unblock, review, and elevate your build.",
+    "team_max": 4,
+    "team_min": 2,
+    "v": 2
+   },
    "devnexus-3": {
     "city": "Vidisha",
     "desc": "Connecting developers and innovation # DEVNEXUS **Connecting developers and innovation** DEVNEXUS is a 6-hour hackathon organized by SATI Coding Club, primarily aimed at university students who are passionate about technology, creativity, and innovation. The event is designed to empower students by providing them with a platform to enhance their technical skills, develop problem-solving abilities, explore emerging technologies, and transform innovative ideas into practical solutions. Through teamwork, collaboration, and hands-on development, participants will get an opportunity to think beyond traditional classroom learning, gain practical experience, and connect with like-minded innovators from different academic backgrounds. DEVNEXUS encourages students to experiment, learn, build, and challenge their creative limits while fostering a culture of innovation, entrepreneurship, and technological advancement. Join us for 6 hours of learning, building, networking, and creating something meaningful. **Connect. Collaborate. Create. Build What's Next.**",
@@ -121,17 +132,6 @@
     "rounds": "Participants are requested to follow our official communication channels for updates regarding the new schedule, submission deadlines, and other event-related announcements. Event Structure Round 1 — Ideation & Selection Participants will submit their project idea in PPT/PDF format for evaluation. A working prototype is not mandatory at this stage, but prior technical work may be considered an advantage. Round 2 — The Hack Selected teams will participate in a 36-hour offline hackathon , where th",
     "team_max": 4,
     "team_min": 1,
-    "v": 2
-   },
-   "hackpulse-the-heist": {
-    "city": "Jaipur",
-    "desc": "Built it. Ship it. Win it. **HackPulse 2027: Main Heist** is a 36-hour in-person hackathon at UEM Jaipur, bringing together developers, designers, and innovators to build real-world solutions, push boundaries, and turn ideas into impact. **Build it. Ship it. Make it count.**",
-    "expires": 1797933707,
-    "location": "University of Engineering & Management (UEM), Jaipur, Jaipur, Rajasthan, India",
-    "prize_inr": 0,
-    "rounds": "",
-    "team_max": 4,
-    "team_min": 2,
     "v": 2
    },
    "hacksprint-3": {
@@ -441,7 +441,7 @@
     "v": 1
    },
    "evt-U2iSUsLlGgCvtPP": {
-    "expires": 1797926841,
+    "expires": 1798025828,
     "ppi": false,
     "prize_inr": 0,
     "text": "2026 changed how things get designed and built.\nWith AI and modern tools moving so fast, the real edge going into 2027 is having strong design fundamentals and the taste to direct them well.\nJoin us at Tapas Reading Cafe on Saturday, Dec 26 (12 PM to 3 PM) for an intimate, beginner-friendly Design Curator session.\nWe'll walk through core design principles in a simple, interactive way and show you how to combine good taste with today's tools and AI.\nWhat we'll cover:\nDesign Fundamentals: Hierarchy, typography, spacing, and layout made simple through live interactive examples\nDeveloping Taste: How to train your eye and understand why certain designs feel calm, clear, and intentional\nSince we're hanging out at the cafe over lunch for about 3 hours, we just kindly ask that you order whatever food or coffee you like from the menu.",
@@ -881,7 +881,7 @@
    "1773246": {
     "rounds": "Online Pitch & Presentation (online) → Offline Finale at IIIT Bhubaneswar (in person)",
     "screen": true,
-    "u": "2026-12-22T13:31:58+05:30",
+    "u": "2026-12-22T13:32:07+05:30",
     "version": 1
    },
    "1778597": {
@@ -1332,6 +1332,12 @@
     "rounds": "PPT Submission Round (online) → Offline Round Grand Finale (in person)",
     "screen": true,
     "u": "2026-12-15T22:46:46+05:30",
+    "version": 1
+   },
+   "1861730": {
+    "rounds": "Online Round (online) → Grand Finale (in person)",
+    "screen": true,
+    "u": "2026-12-22T13:47:09+05:30",
     "version": 1
    },
    "1862660": {
@@ -10598,7 +10604,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T02:31:23.731985+00:00",
+   "missing_checked": "2026-12-22T08:31:31.992523+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -12286,7 +12292,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T02:31:23.731985+00:00",
+   "missing_checked": "2026-12-22T08:31:31.992523+00:00",
    "queued": true,
    "reg_deadline": "2026-12-01T00:01:00+05:30",
    "source": "unstop",
@@ -12389,7 +12395,7 @@
     "mode": "hybrid",
     "venue": "Parul University"
    },
-   "missing_checked": "2026-12-22T02:31:23.731985+00:00",
+   "missing_checked": "2026-12-22T08:31:31.992523+00:00",
    "org": "Parul University (PU), Vadodara",
    "perks": "Trophy + Certificate of Appreciation",
    "ppi": false,
@@ -12646,7 +12652,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T02:31:23.731985+00:00",
+   "missing_checked": "2026-12-22T08:31:31.992523+00:00",
    "org": "College of Engineering (CEG), Guindy, Anna University",
    "perks": "Rs.3000 per track",
    "ppi": false,
@@ -18746,7 +18752,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T02:31:23.731985+00:00",
+   "missing_checked": "2026-12-22T08:31:31.992523+00:00",
    "org": "Shree Venkateshwara Hi-Tech Engineering College",
    "perks": "Winner Certificate",
    "ppi": false,
@@ -19831,7 +19837,7 @@
   "unstop:1868952": {
    "alerted": false,
    "category": "Online events",
-   "end": "2027-02-07T16:00:43+05:30",
+   "end": "2027-02-05T16:00:43+05:30",
    "fee": "₹299",
    "filling": false,
    "filling_alerted": false,
@@ -21444,6 +21450,7 @@
   "pulse quest|2027-01-03": "unstop:1845929",
   "python meetup|2027-01-16": "meetup:315439158",
   "quackathon 24 hour coding agent hackathon by produck|2027-01-06": "unstop:1864011",
+  "quantfest|2027-02-05": "unstop:1868952",
   "quantfest|2027-02-07": "unstop:1868952",
   "quasar 5 0 36 hour international hackathon|2027-01-24": "unstop:1772406",
   "rabinjathon prime 1|2027-02-05": "unstop:1761846",
@@ -21575,8 +21582,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-22T08:02:05+00:00",
-  "last_usable": "2026-12-22T08:02:05+00:00",
+  "last_attempt": "2026-12-22T08:31:31+00:00",
+  "last_usable": "2026-12-22T08:31:31+00:00",
   "polls": [
    "2026-12-14T10:53:00+00:00",
    "2026-12-14T19:55:11+00:00",
@@ -21865,87 +21872,88 @@
    "2026-12-22T06:42:14+00:00",
    "2026-12-22T07:01:54+00:00",
    "2026-12-22T07:31:52+00:00",
-   "2026-12-22T08:02:05+00:00"
+   "2026-12-22T08:02:05+00:00",
+   "2026-12-22T08:31:31+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-22T08:02:05+00:00",
+    "last_usable": "2026-12-22T08:31:31+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-22T06:42:14+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-22T08:31:31+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-22T08:02:05+00:00",
+    "last_usable": "2026-12-22T08:31:31+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-22T08:02:05+00:00",
+    "last_usable": "2026-12-22T08:31:31+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-22T08:02:05+00:00",
+    "last_usable": "2026-12-22T08:31:31+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-22T08:02:05+00:00",
+    "last_usable": "2026-12-22T08:31:31+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-22T08:02:05+00:00",
+    "last_usable": "2026-12-22T08:31:31+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-22T08:02:05+00:00",
+    "last_usable": "2026-12-22T08:31:31+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-22T08:02:05+00:00",
+    "last_usable": "2026-12-22T08:31:31+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-22T08:02:05+00:00",
+    "last_usable": "2026-12-22T08:31:31+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-22T08:02:05+00:00",
+    "last_usable": "2026-12-22T08:31:31+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 21,
-    "last_usable": "2026-12-22T08:02:05+00:00",
+    "last_usable": "2026-12-22T08:31:31+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-22T08:02:05+00:00",
+    "last_usable": "2026-12-22T08:31:31+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-22T08:02:05+00:00",
+    "last_usable": "2026-12-22T08:31:31+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-22T08:02:05+00:00",
+    "last_usable": "2026-12-22T08:31:31+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 246,
-    "last_usable": "2026-12-22T08:02:05+00:00",
+    "events": 248,
+    "last_usable": "2026-12-22T08:31:31+00:00",
     "outcome": "complete"
    }
   },
@@ -29011,8 +29019,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 3,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
