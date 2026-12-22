@@ -16684,6 +16684,50 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-22T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-22",
+   "food_drink": "",
+   "host": "Ronak Sarda",
+   "id": "devpost:32390",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Ronak Sarda",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 44000,
+   "reasons": [
+    "hackathon, ₹44,000 prizes",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-22T23:59:00+05:30",
+   "rounds": "",
+   "score": 12.2,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-22T00:00:00+05:30",
+   "summary": "Themes: Machine Learning/AI, Open Ended, Beginner Friendly",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Larpathon",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://larpathon1.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-22T00:00:00+05:30",
    "fee": "",
    "filling": false,
@@ -16896,6 +16940,50 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-22",
+   "food_drink": "",
+   "host": "AWS SBG at Indian Institute of Technology Goa",
+   "id": "meetup:317742890",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-22T15:00:00+05:30",
+   "summary": "Your portfolio is sitting on your laptop where nobody can see it. Let's change that. In one hands-on session, you'll go from a folder on your desktop to a live website with its own HTTPS link that works on any phone, anywhere in the world. Along the way you'll learn how AWS…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "CLOUD 9: Basics of Cloud Hosting",
+   "topics": [
+    "Cloud & DevOps",
+    "Web & Mobile"
+   ],
+   "url": "https://www.meetup.com/aws-sbg-at-indian-institute-of-technology-goa/events/317742890/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-22T12:00:00+00:00",
@@ -17020,6 +17108,52 @@
    "url": "https://luma.com/hs1ahssl",
    "venue": "Mapmyindia",
    "where": "Mapmyindia, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-22",
+   "food_drink": "",
+   "host": "Token Talks",
+   "id": "meetup:317685126",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-22T19:30:00+05:30",
+   "summary": "Tuesday 22 December 2026, 19:30 IST Online, free, about 60 minutes with live Q&A. The join link appears on this page after you RSVP Yes. Everyone who RSVPs gets the recording. Most demos of AI coding agents end on a laptop. This one ends on a public URL. Dr. Masiyuddin Khan and…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Token Talks: From Prompt to Production in 60 Minutes with Google Antigravity",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
+    "Cybersecurity",
+    "Data & Analytics"
+   ],
+   "url": "https://www.meetup.com/token-talks/events/317685126/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -22595,7 +22729,7 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
-    "filling fast (6 spots left)",
+    "filling fast (5 spots left)",
     "team size not listed"
    ],
    "reg_deadline": null,
@@ -25639,15 +25773,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-22T06:01:33+00:00",
+ "last_usable": "2026-12-22T06:31:39+00:00",
  "stats": {
-  "active_events": 268,
-  "avg_prize_inr": 422120,
+  "active_events": 270,
+  "avg_prize_inr": 418301,
   "hackathons": 192,
   "office_visits": 4,
-  "organizers": 189,
-  "total_events": 585,
-  "total_prize_inr": 41367807
+  "organizers": 191,
+  "total_events": 588,
+  "total_prize_inr": 41411807
  },
  "usd_inr": 88,
  "version": 1

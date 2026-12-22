@@ -1055,7 +1055,7 @@
    "1832179": {
     "rounds": "",
     "screen": false,
-    "u": "2026-12-21T16:57:38+05:30",
+    "u": "2026-12-22T11:35:14+05:30",
     "version": 1
    },
    "1832285": {
@@ -1140,12 +1140,6 @@
     "rounds": "Idea Submission (online) → Offline Hackathon (in person)",
     "screen": true,
     "u": "2026-12-21T21:43:31+05:30",
-    "version": 1
-   },
-   "1842576": {
-    "rounds": "Round 1: Online Evaluation (online) → Round 2: Grand Finale (Offline) (in person)",
-    "screen": true,
-    "u": "2026-12-21T11:19:49+05:30",
     "version": 1
    },
    "1842626": {
@@ -2363,7 +2357,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T00:01:51.456209+00:00",
+   "missing_checked": "2026-12-22T06:31:39.754133+00:00",
    "org": "Binnovative",
    "perks": "",
    "ppi": false,
@@ -4097,6 +4091,51 @@
     "Robotics & IoT"
    ],
    "url": "https://moss-inference-hackathon-blb.devpost.com/"
+  },
+  "devpost:32390": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2026-12-22T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-22",
+   "food_drink": "",
+   "host": "Ronak Sarda",
+   "kind": "hackathon",
+   "last_seen": "2026-12-22",
+   "listing_ids": [
+    "devpost:32390"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Ronak Sarda",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 44000,
+   "queued": true,
+   "reasons": [
+    "hackathon, ₹44,000 prizes",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-22T23:59:00+05:30",
+   "rounds": "",
+   "score": 12.2,
+   "sold_out": false,
+   "source": "devpost",
+   "start": "2026-12-22T00:00:00+05:30",
+   "summary": "Themes: Machine Learning/AI, Open Ended, Beginner Friendly",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Larpathon",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://larpathon1.devpost.com/"
   },
   "devpost:32395": {
    "alerted": true,
@@ -7484,7 +7523,7 @@
     "mode": "offline",
     "venue": "CMS Business School"
    },
-   "missing_checked": "2026-12-22T00:01:51.456209+00:00",
+   "missing_checked": "2026-12-22T06:31:39.754133+00:00",
    "queued": true,
    "reg_deadline": null,
    "source": "luma",
@@ -8731,7 +8770,7 @@
    "queued": true,
    "reasons": [
     "hackathon",
-    "filling fast (6 spots left)",
+    "filling fast (5 spots left)",
     "team size not listed"
    ],
    "reg_deadline": null,
@@ -10581,6 +10620,53 @@
    ],
    "url": "https://www.meetup.com/maharashtra-data-analytics-group-meetup-group/events/317670503/"
   },
+  "meetup:317685126": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-22",
+   "food_drink": "",
+   "host": "Token Talks",
+   "kind": "",
+   "last_seen": "2026-12-22",
+   "listing_ids": [
+    "meetup:317685126"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-22T19:30:00+05:30",
+   "summary": "Tuesday 22 December 2026, 19:30 IST Online, free, about 60 minutes with live Q&A. The join link appears on this page after you RSVP Yes. Everyone who RSVPs gets the recording. Most demos of AI coding agents end on a laptop. This one ends on a public URL. Dr. Masiyuddin Khan and…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Token Talks: From Prompt to Production in 60 Minutes with Google Antigravity",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
+    "Cybersecurity",
+    "Data & Analytics"
+   ],
+   "url": "https://www.meetup.com/token-talks/events/317685126/"
+  },
   "meetup:317699470": {
    "alerted": false,
    "category": "Online events",
@@ -10761,6 +10847,51 @@
     "Startups & Founders"
    ],
    "url": "https://www.meetup.com/neural-models-agent-builders-community-nmabc/events/317736305/"
+  },
+  "meetup:317742890": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-22",
+   "food_drink": "",
+   "host": "AWS SBG at Indian Institute of Technology Goa",
+   "kind": "",
+   "last_seen": "2026-12-22",
+   "listing_ids": [
+    "meetup:317742890"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-22T15:00:00+05:30",
+   "summary": "Your portfolio is sitting on your laptop where nobody can see it. Let's change that. In one hands-on session, you'll go from a folder on your desktop to a live website with its own HTTPS link that works on any phone, anywhere in the world. Along the way you'll learn how AWS…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "CLOUD 9: Basics of Cloud Hosting",
+   "topics": [
+    "Cloud & DevOps",
+    "Web & Mobile"
+   ],
+   "url": "https://www.meetup.com/aws-sbg-at-indian-institute-of-technology-goa/events/317742890/"
   },
   "meetup:317745169": {
    "alerted": false,
@@ -14157,7 +14288,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T00:01:51.456209+00:00",
+   "missing_checked": "2026-12-22T06:31:39.754133+00:00",
    "org": "AccioJob",
    "perks": "Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month. / Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month",
    "ppi": true,
@@ -14750,7 +14881,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T00:01:51.456209+00:00",
+   "missing_checked": "2026-12-22T06:31:39.754133+00:00",
    "org": "Bharat Academix",
    "perks": "",
    "ppi": true,
@@ -15737,7 +15868,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T00:01:51.456209+00:00",
+   "missing_checked": "2026-12-22T06:31:39.754133+00:00",
    "org": "Ghanextech",
    "perks": "",
    "ppi": false,
@@ -21010,6 +21141,7 @@
   "claude code skills hooks claude md build repeatable workflows live|2026-12-23": "meetup:317699470",
   "claude everyone|2026-12-19": "luma:evt-UAuXgaptoqYGH8G",
   "clone hackathon|2027-01-06": "unstop:1838869",
+  "cloud 9 basics cloud hosting|2026-12-22": "meetup:317742890",
   "cloud9 jetbrains sky s limit hackathon 2026|2026-11-17": "devpost:31571",
   "codathon 1 global coding contest|2027-01-09": "unstop:1811016",
   "codathon 1 global coding contest|2027-01-23": "unstop:1811016",
@@ -21232,6 +21364,7 @@
   "kode kurio|2027-01-06": "unstop:1880128",
   "ksug ai india 13 meetup hpe|2026-12-19": "meetup:316324557",
   "ksug ai india 13 meetup hpe|2027-01-16": "meetup:316324557",
+  "larpathon|2026-12-22": "devpost:32390",
   "leaders catch up mylynk ai|2026-12-18": "luma:evt-Pqebmc8HxoDtQ6j",
   "learn ethical hacking|2026-12-19": "meetup:317625551",
   "learn ethical hacking|2026-12-20": "meetup:317639909",
@@ -21374,6 +21507,7 @@
   "testing safety open models trace refusal behaviour measure model responses strengthen safeguards|2027-01-16": "hasgeek:fifthelephant/ai-and-safety-workshop",
   "thincovation 2026|2026-12-15": "unstop:1821962",
   "thunder code season 01|2026-12-11": "devfolio:thunder-code-season",
+  "token talks from prompt to production 60 minutes google antigravity|2026-12-22": "meetup:317685126",
   "truefoundry forge thon techfest iit bombay 2026 27|2026-12-18": "unstop:1819296",
   "tryhackingme hackathon|2026-12-19": "unstop:1826567",
   "tryhackingme hackathon|2026-12-24": "unstop:1826567",
@@ -21435,8 +21569,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-22T06:01:33+00:00",
-  "last_usable": "2026-12-22T06:01:33+00:00",
+  "last_attempt": "2026-12-22T06:31:39+00:00",
+  "last_usable": "2026-12-22T06:31:39+00:00",
   "polls": [
    "2026-12-14T10:53:00+00:00",
    "2026-12-14T19:55:11+00:00",
@@ -21720,87 +21854,88 @@
    "2026-12-22T04:31:29+00:00",
    "2026-12-22T05:01:36+00:00",
    "2026-12-22T05:31:28+00:00",
-   "2026-12-22T06:01:33+00:00"
+   "2026-12-22T06:01:33+00:00",
+   "2026-12-22T06:31:39+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-22T06:01:33+00:00",
+    "last_usable": "2026-12-22T06:31:39+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-22T06:01:33+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-22T06:01:33+00:00",
+    "last_usable": "2026-12-22T06:31:39+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-22T06:01:33+00:00",
+    "last_usable": "2026-12-22T06:31:39+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-22T06:01:33+00:00",
+    "last_usable": "2026-12-22T06:31:39+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-22T06:01:33+00:00",
+    "last_usable": "2026-12-22T06:31:39+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-22T06:01:33+00:00",
+    "last_usable": "2026-12-22T06:31:39+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-22T06:01:33+00:00",
+    "last_usable": "2026-12-22T06:31:39+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-22T06:01:33+00:00",
+    "last_usable": "2026-12-22T06:31:39+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-22T06:01:33+00:00",
+    "last_usable": "2026-12-22T06:31:39+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-22T06:01:33+00:00",
+    "last_usable": "2026-12-22T06:31:39+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 21,
-    "last_usable": "2026-12-22T06:01:33+00:00",
+    "last_usable": "2026-12-22T06:31:39+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-22T06:01:33+00:00",
+    "last_usable": "2026-12-22T06:31:39+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-22T06:01:33+00:00",
+    "last_usable": "2026-12-22T06:31:39+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-22T06:01:33+00:00",
+    "last_usable": "2026-12-22T06:31:39+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 251,
-    "last_usable": "2026-12-22T06:01:33+00:00",
+    "events": 249,
+    "last_usable": "2026-12-22T06:31:39+00:00",
     "outcome": "complete"
    }
   },
@@ -28811,7 +28946,54 @@
    "url": "https://unstop.com/hackathons/code-club-online-assessment-for-first-year-students-mkssss-cummins-college-of-engineering-for-women-ccoew-pun-1852459"
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "category": "Online events",
+   "id": "devpost:32390",
+   "reasons": [
+    "hackathon, ₹44,000 prizes",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-22T23:59:00+05:30",
+   "score": 12.2,
+   "source": "devpost",
+   "title": "Larpathon",
+   "url": "https://larpathon1.devpost.com/",
+   "when": "2026-12-22T00:00:00+05:30",
+   "when_label": "Tue 22 Dec",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317685126",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "Token Talks: From Prompt to Production in 60 Minutes with Google Antigravity",
+   "url": "https://www.meetup.com/token-talks/events/317685126/",
+   "when": "2026-12-22T19:30:00+05:30",
+   "when_label": "Tue 22 Dec · 19:30 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317742890",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "CLOUD 9: Basics of Cloud Hosting",
+   "url": "https://www.meetup.com/aws-sbg-at-indian-institute-of-technology-goa/events/317742890/",
+   "when": "2026-12-22T15:00:00+05:30",
+   "when_label": "Tue 22 Dec · 15:00 IST",
+   "where": "Online"
+  }
+ ],
  "reminders": {},
  "sources": {
   "devevents": {
@@ -28819,7 +29001,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
