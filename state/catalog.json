@@ -17831,7 +17831,7 @@
    "city": "Bengaluru",
    "end": "2026-12-24T12:00:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-18",
    "food_drink": "",
    "host": "Param",
@@ -17844,12 +17844,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (3 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma",
@@ -17859,7 +17860,7 @@
    "summary": "**Curiosity Build: A LaserCube Build Jam** 📅 Thursday, 24 Dec 2026 ⏰ 3:30 PM – 5:30 PM 📍 Param Innovation, 4, Yuvapatha, 31st Cross Road, 16th Main, 4th Block, Jayanagar, Bengaluru 560011 🎟️ Free · Register: https://luma.com/zojyqlj3 There's a sealed box at Param Innovation.…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Curiosity Build:A LaserCube Build Jam",
    "topics": [],
    "url": "https://luma.com/zojyqlj3",
@@ -25773,13 +25774,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-22T06:42:14+00:00",
+ "last_usable": "2026-12-22T07:01:54+00:00",
  "stats": {
-  "active_events": 270,
+  "active_events": 269,
   "avg_prize_inr": 418301,
   "hackathons": 192,
   "office_visits": 4,
-  "organizers": 191,
+  "organizers": 190,
   "total_events": 588,
   "total_prize_inr": 41411807
  },
