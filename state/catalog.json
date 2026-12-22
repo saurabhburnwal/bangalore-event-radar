@@ -19348,6 +19348,53 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-03T18:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-22",
+   "food_drink": "",
+   "host": "InfoTechiezz",
+   "id": "unstop:1880853",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "InfoTechiezz",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-27T00:01:00+05:30",
+   "rounds": "Competition Structure Round 01 – Idea Submission Participants must submit a project proposal explaining their innovative idea. Required submissions: Project title Problem statement Proposed solution Key features Technology stack Innovation and uniqueness Expected impact Project presentation (PPT/PDF) No working prototype is required for Round 1. Round 02 – Prototype & Final Demonstration Shortlisted participants must develop their proposed ideas into working prototypes. Evaluation Criteria Round",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "DREAMSPARK 2026 is a National Level Open Innovation Hackathon designed to bring together students, developers, engineers, designers and aspiring innovators to transform creative ideas into practical solutions. The hackathon provides an opportunity for participants to identify…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "DREAMSPARK 2026 – Open Innovation Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity",
+    "Fintech",
+    "Climate & Health"
+   ],
+   "url": "https://unstop.com/hackathons/dreamspark-2026-open-innovation-hackathon-infotechiezz-1880853",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-27T07:30:00+00:00",
@@ -21514,7 +21561,7 @@
     "unstop"
    ],
    "start": null,
-   "summary": "Welcome to DOOMVERSE Hackathon 2026 - where chaos sparks creation and the impossible becomes your next challenge. Step into a world of limitless possibilities, identify problems worth solving, challenge conventional thinking, and engineer solutions that make a difference. From…",
+   "summary": "What happens when everything falls apart? Build what comes next. Welcome to DOOMVERSE Hackathon 2026 - where chaos sparks creation and the impossible becomes your next challenge. Step into a world of limitless possibilities, identify problems worth solving, challenge…",
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
@@ -21730,7 +21777,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (24 spots left)"
+    "filling fast (23 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -25284,6 +25331,51 @@
    "archived": false,
    "area": "",
    "category": "Online events",
+   "city": "Bhubaneswar",
+   "end": "2027-02-07T13:30:14+05:30",
+   "fee": "₹299",
+   "filling": false,
+   "first_seen": "2026-12-22",
+   "food_drink": "",
+   "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
+   "id": "unstop:1881125",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 15000,
+   "reasons": [
+    "hackathon, ₹15,000 prizes",
+    "team of 3"
+   ],
+   "reg_deadline": "2027-02-06T23:59:17+05:30",
+   "rounds": "Submission Requirements: Figma File: A shareable, view-only Figma link with clearly organised frames, prototypes, and annotations. Presentation Deck: A deck in PDF, PPT, or another announced format explaining the problem, research/assumptions, design process, solution walkthrough, and final outcome. Teams using AI must disclose the tools used and the nature of assistance to the coordinators before or at the time of submission. Penalties will also be considered, and judges' decisions are final an",
+   "score": 10.8,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Get ready for UI/UX Showdown, the flagship UI/UX design challenge of D³ Fest 2026-27, hosted by the Tech Society, IIIT Bhubaneswar. Where aesthetics meet intuition, this competition brings together pixel perfectionists, wireframers, and creative problem-solvers to dissect…",
+   "team_max": 3,
+   "team_min": 3,
+   "tier": "DIGEST",
+   "title": "UI/UX Showdown",
+   "topics": [
+    "Design & Product",
+    "Startups & Founders"
+   ],
+   "url": "https://unstop.com/hackathons/uiux-showdown-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhuba-1881125",
+   "venue": "IIIT Bhubaneswar",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
    "city": "",
    "end": "2027-02-11T00:00:00+05:30",
    "fee": "",
@@ -25780,15 +25872,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-22T10:31:35+00:00",
+ "last_usable": "2026-12-22T11:01:48+00:00",
  "stats": {
-  "active_events": 267,
-  "avg_prize_inr": 418301,
-  "hackathons": 191,
+  "active_events": 269,
+  "avg_prize_inr": 414268,
+  "hackathons": 193,
   "office_visits": 4,
-  "organizers": 188,
-  "total_events": 588,
-  "total_prize_inr": 41411807
+  "organizers": 189,
+  "total_events": 590,
+  "total_prize_inr": 41426807
  },
  "usd_inr": 88,
  "version": 1

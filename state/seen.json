@@ -1175,7 +1175,7 @@
    "1845920": {
     "rounds": "Online Round (online) → Grand Finale (in person)",
     "screen": true,
-    "u": "2026-12-22T15:54:22+05:30",
+    "u": "2026-12-22T16:19:17+05:30",
     "version": 1
    },
    "1845922": {
@@ -6419,7 +6419,7 @@
     "mode": "offline",
     "venue": "Bangalore Palace"
    },
-   "missing_checked": "2026-12-22T05:01:36.090380+00:00",
+   "missing_checked": "2026-12-22T11:01:48.300531+00:00",
    "org": "GAVS, Gowtham Abhimanyu",
    "perks": "",
    "ppi": false,
@@ -8831,7 +8831,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (24 spots left)"
+    "filling fast (23 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13256,7 +13256,7 @@
     "mode": "hybrid",
     "venue": "Indira Gandhi Delhi Technical University for Women"
    },
-   "missing_checked": "2026-12-22T05:01:36.090380+00:00",
+   "missing_checked": "2026-12-22T11:01:48.300531+00:00",
    "org": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
    "perks": "Internship Opportunity + Exclusive Domain Credits + Goodies / Exclusive Domain Credits + Goodies",
    "ppi": false,
@@ -13689,7 +13689,7 @@
     "mode": "hybrid",
     "venue": "Dr. D. Y. Patil Institute of Technology"
    },
-   "missing_checked": "2026-12-22T05:01:36.090380+00:00",
+   "missing_checked": "2026-12-22T11:01:48.300531+00:00",
    "org": "Dr. DY Patil Institute of Technology",
    "perks": "Best overall solution, execution, impact and demo / Second-best overall project / Third-best overall project / AI & Agentic Systems track excellence / Cybersecurity & FinTech track excellence / GovTech track excellence / Smart Cities track excellence / Open Innovation, with extra weight on real, important problems",
    "ppi": false,
@@ -13798,7 +13798,7 @@
     "mode": "hybrid",
     "venue": "Indian Institute of Technology, Bhubaneswar"
    },
-   "missing_checked": "2026-12-22T05:01:36.090380+00:00",
+   "missing_checked": "2026-12-22T11:01:48.300531+00:00",
    "org": "Indian Institute of Technology (IIT), Bhubaneswar",
    "perks": "Shortlisted participants will be provided AI token for Round 2 / Swags, credits etc / Valid submissions from Round 1 will get Certificates",
    "ppi": false,
@@ -14027,7 +14027,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T05:01:36.090380+00:00",
+   "missing_checked": "2026-12-22T11:01:48.300531+00:00",
    "org": "Learnix Labs",
    "perks": "National Winner Certificate, featured on Learnix Labs official social media platforms, and priority consideration for future Learnix Labs opportunities. / Excellence Certificate and featured on Learnix Labs official social media platforms. / Merit Certificate and mention on Learnix Labs official social media platforms. / Top Performer Certificate, a free .xyz domain for the first year (worth $15),",
    "ppi": false,
@@ -20803,7 +20803,7 @@
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "Welcome to DOOMVERSE Hackathon 2026 - where chaos sparks creation and the impossible becomes your next challenge. Step into a world of limitless possibilities, identify problems worth solving, challenge conventional thinking, and engineer solutions that make a difference. From…",
+   "summary": "What happens when everything falls apart? Build what comes next. Welcome to DOOMVERSE Hackathon 2026 - where chaos sparks creation and the impossible becomes your next challenge. Step into a world of limitless possibilities, identify problems worth solving, challenge…",
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
@@ -21048,6 +21048,100 @@
    "title": "kode kurio",
    "topics": [],
    "url": "https://unstop.com/hackathons/kode-kurio-anil-neerukonda-institute-of-technology-and-sciences-1880128"
+  },
+  "unstop:1880853": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-01-03T18:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-22",
+   "food_drink": "",
+   "host": "InfoTechiezz",
+   "kind": "hackathon",
+   "last_seen": "2026-12-22",
+   "listing_ids": [
+    "unstop:1880853"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "InfoTechiezz",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-27T00:01:00+05:30",
+   "rounds": "Competition Structure Round 01 – Idea Submission Participants must submit a project proposal explaining their innovative idea. Required submissions: Project title Problem statement Proposed solution Key features Technology stack Innovation and uniqueness Expected impact Project presentation (PPT/PDF) No working prototype is required for Round 1. Round 02 – Prototype & Final Demonstration Shortlisted participants must develop their proposed ideas into working prototypes. Evaluation Criteria Round",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "DREAMSPARK 2026 is a National Level Open Innovation Hackathon designed to bring together students, developers, engineers, designers and aspiring innovators to transform creative ideas into practical solutions. The hackathon provides an opportunity for participants to identify…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "DREAMSPARK 2026 – Open Innovation Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity",
+    "Fintech",
+    "Climate & Health"
+   ],
+   "url": "https://unstop.com/hackathons/dreamspark-2026-open-innovation-hackathon-infotechiezz-1880853"
+  },
+  "unstop:1881125": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-02-07T13:30:14+05:30",
+   "fee": "₹299",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-22",
+   "food_drink": "",
+   "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
+   "kind": "hackathon",
+   "last_seen": "2026-12-22",
+   "listing_ids": [
+    "unstop:1881125"
+   ],
+   "location": {
+    "city": "Bhubaneswar",
+    "mode": "online",
+    "venue": "IIIT Bhubaneswar"
+   },
+   "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 15000,
+   "queued": true,
+   "reasons": [
+    "hackathon, ₹15,000 prizes",
+    "team of 3"
+   ],
+   "reg_deadline": "2027-02-06T23:59:17+05:30",
+   "rounds": "Submission Requirements: Figma File: A shareable, view-only Figma link with clearly organised frames, prototypes, and annotations. Presentation Deck: A deck in PDF, PPT, or another announced format explaining the problem, research/assumptions, design process, solution walkthrough, and final outcome. Teams using AI must disclose the tools used and the nature of assistance to the coordinators before or at the time of submission. Penalties will also be considered, and judges' decisions are final an",
+   "score": 10.8,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "Get ready for UI/UX Showdown, the flagship UI/UX design challenge of D³ Fest 2026-27, hosted by the Tech Society, IIIT Bhubaneswar. Where aesthetics meet intuition, this competition brings together pixel perfectionists, wireframers, and creative problem-solvers to dissect…",
+   "team_max": 3,
+   "team_min": 3,
+   "tier": "DIGEST",
+   "title": "UI/UX Showdown",
+   "topics": [
+    "Design & Product",
+    "Startups & Founders"
+   ],
+   "url": "https://unstop.com/hackathons/uiux-showdown-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhuba-1881125"
   }
  },
  "fps": {
@@ -21253,6 +21347,7 @@
   "doomsday foss|2026-12-20": "fossunited:https://fossunited.org/c/college-of-engineering-vadakara/Doomsday-X-FOSS",
   "doomsday foss|2026-12-21": "fossunited:https://fossunited.org/c/college-of-engineering-vadakara/Doomsday-X-FOSS",
   "doomverse hackathon 2026|2027-01-11": "unstop:1876152",
+  "dreamspark 2026 open innovation hackathon|2027-01-03": "unstop:1880853",
   "dsa challenge 2026|2026-12-23": "unstop:1874325",
   "dsa war|2027-01-10": "unstop:1831784",
   "ebhigna 2k27 bug2gold|2026-12-25": "unstop:1856112",
@@ -21536,6 +21631,7 @@
   "tryhackingme hackathon|2026-12-28": "unstop:1826567",
   "twilio voice ai hackathon|2026-12-01": "devpost:31893",
   "ui ux design challenge 2026 design future skillinf|2026-12-20": "unstop:1849209",
+  "ui ux showdown|2027-02-07": "unstop:1881125",
   "unihacks|2026-11-15": "devpost:32141",
   "urbanforge engineering tomorrow s cities|2026-12-01": "devpost:32282",
   "user agents|2026-12-19": "luma:evt-zYn9WQhWYkqWfLk",
@@ -21591,10 +21687,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-22T10:31:35+00:00",
-  "last_usable": "2026-12-22T10:31:35+00:00",
+  "last_attempt": "2026-12-22T11:01:48+00:00",
+  "last_usable": "2026-12-22T11:01:48+00:00",
   "polls": [
-   "2026-12-14T10:53:00+00:00",
    "2026-12-14T19:55:11+00:00",
    "2026-12-15T08:09:51+00:00",
    "2026-12-15T23:41:45+00:00",
@@ -21886,87 +21981,88 @@
    "2026-12-22T09:02:01+00:00",
    "2026-12-22T09:31:26+00:00",
    "2026-12-22T10:02:01+00:00",
-   "2026-12-22T10:31:35+00:00"
+   "2026-12-22T10:31:35+00:00",
+   "2026-12-22T11:01:48+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-22T10:31:35+00:00",
+    "last_usable": "2026-12-22T11:01:48+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-22T10:31:35+00:00",
+    "last_usable": "2026-12-22T11:01:48+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-22T10:31:35+00:00",
+    "last_usable": "2026-12-22T11:01:48+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-22T10:31:35+00:00",
+    "last_usable": "2026-12-22T11:01:48+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-22T10:31:35+00:00",
+    "last_usable": "2026-12-22T11:01:48+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-22T10:31:35+00:00",
+    "last_usable": "2026-12-22T11:01:48+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-22T10:31:35+00:00",
+    "last_usable": "2026-12-22T11:01:48+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-22T10:31:35+00:00",
+    "last_usable": "2026-12-22T11:01:48+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-22T10:31:35+00:00",
+    "last_usable": "2026-12-22T11:01:48+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-22T10:31:35+00:00",
+    "last_usable": "2026-12-22T11:01:48+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-22T10:31:35+00:00",
+    "last_usable": "2026-12-22T11:01:48+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-22T10:31:35+00:00",
+    "last_usable": "2026-12-22T11:01:48+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-22T10:31:35+00:00",
+    "last_usable": "2026-12-22T11:01:48+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-22T10:31:35+00:00",
+    "last_usable": "2026-12-22T11:01:48+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-22T10:31:35+00:00",
+    "last_usable": "2026-12-22T11:01:48+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 248,
-    "last_usable": "2026-12-22T10:31:35+00:00",
+    "events": 250,
+    "last_usable": "2026-12-22T11:01:48+00:00",
     "outcome": "complete"
    }
   },
@@ -29022,6 +29118,38 @@
    "url": "https://www.meetup.com/aws-sbg-at-indian-institute-of-technology-goa/events/317742890/",
    "when": "2026-12-22T15:00:00+05:30",
    "when_label": "Tue 22 Dec · 15:00 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "unstop:1881125",
+   "reasons": [
+    "hackathon, ₹15,000 prizes",
+    "team of 3"
+   ],
+   "reg_deadline": "2027-02-06T23:59:17+05:30",
+   "score": 10.8,
+   "source": "unstop",
+   "title": "UI/UX Showdown",
+   "url": "https://unstop.com/hackathons/uiux-showdown-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhuba-1881125",
+   "when": "2027-02-07T13:30:14+05:30",
+   "when_label": "apply by Sat 6 Feb · 23:59 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "unstop:1880853",
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-27T00:01:00+05:30",
+   "score": 10.0,
+   "source": "unstop",
+   "title": "DREAMSPARK 2026 – Open Innovation Hackathon",
+   "url": "https://unstop.com/hackathons/dreamspark-2026-open-innovation-hackathon-infotechiezz-1880853",
+   "when": "2027-01-03T18:00:00+05:30",
+   "when_label": "apply by Sun 27 Dec · 00:01 IST",
    "where": "Online"
   }
  ],
