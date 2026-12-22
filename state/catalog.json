@@ -19350,6 +19350,50 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-01-03T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-22",
+   "food_drink": "",
+   "host": "Product Space",
+   "id": "unstop:1881048",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Product Space",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 135000,
+   "reasons": [
+    "₹1,35,000 prize pool",
+    "team 1–2"
+   ],
+   "reg_deadline": "2026-12-27T00:01:00+05:30",
+   "rounds": "Submission Checklist: To complete your submission, provide: Final analysis report or presentation. Participants must disclose the use of AI tools in their analysis or submission.",
+   "score": 116.8,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "This is a build-and-analysis-focused data analytics hackathon designed for students, aspiring analysts, data professionals, and problem-solvers who want to turn raw data into meaningful insights and actionable recommendations. On 2nd January, the problem set and hackathon will…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "Winter Data analytics Hackathon",
+   "topics": [
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/winter-data-analytics-hackathon-product-space-1881048",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-01-03T18:00:00+05:30",
    "fee": "",
    "filling": false,
@@ -21777,7 +21821,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (23 spots left)"
+    "filling fast (21 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -25872,15 +25916,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-22T11:01:48+00:00",
+ "last_usable": "2026-12-22T11:31:32+00:00",
  "stats": {
-  "active_events": 269,
-  "avg_prize_inr": 414268,
-  "hackathons": 193,
+  "active_events": 270,
+  "avg_prize_inr": 411503,
+  "hackathons": 194,
   "office_visits": 4,
   "organizers": 189,
-  "total_events": 590,
-  "total_prize_inr": 41426807
+  "total_events": 591,
+  "total_prize_inr": 41561807
  },
  "usd_inr": 88,
  "version": 1

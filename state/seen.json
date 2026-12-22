@@ -13,17 +13,6 @@
     "team_min": 1,
     "v": 2
    },
-   "coderave-2": {
-    "city": "",
-    "desc": "CODE • COLLABORATE • INNOVATE - The SLIET Annual Hackathon. # CODERAVE 2.0 ## National-Level Hybrid Hackathon **Organized by Internwell SLIET Club** **Venue:** Sant Longowal Institute of Engineering and Technology (SLIET), Longowal, Punjab **Mode:** Hybrid — Online (All India) + Offline (SLIET Campus) ### About the Hackathon Coderave 2.0 is a national-level hybrid hackathon designed to bring together innovative minds, passionate developers, designers, and problem-solvers to transform ideas into impactful technology solutions. Organized by Internwell SLIET Club, this edition offers students an opportunity to demonstrate their creativity, technical expertise, teamwork, and problem-solving abilities through a competitive, time-bound development experience. The hackathon welcomes teams from colleges and universities across India through its online participation track, while SLIET students can participate in the offline campus track. Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. Whether you are interested in web development, app de",
-    "expires": 1797955320,
-    "location": "",
-    "prize_inr": 0,
-    "rounds": "Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. - A maximum of 20 teams(not confirm) will be shortlisted nationally for the online track. - Shortlisted teams will pitch their PPT to the judges through an online meeting platform or offline. - Shortlisted teams will present their PPT in person on campus on 13 February. - Teams will develop and ",
-    "team_max": 6,
-    "team_min": 3,
-    "v": 2
-   },
    "convergence2027": {
     "city": "Kalyani",
     "desc": "More than a hackathon. Titan-level mission. # **Welcome to Convergence 1.0** More than a hackathon. A Titan-level mission. Convergence 1.0 is the flagship 36-hour in-person hackathon organized by the **Coding Club JISCE** at **JIS College of Engineering, Kalyani**. Inspired by the bold, high-energy world of the Teen Titans, Convergence 1.0 brings together builders, designers, hackers, and creators under one roof to collaborate, ideate, and ship production-ready solutions. Assemble your squad, push your limits through the night, and turn wild ideas into real products. 36 hours on the clock. Mentors in your corner. The Tower awaits your arrival. --- ## Mission Intel * Event Dates: February 5th – 6th, 2027 * Duration: 36 Hours of Non-Stop Hacking * Mode: In-Person * Venue: JIS College of Engineering, Kalyani, West Bengal * Cost: Free for all accepted participants (meals, workspace, midnight fuel, and swag included) --- ## What Awaits You * The Arena: 36 continuous hours of building alongside the sharpest minds from campuses across the region. * Veteran Mentorship: Round-the-clock guidance from seasoned engineers, founders, and industry leaders to unblock, review, and elevate your buil",
@@ -65,6 +54,17 @@
     "prize_inr": 0,
     "rounds": "Rounds & Duration: Round 1: Pre-Screening Round (Online): Teams will be shortlisted based on their idea presentation. Round 2: Offline Hackathon Round: Shortlisted teams will participate in the on-site hackathon. During the offline round, teams will be assessed at regular checkpoints to ensure consistent progress. All rounds must be completed within the officially communicated timelines. Attendance: Physical attendance at the venue is mandatory for all qualifying participants. Required submissio",
     "team_max": 5,
+    "team_min": 2,
+    "v": 2
+   },
+   "educathon": {
+    "city": "Kolkata",
+    "desc": "Learn. Build. Innovate. **EDUC-A-THON ’27 | 3rd Edition** Where ideas meet innovation. Following two successful editions, EDUC-A-THON returns with its third edition, bringing together passionate developers, designers, innovators, and aspiring entrepreneurs from across the country for an immersive offline hackathon in Kolkata. EDUC-A-THON ’27 is a platform for curious minds to collaborate, explore emerging technologies, tackle real-world challenges, and transform ambitious ideas into impactful solutions. Whether you're an experienced developer, a first-time hacker, a designer, or someone passionate about solving problems, EDUC-A-THON welcomes you to learn, experiment, and build alongside a vibrant community of innovators. Participants will have the opportunity to work on innovative projects, receive guidance from experienced mentors, connect with industry professionals, showcase their solutions to an expert judging panel, and compete for exciting rewards. Come with an idea. Leave with an impact. **Learn. Build. Innovate.**",
+    "expires": 1797960682,
+    "location": "Offbeat CCU | TopCat CCU, Topsia Road, Panchanna Pally, Topsia, Kolkata, West Bengal, India",
+    "prize_inr": 0,
+    "rounds": "",
+    "team_max": 4,
     "team_min": 2,
     "v": 2
    },
@@ -142,17 +142,6 @@
     "prize_inr": 0,
     "rounds": "Event Details - Mode: Online Preliminary Round + Offline Final Round - Final Venue: Karpagam Academy of Higher Education (KAHE), Coimbatore, Tamil Nadu - Final Duration: 36 Hours - Team Size: 2–5 members - Registration Fee: Free - Application Deadline: 28 December 2026 - Final-Round Dates: To be announced - Website: https://hacksprint.tech/ How It Works Round 1: Online Idea Submission & Screening Submit a PowerPoint presentation (PPT) outlining your project idea before the application deadline. ",
     "team_max": 5,
-    "team_min": 2,
-    "v": 2
-   },
-   "hacktonix-27": {
-    "city": "Rajpur Sonarpur",
-    "desc": "**Hacktonix** is a 24-hour live hackathon organised by Team XplOriCa at **Phoenix**, the annual techno-management fest of Future Institute of Engineering and Management. From brainstorming and coding to intense testing and pitching, Hacktonix is where creativity meets execution, all in a race against time. With mentorship from industry experts, exciting goodies, and a highly collaborative environment, it’s more of an adventure than just a competition. So techies, are you ready to take on the challenge at Hacktonix?",
-    "expires": 1797955317,
-    "location": "Future Institute of Engineering and Management, Sonarpur Station Road, Mission Pally, Narendrapur, Rajpur Sonarpur, West Bengal, India",
-    "prize_inr": 0,
-    "rounds": "",
-    "team_max": 4,
     "team_min": 2,
     "v": 2
    },
@@ -242,6 +231,17 @@
     "rounds": "",
     "team_max": 4,
     "team_min": 2,
+    "v": 2
+   },
+   "susegad-sprint-1": {
+    "city": "",
+    "desc": "India's Elite Hybrid Hackathon — Where Goan Tech Meets Innovation Susegad Sprint 2027 is a hybrid hackathon organized by Diecaste, bringing together developers, students, and builders for a virtual sprint leading into an in-person Goa finale. Focused on Smart Tourism, Nomad OS, and Eco-Innovation, participants collaborate to build impactful tech solutions.",
+    "expires": 1797960683,
+    "location": "",
+    "prize_inr": 88000,
+    "rounds": "India's Elite Hybrid Hackathon — Where Goan Tech Meets Innovation Susegad Sprint 2027 is a hybrid hackathon organized by Diecaste, bringing together developers, students, and builders for a virtual sprint leading into an in-person Goa finale. It brings together developers, students, and builders for an exciting virtual sprint leading into an in-person finale in Goa, focusing on Smart Tourism, Nomad OS, Eco-Innovation, and open innovation. The hackathon begins on Apr 22, 2027 (12:00 AM IST) and f",
+    "team_max": 4,
+    "team_min": 1,
     "v": 2
    },
    "techacks05": {
@@ -375,13 +375,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "Starting a new series for Startup Founders in HSR, which will happen every Saturday at 6 PM.\nConcept - We will approve 10-15 Startup founders, and everyone can sit in and discuss about their Goals, Problems and the help they are seeking.\nThe goal is to provide a space where they can connect with each other and help each other.\nNote\nWe will not repeat founders in this.\nOnce we do 5 editions, we will make a WhatsApp group and add everyone who joins.\nIf someone gets approved and doesn't turn up without informing 12 hours in advance, they will be banned forever.\nNo walk-ins or +1s will be entertained.",
-    "v": 1
-   },
-   "evt-K0XLSrd1KqXQzTt": {
-    "expires": 1797978166,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "We can build software from our bedrooms, train AI models on rented compute, and prototype parts on desktop 3D printers.\nSo why is semiconductor manufacturing still out of reach?\nAishwarya Das, COO and Co-founder of Dirac Labs, set out to see how far affordable, everyday hardware and AI can go toward microscopic fabrication.\nDirac Labs builds quantum sensors that navigate by Earth's magnetic field, at any depth, and Aishwarya brings that hardware-first view to a talk on physics, AI, and making manufacturing accessible to more people.\nAn experiment in AI, physics, and the democratization of manufacturing.",
     "v": 1
    },
    "evt-Mb3t0kbtPg5sZhZ": {
@@ -1163,7 +1156,7 @@
    "1844833": {
     "rounds": "Round 1 - Idea Submission (Online) (online) → Round 1 – Online Presentation Round (online) → Round 2 – Implementation (Offline) (in person)",
     "screen": true,
-    "u": "2026-12-07T22:48:07+05:30",
+    "u": "2026-12-22T16:56:37+05:30",
     "version": 1
    },
    "1844897": {
@@ -8831,7 +8824,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (23 spots left)"
+    "filling fast (21 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -14126,7 +14119,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T05:31:28.348090+00:00",
+   "missing_checked": "2026-12-22T11:31:32.517153+00:00",
    "org": "BuildX",
    "perks": "Paid Internship opportunities | Incubation Opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -14179,7 +14172,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T05:31:28.348090+00:00",
+   "missing_checked": "2026-12-22T11:31:32.517153+00:00",
    "org": "HackWithPune",
    "perks": "Paid internship and Incubation opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -14275,7 +14268,7 @@
    "filling_alerted": false,
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-23",
-   "missing_checked": "2026-12-22T05:31:28.348090+00:00",
+   "missing_checked": "2026-12-22T11:31:32.517153+00:00",
    "queued": true,
    "reg_deadline": "2026-11-23T21:00:00+05:30",
    "source": "unstop",
@@ -21097,6 +21090,58 @@
    ],
    "url": "https://unstop.com/hackathons/dreamspark-2026-open-innovation-hackathon-infotechiezz-1880853"
   },
+  "unstop:1881048": {
+   "alerted": true,
+   "category": "Online events",
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1881048",
+     "value": "2026-12-26T18:31:00+00:00"
+    },
+    "listing": "unstop:1881048"
+   },
+   "end": "2027-01-03T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-22",
+   "food_drink": "",
+   "host": "Product Space",
+   "kind": "hackathon",
+   "last_seen": "2026-12-22",
+   "listing_ids": [
+    "unstop:1881048"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Product Space",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 135000,
+   "queued": false,
+   "reasons": [
+    "₹1,35,000 prize pool",
+    "team 1–2"
+   ],
+   "reg_deadline": "2026-12-27T00:01:00+05:30",
+   "rounds": "Submission Checklist: To complete your submission, provide: Final analysis report or presentation. Participants must disclose the use of AI tools in their analysis or submission.",
+   "score": 116.8,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "This is a build-and-analysis-focused data analytics hackathon designed for students, aspiring analysts, data professionals, and problem-solvers who want to turn raw data into meaningful insights and actionable recommendations. On 2nd January, the problem set and hackathon will…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "Winter Data analytics Hackathon",
+   "topics": [
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/winter-data-analytics-hackathon-product-space-1881048"
+  },
   "unstop:1881125": {
    "alerted": false,
    "category": "Online events",
@@ -21676,6 +21721,7 @@
   "why learn bitcoin age ai emerging quantum technologies|2026-12-19": "meetup:317773490",
   "winter code 6 0|2027-01-10": "fossunited:https://www.winter-of-code-6.tech/",
   "winter code social 2026|2027-02-01": "unstop:1841253",
+  "winter data analytics hackathon|2027-01-03": "unstop:1881048",
   "winter data science hackathon|2027-01-03": "unstop:1839499",
   "workflows that survive failure community meetup|2026-12-19": "meetup:317669016",
   "world models overnight hackathon|2027-01-09": "luma:evt-mqTvxhe6rF4iYsT",
@@ -21687,8 +21733,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-22T11:01:48+00:00",
-  "last_usable": "2026-12-22T11:01:48+00:00",
+  "last_attempt": "2026-12-22T11:31:32+00:00",
+  "last_usable": "2026-12-22T11:31:32+00:00",
   "polls": [
    "2026-12-14T19:55:11+00:00",
    "2026-12-15T08:09:51+00:00",
@@ -21982,87 +22028,88 @@
    "2026-12-22T09:31:26+00:00",
    "2026-12-22T10:02:01+00:00",
    "2026-12-22T10:31:35+00:00",
-   "2026-12-22T11:01:48+00:00"
+   "2026-12-22T11:01:48+00:00",
+   "2026-12-22T11:31:32+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-22T11:01:48+00:00",
+    "last_usable": "2026-12-22T11:31:32+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-22T11:01:48+00:00",
+    "last_usable": "2026-12-22T11:31:32+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-22T11:01:48+00:00",
+    "last_usable": "2026-12-22T11:31:32+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-22T11:01:48+00:00",
+    "last_usable": "2026-12-22T11:31:32+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-22T11:01:48+00:00",
+    "last_usable": "2026-12-22T11:31:32+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-22T11:01:48+00:00",
+    "last_usable": "2026-12-22T11:31:32+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-22T11:01:48+00:00",
+    "last_usable": "2026-12-22T11:31:32+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-22T11:01:48+00:00",
+    "last_usable": "2026-12-22T11:31:32+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-22T11:01:48+00:00",
+    "last_usable": "2026-12-22T11:31:32+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-22T11:01:48+00:00",
+    "last_usable": "2026-12-22T11:31:32+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 58,
-    "last_usable": "2026-12-22T11:01:48+00:00",
+    "events": 57,
+    "last_usable": "2026-12-22T11:31:32+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-22T11:01:48+00:00",
+    "last_usable": "2026-12-22T11:31:32+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-22T11:01:48+00:00",
+    "last_usable": "2026-12-22T11:31:32+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-22T11:01:48+00:00",
+    "last_usable": "2026-12-22T11:31:32+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-22T11:01:48+00:00",
+    "last_usable": "2026-12-22T11:31:32+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 250,
-    "last_usable": "2026-12-22T11:01:48+00:00",
+    "events": 251,
+    "last_usable": "2026-12-22T11:31:32+00:00",
     "outcome": "complete"
    }
   },
