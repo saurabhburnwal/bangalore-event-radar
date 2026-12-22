@@ -21709,7 +21709,7 @@
    "fee": "",
    "filling": false,
    "first_seen": "2026-12-20",
-   "food_drink": "",
+   "food_drink": "food",
    "host": "Collinear AI",
    "id": "luma:evt-NA8CtuznrVXqloG",
    "kind": "event",
@@ -21731,13 +21731,15 @@
     "luma"
    ],
    "start": "2027-01-07T10:30:00+00:00",
-   "summary": "A gathering hosted by Collinear for Bangalore's AI builders. Building more capable AI is only part of the road to AGI. How do we evaluate agents beyond benchmarks? What environments help them learn? And how do we make them reliable enough to work in the real world? These…",
+   "summary": "Join the Collinear team and Bangalore’s AI community to connect with researchers, founders, engineers and security practitioners, including people from Google DeepMind, Sarvam, Hugging Face, Nugget and Adobe Research. We’ll exchange ideas about evaluating agents beyond…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
    "title": "Collinear Bangalore: The Road to AGI",
    "topics": [
-    "AI & Agents"
+    "AI & Agents",
+    "Cybersecurity",
+    "Startups & Founders"
    ],
    "url": "https://luma.com/g5bu7n6l",
    "venue": "EPIP Zone",
@@ -24584,7 +24586,7 @@
     "team 2–4"
    ],
    "reg_deadline": "2027-01-29T00:00:00+05:30",
-   "rounds": "The Challenge AARAMBH follows a unique three-round structure: Round 1 – Idea Blueprint (Qualifier) Present your innovative idea through a structured PPT/PDF covering the problem statement, proposed solution, key features, technology stack and implementation plan. Round 2 – Mentorship & Feature Unlock Receive expert feedback on your idea and take on a surprise technical challenge! Each shortlisted team will receive a randomly assigned feature that must be integrated into its final project. Round ",
+   "rounds": "The Challenge AARAMBH follows a unique three-round structure: Round 1 – Idea Blueprint (Qualifier) Present your innovative idea through a structured PPT/PDF covering the problem statement, proposed solution, key features, technology stack and implementation plan. Round 2 – Mentorship & Feature Unlock Receive expert feedback on your idea and take on a surprise technical challenge! Each shortlisted participant must pay a mandatory participation fee of ₹49 per person to confirm their team's entry i",
    "score": 10.0,
    "sold_out": false,
    "source": "unstop",
@@ -24597,9 +24599,7 @@
    "team_min": 2,
    "tier": "DIGEST",
    "title": "आRAMBH",
-   "topics": [
-    "Climate & Health"
-   ],
+   "topics": [],
    "url": "https://unstop.com/hackathons/aarambh-catalyst-crew-dev-community-1877113",
    "venue": "",
    "where": "Online"
@@ -25639,7 +25639,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-22T05:01:36+00:00",
+ "last_usable": "2026-12-22T05:31:28+00:00",
  "stats": {
   "active_events": 268,
   "avg_prize_inr": 422120,

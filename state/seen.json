@@ -399,10 +399,10 @@
     "v": 1
    },
    "evt-NA8CtuznrVXqloG": {
-    "expires": 1797915765,
+    "expires": 1798012960,
     "ppi": false,
     "prize_inr": 0,
-    "text": "A gathering hosted by Collinear for Bangalore's AI builders.\nBuilding more capable AI is only part of the road to AGI.\nHow do we evaluate agents beyond benchmarks?\nWhat environments help them learn?\nAnd how do we make them reliable enough to work in the real world?\nThese questions bring together reinforcement learning, evaluations, engineering and security.\nThey are shared challenges for people turning AI research into systems that can be tested, improved and trusted.\nWe're bringing local founders, researchers, engineers and security practitioners together to exchange ideas, share perspectives and meet others building in AI.",
+    "text": "Join the Collinear team and Bangalore’s AI community to connect with researchers, founders, engineers and security practitioners, including people from Google DeepMind, Sarvam, Hugging Face, Nugget and Adobe Research.\nWe’ll exchange ideas about evaluating agents beyond benchmarks, the environments they learn in, and making them reliable in the real world.\nSeats are limited - request to join.\nFeatured speaker\nNazneen Rajani is Co-founder and CEO of Collinear AI.\nHer work spans model evaluation, safety, alignment and post-training.\nBefore founding Collinear, she led post-training research at Hugging Face and Salesforce Research.\nDinner and networking",
     "v": 1
    },
    "evt-NwXnWSFeNIXAmKn": {
@@ -1488,6 +1488,12 @@
     "rounds": "Round 1 - Idea Submission (in person) → Round 2A - Prototype Build (in person) → Round 2B - Online Jury Meetings (online) → Round 2C – Improve & Demo Video (in person) → Finalist Preparation (in person) → Round 3 - Grand Finale (in person)",
     "screen": false,
     "u": "2026-12-20T21:57:26+05:30",
+    "version": 1
+   },
+   "1876816": {
+    "rounds": "Round 1: Online Screening (PPT Submission) (online) → 24-Hour Offline Hackathon (in person)",
+    "screen": true,
+    "u": "2026-12-22T10:39:09+05:30",
     "version": 1
    },
    "1879265": {
@@ -6712,7 +6718,7 @@
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-20",
-   "food_drink": "",
+   "food_drink": "food",
    "host": "Collinear AI",
    "kind": "",
    "last_seen": "2026-12-22",
@@ -6738,7 +6744,7 @@
    "sold_out": false,
    "source": "luma",
    "start": "2027-01-07T10:30:00+00:00",
-   "summary": "A gathering hosted by Collinear for Bangalore's AI builders. Building more capable AI is only part of the road to AGI. How do we evaluate agents beyond benchmarks? What environments help them learn? And how do we make them reliable enough to work in the real world? These…",
+   "summary": "Join the Collinear team and Bangalore’s AI community to connect with researchers, founders, engineers and security practitioners, including people from Google DeepMind, Sarvam, Hugging Face, Nugget and Adobe Research. We’ll exchange ideas about evaluating agents beyond…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -13969,7 +13975,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T22:38:00.027231+00:00",
+   "missing_checked": "2026-12-22T05:31:28.348090+00:00",
    "org": "BuildX",
    "perks": "Paid Internship opportunities | Incubation Opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -14022,7 +14028,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-21T22:38:00.027231+00:00",
+   "missing_checked": "2026-12-22T05:31:28.348090+00:00",
    "org": "HackWithPune",
    "perks": "Paid internship and Incubation opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -14118,7 +14124,7 @@
    "filling_alerted": false,
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-23",
-   "missing_checked": "2026-12-21T22:38:00.027231+00:00",
+   "missing_checked": "2026-12-22T05:31:28.348090+00:00",
    "queued": true,
    "reg_deadline": "2026-11-23T21:00:00+05:30",
    "source": "unstop",
@@ -20689,7 +20695,7 @@
     "team 2–4"
    ],
    "reg_deadline": "2027-01-29T00:00:00+05:30",
-   "rounds": "The Challenge AARAMBH follows a unique three-round structure: Round 1 – Idea Blueprint (Qualifier) Present your innovative idea through a structured PPT/PDF covering the problem statement, proposed solution, key features, technology stack and implementation plan. Round 2 – Mentorship & Feature Unlock Receive expert feedback on your idea and take on a surprise technical challenge! Each shortlisted team will receive a randomly assigned feature that must be integrated into its final project. Round ",
+   "rounds": "The Challenge AARAMBH follows a unique three-round structure: Round 1 – Idea Blueprint (Qualifier) Present your innovative idea through a structured PPT/PDF covering the problem statement, proposed solution, key features, technology stack and implementation plan. Round 2 – Mentorship & Feature Unlock Receive expert feedback on your idea and take on a surprise technical challenge! Each shortlisted participant must pay a mandatory participation fee of ₹49 per person to confirm their team's entry i",
    "score": 10.0,
    "sold_out": false,
    "source": "unstop",
@@ -20699,9 +20705,7 @@
    "team_min": 2,
    "tier": "DIGEST",
    "title": "आRAMBH",
-   "topics": [
-    "Climate & Health"
-   ],
+   "topics": [],
    "url": "https://unstop.com/hackathons/aarambh-catalyst-crew-dev-community-1877113"
   },
   "unstop:1878413": {
@@ -21431,8 +21435,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-22T05:01:36+00:00",
-  "last_usable": "2026-12-22T05:01:36+00:00",
+  "last_attempt": "2026-12-22T05:31:28+00:00",
+  "last_usable": "2026-12-22T05:31:28+00:00",
   "polls": [
    "2026-12-14T10:53:00+00:00",
    "2026-12-14T19:55:11+00:00",
@@ -21714,87 +21718,88 @@
    "2026-12-22T03:31:25+00:00",
    "2026-12-22T04:01:56+00:00",
    "2026-12-22T04:31:29+00:00",
-   "2026-12-22T05:01:36+00:00"
+   "2026-12-22T05:01:36+00:00",
+   "2026-12-22T05:31:28+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-22T05:01:36+00:00",
+    "last_usable": "2026-12-22T05:31:28+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-22T05:01:36+00:00",
+    "last_usable": "2026-12-22T05:31:28+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-22T05:01:36+00:00",
+    "last_usable": "2026-12-22T05:31:28+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-22T05:01:36+00:00",
+    "last_usable": "2026-12-22T05:31:28+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-22T05:01:36+00:00",
+    "last_usable": "2026-12-22T05:31:28+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-22T05:01:36+00:00",
+    "last_usable": "2026-12-22T05:31:28+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-22T05:01:36+00:00",
+    "last_usable": "2026-12-22T05:31:28+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 1,
-    "last_usable": "2026-12-22T05:01:36+00:00",
+    "last_usable": "2026-12-22T05:31:28+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-22T05:01:36+00:00",
+    "last_usable": "2026-12-22T05:31:28+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-22T05:01:36+00:00",
+    "last_usable": "2026-12-22T05:31:28+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-22T05:01:36+00:00",
+    "last_usable": "2026-12-22T05:31:28+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 21,
-    "last_usable": "2026-12-22T05:01:36+00:00",
+    "last_usable": "2026-12-22T05:31:28+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-22T05:01:36+00:00",
+    "last_usable": "2026-12-22T05:31:28+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 1,
-    "last_usable": "2026-12-22T05:01:36+00:00",
+    "last_usable": "2026-12-22T05:31:28+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-22T05:01:36+00:00",
+    "last_usable": "2026-12-22T05:31:28+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 250,
-    "last_usable": "2026-12-22T05:01:36+00:00",
+    "events": 251,
+    "last_usable": "2026-12-22T05:31:28+00:00",
     "outcome": "complete"
    }
   },
