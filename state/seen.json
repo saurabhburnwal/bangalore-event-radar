@@ -372,6 +372,13 @@
     "text": "Starting a new series for Startup Founders in HSR, which will happen every Saturday at 6 PM.\nConcept - We will approve 10-15 Startup founders, and everyone can sit in and discuss about their Goals, Problems and the help they are seeking.\nThe goal is to provide a space where they can connect with each other and help each other.\nNote\nWe will not repeat founders in this.\nOnce we do 5 editions, we will make a WhatsApp group and add everyone who joins.\nIf someone gets approved and doesn't turn up without informing 12 hours in advance, they will be banned forever.\nNo walk-ins or +1s will be entertained.",
     "v": 1
    },
+   "evt-Lp5VACOr9eBuUWb": {
+    "expires": 1798162701,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Bangalore Neuro Club is a relaxed Saturday meetup for people curious about the brain.\nWe'll get together, talk about interesting ideas and open questions in neuroscience.\nA third space for neuroscience :)\nWho it's for\nNeuro, physics, bio, ML, or just curious.\nWe'll confirm the final time by 4 January.\nWe'll also share more resources as we decide on the topic for our first party!\nSpots are limited, so please only sign up if you can make it.\nWant to co-host or lead a session?\nMention it when you sign up!",
+    "v": 1
+   },
    "evt-Mb3t0kbtPg5sZhZ": {
     "expires": 1798096219,
     "ppi": false,
@@ -692,6 +699,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "NewSpace India (NSI) supported by Spaceport SARABHAI in collaboration with Genex Space is hosting the NewSpace Entrepreneurship Meetup in Bengaluru bringing together aspiring entrepreneurs, startup founders and experts from the Indian space industry.\nJoin us for an evening of expert insights, industry perspectives and networ king to explore emerging business opportunities and understand how to build and grow a venture in the space sector.\nGet an exclusive experience of Genex Space’s Space Experience Centre and explore the fascinating world of space through immersive, hands-on exhibits!\nAgenda:\n6:00 – 7:00 PM: In-formal networking & High Tea",
+    "v": 1
+   },
+   "evt-wJPTZ2GOkqb1eez": {
+    "expires": 1798157354,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Bruno Product Hackathon 2027\nThink.\nBuild.\nInnovate.\nJoin us for a one-day hackathon at Bruno's Bengaluru office, where builders come together to solve product challenges around Bruno and build working prototypes using AI.\nWhat's in it for you?\n🏆 ₹1,35,000 total prize pool\nAccess to AI-powered development tools\nShowcase your solution to a panel of judges\nNetwork with the Bruno team and fellow developers\nParticipation certificates, lunch and refreshments\nHow does it work?\nRound 1: Solve the given problem statement, build a prototype, and submit a demo video.\nRound 2: The top 10 finalists present their solutions, and three winners are selected.\n📍 Bruno Office, Bengaluru",
     "v": 1
    },
    "evt-xdKd4ALSJMENSMT": {
@@ -9270,6 +9284,51 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/z1z7suq0"
+  },
+  "luma:evt-wJPTZ2GOkqb1eez": {
+   "alerted": false,
+   "category": "Hackathons",
+   "end": "2027-01-09T14:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-24",
+   "food_drink": "both",
+   "host": "Bruno",
+   "kind": "",
+   "last_seen": "2026-12-24",
+   "listing_ids": [
+    "luma:evt-wJPTZ2GOkqb1eez"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Bruno office"
+   },
+   "org": "Bruno, Ganesh Patil",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-01-09T04:30:00+00:00",
+   "summary": "Bruno Product Hackathon 2027 Think. Build. Innovate. Join us for a one-day hackathon at Bruno's Bengaluru office, where builders come together to solve product challenges around Bruno and build working prototypes using AI. What's in it for you? 🏆 ₹1,35,000 total prize pool…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Bruno Product Hackathon - 2027",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://luma.com/6wjswjqu"
   },
   "luma:evt-xdKd4ALSJMENSMT": {
    "alerted": false,
@@ -21522,6 +21581,7 @@
   "breakathon by botgauge bring your agent lets break it|2026-12-19": "luma:evt-UG7n9cA93hd0P3N",
   "breakathon by botgauge nitrostack bring your agent lets break it|2026-12-19": "luma:evt-UG7n9cA93hd0P3N",
   "browserstack qa meetup beyond shift left ai driven quality security|2026-12-19": "luma:evt-LH2Iiaum0C7Ulfi",
+  "bruno product hackathon 2027|2027-01-09": "luma:evt-wJPTZ2GOkqb1eez",
   "bug2gold|2026-12-22": "unstop:1850229",
   "build agents omega|2026-12-11": "luma:evt-onVWx4DzQncQE0s",
   "build agents omega|2026-12-18": "luma:evt-onVWx4DzQncQE0s",
@@ -22001,8 +22061,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-23T20:39:46+00:00",
-  "last_usable": "2026-12-23T20:39:46+00:00",
+  "last_attempt": "2026-12-23T21:01:56+00:00",
+  "last_usable": "2026-12-23T21:01:56+00:00",
   "polls": [
    "2026-12-15T23:41:45+00:00",
    "2026-12-16T03:43:35+00:00",
@@ -22366,87 +22426,88 @@
    "2026-12-23T19:31:30+00:00",
    "2026-12-23T20:01:38+00:00",
    "2026-12-23T20:31:29+00:00",
-   "2026-12-23T20:39:46+00:00"
+   "2026-12-23T20:39:46+00:00",
+   "2026-12-23T21:01:56+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-23T20:39:46+00:00",
+    "last_usable": "2026-12-23T21:01:56+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-23T20:39:46+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-23T20:39:46+00:00",
+    "last_usable": "2026-12-23T21:01:56+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-23T20:39:46+00:00",
+    "last_usable": "2026-12-23T21:01:56+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-23T20:39:46+00:00",
+    "last_usable": "2026-12-23T21:01:56+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-23T20:39:46+00:00",
+    "last_usable": "2026-12-23T21:01:56+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-23T20:39:46+00:00",
+    "last_usable": "2026-12-23T21:01:56+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 3,
-    "last_usable": "2026-12-23T20:39:46+00:00",
+    "last_usable": "2026-12-23T21:01:56+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-23T20:39:46+00:00",
+    "last_usable": "2026-12-23T21:01:56+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-23T20:39:46+00:00",
+    "last_usable": "2026-12-23T21:01:56+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 59,
-    "last_usable": "2026-12-23T20:39:46+00:00",
+    "events": 61,
+    "last_usable": "2026-12-23T21:01:56+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-23T20:39:46+00:00",
+    "last_usable": "2026-12-23T21:01:56+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-23T20:39:46+00:00",
+    "last_usable": "2026-12-23T21:01:56+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-23T20:39:46+00:00",
+    "last_usable": "2026-12-23T21:01:56+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-23T20:39:46+00:00",
+    "last_usable": "2026-12-23T21:01:56+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 266,
-    "last_usable": "2026-12-23T20:39:46+00:00",
+    "last_usable": "2026-12-23T21:01:56+00:00",
     "outcome": "complete"
    }
   },
@@ -30352,6 +30413,22 @@
    "when": "2027-01-06T00:00:00+05:30",
    "when_label": "apply by Wed 6 Jan · 00:00 IST",
    "where": "Online"
+  },
+  {
+   "category": "Hackathons",
+   "id": "luma:evt-wJPTZ2GOkqb1eez",
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "score": 10.0,
+   "source": "luma",
+   "title": "Bruno Product Hackathon - 2027",
+   "url": "https://luma.com/6wjswjqu",
+   "when": "2027-01-09T04:30:00+00:00",
+   "when_label": "Sat 9 Jan · 10:00 IST",
+   "where": "Bruno office, Bengaluru"
   }
  ],
  "reminders": {},
@@ -30361,7 +30438,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {

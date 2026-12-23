@@ -23208,6 +23208,50 @@
   {
    "archived": false,
    "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2027-01-09T14:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-24",
+   "food_drink": "both",
+   "host": "Bruno",
+   "id": "luma:evt-wJPTZ2GOkqb1eez",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "Bruno, Ganesh Patil",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-09T04:30:00+00:00",
+   "summary": "Bruno Product Hackathon 2027 Think. Build. Innovate. Join us for a one-day hackathon at Bruno's Bengaluru office, where builders come together to solve product challenges around Bruno and build working prototypes using AI. What's in it for you? 🏆 ₹1,35,000 total prize pool…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Bruno Product Hackathon - 2027",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://luma.com/6wjswjqu",
+   "venue": "Bruno office",
+   "where": "Bruno office, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2027-01-09T08:00:00+00:00",
@@ -26809,14 +26853,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-23T20:39:46+00:00",
+ "last_usable": "2026-12-23T21:01:56+00:00",
  "stats": {
-  "active_events": 276,
+  "active_events": 277,
   "avg_prize_inr": 415601,
-  "hackathons": 205,
+  "hackathons": 206,
   "office_visits": 4,
-  "organizers": 189,
-  "total_events": 611,
+  "organizers": 190,
+  "total_events": 612,
   "total_prize_inr": 42391323
  },
  "usd_inr": 88,
