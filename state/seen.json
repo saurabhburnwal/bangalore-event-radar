@@ -588,10 +588,10 @@
     "v": 1
    },
    "evt-nVcQXFCt3ZO3dVT": {
-    "expires": 1798016079,
+    "expires": 1798107884,
     "ppi": false,
     "prize_inr": 0,
-    "text": "Modal is coming to Bangalore 🇮🇳\nSamarth Singal, our Member of Technical Staff is in town, so we're hosting our first-ever engineering meetup in India!\nJoin AI engineers, researchers and founders from across Bangalore for an evening of short technical talks.\nCome hang out and talk about what you're building with AI, and the challenges you're tackling.\nSpeakers\nSamarth Singal, Modal: Maude - a tour of building complex agents like Claude with Modal!\nShashank Srikant, Manana Labs & MIT CSAIL: Patterns from production ML/AI systems\nFlam AI: Topic to be announced soon\nSchedule\n6:00 PM: Doors open\n6:30 PM: Talks and Q&A\n7:30 PM: Food, drinks and hang",
+    "text": "Modal is coming to Bangalore 🇮🇳\nSamarth Singal, our Member of Technical Staff is in town, so we're hosting our first-ever engineering meetup in India!\nJoin AI engineers, researchers and founders from across Bangalore for an evening of short technical talks.\nCome hang out and talk about what you're building with AI, and the challenges you're tackling.\nSpeakers\nSamarth Singal, Modal: Maude - a tour of building complex agents like Claude with Modal!\nShashank Srikant, Manana Labs & MIT CSAIL: Patterns from production ML/AI systems\nPrakhar Srivastava, Flam AI: Serving real-time avatars at scale: what it takes to go from demo to enterprise-grade deployments\n7:30 PM: Food, drinks and hang",
     "v": 1
    },
    "evt-onVWx4DzQncQE0s": {
@@ -2225,7 +2225,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T03:01:42.849014+00:00",
+   "missing_checked": "2026-12-23T09:01:52.656052+00:00",
    "org": "XR Bootcamp",
    "perks": "",
    "ppi": false,
@@ -7672,7 +7672,7 @@
     "mode": "offline",
     "venue": "1st Block Koramangala"
    },
-   "missing_checked": "2026-12-23T02:31:19.999881+00:00",
+   "missing_checked": "2026-12-23T09:01:52.656052+00:00",
    "org": "Tech Coach Circle, Tech Coach Circle, Vivek Ganesan, Kiran Kashyap, Kamal Raj Sekar",
    "perks": "",
    "ppi": false,
@@ -11580,6 +11580,51 @@
    "title": "Curiosity Build:A LaserCube Build Jam",
    "topics": [],
    "url": "https://luma.com/zojyqlj3"
+  },
+  "meetup:317882548": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-23",
+   "food_drink": "",
+   "host": "AI Engineering Lab – Bengaluru",
+   "kind": "",
+   "last_seen": "2026-12-23",
+   "listing_ids": [
+    "meetup:317882548"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-27T20:30:00+05:30",
+   "summary": "In this free, hands-on workshop, we will explore **Retrieval-Augmented Generation (RAG)**, a fundamental technique for building AI applications that retrieve relevant external information and use it to generate more informed and context-aware responses. ## Event details *…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "RAG from Scratch: Build AI That Uses Your Knowledge",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile"
+   ],
+   "url": "https://www.meetup.com/ai-engineering-lab-bengaluru/events/317882548/"
   },
   "unstop:1652247": {
    "alerted": false,
@@ -15712,7 +15757,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T02:31:19.999881+00:00",
+   "missing_checked": "2026-12-23T09:01:52.656052+00:00",
    "org": "Ghanextech",
    "perks": "",
    "ppi": false,
@@ -16217,7 +16262,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T02:31:19.999881+00:00",
+   "missing_checked": "2026-12-23T09:01:52.656052+00:00",
    "org": "Anna University (AU), Chennai",
    "perks": "",
    "ppi": false,
@@ -16948,7 +16993,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T02:31:19.999881+00:00",
+   "missing_checked": "2026-12-23T09:01:52.656052+00:00",
    "org": "ScaleFox Media Private Limited",
    "perks": "",
    "ppi": false,
@@ -21600,6 +21645,7 @@
   "rabinjathon prime 1|2027-02-05": "unstop:1761846",
   "rabinjathon prime 1|2027-02-12": "unstop:1761846",
   "rack it up 2026 48 hour online hackathon by rack em|2026-12-20": "unstop:1777639",
+  "rag from scratch build ai that uses your knowledge|2026-12-27": "meetup:317882548",
   "rambh|2027-02-07": "unstop:1877113",
   "react meetup 111|2027-01-30": "devevents:react-meetup-111-317858357",
   "reality check pitch your idea to 10 real people d2c edition|2027-01-09": "luma:evt-m5FQuTffDaTSU3h",
@@ -21728,8 +21774,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-23T08:31:28+00:00",
-  "last_usable": "2026-12-23T08:31:28+00:00",
+  "last_attempt": "2026-12-23T09:01:52+00:00",
+  "last_usable": "2026-12-23T09:01:52+00:00",
   "polls": [
    "2026-12-15T23:41:45+00:00",
    "2026-12-16T03:43:35+00:00",
@@ -22067,87 +22113,88 @@
    "2026-12-23T07:01:45+00:00",
    "2026-12-23T07:31:30+00:00",
    "2026-12-23T08:01:41+00:00",
-   "2026-12-23T08:31:28+00:00"
+   "2026-12-23T08:31:28+00:00",
+   "2026-12-23T09:01:52+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-23T08:31:28+00:00",
+    "last_usable": "2026-12-23T09:01:52+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-23T08:31:28+00:00",
+    "last_usable": "2026-12-23T09:01:52+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-23T08:31:28+00:00",
+    "last_usable": "2026-12-23T09:01:52+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-23T08:31:28+00:00",
+    "last_usable": "2026-12-23T09:01:52+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-23T08:31:28+00:00",
+    "last_usable": "2026-12-23T09:01:52+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
-    "events": 1,
-    "last_usable": "2026-12-23T08:31:28+00:00",
+    "events": 0,
+    "last_usable": "2026-12-23T09:01:52+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-23T08:31:28+00:00",
+    "last_usable": "2026-12-23T09:01:52+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 3,
-    "last_usable": "2026-12-23T08:31:28+00:00",
+    "last_usable": "2026-12-23T09:01:52+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-23T08:31:28+00:00",
+    "last_usable": "2026-12-23T09:01:52+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-23T08:31:28+00:00",
+    "last_usable": "2026-12-23T09:01:52+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-23T08:31:28+00:00",
+    "last_usable": "2026-12-23T09:01:52+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-23T08:31:28+00:00",
+    "last_usable": "2026-12-23T09:01:52+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-23T08:31:28+00:00",
+    "last_usable": "2026-12-23T09:01:52+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-23T08:31:28+00:00",
+    "last_usable": "2026-12-23T09:01:52+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-23T08:31:28+00:00",
+    "last_usable": "2026-12-23T09:01:52+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 252,
-    "last_usable": "2026-12-23T08:31:28+00:00",
+    "last_usable": "2026-12-23T09:01:52+00:00",
     "outcome": "complete"
    }
   },
@@ -29582,6 +29629,21 @@
    "url": "https://nus-fintech-summit-2027.devpost.com/",
    "when": "2026-12-23T00:00:00+05:30",
    "when_label": "Wed 23 Dec",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317882548",
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "meetup",
+   "title": "RAG from Scratch: Build AI That Uses Your Knowledge",
+   "url": "https://www.meetup.com/ai-engineering-lab-bengaluru/events/317882548/",
+   "when": "2026-12-27T20:30:00+05:30",
+   "when_label": "Sun 27 Dec · 20:30 IST",
    "where": "Online"
   }
  ],
