@@ -1103,6 +1103,12 @@
     "u": "2026-12-19T18:00:33+05:30",
     "version": 1
    },
+   "1837310": {
+    "rounds": "Stage 1: The Screen (online quiz) (online) → Stage 2: The Pit (in person) → Stage 3: Final Bell (in person)",
+    "screen": true,
+    "u": "2026-12-24T00:24:58+05:30",
+    "version": 1
+   },
    "1839104": {
     "rounds": "",
     "screen": null,
@@ -1496,7 +1502,7 @@
    "1880095": {
     "rounds": "Screening Round (online)",
     "screen": true,
-    "u": "2026-12-24T00:31:46+05:30",
+    "u": "2026-12-24T01:24:08+05:30",
     "version": 1
    },
    "1882095": {
@@ -5112,7 +5118,7 @@
     "mode": "offline",
     "venue": "Srirampuram"
    },
-   "missing_checked": "2026-12-23T13:01:46.138411+00:00",
+   "missing_checked": "2026-12-23T20:01:38.564545+00:00",
    "org": "Airwallex, Shivam Desai, Rahul Kumar",
    "perks": "",
    "ppi": false,
@@ -5810,7 +5816,7 @@
     "mode": "offline",
     "venue": "Sector 6"
    },
-   "missing_checked": "2026-12-23T13:31:33.466154+00:00",
+   "missing_checked": "2026-12-23T20:01:38.564545+00:00",
    "org": "Bitcoincierge, Firefish, Bitshala Bitspace, Bitcoincierge",
    "perks": "",
    "ppi": false,
@@ -13856,7 +13862,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T13:01:46.138411+00:00",
+   "missing_checked": "2026-12-23T20:01:38.564545+00:00",
    "org": "BuildX",
    "perks": "Paid Internship opportunities | Incubation Opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -13909,7 +13915,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T13:01:46.138411+00:00",
+   "missing_checked": "2026-12-23T20:01:38.564545+00:00",
    "org": "HackWithPune",
    "perks": "Paid internship and Incubation opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -14005,7 +14011,7 @@
    "filling_alerted": false,
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-23",
-   "missing_checked": "2026-12-23T13:01:46.138411+00:00",
+   "missing_checked": "2026-12-23T20:01:38.564545+00:00",
    "queued": true,
    "reg_deadline": "2026-11-23T21:00:00+05:30",
    "source": "unstop",
@@ -15684,7 +15690,7 @@
    "food_drink": "",
    "host": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
    "kind": "hackathon",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "listing_ids": [
     "unstop:1837310"
    ],
@@ -21995,8 +22001,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-23T19:31:30+00:00",
-  "last_usable": "2026-12-23T19:31:30+00:00",
+  "last_attempt": "2026-12-23T20:01:38+00:00",
+  "last_usable": "2026-12-23T20:01:38+00:00",
   "polls": [
    "2026-12-15T23:41:45+00:00",
    "2026-12-16T03:43:35+00:00",
@@ -22357,87 +22363,88 @@
    "2026-12-23T18:01:55+00:00",
    "2026-12-23T18:31:34+00:00",
    "2026-12-23T19:01:37+00:00",
-   "2026-12-23T19:31:30+00:00"
+   "2026-12-23T19:31:30+00:00",
+   "2026-12-23T20:01:38+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-23T19:31:30+00:00",
+    "last_usable": "2026-12-23T20:01:38+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-23T19:31:30+00:00",
+    "last_usable": "2026-12-23T20:01:38+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-23T19:31:30+00:00",
+    "last_usable": "2026-12-23T20:01:38+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-23T19:31:30+00:00",
+    "last_usable": "2026-12-23T20:01:38+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-23T19:31:30+00:00",
+    "last_usable": "2026-12-23T20:01:38+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-23T19:31:30+00:00",
+    "last_usable": "2026-12-23T20:01:38+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-23T19:31:30+00:00",
+    "last_usable": "2026-12-23T20:01:38+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 3,
-    "last_usable": "2026-12-23T19:31:30+00:00",
+    "last_usable": "2026-12-23T20:01:38+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-23T19:31:30+00:00",
+    "last_usable": "2026-12-23T20:01:38+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-23T19:31:30+00:00",
+    "last_usable": "2026-12-23T20:01:38+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 59,
-    "last_usable": "2026-12-23T19:31:30+00:00",
+    "last_usable": "2026-12-23T20:01:38+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-23T19:31:30+00:00",
+    "last_usable": "2026-12-23T20:01:38+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-23T19:31:30+00:00",
+    "last_usable": "2026-12-23T20:01:38+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-23T19:31:30+00:00",
+    "last_usable": "2026-12-23T20:01:38+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-23T19:31:30+00:00",
+    "last_usable": "2026-12-23T20:01:38+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 265,
-    "last_usable": "2026-12-23T19:31:30+00:00",
+    "events": 266,
+    "last_usable": "2026-12-23T20:01:38+00:00",
     "outcome": "complete"
    }
   },
