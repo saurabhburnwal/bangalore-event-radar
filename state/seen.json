@@ -541,7 +541,7 @@
     "v": 1
    },
    "evt-hMFxPIMzgex30WE": {
-    "expires": 1798060319,
+    "expires": 1798148475,
     "ppi": false,
     "prize_inr": 0,
     "text": "The age of autonomous agents is here and Bangalore is already building it.\nJoin NVIDIA for a hands-on walkthrough of what autonomous agents can do today, from software agents that work while you sleep to physical AI systems that reason and act in the real world.\nAt this session you will build using the NVIDIA stack, try NVIDIA technology through  live demos, and see what’s possible.\nWhat you’ll see and build:\nLong agents in action: An agent that monitors your inbox, reasons, and delivers a daily briefing.\nRuns 24/7, no input needed.\nPhysical AI demos: Robots moving from demos to the real world, with long agents as the intelligence layer.\n| Lunch\n| Networking over high tea",
@@ -22061,8 +22061,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-23T21:01:56+00:00",
-  "last_usable": "2026-12-23T21:01:56+00:00",
+  "last_attempt": "2026-12-23T21:31:27+00:00",
+  "last_usable": "2026-12-23T21:31:27+00:00",
   "polls": [
    "2026-12-15T23:41:45+00:00",
    "2026-12-16T03:43:35+00:00",
@@ -22427,87 +22427,88 @@
    "2026-12-23T20:01:38+00:00",
    "2026-12-23T20:31:29+00:00",
    "2026-12-23T20:39:46+00:00",
-   "2026-12-23T21:01:56+00:00"
+   "2026-12-23T21:01:56+00:00",
+   "2026-12-23T21:31:27+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-23T21:01:56+00:00",
+    "last_usable": "2026-12-23T21:31:27+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-23T20:39:46+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-23T21:31:27+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-23T21:01:56+00:00",
+    "last_usable": "2026-12-23T21:31:27+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-23T21:01:56+00:00",
+    "last_usable": "2026-12-23T21:31:27+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-23T21:01:56+00:00",
+    "last_usable": "2026-12-23T21:31:27+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-23T21:01:56+00:00",
+    "last_usable": "2026-12-23T21:31:27+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-23T21:01:56+00:00",
+    "last_usable": "2026-12-23T21:31:27+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 3,
-    "last_usable": "2026-12-23T21:01:56+00:00",
+    "last_usable": "2026-12-23T21:31:27+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-23T21:01:56+00:00",
+    "last_usable": "2026-12-23T21:31:27+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-23T21:01:56+00:00",
+    "last_usable": "2026-12-23T21:31:27+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-23T21:01:56+00:00",
+    "last_usable": "2026-12-23T21:31:27+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-23T21:01:56+00:00",
+    "last_usable": "2026-12-23T21:31:27+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-23T21:01:56+00:00",
+    "last_usable": "2026-12-23T21:31:27+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-23T21:01:56+00:00",
+    "last_usable": "2026-12-23T21:31:27+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-23T21:01:56+00:00",
+    "last_usable": "2026-12-23T21:31:27+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 266,
-    "last_usable": "2026-12-23T21:01:56+00:00",
+    "last_usable": "2026-12-23T21:31:27+00:00",
     "outcome": "complete"
    }
   },
@@ -30438,8 +30439,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
