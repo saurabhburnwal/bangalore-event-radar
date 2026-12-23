@@ -408,7 +408,7 @@
     "v": 1
    },
    "evt-U2iSUsLlGgCvtPP": {
-    "expires": 1798025828,
+    "expires": 1798124845,
     "ppi": false,
     "prize_inr": 0,
     "text": "2026 changed how things get designed and built.\nWith AI and modern tools moving so fast, the real edge going into 2027 is having strong design fundamentals and the taste to direct them well.\nJoin us at Tapas Reading Cafe on Saturday, Dec 26 (12 PM to 3 PM) for an intimate, beginner-friendly Design Curator session.\nWe'll walk through core design principles in a simple, interactive way and show you how to combine good taste with today's tools and AI.\nWhat we'll cover:\nDesign Fundamentals: Hierarchy, typography, spacing, and layout made simple through live interactive examples\nDeveloping Taste: How to train your eye and understand why certain designs feel calm, clear, and intentional\nSince we're hanging out at the cafe over lunch for about 3 hours, we just kindly ask that you order whatever food or coffee you like from the menu.",
@@ -1521,6 +1521,12 @@
     "rounds": "",
     "screen": null,
     "u": "2026-12-23T16:49:46+05:30",
+    "version": 1
+   },
+   "1883946": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-23T17:29:25+05:30",
     "version": 1
    },
    "1883949": {
@@ -6595,7 +6601,7 @@
     "mode": "offline",
     "venue": "Bangalore Palace"
    },
-   "missing_checked": "2026-12-23T05:31:27.231408+00:00",
+   "missing_checked": "2026-12-23T12:01:48.660950+00:00",
    "org": "GAVS, Gowtham Abhimanyu",
    "perks": "",
    "ppi": false,
@@ -11695,7 +11701,7 @@
   "unstop:1652247": {
    "alerted": false,
    "category": "Online events",
-   "end": "2026-12-22T22:43:04+05:30",
+   "end": "2027-01-15T23:59:04+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -11703,7 +11709,7 @@
    "food_drink": "",
    "host": "Jawaharlal Nehru Technological University (JNTUH), Hyderabad",
    "kind": "hackathon",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "listing_ids": [
     "unstop:1652247"
    ],
@@ -11721,7 +11727,7 @@
     "hackathon, ₹8,800 prizes",
     "team 1–3"
    ],
-   "reg_deadline": "2026-12-22T22:43:04+05:30",
+   "reg_deadline": "2027-01-15T23:59:04+05:30",
    "rounds": "Season 3 evaluation and code audit workflows have concluded, and final results and merit listings are being processed for announcement. All Qualifiers: Official Certificate of Merit and verified project micro-credentials from 3SVK to boost engineering resumes and GitHub profiles.",
    "score": 10.4,
    "sold_out": false,
@@ -13305,7 +13311,7 @@
     "mode": "hybrid",
     "venue": "Indira Gandhi Delhi Technical University for Women"
    },
-   "missing_checked": "2026-12-23T05:31:27.231408+00:00",
+   "missing_checked": "2026-12-23T12:01:48.660950+00:00",
    "org": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
    "perks": "Internship Opportunity + Exclusive Domain Credits + Goodies / Exclusive Domain Credits + Goodies",
    "ppi": false,
@@ -13693,7 +13699,7 @@
     "mode": "hybrid",
     "venue": "Dr. D. Y. Patil Institute of Technology"
    },
-   "missing_checked": "2026-12-23T05:31:27.231408+00:00",
+   "missing_checked": "2026-12-23T12:01:48.660950+00:00",
    "org": "Dr. DY Patil Institute of Technology",
    "perks": "Best overall solution, execution, impact and demo / Second-best overall project / Third-best overall project / AI & Agentic Systems track excellence / Cybersecurity & FinTech track excellence / GovTech track excellence / Smart Cities track excellence / Open Innovation, with extra weight on real, important problems",
    "ppi": false,
@@ -13802,7 +13808,7 @@
     "mode": "hybrid",
     "venue": "Indian Institute of Technology, Bhubaneswar"
    },
-   "missing_checked": "2026-12-23T05:31:27.231408+00:00",
+   "missing_checked": "2026-12-23T12:01:48.660950+00:00",
    "org": "Indian Institute of Technology (IIT), Bhubaneswar",
    "perks": "Shortlisted participants will be provided AI token for Round 2 / Swags, credits etc / Valid submissions from Round 1 will get Certificates",
    "ppi": false,
@@ -16523,7 +16529,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T05:31:27.231408+00:00",
+   "missing_checked": "2026-12-23T12:01:48.660950+00:00",
    "org": "Pune Institute Of Computer Technology (PICT) Pune",
    "perks": "total prize pool",
    "ppi": false,
@@ -21472,6 +21478,52 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/buildandbreak-india-national-hackathon-buildx-1881636"
+  },
+  "unstop:1883952": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-01-21T00:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-23",
+   "food_drink": "",
+   "host": "LNM Institute of Information Technology (LNMIIT), Jaipur",
+   "kind": "hackathon",
+   "last_seen": "2026-12-23",
+   "listing_ids": [
+    "unstop:1883952"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "LNM Institute of Information Technology (LNMIIT), Jaipur",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-01-21T00:00:00+05:30",
+   "rounds": "Brute-forcing the flag submission endpoint is not allowed. Decisions by the organisers are final and binding. Ties are broken by the time of the last successful submission. Prizes will be awarded to the top teams on the final leaderboard.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "Hunt the exploit. Capture every flag. A cybersecurity sprint you can play from anywhere in the country. CTF 4.0 is the cybersecurity competition of LNMHacks 9.0, organised by Cipher. It is a jeopardy-style Capture The Flag competition held entirely online, allowing students and…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "LNMHacks 9.0: CTF 4.O",
+   "topics": [
+    "Cybersecurity",
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952"
   }
  },
  "fps": {
@@ -21821,6 +21873,7 @@
   "learn ethical hacking|2026-12-20": "meetup:317639909",
   "learn ethical hacking|2026-12-26": "meetup:317721101",
   "lighthouse hackathon|2027-01-10": "unstop:1809486",
+  "lnmhacks 9 0 ctf 4 o|2027-01-21": "unstop:1883952",
   "mackathons primus 2026 70 000 prize pool hackathon|2026-12-30": "unstop:1867112",
   "makeathon 9 0|2027-01-30": "devfolio:makeathon-9",
   "mappls world builder night build real world apps games experiences solutions|2026-12-22": "luma:evt-kqwrLObM9sLaC8q",
@@ -21836,6 +21889,7 @@
   "national research cloud innovation challenge season 4 by 3svk powered by adaption labs 4 9k registrations|2026-12-20": "unstop:1652247",
   "national research cloud innovation challenge season 4 by 3svk powered by adaption labs 5k registrations|2026-12-20": "unstop:1652247",
   "national research cloud innovation challenge season 4 by 3svk powered by adaption labs 5k registrations|2026-12-22": "unstop:1652247",
+  "national research cloud innovation challenge season 4 by 3svk powered by adaption labs 5k registrations|2027-01-15": "unstop:1652247",
   "nebius ai builder hackathon|2026-12-18": "devpost:32197",
   "neuramorphix hackforge 2 0|2027-02-14": "unstop:1868404",
   "neuroai hackathon|2026-12-13": "devpost:32274",
@@ -22025,8 +22079,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-23T11:31:48+00:00",
-  "last_usable": "2026-12-23T11:31:48+00:00",
+  "last_attempt": "2026-12-23T12:01:48+00:00",
+  "last_usable": "2026-12-23T12:01:48+00:00",
   "polls": [
    "2026-12-15T23:41:45+00:00",
    "2026-12-16T03:43:35+00:00",
@@ -22370,87 +22424,88 @@
    "2026-12-23T10:02:06+00:00",
    "2026-12-23T10:31:37+00:00",
    "2026-12-23T11:01:49+00:00",
-   "2026-12-23T11:31:48+00:00"
+   "2026-12-23T11:31:48+00:00",
+   "2026-12-23T12:01:48+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-23T11:31:48+00:00",
+    "last_usable": "2026-12-23T12:01:48+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-23T11:31:48+00:00",
+    "last_usable": "2026-12-23T12:01:48+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-23T11:31:48+00:00",
+    "last_usable": "2026-12-23T12:01:48+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-23T11:31:48+00:00",
+    "last_usable": "2026-12-23T12:01:48+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-23T11:31:48+00:00",
+    "last_usable": "2026-12-23T12:01:48+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-23T11:31:48+00:00",
+    "last_usable": "2026-12-23T12:01:48+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-23T11:31:48+00:00",
+    "last_usable": "2026-12-23T12:01:48+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 3,
-    "last_usable": "2026-12-23T11:31:48+00:00",
+    "last_usable": "2026-12-23T12:01:48+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-23T11:31:48+00:00",
+    "last_usable": "2026-12-23T12:01:48+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-23T11:31:48+00:00",
+    "last_usable": "2026-12-23T12:01:48+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 59,
-    "last_usable": "2026-12-23T11:31:48+00:00",
+    "last_usable": "2026-12-23T12:01:48+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-23T11:31:48+00:00",
+    "last_usable": "2026-12-23T12:01:48+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-23T11:31:48+00:00",
+    "last_usable": "2026-12-23T12:01:48+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-23T11:31:48+00:00",
+    "last_usable": "2026-12-23T12:01:48+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-23T11:31:48+00:00",
+    "last_usable": "2026-12-23T12:01:48+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 258,
-    "last_usable": "2026-12-23T11:31:48+00:00",
+    "events": 261,
+    "last_usable": "2026-12-23T12:01:48+00:00",
     "outcome": "complete"
    }
   },
@@ -30032,6 +30087,22 @@
    "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-2-interactive-visualization-abes-engineering-college-1877356",
    "when": "2027-01-04T00:00:00+05:30",
    "when_label": "apply by Mon 4 Jan · 00:00 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "unstop:1883952",
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-01-21T00:00:00+05:30",
+   "score": 10.0,
+   "source": "unstop",
+   "title": "LNMHacks 9.0: CTF 4.O",
+   "url": "https://unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952",
+   "when": "2027-01-21T00:00:00+05:30",
+   "when_label": "apply by Thu 21 Jan · 00:00 IST",
    "where": "Online"
   }
  ],
