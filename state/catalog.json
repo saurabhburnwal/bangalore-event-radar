@@ -11271,50 +11271,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-15T00:00:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-02",
-   "food_drink": "",
-   "host": "Zero-G Hacks",
-   "id": "unstop:1837449",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Zero-G Hacks",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team 1–3"
-   ],
-   "reg_deadline": "2026-12-15T00:00:00+05:30",
-   "rounds": "Important: Official Registration & Project Submission All participants and teams must register and submit their final projects on our official Devpost page: https://zero-g-hack.devpost.com/ Join our official Discord community for the live theme reveal and team formation: https://discord.gg/TrfrcR64dY Timeline & Format (Pacific Time / PST) • Secret Theme Reveal & Hacking Begins: Friday, December 4, 2026, at 12:00 AM PST (revealed live on Discord & Devpost Updates) • Submission Deadline: Sunday, D",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "About Zero-G Hacks Zero-G Hacks is a free, beginner-friendly 72-hour online 3D modeling and additive manufacturing (3D printing) hackathon for students ages 13+. Built around CAD engineering, slicing optimization, and design-for-manufacturing (DfAM), this competition allows…",
-   "team_max": 3,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Zero-G Hacks — Free 72-Hour Online 3D CAD & Slicer Hackathon",
-   "topics": [
-    "Design & Product"
-   ],
-   "url": "https://unstop.com/hackathons/zero-g-hacks-free-72-hour-online-3d-cad-slicer-hackathon-zero-g-hacks-1837449",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": true,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-16T18:29:00+00:00",
    "fee": "",
    "filling": false,
@@ -11351,6 +11307,50 @@
     "Startups & Founders"
    ],
    "url": "https://hackerzember.devfolio.co/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-15T00:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-02",
+   "food_drink": "",
+   "host": "Zero-G Hacks",
+   "id": "unstop:1837449",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Zero-G Hacks",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–3"
+   ],
+   "reg_deadline": "2026-12-15T00:00:00+05:30",
+   "rounds": "Important: Official Registration & Project Submission All participants and teams must register and submit their final projects on our official Devpost page: https://zero-g-hack.devpost.com/ Join our official Discord community for the live theme reveal and team formation: https://discord.gg/TrfrcR64dY Timeline & Format (Pacific Time / PST) • Secret Theme Reveal & Hacking Begins: Friday, December 4, 2026, at 12:00 AM PST (revealed live on Discord & Devpost Updates) • Submission Deadline: Sunday, D",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "About Zero-G Hacks Zero-G Hacks is a free, beginner-friendly 72-hour online 3D modeling and additive manufacturing (3D printing) hackathon for students ages 13+. Built around CAD engineering, slicing optimization, and design-for-manufacturing (DfAM), this competition allows…",
+   "team_max": 3,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Zero-G Hacks — Free 72-Hour Online 3D CAD & Slicer Hackathon",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/zero-g-hacks-free-72-hour-online-3d-cad-slicer-hackathon-zero-g-hacks-1837449",
    "venue": "",
    "where": "Online"
   },
@@ -26809,7 +26809,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-23T18:31:34+00:00",
+ "last_usable": "2026-12-23T19:01:37+00:00",
  "stats": {
   "active_events": 276,
   "avg_prize_inr": 415601,
