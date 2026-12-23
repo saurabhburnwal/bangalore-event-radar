@@ -12199,7 +12199,7 @@
    "where": "KG Halli, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -26762,13 +26762,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-23T14:02:05+00:00",
+ "last_usable": "2026-12-23T14:31:29+00:00",
  "stats": {
-  "active_events": 279,
+  "active_events": 278,
   "avg_prize_inr": 414765,
   "hackathons": 207,
   "office_visits": 4,
-  "organizers": 192,
+  "organizers": 191,
   "total_events": 610,
   "total_prize_inr": 41891323
  },
