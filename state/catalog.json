@@ -12070,13 +12070,13 @@
    "where": "Laxmi Sagar Layout, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-16T15:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-13",
    "food_drink": "",
    "host": "Sneha George",
@@ -12155,7 +12155,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -12180,7 +12180,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -26762,7 +26762,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-23T15:01:49+00:00",
+ "last_usable": "2026-12-23T15:31:41+00:00",
  "stats": {
   "active_events": 278,
   "avg_prize_inr": 414765,

@@ -660,7 +660,7 @@
     "v": 1
    },
    "evt-ta8UEIzKno2LCGj": {
-    "expires": 1798038639,
+    "expires": 1798137627,
     "ppi": false,
     "prize_inr": 0,
     "text": "Where founders show what they're building.\nThere are two eChai Startup Demo Days in Bengaluru on Saturday, 26 December, both from 6 pm to 8 pm: one at Founder Startup House Koramangala and one at Urban Vault 477 HSR Layout.\nEach has its own registration, so pick the venue that suits you.\neChai Startup Demo Days happen every month, bringing together early-stage founders who are actively building.\nWe usually start with quick introductions so everyone knows who's around.\nAfter that, a few selected founders come up, one at a time, to walk everyone through what they're building, with their website or live product open on the screen.\nVenue: Founder Startup House Koramangala, No.384, 1st A Main Rd, 7th Block, Koramangala, Bengaluru, Karnataka 560095",
@@ -1513,25 +1513,31 @@
    "1883942": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-23T16:49:46+05:30",
+    "u": "2026-12-23T20:46:47+05:30",
     "version": 1
    },
    "1883946": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-23T17:29:25+05:30",
+    "u": "2026-12-23T20:46:19+05:30",
     "version": 1
    },
    "1883949": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-23T16:47:04+05:30",
+    "u": "2026-12-23T20:45:34+05:30",
     "version": 1
    },
    "1884677": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-23T20:12:21+05:30",
+    "u": "2026-12-23T20:41:09+05:30",
+    "version": 1
+   },
+   "1884813": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-23T20:39:36+05:30",
     "version": 1
    }
   }
@@ -2251,7 +2257,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T09:01:52.656052+00:00",
+   "missing_checked": "2026-12-23T15:31:41.108007+00:00",
    "org": "XR Bootcamp",
    "perks": "",
    "ppi": false,
@@ -7743,7 +7749,7 @@
     "mode": "offline",
     "venue": "1st Block Koramangala"
    },
-   "missing_checked": "2026-12-23T09:01:52.656052+00:00",
+   "missing_checked": "2026-12-23T15:31:41.108007+00:00",
    "org": "Tech Coach Circle, Tech Coach Circle, Vivek Ganesan, Kiran Kashyap, Kamal Raj Sekar",
    "perks": "",
    "ppi": false,
@@ -8364,49 +8370,6 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/r0fvd5xq"
-  },
-  "luma:evt-iFTAlG2e9XENn6j": {
-   "alerted": false,
-   "category": "Other events",
-   "end": "2026-12-16T15:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-13",
-   "host": "Team RLOE",
-   "kind": "",
-   "last_seen": "2026-12-16",
-   "listing_ids": [
-    "luma:evt-iFTAlG2e9XENn6j"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "KG Halli"
-   },
-   "org": "Team RLOE, Sonakshi Nathani, Bik .",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "luma",
-   "start": "2026-12-16T12:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "ROAR: The Rise of Agentic Retail - Bengaluru",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/9vs6hvvk"
   },
   "luma:evt-iJ27u3onStrjwLw": {
    "alerted": false,
@@ -9156,55 +9119,6 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/staaake-8hw0"
-  },
-  "luma:evt-qi69ewSERIoEnqi": {
-   "alerted": true,
-   "category": "Big-tech & networking",
-   "correction_baseline": {
-    "listing": "luma:evt-qi69ewSERIoEnqi",
-    "venue": {
-     "listing": "luma:evt-qi69ewSERIoEnqi",
-     "value": "HAL 2nd Stage"
-    }
-   },
-   "end": "2026-12-16T15:30:00+00:00",
-   "filling": true,
-   "filling_alerted": true,
-   "first_seen": "2026-12-13",
-   "host": "Sneha George",
-   "kind": "",
-   "last_seen": "2026-12-16",
-   "listing_ids": [
-    "luma:evt-qi69ewSERIoEnqi"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "HAL 2nd Stage"
-   },
-   "org": "Sneha George, Prashant Kumar",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "filling fast (3 spots left)"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-16T11:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "HIGH",
-   "title": "Agents After Hours - Exclusive Dinner for AI Leaders",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/wa2okkun"
   },
   "luma:evt-qqAHT75JEDkuGAt": {
    "alerted": false,
@@ -15832,7 +15746,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T09:01:52.656052+00:00",
+   "missing_checked": "2026-12-23T15:31:41.108007+00:00",
    "org": "Ghanextech",
    "perks": "",
    "ppi": false,
@@ -16337,7 +16251,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T09:01:52.656052+00:00",
+   "missing_checked": "2026-12-23T15:31:41.108007+00:00",
    "org": "Anna University (AU), Chennai",
    "perks": "",
    "ppi": false,
@@ -17068,7 +16982,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T09:01:52.656052+00:00",
+   "missing_checked": "2026-12-23T15:31:41.108007+00:00",
    "org": "ScaleFox Media Private Limited",
    "perks": "",
    "ppi": false,
@@ -21682,7 +21596,6 @@
   "agentic commerce how best consumer brands put ai to work|2027-01-21": "luma:evt-TWoUw00js0bKEdb",
   "agentic product hackathon|2026-12-27": "unstop:1867451",
   "agentra 2k26|2026-12-04": "devpost:31641",
-  "agents after hours exclusive dinner ai leaders|2026-12-16": "luma:evt-qi69ewSERIoEnqi",
   "ai agent development enhancement hackathon|2026-12-14": "unstop:1829674",
   "ai agent development enhancement hackathon|2026-12-19": "unstop:1829674",
   "ai agent hackathon 2026|2026-12-27": "unstop:1852831",
@@ -22103,7 +22016,6 @@
   "reality check pitch your idea to 10 real people|2027-01-02": "luma:evt-WNaCXtmZP2RjrCR",
   "road safety hackathon 2027|2026-12-20": "unstop:1849206",
   "road safety hackathon 2027|2026-12-26": "unstop:1849206",
-  "roar rise agentic retail|2026-12-16": "luma:evt-iFTAlG2e9XENn6j",
   "robotic colloquium 2|2026-12-17": "luma:evt-DmHNoB257GXDAxE",
   "robotic colloquium|2026-12-24": "luma:evt-Df8u031Ud0Jx5o8",
   "robotrix ieee hackathon|2026-12-24": "unstop:1861419",
@@ -22224,8 +22136,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-23T15:01:49+00:00",
-  "last_usable": "2026-12-23T15:01:49+00:00",
+  "last_attempt": "2026-12-23T15:31:41+00:00",
+  "last_usable": "2026-12-23T15:31:41+00:00",
   "polls": [
    "2026-12-15T23:41:45+00:00",
    "2026-12-16T03:43:35+00:00",
@@ -22577,87 +22489,88 @@
    "2026-12-23T13:44:33+00:00",
    "2026-12-23T14:02:05+00:00",
    "2026-12-23T14:31:29+00:00",
-   "2026-12-23T15:01:49+00:00"
+   "2026-12-23T15:01:49+00:00",
+   "2026-12-23T15:31:41+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-23T15:01:49+00:00",
+    "last_usable": "2026-12-23T15:31:41+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-23T15:01:49+00:00",
+    "last_usable": "2026-12-23T15:31:41+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-23T15:01:49+00:00",
+    "last_usable": "2026-12-23T15:31:41+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-23T15:01:49+00:00",
+    "last_usable": "2026-12-23T15:31:41+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-23T15:01:49+00:00",
+    "last_usable": "2026-12-23T15:31:41+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-23T15:01:49+00:00",
+    "last_usable": "2026-12-23T15:31:41+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-23T15:01:49+00:00",
+    "last_usable": "2026-12-23T15:31:41+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 3,
-    "last_usable": "2026-12-23T15:01:49+00:00",
+    "last_usable": "2026-12-23T15:31:41+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-23T15:01:49+00:00",
+    "last_usable": "2026-12-23T15:31:41+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-23T15:01:49+00:00",
+    "last_usable": "2026-12-23T15:31:41+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-23T15:01:49+00:00",
+    "last_usable": "2026-12-23T15:31:41+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-23T15:01:49+00:00",
+    "last_usable": "2026-12-23T15:31:41+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-23T15:01:49+00:00",
+    "last_usable": "2026-12-23T15:31:41+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-23T15:01:49+00:00",
+    "last_usable": "2026-12-23T15:31:41+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-23T15:01:49+00:00",
+    "last_usable": "2026-12-23T15:31:41+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 265,
-    "last_usable": "2026-12-23T15:01:49+00:00",
+    "events": 266,
+    "last_usable": "2026-12-23T15:31:41+00:00",
     "outcome": "complete"
    }
   },
@@ -25760,6 +25673,44 @@
    ],
    "url": "https://luma.com/kc7cle8e"
   },
+  "luma:evt-iFTAlG2e9XENn6j": {
+   "category": "Other events",
+   "end": "2026-12-16T15:30:00+00:00",
+   "first_seen": "2026-12-13",
+   "host": "Team RLOE",
+   "kind": "",
+   "last_seen": "2026-12-16",
+   "listing_ids": [
+    "luma:evt-iFTAlG2e9XENn6j"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "KG Halli"
+   },
+   "org": "Team RLOE, Sonakshi Nathani, Bik .",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "luma",
+   "start": "2026-12-16T12:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "ROAR: The Rise of Agentic Retail - Bengaluru",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/9vs6hvvk"
+  },
   "luma:evt-iGxfbYGJiHuVk0V": {
    "category": "Other events",
    "end": "2026-12-05T07:00:00+00:00",
@@ -26326,6 +26277,43 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/n675lgbi"
+  },
+  "luma:evt-qi69ewSERIoEnqi": {
+   "category": "Big-tech & networking",
+   "end": "2026-12-16T15:30:00+00:00",
+   "first_seen": "2026-12-13",
+   "host": "Sneha George",
+   "kind": "",
+   "last_seen": "2026-12-16",
+   "listing_ids": [
+    "luma:evt-qi69ewSERIoEnqi"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "HAL 2nd Stage"
+   },
+   "org": "Sneha George, Prashant Kumar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (3 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "source": "luma",
+   "start": "2026-12-16T11:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Agents After Hours - Exclusive Dinner for AI Leaders",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/wa2okkun"
   },
   "luma:evt-qnBQkXOHui4EjWj": {
    "category": "Other events",
