@@ -391,13 +391,6 @@
     "text": "Join the Collinear team and Bangalore’s AI community to connect with researchers, founders, engineers and security practitioners, including people from Google DeepMind, Sarvam, Hugging Face, Nugget and Adobe Research.\nWe’ll exchange ideas about evaluating agents beyond benchmarks, the environments they learn in, and making them reliable in the real world.\nSeats are limited - request to join.\nFeatured speaker\nNazneen Rajani is Co-founder and CEO of Collinear AI.\nHer work spans model evaluation, safety, alignment and post-training.\nBefore founding Collinear, she led post-training research at Hugging Face and Salesforce Research.\nDinner and networking",
     "v": 1
    },
-   "evt-NwXnWSFeNIXAmKn": {
-    "expires": 1798084412,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Demo Room is a curated space for AI-native founders to demo their product live, in front of a small room of serious builders.\nThis is not a pitch competition.\nThis is not a networking mixer.\nThis is a room for peer-peer learning.\nMentor in the room: Harshit Agarwal, co-founded Appknox, where he's now working on AI-powered security testing.\nHe's a founder who has shipped, sold to enterprises and adapted as AI changed the game, and knows exactly where to poke at your product.\nWhat Makes Demo Room Different\nDemo Room is a curated showcase that is designed for actionable feedback.\nWe are deliberately structured to help you improve your product, not just showcase it.",
-    "v": 1
-   },
    "evt-PhNwqnPA8UrRrS9": {
     "expires": 1798018944,
     "ppi": false,
@@ -490,7 +483,7 @@
     "v": 1
    },
    "evt-dtbLWxDsfLmhgCd": {
-    "expires": 1798005817,
+    "expires": 1798112008,
     "ppi": false,
     "prize_inr": 0,
     "text": "Six seats.\nOne table.\nNo agenda.\nAn evening of strategy, bluffing and good conversation for a small group of leaders from India's tech ecosystem.\nHosted by Aditya Agarwal, aka 'Game master Gogo' and Vitthal Dhingra, \"Rookie-in-Residence\".\nThe evening:\n6.30 | Drinks and introductions\n7:00 | A quick warm-up game (rules take 2 minutes)\n8:15 | Dinner\n9:00 | The main game: Azul, Splendor\n10:00 | Open conversation\nGood to know:\nNo board game experience needed.\nAditya will walk everyone through the rules.\nNo pitches, no panels, no name tags.\nJust six interesting people around a table.\nSeats are limited, so please register only if you can make it.\nDinner and drinks are on us.",
@@ -683,6 +676,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "NewSpace India (NSI) supported by Spaceport SARABHAI in collaboration with Genex Space is hosting the NewSpace Entrepreneurship Meetup in Bengaluru bringing together aspiring entrepreneurs, startup founders and experts from the Indian space industry.\nJoin us for an evening of expert insights, industry perspectives and networ king to explore emerging business opportunities and understand how to build and grow a venture in the space sector.\nGet an exclusive experience of Genex Space’s Space Experience Centre and explore the fascinating world of space through immersive, hands-on exhibits!\nAgenda:\n6:00 – 7:00 PM: In-formal networking & High Tea",
+    "v": 1
+   },
+   "evt-xdKd4ALSJMENSMT": {
+    "expires": 1798102859,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "As AI accelerates software development, the role of the engineer is evolving.\nUnderstanding business problems, navigating enterprise architecture, integrating AI into existing systems and taking ownership of production outcomes are becoming increasingly important.\nWho should attend?\nSoftware Engineers & Engineering Managers\nAI/ML Engineers & Data Engineers\nEnterprise & Solution Architects\nPlatform, Cloud & DevOps Engineers\nProduct Managers & Technology Leaders\nProfessionals exploring careers in Forward Deployed Engineering.",
     "v": 1
    },
    "evt-zvujscZuz6ZBWP0": {
@@ -9403,6 +9403,48 @@
    ],
    "url": "https://luma.com/z1z7suq0"
   },
+  "luma:evt-xdKd4ALSJMENSMT": {
+   "alerted": false,
+   "category": "Other events",
+   "end": "2027-01-09T08:15:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-23",
+   "food_drink": "",
+   "host": "Forward Deployed Engineering India",
+   "kind": "",
+   "last_seen": "2026-12-23",
+   "listing_ids": [
+    "luma:evt-xdKd4ALSJMENSMT"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "43 Workspace"
+   },
+   "org": "Forward Deployed Engineering India, Pavan Viralam",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-01-09T05:30:00+00:00",
+   "summary": "As AI accelerates software development, the role of the engineer is evolving. Understanding business problems, navigating enterprise architecture, integrating AI into existing systems and taking ownership of production outcomes are becoming increasingly important. Who should…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "The Changing DNA of Software Engineering!",
+   "topics": [],
+   "url": "https://luma.com/arj5ata1"
+  },
   "luma:evt-zYn9WQhWYkqWfLk": {
    "alerted": false,
    "category": "Other events",
@@ -13977,7 +14019,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T00:02:04.734431+00:00",
+   "missing_checked": "2026-12-23T06:31:32.934711+00:00",
    "org": "BuildX",
    "perks": "Paid Internship opportunities | Incubation Opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -14030,7 +14072,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T00:02:04.734431+00:00",
+   "missing_checked": "2026-12-23T06:31:32.934711+00:00",
    "org": "HackWithPune",
    "perks": "Paid internship and Incubation opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -14126,7 +14168,7 @@
    "filling_alerted": false,
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-23",
-   "missing_checked": "2026-12-23T00:02:04.734431+00:00",
+   "missing_checked": "2026-12-23T06:31:32.934711+00:00",
    "queued": true,
    "reg_deadline": "2026-11-23T21:00:00+05:30",
    "source": "unstop",
@@ -21243,6 +21285,7 @@
   "caffeinated hours security circle|2026-12-19": "luma:evt-oFnefWBjRFhuUS9",
   "chaiandcode hackathon|2027-01-19": "unstop:1849847",
   "chain forge|2026-12-18": "devfolio:chain-forge",
+  "changing dna software engineering|2027-01-09": "luma:evt-xdKd4ALSJMENSMT",
   "checkpoint lineage unfinished business|2026-12-21": "devpost:32395",
   "circuitx|2026-12-20": "unstop:1811526",
   "civ advent mini ctf week|2026-12-20": "devpost:32435",
@@ -21685,8 +21728,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-23T06:01:51+00:00",
-  "last_usable": "2026-12-23T06:01:51+00:00",
+  "last_attempt": "2026-12-23T06:31:32+00:00",
+  "last_usable": "2026-12-23T06:31:32+00:00",
   "polls": [
    "2026-12-15T08:09:51+00:00",
    "2026-12-15T23:41:45+00:00",
@@ -22020,87 +22063,88 @@
    "2026-12-23T05:02:07+00:00",
    "2026-12-23T05:31:27+00:00",
    "2026-12-23T05:57:55+00:00",
-   "2026-12-23T06:01:51+00:00"
+   "2026-12-23T06:01:51+00:00",
+   "2026-12-23T06:31:32+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-23T06:01:51+00:00",
+    "last_usable": "2026-12-23T06:31:32+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-23T05:57:55+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-23T06:31:32+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-23T06:01:51+00:00",
+    "last_usable": "2026-12-23T06:31:32+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-23T06:01:51+00:00",
+    "last_usable": "2026-12-23T06:31:32+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-23T06:01:51+00:00",
+    "last_usable": "2026-12-23T06:31:32+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-23T06:01:51+00:00",
+    "last_usable": "2026-12-23T06:31:32+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-23T06:01:51+00:00",
+    "last_usable": "2026-12-23T06:31:32+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 3,
-    "last_usable": "2026-12-23T06:01:51+00:00",
+    "last_usable": "2026-12-23T06:31:32+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-23T06:01:51+00:00",
+    "last_usable": "2026-12-23T06:31:32+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-23T06:01:51+00:00",
+    "last_usable": "2026-12-23T06:31:32+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-23T06:01:51+00:00",
+    "last_usable": "2026-12-23T06:31:32+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-23T06:01:51+00:00",
+    "last_usable": "2026-12-23T06:31:32+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-23T06:01:51+00:00",
+    "last_usable": "2026-12-23T06:31:32+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-23T06:01:51+00:00",
+    "last_usable": "2026-12-23T06:31:32+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-23T06:01:51+00:00",
+    "last_usable": "2026-12-23T06:31:32+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 253,
-    "last_usable": "2026-12-23T06:01:51+00:00",
+    "last_usable": "2026-12-23T06:31:32+00:00",
     "outcome": "complete"
    }
   },
@@ -29465,7 +29509,23 @@
    "url": "https://unstop.com/hackathons/code-club-online-assessment-for-first-year-students-mkssss-cummins-college-of-engineering-for-women-ccoew-pun-1852459"
   }
  },
- "queue": [],
+ "queue": [
+  {
+   "category": "Other events",
+   "id": "luma:evt-xdKd4ALSJMENSMT",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "The Changing DNA of Software Engineering!",
+   "url": "https://luma.com/arj5ata1",
+   "when": "2027-01-09T05:30:00+00:00",
+   "when_label": "Sat 9 Jan · 11:00 IST",
+   "where": "43 Workspace, Bengaluru"
+  }
+ ],
  "reminders": {},
  "sources": {
   "devevents": {
@@ -29473,8 +29533,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
