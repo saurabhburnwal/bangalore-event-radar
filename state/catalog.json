@@ -17300,6 +17300,50 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-01-12T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-23",
+   "food_drink": "",
+   "host": "NUS Fintech Society",
+   "id": "devpost:32340",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "NUS Fintech Society",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2027-01-12T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-23T00:00:00+05:30",
+   "summary": "Themes: Fintech",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "NUS FinTech Summit 2027",
+   "topics": [
+    "Fintech"
+   ],
+   "url": "https://nus-fintech-summit-2027.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-24T20:06:00+05:30",
    "fee": "",
    "filling": false,
@@ -17337,50 +17381,6 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/digital-safety-hackathon-2026-sample-listing-bits-1852528",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2027-01-12T23:59:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-23",
-   "food_drink": "",
-   "host": "NUS Fintech Society",
-   "id": "devpost:32340",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "NUS Fintech Society",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2027-01-12T23:59:00+05:30",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devpost",
-   "sources": [
-    "devpost"
-   ],
-   "start": "2026-12-23T00:00:00+05:30",
-   "summary": "Themes: Fintech",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "NUS FinTech Summit 2027",
-   "topics": [
-    "Fintech"
-   ],
-   "url": "https://nus-fintech-summit-2027.devpost.com/",
    "venue": "",
    "where": "Online"
   },
@@ -19011,7 +19011,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (17 spots left)"
+    "filling fast (15 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -26229,7 +26229,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-23T08:01:41+00:00",
+ "last_usable": "2026-12-23T08:31:28+00:00",
  "stats": {
   "active_events": 267,
   "avg_prize_inr": 418825,
