@@ -380,7 +380,7 @@
     "v": 1
    },
    "evt-Mchbb6fBOCnWgZe": {
-    "expires": 1798052871,
+    "expires": 1798157264,
     "ppi": false,
     "prize_inr": 0,
     "text": "Hey fellow founders!\nA bunch of SF x Bangalore based founders building for global markets and raising in SF are getting together at Sherlock.sh HQ in HSR.\nIf you're planning to raise from US investors, actively fundraising, or have raised in Silicon Valley before, come hang out.\nWe'll exchange notes on:\nRaising venture capital in SF as an Indian founder\nGetting in front of the right investors\nBuilding a compelling fundraising narrative\nNavigating the Silicon Valley founder ecosystem\nWhat's working and what isn't in fundraising right now\nAgenda (IST)\n6:00–7:00 PM · Networking & food\nMeet fellow founders and swap notes on your next round over food and drinks.\nFood and drinks are on us!\n📍 Sherlock.sh HQ, HSR Layout, Bangalore.",
@@ -471,7 +471,7 @@
     "v": 1
    },
    "evt-Ztv4COtuVuclAEE": {
-    "expires": 1798053661,
+    "expires": 1798147265,
     "ppi": false,
     "prize_inr": 0,
     "text": "Funda.club and friends small meetup in HSR Layout, Bangalore.\nDinner/drinks.\nPlease RSVP for address.",
@@ -653,7 +653,7 @@
     "v": 1
    },
    "evt-rsOQeRrphEuqaPf": {
-    "expires": 1798053310,
+    "expires": 1798146914,
     "ppi": false,
     "prize_inr": 0,
     "text": "SAGE cordially invites you to the Awards Ceremony of the SAGE RF, Microwave & Wireless Student Design Competition 2026.\nChief Guest: Ramu Srinivasaiah, Co-Founder and CEO, Lekha Wireless Solutions.\nFollowed by Lunch.\nChief Guest: Ramu Srinivasaiah, Co-Founder and CEO, Lekha Wireless Solutions, Pvt.\nLtd., Bangalore\nContact:\nMs.\nNeha A Kantikar: +91 90087 73252\nMr.\nVisvajit Ganesh: +91 90034 42081",
@@ -1491,6 +1491,12 @@
     "rounds": "",
     "screen": null,
     "u": "2026-12-24T00:22:34+05:30",
+    "version": 1
+   },
+   "1880095": {
+    "rounds": "Screening Round (online)",
+    "screen": true,
+    "u": "2026-12-24T00:31:46+05:30",
     "version": 1
    },
    "1882095": {
@@ -2504,7 +2510,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T13:01:46.138411+00:00",
+   "missing_checked": "2026-12-23T19:31:30.351479+00:00",
    "org": "CodeTheCure",
    "perks": "",
    "ppi": false,
@@ -13475,7 +13481,7 @@
     "mode": "hybrid",
     "venue": "Indian Institute of Technology, Bhubaneswar"
    },
-   "missing_checked": "2026-12-23T12:01:48.660950+00:00",
+   "missing_checked": "2026-12-23T19:31:30.351479+00:00",
    "org": "Indian Institute of Technology (IIT), Bhubaneswar",
    "perks": "Shortlisted participants will be provided AI token for Round 2 / Swags, credits etc / Valid submissions from Round 1 will get Certificates",
    "ppi": false,
@@ -13751,7 +13757,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T12:31:30.516244+00:00",
+   "missing_checked": "2026-12-23T19:31:30.351479+00:00",
    "org": "Learnix Labs",
    "perks": "National Winner Certificate, featured on Learnix Labs official social media platforms, and priority consideration for future Learnix Labs opportunities. / Excellence Certificate and featured on Learnix Labs official social media platforms. / Merit Certificate and mention on Learnix Labs official social media platforms. / Top Performer Certificate, a free .xyz domain for the first year (worth $15),",
    "ppi": false,
@@ -16244,7 +16250,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T12:01:48.660950+00:00",
+   "missing_checked": "2026-12-23T19:31:30.351479+00:00",
    "org": "Pune Institute Of Computer Technology (PICT) Pune",
    "perks": "total prize pool",
    "ppi": false,
@@ -19665,7 +19671,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T12:31:30.516244+00:00",
+   "missing_checked": "2026-12-23T19:31:30.351479+00:00",
    "org": "Dr.Virendra Swarup Institute of Computer Studies",
    "perks": "",
    "ppi": false,
@@ -21989,8 +21995,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-23T19:01:37+00:00",
-  "last_usable": "2026-12-23T19:01:37+00:00",
+  "last_attempt": "2026-12-23T19:31:30+00:00",
+  "last_usable": "2026-12-23T19:31:30+00:00",
   "polls": [
    "2026-12-15T23:41:45+00:00",
    "2026-12-16T03:43:35+00:00",
@@ -22350,87 +22356,88 @@
    "2026-12-23T17:31:33+00:00",
    "2026-12-23T18:01:55+00:00",
    "2026-12-23T18:31:34+00:00",
-   "2026-12-23T19:01:37+00:00"
+   "2026-12-23T19:01:37+00:00",
+   "2026-12-23T19:31:30+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-23T19:01:37+00:00",
+    "last_usable": "2026-12-23T19:31:30+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-23T19:01:37+00:00",
+    "last_usable": "2026-12-23T19:31:30+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-23T19:01:37+00:00",
+    "last_usable": "2026-12-23T19:31:30+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-23T19:01:37+00:00",
+    "last_usable": "2026-12-23T19:31:30+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-23T19:01:37+00:00",
+    "last_usable": "2026-12-23T19:31:30+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-23T19:01:37+00:00",
+    "last_usable": "2026-12-23T19:31:30+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-23T19:01:37+00:00",
+    "last_usable": "2026-12-23T19:31:30+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 3,
-    "last_usable": "2026-12-23T19:01:37+00:00",
+    "last_usable": "2026-12-23T19:31:30+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-23T19:01:37+00:00",
+    "last_usable": "2026-12-23T19:31:30+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-23T19:01:37+00:00",
+    "last_usable": "2026-12-23T19:31:30+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 59,
-    "last_usable": "2026-12-23T19:01:37+00:00",
+    "last_usable": "2026-12-23T19:31:30+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-23T19:01:37+00:00",
+    "last_usable": "2026-12-23T19:31:30+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-23T19:01:37+00:00",
+    "last_usable": "2026-12-23T19:31:30+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-23T19:01:37+00:00",
+    "last_usable": "2026-12-23T19:31:30+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-23T19:01:37+00:00",
+    "last_usable": "2026-12-23T19:31:30+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 264,
-    "last_usable": "2026-12-23T19:01:37+00:00",
+    "events": 265,
+    "last_usable": "2026-12-23T19:31:30+00:00",
     "outcome": "complete"
    }
   },
