@@ -176,7 +176,10 @@ def _send_last_calls(events: dict, scorer: Scorer, notifier, report: PollReport,
     due = []
     cutoff = now + timedelta(hours=24)
     for rec in events.values():
-        if rec.get("last_call_sent") or not (rec.get("office") or rec.get("ppi")):
+        if not (rec.get("office") or rec.get("ppi")):
+            continue
+        # An extended deadline earns a new last call once the announced one has passed.
+        if (announced := parse_dt(rec.get("last_call_sent"))) and announced > now:
             continue
         if rec.get("dropped") or rec.get("cancelled") or rec.get("sold_out"):
             continue
@@ -188,7 +191,7 @@ def _send_last_calls(events: dict, scorer: Scorer, notifier, report: PollReport,
             due.append((deadline, rec))
     if due and _send(notifier, report, messages.last_call(due)):
         for _, rec in due:
-            rec["last_call_sent"] = True
+            rec["last_call_sent"] = rec["reg_deadline"]
             report.alerted.append(rec["title"])
 
 
@@ -469,6 +472,11 @@ def _upcoming_offices(events: dict, now: datetime) -> list[dict]:
     return sorted(out, key=lambda o: parse_dt(o["when"]) or datetime.max.replace(tzinfo=IST))
 
 
+def _prune_reminders(state: dict, today) -> None:
+    state["reminders"] = {k: v for k, v in state["reminders"].items()
+                          if len(parts := k.rsplit("|", 2)) == 3 and parts[1] >= f"{today.year:04}"}
+
+
 def digest(state: dict, cfg: dict, notifier, now: datetime, checkpoint=None) -> list[str]:
     """Send the daily digest. Returns the messages sent (empty when there was nothing to say)."""
     scorer = Scorer(cfg)
@@ -480,6 +488,7 @@ def digest(state: dict, cfg: dict, notifier, now: datetime, checkpoint=None) -> 
         state["last_digest_day"] = day
         for pending in keys.values():
             state["reminders"].update(dict.fromkeys(pending, day))
+        _prune_reminders(state, today)
         if checkpoint:
             checkpoint()
         return []
@@ -532,6 +541,5 @@ def digest(state: dict, cfg: dict, notifier, now: datetime, checkpoint=None) -> 
             state["last_digest_day"] = day
         if checkpoint:
             checkpoint()
-    state["reminders"] = {k: v for k, v in state["reminders"].items()
-                          if len(parts := k.rsplit("|", 2)) == 3 and parts[1] >= f"{today.year:04}"}
+    _prune_reminders(state, today)
     return sent

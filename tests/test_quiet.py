@@ -153,3 +153,21 @@ def test_catalog_identical_in_both_modes(cfg, quiet):
         return st.dumps(data)
 
     assert catalog(cfg) == catalog(quiet)
+
+
+def test_extended_deadline_gets_a_new_last_call_once_the_old_one_passes(quiet):
+    state, bot = st.empty(), Mock()
+    state["initialized"] = True
+    visit = event("visit", venue="Google Ananta", reg_deadline=NOW + timedelta(hours=6))
+    runner.poll({"gdg": [visit]}, state, quiet, bot, NOW)
+    visit.reg_deadline += DAY
+    for hours, calls in ((1, 1), (7, 2), (8, 2), (31, 2)):
+        runner.poll({"gdg": [visit]}, state, quiet, bot, NOW + timedelta(hours=hours))
+        assert bot.send.call_count == calls
+
+
+def test_quiet_digest_drops_reminders_of_past_years(quiet):
+    state = st.empty()
+    state["reminders"] = {"Program|2025|open": "2025-03-01", "Program|2026|open": "2026-03-01"}
+    runner.digest(state, quiet, Mock(), NOW)
+    assert "Program|2025|open" not in state["reminders"] and "Program|2026|open" in state["reminders"]
