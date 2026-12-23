@@ -588,7 +588,7 @@
     "v": 1
    },
    "evt-mqTvxhe6rF4iYsT": {
-    "expires": 1797996497,
+    "expires": 1798104494,
     "ppi": false,
     "prize_inr": 0,
     "text": "Most AI hackathons are about building applications on top of models.\nThis one is about training the models themselves.\nWe're bringing together AI researchers and ML engineers in Bangalore to train, fine-tune and experiment with V-JEPA - exploring how machines learn representations of the visual world.\n🌙 This is an overnight hackathon!\nFood, snacks and refreshments will be served, with couches to crash on and dedicated nap rooms available.\nFeel free to stay overnight, experiment, collaborate and hack at your own pace.\nResearch tracks:\nSelf-supervised video representation learning\nContrastive learning and post-training\n📍 Sherlock.sh HQ, HSR Layout, Bangalore",
@@ -1505,30 +1505,30 @@
   }
  },
  "digest_delivery": {
-  "day": "2026-12-22",
+  "day": "2026-12-23",
   "keys": [
    "closing:devpost:32017",
    "closing:devpost:32093",
    "closing:devpost:32134",
-   "closing:unstop:1652247",
    "closing:unstop:1786652",
    "closing:unstop:1794479",
+   "closing:unstop:1811493",
    "closing:unstop:1821473",
+   "closing:unstop:1821912",
    "closing:unstop:1827866",
    "closing:unstop:1839918",
+   "closing:unstop:1845013",
    "closing:unstop:1845918",
-   "closing:unstop:1852528",
+   "closing:unstop:1852831",
    "closing:unstop:1854634",
    "closing:unstop:1854919",
    "closing:unstop:1856112",
+   "closing:unstop:1859127",
    "closing:unstop:1860307",
+   "closing:unstop:1860594",
    "closing:unstop:1865177",
    "closing:unstop:1866367",
-   "closing:unstop:1867646",
-   "closing:unstop:1872132",
-   "closing:unstop:1874207",
    "closing:unstop:1874325",
-   "closing:unstop:1880128",
    "office:luma:evt-TWoUw00js0bKEdb",
    "office:luma:evt-hMFxPIMzgex30WE",
    "office:meetup:316324557",
@@ -2318,7 +2318,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T21:02:10.660207+00:00",
+   "missing_checked": "2026-12-23T03:31:24.655492+00:00",
    "org": "Teens in AI",
    "perks": "",
    "ppi": false,
@@ -4087,7 +4087,7 @@
    "perks": "",
    "ppi": false,
    "prize_inr": 44000,
-   "queued": true,
+   "queued": false,
    "reasons": [
     "hackathon, ₹44,000 prizes",
     "team size not listed"
@@ -10592,7 +10592,7 @@
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
-   "queued": true,
+   "queued": false,
    "reasons": [
     "online tech event"
    ],
@@ -10819,7 +10819,7 @@
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
-   "queued": true,
+   "queued": false,
    "reasons": [
     "online tech event"
    ],
@@ -16995,7 +16995,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T21:02:10.660207+00:00",
+   "missing_checked": "2026-12-23T03:31:24.655492+00:00",
    "org": "R.V. College of Engineering (RVCE), Bangalore",
    "perks": "n8n pro license for one month for each team member",
    "ppi": false,
@@ -18632,7 +18632,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T21:02:10.660207+00:00",
+   "missing_checked": "2026-12-23T03:31:24.655492+00:00",
    "org": "National Institute of Technology Karnataka (NITK), Surathkal",
    "perks": "",
    "ppi": false,
@@ -19094,7 +19094,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T21:02:10.660207+00:00",
+   "missing_checked": "2026-12-23T03:31:24.655492+00:00",
    "org": "Netaji Subhas University of Technology (NSUT), Delhi",
    "perks": "",
    "ppi": false,
@@ -19142,7 +19142,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-22T21:02:10.660207+00:00",
+   "missing_checked": "2026-12-23T03:31:24.655492+00:00",
    "org": "Pravin Patil College of engineering and Technology Mira Bhayandar",
    "perks": "",
    "ppi": false,
@@ -21679,8 +21679,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-23T03:01:42+00:00",
-  "last_usable": "2026-12-23T03:01:42+00:00",
+  "last_attempt": "2026-12-23T03:31:24+00:00",
+  "last_usable": "2026-12-23T03:31:24+00:00",
   "polls": [
    "2026-12-15T08:09:51+00:00",
    "2026-12-15T23:41:45+00:00",
@@ -22007,94 +22007,95 @@
    "2026-12-23T01:31:12+00:00",
    "2026-12-23T02:01:43+00:00",
    "2026-12-23T02:31:19+00:00",
-   "2026-12-23T03:01:42+00:00"
+   "2026-12-23T03:01:42+00:00",
+   "2026-12-23T03:31:24+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-23T03:01:42+00:00",
+    "last_usable": "2026-12-23T03:31:24+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-23T03:01:42+00:00",
+    "last_usable": "2026-12-23T03:31:24+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-23T03:01:42+00:00",
+    "last_usable": "2026-12-23T03:31:24+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-23T03:01:42+00:00",
+    "last_usable": "2026-12-23T03:31:24+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-23T03:01:42+00:00",
+    "last_usable": "2026-12-23T03:31:24+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-23T03:01:42+00:00",
+    "last_usable": "2026-12-23T03:31:24+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-23T03:01:42+00:00",
+    "last_usable": "2026-12-23T03:31:24+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 3,
-    "last_usable": "2026-12-23T03:01:42+00:00",
+    "last_usable": "2026-12-23T03:31:24+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-23T03:01:42+00:00",
+    "last_usable": "2026-12-23T03:31:24+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-23T03:01:42+00:00",
+    "last_usable": "2026-12-23T03:31:24+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-23T03:01:42+00:00",
+    "last_usable": "2026-12-23T03:31:24+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 19,
-    "last_usable": "2026-12-23T03:01:42+00:00",
+    "events": 20,
+    "last_usable": "2026-12-23T03:31:24+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-23T03:01:42+00:00",
+    "last_usable": "2026-12-23T03:31:24+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-23T03:01:42+00:00",
+    "last_usable": "2026-12-23T03:31:24+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-23T03:01:42+00:00",
+    "last_usable": "2026-12-23T03:31:24+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 252,
-    "last_usable": "2026-12-23T03:01:42+00:00",
+    "last_usable": "2026-12-23T03:31:24+00:00",
     "outcome": "complete"
    }
   },
   "started_at": "2026-11-25T12:52:05+00:00"
  },
  "initialized": true,
- "last_digest_day": "2026-12-22",
+ "last_digest_day": "2026-12-23",
  "past": {
   "devfolio:hackodisha-6a": {
    "category": "Online events",
@@ -29452,149 +29453,7 @@
    "url": "https://unstop.com/hackathons/code-club-online-assessment-for-first-year-students-mkssss-cummins-college-of-engineering-for-women-ccoew-pun-1852459"
   }
  },
- "queue": [
-  {
-   "category": "Online events",
-   "id": "devpost:32390",
-   "reasons": [
-    "hackathon, ₹44,000 prizes",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-22T23:59:00+05:30",
-   "score": 12.2,
-   "source": "devpost",
-   "title": "Larpathon",
-   "url": "https://larpathon1.devpost.com/",
-   "when": "2026-12-22T00:00:00+05:30",
-   "when_label": "Tue 22 Dec",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "meetup:317685126",
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "Token Talks: From Prompt to Production in 60 Minutes with Google Antigravity",
-   "url": "https://www.meetup.com/token-talks/events/317685126/",
-   "when": "2026-12-22T19:30:00+05:30",
-   "when_label": "Tue 22 Dec · 19:30 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "meetup:317742890",
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "CLOUD 9: Basics of Cloud Hosting",
-   "url": "https://www.meetup.com/aws-sbg-at-indian-institute-of-technology-goa/events/317742890/",
-   "when": "2026-12-22T15:00:00+05:30",
-   "when_label": "Tue 22 Dec · 15:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1881125",
-   "reasons": [
-    "hackathon, ₹15,000 prizes",
-    "team of 3"
-   ],
-   "reg_deadline": "2027-02-06T23:59:17+05:30",
-   "score": 10.8,
-   "source": "unstop",
-   "title": "UI/UX Showdown",
-   "url": "https://unstop.com/hackathons/uiux-showdown-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhuba-1881125",
-   "when": "2027-02-07T13:30:14+05:30",
-   "when_label": "apply by Sat 6 Feb · 23:59 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1880853",
-   "reasons": [
-    "hackathon",
-    "team 1–4"
-   ],
-   "reg_deadline": "2026-12-27T00:01:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "DREAMSPARK 2026 – Open Innovation Hackathon",
-   "url": "https://unstop.com/hackathons/dreamspark-2026-open-innovation-hackathon-infotechiezz-1880853",
-   "when": "2027-01-03T18:00:00+05:30",
-   "when_label": "apply by Sun 27 Dec · 00:01 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1868404",
-   "reasons": [
-    "hackathon",
-    "team 2–5"
-   ],
-   "reg_deadline": "2027-02-09T23:59:03+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "NeuraMorphix HackForge 2.0",
-   "url": "https://unstop.com/hackathons/neuramorphix-hackforge-20-srm-institute-of-science-and-technology-kattankulathur-chennai-1868404",
-   "when": "2027-02-14T21:00:00+05:30",
-   "when_label": "apply by Tue 9 Feb · 23:59 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1718550",
-   "reasons": [
-    "hackathon",
-    "solo only"
-   ],
-   "reg_deadline": "2027-01-05T00:01:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "Placement Readiness Challenge – Quantitative Aptitude & Logical Reasoning",
-   "url": "https://unstop.com/hackathons/placement-readiness-challenge-quantitative-aptitude-logical-reasoning-unsaidtalks-education-1718550",
-   "when": "2027-01-05T00:01:00+05:30",
-   "when_label": "apply by Tue 5 Jan · 00:01 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "hackbriven:hack-the-future-2027-cyber-security-workshop",
-   "reasons": [
-    "hackathon",
-    "solo only"
-   ],
-   "reg_deadline": "2027-01-15T18:30:00+00:00",
-   "score": 10.0,
-   "source": "hackbriven",
-   "title": "HACK THE FUTURE 2027 — Cyber Security Workshop",
-   "url": "https://hackbriven.com/events/hack-the-future-2027-cyber-security-workshop",
-   "when": "2027-01-16T08:30:00+00:00",
-   "when_label": "Sat 16 Jan · 14:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "hackbriven:build-with-code-x-live-online-workshop",
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": "2027-01-01T06:30:00+00:00",
-   "score": 5.0,
-   "source": "hackbriven",
-   "title": "Build with Code X — Live Online Workshop",
-   "url": "https://hackbriven.com/events/build-with-code-x-live-online-workshop",
-   "when": "2027-01-02T08:30:00+00:00",
-   "when_label": "Sat 2 Jan · 14:00 IST",
-   "where": "Online"
-  }
- ],
+ "queue": [],
  "reminders": {},
  "sources": {
   "devevents": {
