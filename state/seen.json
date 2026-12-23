@@ -632,7 +632,7 @@
     "v": 1
    },
    "evt-qqAHT75JEDkuGAt": {
-    "expires": 1798032351,
+    "expires": 1798122353,
     "ppi": false,
     "prize_inr": 0,
     "text": "Join us for eChai's Startup Open House in Bengaluru.\nAn easy, informal gathering with founders and startup folks from across the city.\nWalk in, meet people building interesting things, and join the conversations.\nWhether you are starting up, scaling, or simply curious about the ecosystem, you will fit right in.\nCome say hello and share what you are working on.\nMore details: https://echai.ventures/events/echai-s-startup-open-house-in-bengaluru-dec-27-2026",
@@ -5923,7 +5923,7 @@
     "mode": "offline",
     "venue": "Sector 6"
    },
-   "missing_checked": "2026-12-23T07:01:45.298122+00:00",
+   "missing_checked": "2026-12-23T13:31:33.466154+00:00",
    "org": "Bitcoincierge, Firefish, Bitshala Bitspace, Bitcoincierge",
    "perks": "",
    "ppi": false,
@@ -5966,7 +5966,7 @@
     "mode": "offline",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T07:01:45.298122+00:00",
+   "missing_checked": "2026-12-23T13:31:33.466154+00:00",
    "org": "Ankit Harjai, Vatsal Srivastava, Elevate Ecosystem",
    "perks": "",
    "ppi": false,
@@ -9488,7 +9488,7 @@
     "mode": "offline",
     "venue": "Kaarya Shared Workspaces"
    },
-   "missing_checked": "2026-12-23T07:01:45.298122+00:00",
+   "missing_checked": "2026-12-23T13:31:33.466154+00:00",
    "org": "Founders & Investors Xplore (FIX), Akash Akku",
    "perks": "",
    "ppi": false,
@@ -9815,7 +9815,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T07:31:30.329891+00:00",
+   "missing_checked": "2026-12-23T13:31:33.466154+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -12598,7 +12598,7 @@
     "mode": "offline",
     "venue": "Vasantdada Patil Pratishthan's College of Engineering and Visual Arts, Sion Mumbai, Maharashtra"
    },
-   "missing_checked": "2026-12-23T07:31:30.329891+00:00",
+   "missing_checked": "2026-12-23T13:31:33.466154+00:00",
    "org": "Vasantdada Patil Pratishthan's College of Engineering and Visual Arts, Mumbai, Maharashtra",
    "perks": "Winner of Problem Statement 1 – Quasar 5.0 / Winner of Problem Statement 2 – Quasar 5.0 / Winner of Problem Statement 3 – Quasar 5.0 / Winner of Problem Statement 4 – Quasar 5.0 / Winner of Problem Statement 5 – Quasar 5.0",
    "ppi": false,
@@ -21519,6 +21519,51 @@
    ],
    "url": "https://unstop.com/hackathons/buildandbreak-india-national-hackathon-buildx-1881636"
   },
+  "unstop:1883068": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-01-06T00:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-23",
+   "food_drink": "",
+   "host": "Jeppiaar Engineering College (JEC), Chennai",
+   "kind": "hackathon",
+   "last_seen": "2026-12-23",
+   "listing_ids": [
+    "unstop:1883068"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Jeppiaar Engineering College (JEC), Chennai",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team 1–2"
+   ],
+   "reg_deadline": "2027-01-06T00:00:00+05:30",
+   "rounds": "Competition Format: The event consists of 3 rounds: Round 1 – Decode the Flaw: Analyze the assigned project and identify its issues. Round 2 – Rebuild the Logic: Develop an improved solution and redesign the project workflow. Round 3 – Pitch Your Prototype: Present the proposed solution through a PPT followed by a Q&A session. The judges' decision will be final and binding.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "InvertiX'27 is a Reverse Hackathon where participants analyze an existing project, identify its flaws, and redesign it into an improved solution. The event tests logical thinking, problem-solving, creativity, technical knowledge, teamwork, and presentation skills. Eligibility…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "INVERTIX'27",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://unstop.com/hackathons/invertix27-jeppiaar-engineering-college-jec-chennai-1883068"
+  },
   "unstop:1883172": {
    "alerted": false,
    "category": "Online events",
@@ -21990,6 +22035,7 @@
   "inr 10 5 lakh odisha energy innovation hackathon 2027 govt odisha paniit|2027-01-03": "unstop:1836876",
   "interactup nexus national hackathon|2026-12-31": "unstop:1828645",
   "inventra 2026 national innovation hackathon|2026-12-24": "unstop:1866367",
+  "invertix 27|2027-01-06": "unstop:1883068",
   "january 2027 rustacean meetup january 2027 rustacean meetup|2027-01-23": "hasgeek:rustbangalore/january-2027-rustacean-meetup",
   "joystix dtu winter 2026 game jam|2027-01-05": "unstop:1870928",
   "joystix winter game jam|2027-01-03": "unstop:1870928",
@@ -22216,8 +22262,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-23T13:01:46+00:00",
-  "last_usable": "2026-12-23T13:01:46+00:00",
+  "last_attempt": "2026-12-23T13:31:33+00:00",
+  "last_usable": "2026-12-23T13:31:33+00:00",
   "polls": [
    "2026-12-15T23:41:45+00:00",
    "2026-12-16T03:43:35+00:00",
@@ -22564,87 +22610,88 @@
    "2026-12-23T11:31:48+00:00",
    "2026-12-23T12:01:48+00:00",
    "2026-12-23T12:31:30+00:00",
-   "2026-12-23T13:01:46+00:00"
+   "2026-12-23T13:01:46+00:00",
+   "2026-12-23T13:31:33+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-23T13:01:46+00:00",
+    "last_usable": "2026-12-23T13:31:33+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-23T13:01:46+00:00",
+    "last_usable": "2026-12-23T13:31:33+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-23T13:01:46+00:00",
+    "last_usable": "2026-12-23T13:31:33+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-23T13:01:46+00:00",
+    "last_usable": "2026-12-23T13:31:33+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-23T13:01:46+00:00",
+    "last_usable": "2026-12-23T13:31:33+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-23T13:01:46+00:00",
+    "last_usable": "2026-12-23T13:31:33+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-23T13:01:46+00:00",
+    "last_usable": "2026-12-23T13:31:33+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 3,
-    "last_usable": "2026-12-23T13:01:46+00:00",
+    "last_usable": "2026-12-23T13:31:33+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-23T13:01:46+00:00",
+    "last_usable": "2026-12-23T13:31:33+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-23T13:01:46+00:00",
+    "last_usable": "2026-12-23T13:31:33+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 58,
-    "last_usable": "2026-12-23T13:01:46+00:00",
+    "last_usable": "2026-12-23T13:31:33+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-23T13:01:46+00:00",
+    "last_usable": "2026-12-23T13:31:33+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-23T13:01:46+00:00",
+    "last_usable": "2026-12-23T13:31:33+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-23T13:01:46+00:00",
+    "last_usable": "2026-12-23T13:31:33+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-23T13:01:46+00:00",
+    "last_usable": "2026-12-23T13:31:33+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 264,
-    "last_usable": "2026-12-23T13:01:46+00:00",
+    "last_usable": "2026-12-23T13:31:33+00:00",
     "outcome": "complete"
    }
   },
@@ -30290,6 +30337,22 @@
    "url": "https://unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and-mobile-association-of-india-1814354",
    "when": "2027-02-18T23:59:00+05:30",
    "when_label": "apply by Sat 2 Jan · 23:59 IST",
+   "where": "Online"
+  },
+  {
+   "category": "Online events",
+   "id": "unstop:1883068",
+   "reasons": [
+    "hackathon",
+    "team 1–2"
+   ],
+   "reg_deadline": "2027-01-06T00:00:00+05:30",
+   "score": 10.0,
+   "source": "unstop",
+   "title": "INVERTIX'27",
+   "url": "https://unstop.com/hackathons/invertix27-jeppiaar-engineering-college-jec-chennai-1883068",
+   "when": "2027-01-06T00:00:00+05:30",
+   "when_label": "apply by Wed 6 Jan · 00:00 IST",
    "where": "Online"
   }
  ],
