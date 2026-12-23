@@ -22942,6 +22942,49 @@
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
+   "end": "2027-01-09T08:00:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-23",
+   "food_drink": "",
+   "host": "Sam",
+   "id": "luma:evt-Yxg3UjdTOXaAFwE",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Sam, QUAD AI",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-09T05:00:00+00:00",
+   "summary": "One person can run ten or more AI agents at the same time. Most of us still run one, and sit there watching it. In this free workshop you will learn to run many AI agents as one team. A manager agent hands out the work, and the agents check each other. What we will do A live…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI Agents Workshop: Run 10 AI agents as a team",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/tpf2glez",
+   "venue": "Quad AI School of Technology and Business | Bengaluru",
+   "where": "Quad AI School of Technology and Business | Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
    "end": "2027-01-09T08:15:00+00:00",
    "fee": "",
    "filling": false,
@@ -26273,14 +26316,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-23T09:31:30+00:00",
+ "last_usable": "2026-12-23T10:02:06+00:00",
  "stats": {
-  "active_events": 268,
+  "active_events": 269,
   "avg_prize_inr": 418825,
   "hackathons": 197,
   "office_visits": 4,
-  "organizers": 185,
-  "total_events": 599,
+  "organizers": 186,
+  "total_events": 600,
   "total_prize_inr": 41882523
  },
  "usd_inr": 88,
