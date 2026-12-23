@@ -145,6 +145,21 @@ def alert_leads(leads: list[tuple[Event, list[str]]]) -> list[Page]:
     return _pages(lines)
 
 
+def last_call(due: list[tuple[datetime, dict]]) -> str:
+    lines = []
+    for deadline, rec in sorted(due, key=lambda item: item[0])[:5]:
+        when = "closes " + fmt_dt(deadline, show_midnight=True)
+        lines.append((_line(rec["title"], rec["url"], when, source=rec["source"]), ""))
+    lines[0] = ("⏳ <b>Last call</b> " + lines[0][0], "")
+    # Long links or escaped titles can fill the message before the fifth row.
+    while True:
+        more = len(due) - len(lines)
+        pages = _pages(lines + ([(f"+{more} more", "")] if more else []))
+        if len(pages) == 1:
+            return pages[0].text
+        lines.pop()
+
+
 def digest(queue: list[dict], closing: list[dict], reminders: list[tuple[str, dict, date, int]], today: datetime,
            offices: list[dict]) -> list[Page]:
     count = f" · {len(queue)} new" if queue else ""

@@ -172,6 +172,26 @@ def _expired(now: datetime, *dates: datetime | None) -> bool:
     return any(dt is not None and dt <= now for dt in dates)
 
 
+def _send_last_calls(events: dict, scorer: Scorer, notifier, report: PollReport, now: datetime) -> None:
+    due = []
+    cutoff = now + timedelta(hours=24)
+    for rec in events.values():
+        if rec.get("last_call_sent") or not (rec.get("office") or rec.get("ppi")):
+            continue
+        if rec.get("dropped") or rec.get("cancelled") or rec.get("sold_out"):
+            continue
+        if not scorer.matches_location(**rec.get("location", {})):
+            continue
+        deadline = parse_dt(rec.get("reg_deadline"))
+        when = parse_dt(rec.get("end") or rec.get("start"))
+        if deadline and deadline <= cutoff and not _expired(now, deadline, when):
+            due.append((deadline, rec))
+    if due and _send(notifier, report, messages.last_call(due)):
+        for _, rec in due:
+            rec["last_call_sent"] = True
+            report.alerted.append(rec["title"])
+
+
 def _send_alert_leads(leads: list[Event], state: dict, cfg: dict, notifier, report: PollReport,
                       now: datetime, checkpoint) -> None:
     cache = state["cache"].setdefault("googlealerts", {})
@@ -201,6 +221,9 @@ def _send_alert_leads(leads: list[Event], state: dict, cfg: dict, notifier, repo
     if not pending:
         return
     titles = {lead.native_id: lead.title for lead, _ in pending}
+    if (cfg.get("alerts") or {}).get("mode") == "quiet":
+        delivered.update(dict.fromkeys(titles, now.date().isoformat()))
+        return
     for page in messages.alert_leads(pending):
         if not _send(notifier, report, page.text):
             break
@@ -215,7 +238,9 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
     report = PollReport(first_run=not state.get("initialized"))
     scorer = Scorer(cfg)
     today = now.astimezone(IST).date().isoformat()
-    max_instant = (cfg.get("alerts") or {}).get("max_instant_per_run", 8)
+    alerts = cfg.get("alerts") or {}
+    quiet = alerts.get("mode") == "quiet"
+    max_instant = alerts.get("max_instant_per_run", 8)
 
     report.usable = health.record(state.setdefault("health", {}), results, now)
     _health(results, state, cfg, notifier, report)
@@ -308,8 +333,9 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
             newly_filling.append((ev, rid))
         elif v.tier == DIGEST and not rec["queued"] and not rec["alerted"]:
             rec["queued"] = True
-            pending[rid] = _entry(ev, v, rid)
-            report.queued.append(ev.title)
+            if not quiet:
+                pending[rid] = _entry(ev, v, rid)
+                report.queued.append(ev.title)
         elif v.tier == DIGEST and rid in pending:
             pending[rid] = _entry(ev, v, rid)
 
@@ -328,14 +354,20 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
         state["events"][rid].update(alerted=True, filling_alerted=verdict.filling)
         corrections.observe(state["events"][rid], listings(ev))
         pending.pop(rid, None)
-        report.alerted.append(ev.title)
+        if not quiet:
+            report.alerted.append(ev.title)
 
     def save_deliveries():
         state["queue"] = list(pending.values())
         if checkpoint:
             checkpoint()
 
-    if (report.first_run and not report.errors) or len(new_high) > max_instant:
+    if quiet:
+        for ev, v, rid in new_high:
+            mark_alerted(ev, v, rid)
+        state["initialized"] = True
+        pending.clear()  # Leave queued flags set, as after a completed digest.
+    elif (report.first_run and not report.errors) or len(new_high) > max_instant:
         by_id = {ev.id: (ev, v, rid) for ev, v, rid in new_high}
         if report.first_run:
             available = (f"{len(new_high)} high-priority events are open right now:" if new_high
@@ -362,16 +394,18 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
         if not scorer.matches_location(**rec.get("location", {})):
             rec.pop("pending_correction", None)
         if rec.get("pending_correction") and rec.get("alerted"):
-            if _send(notifier, report, messages.correction(rec), event_url(rec["url"], rec["source"])):
+            if quiet or _send(notifier, report, messages.correction(rec), event_url(rec["url"], rec["source"])):
                 corrections.delivered(rec)
-                report.corrected.append(rec["title"])
-                save_deliveries()
+                if not quiet:
+                    report.corrected.append(rec["title"])
+                    save_deliveries()
 
     for ev, rid in newly_filling:
-        if _send(notifier, report, messages.filling(ev), event_url(ev.url, ev.source)):
+        if quiet or _send(notifier, report, messages.filling(ev), event_url(ev.url, ev.source)):
             state["events"][rid]["filling_alerted"] = True
-            report.filling.append(ev.title)
-            save_deliveries()
+            if not quiet:
+                report.filling.append(ev.title)
+                save_deliveries()
 
     state["queue"] = [q for rid, q in pending.items()
                       if not state["events"].get(rid, {}).get("alerted") and not state["events"].get(rid, {}).get("dropped")]
@@ -380,6 +414,11 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
     leads = results.get("googlealerts")
     if isinstance(leads, list) or state.get("gigs"):
         _send_alert_leads(leads if isinstance(leads, list) else [], state, cfg, notifier, report, now, checkpoint)
+    if quiet:
+        if not report.first_run:
+            _send_last_calls(state["events"], scorer, notifier, report, now)
+        if checkpoint:
+            checkpoint()
     return report
 
 
@@ -433,6 +472,17 @@ def _upcoming_offices(events: dict, now: datetime) -> list[dict]:
 def digest(state: dict, cfg: dict, notifier, now: datetime, checkpoint=None) -> list[str]:
     """Send the daily digest. Returns the messages sent (empty when there was nothing to say)."""
     scorer = Scorer(cfg)
+    today = now.astimezone(IST).date()
+    day = today.isoformat()
+    reminders, keys = _due_reminders(cfg, state, today, scorer)
+    if (cfg.get("alerts") or {}).get("mode") == "quiet":
+        state["queue"] = []
+        state["last_digest_day"] = day
+        for pending in keys.values():
+            state["reminders"].update(dict.fromkeys(pending, day))
+        if checkpoint:
+            checkpoint()
+        return []
     eligible_events = {rid: rec for rid, rec in state["events"].items()
                     if scorer.matches_location(**rec.get("location", {}))}
     window = timedelta(hours=(cfg.get("scoring") or {}).get("closing_soon_hours", 72))
@@ -452,8 +502,6 @@ def digest(state: dict, cfg: dict, notifier, now: datetime, checkpoint=None) -> 
         elif rec:
             rec["queued"] = False
     state["queue"] = list(queue.values())
-    today = now.astimezone(IST).date()
-    day = today.isoformat()
     delivery = state.get("digest_delivery", {})
     delivered = set(delivery.get("keys", [])) if delivery.get("day") == day else set()
     closing = [
@@ -463,7 +511,6 @@ def digest(state: dict, cfg: dict, notifier, now: datetime, checkpoint=None) -> 
         and not _expired(now, parse_dt(r.get("end") or r.get("start")))
         and (deadline := parse_dt(r.get("reg_deadline"))) is not None and now < deadline <= now + window
     ]
-    reminders, keys = _due_reminders(cfg, state, today, scorer)
     offices = [o for o in _upcoming_offices(eligible_events, now) if "office:" + o["id"] not in delivered]
     if not (queue or closing or reminders or offices):
         return []

@@ -48,6 +48,12 @@ Everything is in [`config.yaml`](config.yaml): the Bangalore area names, big-tec
 keyword lists, which GDG chapters and Luma calendars to follow, and optional annual reminders. Edit it,
 push, and the next run uses it. The `tests` workflow checks your edit didn't break anything.
 
+Set `mode: quiet` under `alerts` in `config.yaml` to mute routine Telegram alerts and the 09:00 digest.
+Desk and source health updates continue as usual. After the silent first poll, each poll sends at most
+one last call for office visits and internship or job offers (`ppi`) closing within 24 hours.
+It lists up to five deadlines in IST, earliest first, and counts the rest. Each event counts once.
+Switch back to `mode: normal` (the default) to resume routine alerts.
+
 Useful switches:
 
 | Want | Change |
