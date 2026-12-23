@@ -12243,13 +12243,13 @@
    "where": "Polaris School of Technology, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-16T16:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-16",
    "food_drink": "",
    "host": "Sanskar Jain",
@@ -26762,7 +26762,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-23T16:01:53+00:00",
+ "last_usable": "2026-12-23T16:31:36+00:00",
  "stats": {
   "active_events": 278,
   "avg_prize_inr": 414765,
