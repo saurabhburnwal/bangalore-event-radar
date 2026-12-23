@@ -2629,7 +2629,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T17:01:49.764821+00:00",
+   "missing_checked": "2026-12-23T23:31:57.098393+00:00",
    "org": "Syntax Hacks Team",
    "perks": "",
    "ppi": false,
@@ -10517,7 +10517,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T17:01:49.764821+00:00",
+   "missing_checked": "2026-12-23T23:31:57.098393+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -12165,7 +12165,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T17:01:49.764821+00:00",
+   "missing_checked": "2026-12-23T23:31:57.098393+00:00",
    "queued": true,
    "reg_deadline": "2026-12-01T00:01:00+05:30",
    "source": "unstop",
@@ -12223,7 +12223,7 @@
     "mode": "hybrid",
     "venue": "Parul University"
    },
-   "missing_checked": "2026-12-23T17:01:49.764821+00:00",
+   "missing_checked": "2026-12-23T23:31:57.098393+00:00",
    "org": "Parul University (PU), Vadodara",
    "perks": "Trophy + Certificate of Appreciation",
    "ppi": false,
@@ -12481,7 +12481,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T17:01:49.764821+00:00",
+   "missing_checked": "2026-12-23T23:31:57.098393+00:00",
    "org": "College of Engineering (CEG), Guindy, Anna University",
    "perks": "Rs.3000 per track",
    "ppi": false,
@@ -22061,8 +22061,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-23T23:01:39+00:00",
-  "last_usable": "2026-12-23T23:01:39+00:00",
+  "last_attempt": "2026-12-23T23:31:57+00:00",
+  "last_usable": "2026-12-23T23:31:57+00:00",
   "polls": [
    "2026-12-15T23:41:45+00:00",
    "2026-12-16T03:43:35+00:00",
@@ -22431,87 +22431,88 @@
    "2026-12-23T21:31:27+00:00",
    "2026-12-23T22:01:42+00:00",
    "2026-12-23T22:31:45+00:00",
-   "2026-12-23T23:01:39+00:00"
+   "2026-12-23T23:01:39+00:00",
+   "2026-12-23T23:31:57+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-23T23:01:39+00:00",
+    "last_usable": "2026-12-23T23:31:57+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-23T23:01:39+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-23T23:01:39+00:00",
+    "last_usable": "2026-12-23T23:31:57+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-23T23:01:39+00:00",
+    "last_usable": "2026-12-23T23:31:57+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-23T23:01:39+00:00",
+    "last_usable": "2026-12-23T23:31:57+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-23T23:01:39+00:00",
+    "last_usable": "2026-12-23T23:31:57+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-23T23:01:39+00:00",
+    "last_usable": "2026-12-23T23:31:57+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 3,
-    "last_usable": "2026-12-23T23:01:39+00:00",
+    "last_usable": "2026-12-23T23:31:57+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-23T23:01:39+00:00",
+    "last_usable": "2026-12-23T23:31:57+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-23T23:01:39+00:00",
+    "last_usable": "2026-12-23T23:31:57+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-23T23:01:39+00:00",
+    "last_usable": "2026-12-23T23:31:57+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-23T23:01:39+00:00",
+    "last_usable": "2026-12-23T23:31:57+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-23T23:01:39+00:00",
+    "last_usable": "2026-12-23T23:31:57+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-23T23:01:39+00:00",
+    "last_usable": "2026-12-23T23:31:57+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-23T23:01:39+00:00",
+    "last_usable": "2026-12-23T23:31:57+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 266,
-    "last_usable": "2026-12-23T23:01:39+00:00",
+    "last_usable": "2026-12-23T23:31:57+00:00",
     "outcome": "complete"
    }
   },
@@ -30442,7 +30443,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
