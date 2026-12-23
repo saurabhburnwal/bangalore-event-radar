@@ -17429,48 +17429,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-31T18:29:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-18",
-   "food_drink": "",
-   "host": "",
-   "id": "hackerearth:google-operations-center-codequest-front-end-developer-specialist",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-31T18:29:00+00:00",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "hackerearth",
-   "sources": [
-    "hackerearth"
-   ],
-   "start": "2026-12-23T04:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Developer Specialist (Front-End)",
-   "topics": [],
-   "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-23T07:30:00+00:00",
@@ -17555,51 +17513,6 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/hackthefuture-hackathon-buildx-1839918",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-31T18:29:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-18",
-   "food_drink": "",
-   "host": "",
-   "id": "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-31T18:29:00+00:00",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "hackerearth",
-   "sources": [
-    "hackerearth"
-   ],
-   "start": "2026-12-23T12:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Full Stack Developer Specialist – Applied AI and Engineering",
-   "topics": [
-    "AI & Agents",
-    "Web & Mobile"
-   ],
-   "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/",
    "venue": "",
    "where": "Online"
   },
@@ -17730,6 +17643,93 @@
     "Design & Product"
    ],
    "url": "https://www.meetup.com/manifold-ai-learning-meetup-group/events/317699470/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-31T18:29:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "",
+   "id": "hackerearth:google-operations-center-codequest-front-end-developer-specialist",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-31T18:29:00+00:00",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "hackerearth",
+   "sources": [
+    "hackerearth"
+   ],
+   "start": "2026-12-23T17:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Developer Specialist (Front-End)",
+   "topics": [],
+   "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-31T18:29:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "",
+   "id": "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-31T18:29:00+00:00",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "hackerearth",
+   "sources": [
+    "hackerearth"
+   ],
+   "start": "2026-12-23T17:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Full Stack Developer Specialist – Applied AI and Engineering",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile"
+   ],
+   "url": "https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/",
    "venue": "",
    "where": "Online"
   },
@@ -22038,7 +22038,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -26359,7 +26359,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-23T10:31:37+00:00",
+ "last_usable": "2026-12-23T11:01:49+00:00",
  "stats": {
   "active_events": 270,
   "avg_prize_inr": 418825,

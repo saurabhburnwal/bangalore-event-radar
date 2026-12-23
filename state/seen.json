@@ -280,7 +280,9 @@
   },
   "fossunited": {},
   "gdg": {},
-  "googlealerts": {},
+  "googlealerts": {
+   "fb17f921261830ac048474748f933fdb89940b8bdb9410d244b75a953ade1c76": "2026-12-23"
+  },
   "hack2skill": {},
   "hackbriven": {},
   "hackerearth": {},
@@ -420,7 +422,7 @@
     "v": 1
    },
    "evt-VY4zQOFM5zOh5B6": {
-    "expires": 1798022321,
+    "expires": 1798110534,
     "ppi": false,
     "prize_inr": 0,
     "text": "Over December 2026, we flew in 18 exceptionally talented engineering students to build parts of the semiconductor tech tree in Bangalore, in a program called Junction\nOn 27th December, our participants will showcase their work at BIC in Indiranagar to fellow engineers, founders of deep tech and hardware companies, and the generally curious.\nJunction is made possible with the help of Crane and other contributors\nSchedule:\n2:00 PM: Doors open\n2:30 PM: Main event\n3:30 PM: Exhibition",
@@ -4882,7 +4884,7 @@
    "score": 10.0,
    "sold_out": false,
    "source": "hackerearth",
-   "start": "2026-12-23T04:30:00+00:00",
+   "start": "2026-12-23T17:30:00+00:00",
    "summary": "",
    "team_max": null,
    "team_min": null,
@@ -4924,7 +4926,7 @@
    "score": 10.0,
    "sold_out": false,
    "source": "hackerearth",
-   "start": "2026-12-23T12:30:00+00:00",
+   "start": "2026-12-23T17:30:00+00:00",
    "summary": "",
    "team_max": null,
    "team_min": null,
@@ -8988,7 +8990,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12785,7 +12787,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T04:31:34.629637+00:00",
+   "missing_checked": "2026-12-23T11:01:49.763880+00:00",
    "queued": true,
    "reg_deadline": "2026-12-03T00:00:00+05:30",
    "source": "unstop",
@@ -12811,7 +12813,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T04:31:34.629637+00:00",
+   "missing_checked": "2026-12-23T11:01:49.763880+00:00",
    "org": "Indian Institute of Technology (IIT), Madras",
    "perks": "",
    "ppi": false,
@@ -21827,8 +21829,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-23T10:31:37+00:00",
-  "last_usable": "2026-12-23T10:31:37+00:00",
+  "last_attempt": "2026-12-23T11:01:49+00:00",
+  "last_usable": "2026-12-23T11:01:49+00:00",
   "polls": [
    "2026-12-15T23:41:45+00:00",
    "2026-12-16T03:43:35+00:00",
@@ -22170,87 +22172,88 @@
    "2026-12-23T09:01:52+00:00",
    "2026-12-23T09:31:30+00:00",
    "2026-12-23T10:02:06+00:00",
-   "2026-12-23T10:31:37+00:00"
+   "2026-12-23T10:31:37+00:00",
+   "2026-12-23T11:01:49+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-23T10:31:37+00:00",
+    "last_usable": "2026-12-23T11:01:49+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-23T10:31:37+00:00",
+    "last_usable": "2026-12-23T11:01:49+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-23T10:31:37+00:00",
+    "last_usable": "2026-12-23T11:01:49+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-23T10:31:37+00:00",
+    "last_usable": "2026-12-23T11:01:49+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-23T10:31:37+00:00",
+    "last_usable": "2026-12-23T11:01:49+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
-    "events": 0,
-    "last_usable": "2026-12-23T10:31:37+00:00",
+    "events": 1,
+    "last_usable": "2026-12-23T11:01:49+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-23T10:31:37+00:00",
+    "last_usable": "2026-12-23T11:01:49+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 3,
-    "last_usable": "2026-12-23T10:31:37+00:00",
+    "last_usable": "2026-12-23T11:01:49+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-23T10:31:37+00:00",
+    "last_usable": "2026-12-23T11:01:49+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-23T10:31:37+00:00",
+    "last_usable": "2026-12-23T11:01:49+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 59,
-    "last_usable": "2026-12-23T10:31:37+00:00",
+    "last_usable": "2026-12-23T11:01:49+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-23T10:31:37+00:00",
+    "last_usable": "2026-12-23T11:01:49+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-23T10:31:37+00:00",
+    "last_usable": "2026-12-23T11:01:49+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-23T10:31:37+00:00",
+    "last_usable": "2026-12-23T11:01:49+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-23T10:31:37+00:00",
+    "last_usable": "2026-12-23T11:01:49+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 252,
-    "last_usable": "2026-12-23T10:31:37+00:00",
+    "last_usable": "2026-12-23T11:01:49+00:00",
     "outcome": "complete"
    }
   },
