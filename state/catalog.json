@@ -20197,7 +20197,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-01-09T23:59:28+05:30",
+   "end": "2027-01-06T23:59:28+05:30",
    "fee": "₹300",
    "filling": false,
    "first_seen": "2026-12-16",
@@ -22440,7 +22440,7 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
-    "team 2–6"
+    "team 1–4"
    ],
    "reg_deadline": "2027-01-06T00:00:00+05:30",
    "rounds": "How It Works (Stages) Registration & Team Lock: Register on the portal and form your squad before the deadline. Final Submission: Submit your GitHub repo link, a live deployed demo URL, and a concise 3-minute pitch/demo video. Live Judging & Showcase: Shortlisted teams present their working prototypes live to the judging panel.",
@@ -22452,8 +22452,8 @@
    ],
    "start": null,
    "summary": "All That You Need to Know About OpenGrid 1.0 About the Opportunity: OpenGrid 1.0 OpenGrid 1.0 is the inaugural online hackathon hosted by HackHire , a tech community dedicated to bridging the gap between academic learning and real-world industry demands through daily hands-on…",
-   "team_max": 6,
-   "team_min": 2,
+   "team_max": 4,
+   "team_min": 1,
    "tier": "DIGEST",
    "title": "OpenGrid 1.0",
    "topics": [
@@ -27263,7 +27263,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-24T15:31:55+00:00",
+ "last_usable": "2026-12-24T16:01:43+00:00",
  "stats": {
   "active_events": 276,
   "avg_prize_inr": 411974,
