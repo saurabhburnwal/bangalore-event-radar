@@ -540,6 +540,13 @@
     "text": "ಚಿಂತನ ಮಂಥನ\nThe Builders Roundtable\nFocused conversations on Product, Strategy and AI\nFor generations, people in Karnataka's villages gathered on the katte under the banyan tree.\nThey brought their problems, argued them out, and left with answers.\nNobody gave a talk.\nPeople just talked, as equals.\nThe Builders Roundtable brings that tradition to the people building India's next products.\nIt's India's first focused roundtable on Product, Strategy and AI: one table, 15 builders, and one hard problem each month.\nHow it works\nOne challenge per month.\nEach session works through a single \"gate\", a real decision point that product and business leaders face when building with AI.\nCoffee's on the table, and the conversation is the point.",
     "v": 1
    },
+   "evt-gx6jnDCC506stlw": {
+    "expires": 1798186773,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Beyond Compliance: The Future of Finance, Data Governance & Well-being\nPartnering for a Stronger Business Ecosystem\nAn exclusive evening of insights, conversations and meaningful networking, hosted by The Startup Zone, in association with IDFC FIRST Bank.\nThe professional landscape for Chartered Accountants is evolving rapidly.\nArtificial Intelligence is transforming accounting and auditing practices, data protection regulations are creating new advisory opportunities, and the growing demands of professional life are making personal well-being more important than ever.\nBeyond Compliance brings together the CA fraternity for an evening of insightful discussions, expert perspectives and meaningful professional connections.\nAn evening of conversations, connections and refreshment\nVenue: Fortius Origin, IDFC FIRSTWINGS Startup Lounge, Koramangala, Bengaluru",
+    "v": 1
+   },
    "evt-hMFxPIMzgex30WE": {
     "expires": 1798148475,
     "ppi": false,
@@ -706,13 +713,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "Bruno Product Hackathon 2027\nThink.\nBuild.\nInnovate.\nJoin us for a one-day hackathon at Bruno's Bengaluru office, where builders come together to solve product challenges around Bruno and build working prototypes using AI.\nWhat's in it for you?\n🏆 ₹1,35,000 total prize pool\nAccess to AI-powered development tools\nShowcase your solution to a panel of judges\nNetwork with the Bruno team and fellow developers\nParticipation certificates, lunch and refreshments\nHow does it work?\nRound 1: Solve the given problem statement, build a prototype, and submit a demo video.\nRound 2: The top 10 finalists present their solutions, and three winners are selected.\n📍 Bruno Office, Bengaluru",
-    "v": 1
-   },
-   "evt-xdKd4ALSJMENSMT": {
-    "expires": 1798102859,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "As AI accelerates software development, the role of the engineer is evolving.\nUnderstanding business problems, navigating enterprise architecture, integrating AI into existing systems and taking ownership of production outcomes are becoming increasingly important.\nWho should attend?\nSoftware Engineers & Engineering Managers\nAI/ML Engineers & Data Engineers\nEnterprise & Solution Architects\nPlatform, Cloud & DevOps Engineers\nProduct Managers & Technology Leaders\nProfessionals exploring careers in Forward Deployed Engineering.",
     "v": 1
    }
   },
@@ -1306,7 +1306,7 @@
    "1857150": {
     "rounds": "Hardware Domain Initial Screening (online)",
     "screen": true,
-    "u": "2026-12-23T23:14:40+05:30",
+    "u": "2026-12-24T10:32:29+05:30",
     "version": 1
    },
    "1857225": {
@@ -1402,7 +1402,7 @@
    "1866684": {
     "rounds": "Online Qualifier Round (online) → Offline Grand Finals (in person)",
     "screen": true,
-    "u": "2026-12-22T14:43:19+05:30",
+    "u": "2026-12-24T10:44:19+05:30",
     "version": 1
    },
    "1866770": {
@@ -1535,6 +1535,12 @@
     "rounds": "",
     "screen": null,
     "u": "2026-12-22T20:56:19+05:30",
+    "version": 1
+   },
+   "1882198": {
+    "rounds": "Round 1: Online Preliminary (online) → Round 2 Offline 24 Hour Finale (in person)",
+    "screen": true,
+    "u": "2026-12-24T10:49:16+05:30",
     "version": 1
    },
    "1882204": {
@@ -2499,7 +2505,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T23:01:39.947699+00:00",
+   "missing_checked": "2026-12-24T05:31:30.019448+00:00",
    "org": "Cognizant",
    "perks": "",
    "ppi": false,
@@ -2592,7 +2598,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T23:01:39.947699+00:00",
+   "missing_checked": "2026-12-24T05:31:30.019448+00:00",
    "org": "LoveHack",
    "perks": "",
    "ppi": false,
@@ -8110,7 +8116,7 @@
    "food_drink": "both",
    "host": "Gowtham Abhimanyu",
    "kind": "",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "listing_ids": [
     "luma:evt-gx6jnDCC506stlw"
    ],
@@ -19066,7 +19072,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T23:01:39.947699+00:00",
+   "missing_checked": "2026-12-24T05:31:30.019448+00:00",
    "org": "Netaji Subhas University of Technology (NSUT), Delhi",
    "perks": "",
    "ppi": false,
@@ -19114,7 +19120,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T23:01:39.947699+00:00",
+   "missing_checked": "2026-12-24T05:31:30.019448+00:00",
    "org": "Pravin Patil College of engineering and Technology Mira Bhayandar",
    "perks": "",
    "ppi": false,
@@ -22081,8 +22087,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-24T05:01:45+00:00",
-  "last_usable": "2026-12-24T05:01:45+00:00",
+  "last_attempt": "2026-12-24T05:31:30+00:00",
+  "last_usable": "2026-12-24T05:31:30+00:00",
   "polls": [
    "2026-12-16T14:45:44+00:00",
    "2026-12-16T14:55:32+00:00",
@@ -22462,87 +22468,88 @@
    "2026-12-24T03:31:33+00:00",
    "2026-12-24T04:02:08+00:00",
    "2026-12-24T04:31:26+00:00",
-   "2026-12-24T05:01:45+00:00"
+   "2026-12-24T05:01:45+00:00",
+   "2026-12-24T05:31:30+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-24T05:01:45+00:00",
+    "last_usable": "2026-12-24T05:31:30+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-24T05:01:45+00:00",
+    "last_usable": "2026-12-24T05:31:30+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-24T05:01:45+00:00",
+    "last_usable": "2026-12-24T05:31:30+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-24T05:01:45+00:00",
+    "last_usable": "2026-12-24T05:31:30+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-24T05:01:45+00:00",
+    "last_usable": "2026-12-24T05:31:30+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-24T05:01:45+00:00",
+    "last_usable": "2026-12-24T05:31:30+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-24T05:01:45+00:00",
+    "last_usable": "2026-12-24T05:31:30+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 3,
-    "last_usable": "2026-12-24T05:01:45+00:00",
+    "last_usable": "2026-12-24T05:31:30+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-24T05:01:45+00:00",
+    "last_usable": "2026-12-24T05:31:30+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-24T05:01:45+00:00",
+    "last_usable": "2026-12-24T05:31:30+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-24T05:01:45+00:00",
+    "last_usable": "2026-12-24T05:31:30+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-24T05:01:45+00:00",
+    "last_usable": "2026-12-24T05:31:30+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-24T05:01:45+00:00",
+    "last_usable": "2026-12-24T05:31:30+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-24T05:01:45+00:00",
+    "last_usable": "2026-12-24T05:31:30+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-24T05:01:45+00:00",
+    "last_usable": "2026-12-24T05:31:30+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 267,
-    "last_usable": "2026-12-24T05:01:45+00:00",
+    "events": 268,
+    "last_usable": "2026-12-24T05:31:30+00:00",
     "outcome": "complete"
    }
   },
