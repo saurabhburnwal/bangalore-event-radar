@@ -352,7 +352,7 @@
     "v": 1
    },
    "evt-EqysmZCr74LGR7h": {
-    "expires": 1798081599,
+    "expires": 1798180566,
     "ppi": false,
     "prize_inr": 0,
     "text": "Curiosity Build: A LaserCube Build Jam\n📅 Thursday, 24 Dec 2026\n⏰ 3:30 PM – 5:30 PM\n📍 Param Innovation, 4, Yuvapatha, 31st Cross Road, 16th Main, 4th Block, Jayanagar, Bengaluru 560011\n🎟️ Free · Register: https://luma.com/zojyqlj3\nThere's a sealed box at Param Innovation.\nInside are dozens of curious questions, and nobody sees them until the day.\nAt Curiosity Build, we open the box together.\nYou pick any one question and spend the afternoon building an experience that answers it with a LaserCube, a laser projector you can program to draw light shows, animations and interactive visuals.\nYou won't know the brief until you arrive, and that's the point.",
@@ -1525,6 +1525,12 @@
     "u": "2026-12-23T23:40:11+05:30",
     "version": 1
    },
+   "1882169": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-23T21:18:30+05:30",
+    "version": 1
+   },
    "1882172": {
     "rounds": "",
     "screen": null,
@@ -1570,30 +1576,40 @@
   }
  },
  "digest_delivery": {
-  "day": "2026-12-23",
+  "day": "2026-12-24",
   "keys": [
    "closing:devpost:32017",
    "closing:devpost:32093",
    "closing:devpost:32134",
+   "closing:devpost:32218",
+   "closing:devpost:32334",
+   "closing:devpost:32335",
+   "closing:devpost:32337",
+   "closing:devpost:32369",
+   "closing:devpost:32370",
+   "closing:devpost:32372",
+   "closing:devpost:32435",
    "closing:unstop:1786652",
    "closing:unstop:1794479",
    "closing:unstop:1811493",
    "closing:unstop:1821473",
    "closing:unstop:1821912",
    "closing:unstop:1827866",
-   "closing:unstop:1839918",
+   "closing:unstop:1837448",
    "closing:unstop:1845013",
    "closing:unstop:1845918",
+   "closing:unstop:1849206",
    "closing:unstop:1852831",
-   "closing:unstop:1854634",
-   "closing:unstop:1854919",
    "closing:unstop:1856112",
    "closing:unstop:1859127",
    "closing:unstop:1860307",
    "closing:unstop:1860594",
    "closing:unstop:1865177",
-   "closing:unstop:1866367",
-   "closing:unstop:1874325",
+   "closing:unstop:1867112",
+   "closing:unstop:1867330",
+   "closing:unstop:1868053",
+   "closing:unstop:1880853",
+   "closing:unstop:1881048",
    "office:luma:evt-TWoUw00js0bKEdb",
    "office:luma:evt-hMFxPIMzgex30WE",
    "office:meetup:316324557",
@@ -2143,7 +2159,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T20:39:46.731476+00:00",
+   "missing_checked": "2026-12-24T03:31:33.968852+00:00",
    "org": "Cloud9",
    "perks": "",
    "ppi": false,
@@ -2385,7 +2401,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T20:39:46.731476+00:00",
+   "missing_checked": "2026-12-24T03:31:33.968852+00:00",
    "org": "Binnovative",
    "perks": "",
    "ppi": false,
@@ -7611,7 +7627,7 @@
     "mode": "offline",
     "venue": "CMS Business School"
    },
-   "missing_checked": "2026-12-23T20:39:46.731476+00:00",
+   "missing_checked": "2026-12-24T03:31:33.968852+00:00",
    "queued": true,
    "reg_deadline": null,
    "source": "luma",
@@ -14103,7 +14119,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T20:39:46.731476+00:00",
+   "missing_checked": "2026-12-24T03:31:33.968852+00:00",
    "org": "AccioJob",
    "perks": "Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month. / Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month",
    "ppi": true,
@@ -18186,7 +18202,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-23T20:31:29.471338+00:00",
+   "missing_checked": "2026-12-24T03:31:33.968852+00:00",
    "org": "Baloon",
    "perks": "Internship Opportunity.",
    "ppi": false,
@@ -22018,8 +22034,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-24T03:01:38+00:00",
-  "last_usable": "2026-12-24T03:01:38+00:00",
+  "last_attempt": "2026-12-24T03:31:33+00:00",
+  "last_usable": "2026-12-24T03:31:33+00:00",
   "polls": [
    "2026-12-16T03:43:35+00:00",
    "2026-12-16T14:45:44+00:00",
@@ -22396,94 +22412,95 @@
    "2026-12-24T01:31:22+00:00",
    "2026-12-24T02:01:40+00:00",
    "2026-12-24T02:31:26+00:00",
-   "2026-12-24T03:01:38+00:00"
+   "2026-12-24T03:01:38+00:00",
+   "2026-12-24T03:31:33+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-24T03:01:38+00:00",
+    "last_usable": "2026-12-24T03:31:33+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-24T03:01:38+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-24T03:01:38+00:00",
+    "last_usable": "2026-12-24T03:31:33+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-24T03:01:38+00:00",
+    "last_usable": "2026-12-24T03:31:33+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-24T03:01:38+00:00",
+    "last_usable": "2026-12-24T03:31:33+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-24T03:01:38+00:00",
+    "last_usable": "2026-12-24T03:31:33+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-24T03:01:38+00:00",
+    "last_usable": "2026-12-24T03:31:33+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 3,
-    "last_usable": "2026-12-24T03:01:38+00:00",
+    "last_usable": "2026-12-24T03:31:33+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-24T03:01:38+00:00",
+    "last_usable": "2026-12-24T03:31:33+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-24T03:01:38+00:00",
+    "last_usable": "2026-12-24T03:31:33+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-24T03:01:38+00:00",
+    "last_usable": "2026-12-24T03:31:33+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-24T03:01:38+00:00",
+    "last_usable": "2026-12-24T03:31:33+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-24T03:01:38+00:00",
+    "last_usable": "2026-12-24T03:31:33+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-24T03:01:38+00:00",
+    "last_usable": "2026-12-24T03:31:33+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-24T03:01:38+00:00",
+    "last_usable": "2026-12-24T03:31:33+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 266,
-    "last_usable": "2026-12-24T03:01:38+00:00",
+    "events": 267,
+    "last_usable": "2026-12-24T03:31:33+00:00",
     "outcome": "complete"
    }
   },
   "started_at": "2026-11-25T12:52:05+00:00"
  },
  "initialized": true,
- "last_digest_day": "2026-12-23",
+ "last_digest_day": "2026-12-24",
  "past": {
   "devfolio:hackerzember": {
    "category": "Online events",
@@ -30199,244 +30216,7 @@
    "url": "https://unstop.com/hackathons/code-craft-anurag-university-1866404"
   }
  },
- "queue": [
-  {
-   "category": "Other events",
-   "id": "luma:evt-xdKd4ALSJMENSMT",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "The Changing DNA of Software Engineering!",
-   "url": "https://luma.com/arj5ata1",
-   "when": "2027-01-09T05:30:00+00:00",
-   "when_label": "Sat 9 Jan · 11:00 IST",
-   "where": "43 Workspace, Bengaluru"
-  },
-  {
-   "category": "Online events",
-   "id": "devpost:32340",
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2027-01-12T23:59:00+05:30",
-   "score": 10.0,
-   "source": "devpost",
-   "title": "NUS FinTech Summit 2027",
-   "url": "https://nus-fintech-summit-2027.devpost.com/",
-   "when": "2026-12-23T00:00:00+05:30",
-   "when_label": "Wed 23 Dec",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "meetup:317882548",
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "meetup",
-   "title": "RAG from Scratch: Build AI That Uses Your Knowledge",
-   "url": "https://www.meetup.com/ai-engineering-lab-bengaluru/events/317882548/",
-   "when": "2026-12-27T20:30:00+05:30",
-   "when_label": "Sun 27 Dec · 20:30 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Other events",
-   "id": "luma:evt-Yxg3UjdTOXaAFwE",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "AI Agents Workshop: Run 10 AI agents as a team",
-   "url": "https://luma.com/tpf2glez",
-   "when": "2027-01-09T05:00:00+00:00",
-   "when_label": "Sat 9 Jan · 10:30 IST",
-   "where": "Quad AI School of Technology and Business | Bengaluru"
-  },
-  {
-   "category": "Other events",
-   "id": "luma:evt-XlD3FjIiAGqvfCV",
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "score": 5.0,
-   "source": "luma",
-   "title": "Director's Cut 02: Watch Us Break AI, Live.",
-   "url": "https://luma.com/upeq1cj8",
-   "when": "2027-01-09T05:30:00+00:00",
-   "when_label": "Sat 9 Jan · 11:00 IST",
-   "where": "ShopOS, Bengaluru"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1875904",
-   "reasons": [
-    "hackathon",
-    "solo only"
-   ],
-   "reg_deadline": "2027-01-03T00:00:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "DV Python Debugging Test - Unit 5 Set A (Visualization Best Practices and Case Studies)",
-   "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-a-visualization-best-practices-and-case-studies-abes-engineering-college-1875904",
-   "when": "2027-01-03T00:00:00+05:30",
-   "when_label": "apply by Sun 3 Jan · 00:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1875971",
-   "reasons": [
-    "hackathon",
-    "solo only"
-   ],
-   "reg_deadline": "2027-01-03T00:00:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "DV Python Debugging Test - Unit 5 Set B (Visualization Best Practices and Case Studies)",
-   "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-b-visualization-best-practices-and-case-studies-abes-engineering-college-1875971",
-   "when": "2027-01-03T00:00:00+05:30",
-   "when_label": "apply by Sun 3 Jan · 00:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1877348",
-   "reasons": [
-    "hackathon",
-    "solo only"
-   ],
-   "reg_deadline": "2027-01-04T00:00:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "DV Python Debugging Test - Unit 4 Set 1 (Interactive Visualization)",
-   "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-1-interactive-visualization-abes-engineering-college-1877348",
-   "when": "2027-01-04T00:00:00+05:30",
-   "when_label": "apply by Mon 4 Jan · 00:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1877356",
-   "reasons": [
-    "hackathon",
-    "solo only"
-   ],
-   "reg_deadline": "2027-01-04T00:00:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "DV Python Debugging Test - Unit 4 Set 2 (Interactive Visualization)",
-   "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-2-interactive-visualization-abes-engineering-college-1877356",
-   "when": "2027-01-04T00:00:00+05:30",
-   "when_label": "apply by Mon 4 Jan · 00:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1883952",
-   "reasons": [
-    "hackathon",
-    "team 1–4"
-   ],
-   "reg_deadline": "2027-01-21T00:00:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "LNMHacks 9.0: CTF 4.O",
-   "url": "https://unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952",
-   "when": "2027-01-21T00:00:00+05:30",
-   "when_label": "apply by Thu 21 Jan · 00:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1883172",
-   "reasons": [
-    "hackathon",
-    "solo only"
-   ],
-   "reg_deadline": "2026-12-30T00:01:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "DV Python Debugging Test",
-   "url": "https://unstop.com/hackathons/dv-python-debugging-test-abes-engineering-college-1883172",
-   "when": "2026-12-30T09:35:00+05:30",
-   "when_label": "apply by Wed 30 Dec · 00:01 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1883713",
-   "reasons": [
-    "hackathon",
-    "team 1–3"
-   ],
-   "reg_deadline": "2027-01-02T23:59:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "DataQuest 2027",
-   "url": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713",
-   "when": "2027-01-24T23:59:00+05:30",
-   "when_label": "apply by Sat 2 Jan · 23:59 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1814354",
-   "reasons": [
-    "hackathon",
-    "team 1–2"
-   ],
-   "reg_deadline": "2027-01-02T23:59:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "India AI Fest 2027 | AI Hackathon",
-   "url": "https://unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and-mobile-association-of-india-1814354",
-   "when": "2027-02-18T23:59:00+05:30",
-   "when_label": "apply by Sat 2 Jan · 23:59 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Online events",
-   "id": "unstop:1883068",
-   "reasons": [
-    "hackathon",
-    "team 1–2"
-   ],
-   "reg_deadline": "2027-01-06T00:00:00+05:30",
-   "score": 10.0,
-   "source": "unstop",
-   "title": "INVERTIX'27",
-   "url": "https://unstop.com/hackathons/invertix27-jeppiaar-engineering-college-jec-chennai-1883068",
-   "when": "2027-01-06T00:00:00+05:30",
-   "when_label": "apply by Wed 6 Jan · 00:00 IST",
-   "where": "Online"
-  },
-  {
-   "category": "Hackathons",
-   "id": "luma:evt-wJPTZ2GOkqb1eez",
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "score": 10.0,
-   "source": "luma",
-   "title": "Bruno Product Hackathon - 2027",
-   "url": "https://luma.com/6wjswjqu",
-   "when": "2027-01-09T04:30:00+00:00",
-   "when_label": "Sat 9 Jan · 10:00 IST",
-   "where": "Bruno office, Bengaluru"
-  }
- ],
+ "queue": [],
  "reminders": {},
  "sources": {
   "devevents": {
@@ -30444,7 +30224,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
