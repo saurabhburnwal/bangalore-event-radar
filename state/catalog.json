@@ -19345,50 +19345,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-01-03T23:59:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-22",
-   "food_drink": "",
-   "host": "Product Space",
-   "id": "unstop:1881048",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Product Space",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 135000,
-   "reasons": [
-    "₹1,35,000 prize pool",
-    "team 1–2"
-   ],
-   "reg_deadline": "2026-12-27T00:01:00+05:30",
-   "rounds": "Submission Checklist: To complete your submission, provide: Final analysis report or presentation. Participants must disclose the use of AI tools in their analysis or submission.",
-   "score": 116.8,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "This is a build-and-analysis-focused data analytics hackathon designed for students, aspiring analysts, data professionals, and problem-solvers who want to turn raw data into meaningful insights and actionable recommendations. On 2nd January, the problem set and hackathon will…",
-   "team_max": 2,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "Winter Data analytics Hackathon",
-   "topics": [
-    "Data & Analytics"
-   ],
-   "url": "https://unstop.com/hackathons/winter-data-analytics-hackathon-product-space-1881048",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2027-01-03T18:00:00+05:30",
    "fee": "",
    "filling": false,
@@ -19604,6 +19560,50 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/ai-product-buildathon-product-space-1867352",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-03T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-22",
+   "food_drink": "",
+   "host": "Product Space",
+   "id": "unstop:1881048",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Product Space",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 135000,
+   "reasons": [
+    "₹1,35,000 prize pool",
+    "team 1–2"
+   ],
+   "reg_deadline": "2026-12-27T12:01:00+05:30",
+   "rounds": "Submission Checklist: To complete your submission, provide: Final analysis report or presentation. Participants must disclose the use of AI tools in their analysis or submission.",
+   "score": 116.8,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "This is a build-and-analysis-focused data analytics hackathon designed for students, aspiring analysts, data professionals, and problem-solvers who want to turn raw data into meaningful insights and actionable recommendations. On 2nd January, the problem set and hackathon will…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "Winter Data analytics Hackathon",
+   "topics": [
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/winter-data-analytics-hackathon-product-space-1881048",
    "venue": "",
    "where": "Online"
   },
@@ -21304,7 +21304,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-01-08T10:52:00+05:30",
+   "end": "2027-01-25T10:53:00+05:30",
    "fee": "",
    "filling": false,
    "first_seen": "2026-12-24",
@@ -21323,7 +21323,7 @@
     "team 1–5"
    ],
    "reg_deadline": "2027-01-02T00:00:00+05:30",
-   "rounds": "Competition Format and Rounds: The competition will be conducted in two evaluation rounds. Registration and Project Submission: Dates: 17 December 2026 – 10 January 2027 Participants must: Register individually or as a team. Round 1 – Initial Evaluation: Dates: 5 January – 20 January 2027 All registered project submissions will undergo an initial evaluation. Shortlisted teams",
+   "rounds": "Competition Format and Rounds The competition will be conducted in two evaluation rounds. Registration and Project Submission Dates: 17 December 2026 – 10 January 2027 Participants must: Register individually or as a team. Round 1 – Initial Evaluation Dates: 5 January – 20 January 2027 All registered project submissions will undergo an initial evaluation. Shortlisted teams will qualify for the final evaluation round. Round 2 – Final Evaluation Dates: 21 January – 25 January 2027 Shortlisted team",
    "score": 117.7,
    "sold_out": false,
    "source": "unstop",
@@ -23556,20 +23556,20 @@
   },
   {
    "archived": false,
-   "area": "BTM Layout",
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
-   "end": null,
+   "end": "2027-01-09T13:30:00+00:00",
    "fee": "",
    "filling": false,
    "first_seen": "2026-12-11",
    "food_drink": "food",
-   "host": "GeekyAnts Events Meetup Group",
+   "host": "Prem Goswami",
    "id": "meetup:317574640",
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "",
+   "org": "Prem Goswami",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -23580,12 +23580,13 @@
    "rounds": "",
    "score": 5.0,
    "sold_out": false,
-   "source": "meetup",
+   "source": "luma",
    "sources": [
+    "luma",
     "meetup"
    ],
-   "start": "2027-01-09T14:00:00+05:30",
-   "summary": "AI is changing the way we write code, build applications, and solve problems. But how much can AI really do? Join us at **GeekyAnts, Bengaluru**, for an exciting community meetup bringing together developers, AI enthusiasts, engineers, and tech innovators. We will send…",
+   "start": "2027-01-09T08:30:00+00:00",
+   "summary": "AI is changing the way we write code, build applications, and solve problems. But how much can AI really do? Join us at **GeekyAnts, Bengaluru**, for an exciting community meetup bringing together developers, AI enthusiasts, engineers, and tech innovators. ***Registration is…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -23593,8 +23594,8 @@
    "topics": [
     "AI & Agents"
    ],
-   "url": "https://www.meetup.com/geekyants-events-meetup-group/events/317574640/",
-   "venue": "GeekyAnts, Bannerghatta Main Road, BTM Layout, 2nd Stage, 2nd Main Road, No 18, First Floor, Industrial Area, BTM Layout 2nd Stage, BTM Lay",
+   "url": "https://luma.com/sils2k2w",
+   "venue": "GeekyAnts",
    "where": "GeekyAnts, Bengaluru"
   },
   {
@@ -26994,7 +26995,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-24T09:31:38+00:00",
+ "last_usable": "2026-12-24T10:01:45+00:00",
  "stats": {
   "active_events": 279,
   "avg_prize_inr": 409137,
