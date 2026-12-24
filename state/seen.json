@@ -492,7 +492,7 @@
     "v": 1
    },
    "evt-bZGBJDvc4APX0m0": {
-    "expires": 1798144406,
+    "expires": 1798247026,
     "ppi": false,
     "prize_inr": 0,
     "text": "This is a community-organised event, not an official OpenAI event.\nOne Last Ship 🚢\nBring a side project.\nShip one small change with Codex.\nFind someone who’ll try it.\nMaybe you built a tool only your friends use.\nMaybe you closed your laptop in July and still think about that one bug.\nBring it to our last Bengaluru Codex meetup of the year 🎄\nYou can also pair up, try a sample project or be the first person to test someone else’s idea.\nSunday, 27 December · Bengaluru\nAll times are in IST.\nPlease have lunch before you arrive.\n1:00 pm · Check-in and networking\n2:00 pm · Demos\nAstra 6.3, Skydive and more!\n5:00 pm · Snacks & networking",
@@ -5225,7 +5225,7 @@
     "mode": "offline",
     "venue": "Srirampuram"
    },
-   "missing_checked": "2026-12-24T14:32:00.888119+00:00",
+   "missing_checked": "2026-12-24T21:01:55.975659+00:00",
    "org": "Airwallex, Shivam Desai, Rahul Kumar",
    "perks": "",
    "ppi": false,
@@ -5830,7 +5830,7 @@
     "mode": "offline",
     "venue": "Sector 6"
    },
-   "missing_checked": "2026-12-24T14:32:00.888119+00:00",
+   "missing_checked": "2026-12-24T21:01:55.975659+00:00",
    "org": "Bitcoincierge, Firefish, Bitshala Bitspace, Bitcoincierge",
    "perks": "",
    "ppi": false,
@@ -14055,7 +14055,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T14:32:00.888119+00:00",
+   "missing_checked": "2026-12-24T21:01:55.975659+00:00",
    "org": "BuildX",
    "perks": "Paid Internship opportunities | Incubation Opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -16451,7 +16451,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T14:32:00.888119+00:00",
+   "missing_checked": "2026-12-24T21:01:55.975659+00:00",
    "org": "Pune Institute Of Computer Technology (PICT) Pune",
    "perks": "total prize pool",
    "ppi": false,
@@ -19829,7 +19829,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T14:32:00.888119+00:00",
+   "missing_checked": "2026-12-24T21:01:55.975659+00:00",
    "org": "Dr.Virendra Swarup Institute of Computer Studies",
    "perks": "",
    "ppi": false,
@@ -22575,8 +22575,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-24T20:31:26+00:00",
-  "last_usable": "2026-12-24T20:31:26+00:00",
+  "last_attempt": "2026-12-24T21:01:55+00:00",
+  "last_usable": "2026-12-24T21:01:55+00:00",
   "polls": [
    "2026-12-16T22:35:20+00:00",
    "2026-12-17T02:50:21+00:00",
@@ -22987,87 +22987,88 @@
    "2026-12-24T19:01:52+00:00",
    "2026-12-24T19:31:30+00:00",
    "2026-12-24T20:01:37+00:00",
-   "2026-12-24T20:31:26+00:00"
+   "2026-12-24T20:31:26+00:00",
+   "2026-12-24T21:01:55+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-24T20:31:26+00:00",
+    "last_usable": "2026-12-24T21:01:55+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-24T20:31:26+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-24T20:31:26+00:00",
+    "last_usable": "2026-12-24T21:01:55+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-24T20:31:26+00:00",
+    "last_usable": "2026-12-24T21:01:55+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-24T20:31:26+00:00",
+    "last_usable": "2026-12-24T21:01:55+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-24T20:31:26+00:00",
+    "last_usable": "2026-12-24T21:01:55+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-24T20:31:26+00:00",
+    "last_usable": "2026-12-24T21:01:55+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-24T20:31:26+00:00",
+    "last_usable": "2026-12-24T21:01:55+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-24T20:31:26+00:00",
+    "last_usable": "2026-12-24T21:01:55+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-24T20:31:26+00:00",
+    "last_usable": "2026-12-24T21:01:55+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 62,
-    "last_usable": "2026-12-24T20:31:26+00:00",
+    "last_usable": "2026-12-24T21:01:55+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-24T20:31:26+00:00",
+    "last_usable": "2026-12-24T21:01:55+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-24T20:31:26+00:00",
+    "last_usable": "2026-12-24T21:01:55+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-24T20:31:26+00:00",
+    "last_usable": "2026-12-24T21:01:55+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-24T20:31:26+00:00",
+    "last_usable": "2026-12-24T21:01:55+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 282,
-    "last_usable": "2026-12-24T20:31:26+00:00",
+    "last_usable": "2026-12-24T21:01:55+00:00",
     "outcome": "complete"
    }
   },
@@ -31027,7 +31028,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
