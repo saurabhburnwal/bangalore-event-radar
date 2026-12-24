@@ -5,7 +5,7 @@
    "coderave-2": {
     "city": "",
     "desc": "CODE • COLLABORATE • INNOVATE - The SLIET Annual Hackathon. # CODERAVE 2.0 ## National-Level Hybrid Hackathon **Organized by Internwell SLIET Club** **Venue:** Sant Longowal Institute of Engineering and Technology (SLIET), Longowal, Punjab **Mode:** Hybrid — Online (All India) + Offline (SLIET Campus) ### About the Hackathon Coderave 2.0 is a national-level hybrid hackathon designed to bring together innovative minds, passionate developers, designers, and problem-solvers to transform ideas into impactful technology solutions. Organized by Internwell SLIET Club, this edition offers students an opportunity to demonstrate their creativity, technical expertise, teamwork, and problem-solving abilities through a competitive, time-bound development experience. The hackathon welcomes teams from colleges and universities across India through its online participation track, while SLIET students can participate in the offline campus track. Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. Whether you are interested in web development, app de",
-    "expires": 1798131697,
+    "expires": 1798153301,
     "location": "",
     "prize_inr": 0,
     "rounds": "Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. - A maximum of 20 teams(not confirm) will be shortlisted nationally for the online track. - Shortlisted teams will pitch their PPT to the judges through an online meeting platform or offline. - Shortlisted teams will present their PPT in person on campus on 13 February. - Teams will develop and ",
@@ -16,7 +16,7 @@
    "convergence2027": {
     "city": "Kalyani",
     "desc": "More than a hackathon. Titan-level mission. # **Welcome to Convergence 1.0** More than a hackathon. A Titan-level mission. Convergence 1.0 is the flagship 36-hour in-person hackathon organized by the **Coding Club JISCE** at **JIS College of Engineering, Kalyani**. Inspired by the bold, high-energy world of the Teen Titans, Convergence 1.0 brings together builders, designers, hackers, and creators under one roof to collaborate, ideate, and ship production-ready solutions. Assemble your squad, push your limits through the night, and turn wild ideas into real products. 36 hours on the clock. Mentors in your corner. The Tower awaits your arrival. --- ## Mission Intel * Event Dates: February 5th – 6th, 2027 * Duration: 36 Hours of Non-Stop Hacking * Mode: In-Person * Venue: JIS College of Engineering, Kalyani, West Bengal * Cost: Free for all accepted participants (meals, workspace, midnight fuel, and swag included) --- ## What Awaits You * The Arena: 36 continuous hours of building alongside the sharpest minds from campuses across the region. * Veteran Mentorship: Round-the-clock guidance from seasoned engineers, founders, and industry leaders to unblock, review, and elevate your buil",
-    "expires": 1798131694,
+    "expires": 1798153298,
     "location": "JIS College of Engineering, Barrackpore - Kalyani Expressway, Block A5, Block A, Kalyani, West Bengal, India",
     "prize_inr": 0,
     "rounds": "Veteran Mentorship: Round-the-clock guidance from seasoned engineers, founders, and industry leaders to unblock, review, and elevate your build.",
@@ -146,10 +146,10 @@
     "v": 2
    },
    "hacktonix-27": {
-    "city": "Rajpur Sonarpur",
+    "city": "Kolkata",
     "desc": "**Hacktonix** is a 24-hour live hackathon organised by Team XplOriCa at **Phoenix**, the annual techno-management fest of Future Institute of Engineering and Management. From brainstorming and coding to intense testing and pitching, Hacktonix is where creativity meets execution, all in a race against time. With mentorship from industry experts, exciting goodies, and a highly collaborative environment, it’s more of an adventure than just a competition. So techies, are you ready to take on the challenge at Hacktonix?",
-    "expires": 1798131695,
-    "location": "Future Institute of Engineering and Management, Sonarpur Station Road, Mission Pally, Narendrapur, Rajpur Sonarpur, West Bengal, India",
+    "expires": 1798153299,
+    "location": "Kolkata, West Bengal, India",
     "prize_inr": 0,
     "rounds": "",
     "team_max": 4,
@@ -1139,6 +1139,12 @@
     "rounds": "Idea & PPT Submission (online) → Presentation Round (Online ) (online) → Finale Round (in person)",
     "screen": true,
     "u": "2026-12-05T14:42:39+05:30",
+    "version": 1
+   },
+   "1841591": {
+    "rounds": "Submission Round – Open Innovation (online) → Offline Round (in person)",
+    "screen": true,
+    "u": "2026-12-24T22:21:25+05:30",
     "version": 1
    },
    "1842005": {
@@ -2396,7 +2402,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T11:01:46.591472+00:00",
+   "missing_checked": "2026-12-24T17:01:50.316749+00:00",
    "org": "Teens in AI",
    "perks": "",
    "ppi": false,
@@ -2803,7 +2809,7 @@
   "devpost:32134": {
    "alerted": false,
    "category": "Online events",
-   "end": "2026-12-24T23:59:00+05:30",
+   "end": "2026-12-25T23:59:00+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -2829,7 +2835,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-24T23:59:00+05:30",
+   "reg_deadline": "2026-12-25T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -2863,7 +2869,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T11:01:46.591472+00:00",
+   "missing_checked": "2026-12-24T17:01:50.316749+00:00",
    "org": "VidOpt LLC",
    "perks": "",
    "ppi": false,
@@ -7513,7 +7519,7 @@
     "mode": "offline",
     "venue": "BHIVE Platinum Concorde Whitefield Campus"
    },
-   "missing_checked": "2026-12-24T11:01:46.591472+00:00",
+   "missing_checked": "2026-12-24T17:01:50.316749+00:00",
    "org": "BHIVE STARTUP LABS, Ravindra M.K, Vijetha Shastry",
    "perks": "",
    "ppi": false,
@@ -16122,7 +16128,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T10:31:37.295375+00:00",
+   "missing_checked": "2026-12-24T17:01:50.316749+00:00",
    "org": "Anna University (AU), Chennai",
    "perks": "",
    "ppi": false,
@@ -16853,7 +16859,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T10:31:37.295375+00:00",
+   "missing_checked": "2026-12-24T17:01:50.316749+00:00",
    "org": "ScaleFox Media Private Limited",
    "perks": "",
    "ppi": false,
@@ -22239,8 +22245,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-24T16:31:23+00:00",
-  "last_usable": "2026-12-24T16:31:23+00:00",
+  "last_attempt": "2026-12-24T17:01:50+00:00",
+  "last_usable": "2026-12-24T17:01:50+00:00",
   "polls": [
    "2026-12-16T22:35:20+00:00",
    "2026-12-17T02:50:21+00:00",
@@ -22642,87 +22648,88 @@
    "2026-12-24T15:01:41+00:00",
    "2026-12-24T15:31:55+00:00",
    "2026-12-24T16:01:43+00:00",
-   "2026-12-24T16:31:23+00:00"
+   "2026-12-24T16:31:23+00:00",
+   "2026-12-24T17:01:50+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-24T16:31:23+00:00",
+    "last_usable": "2026-12-24T17:01:50+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-24T16:31:23+00:00",
+    "last_usable": "2026-12-24T17:01:50+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-24T16:31:23+00:00",
+    "last_usable": "2026-12-24T17:01:50+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-24T16:31:23+00:00",
+    "last_usable": "2026-12-24T17:01:50+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-24T16:31:23+00:00",
+    "last_usable": "2026-12-24T17:01:50+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-24T16:31:23+00:00",
+    "last_usable": "2026-12-24T17:01:50+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-24T16:31:23+00:00",
+    "last_usable": "2026-12-24T17:01:50+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-24T16:31:23+00:00",
+    "last_usable": "2026-12-24T17:01:50+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-24T16:31:23+00:00",
+    "last_usable": "2026-12-24T17:01:50+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-24T16:31:23+00:00",
+    "last_usable": "2026-12-24T17:01:50+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-24T16:31:23+00:00",
+    "last_usable": "2026-12-24T17:01:50+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-24T16:31:23+00:00",
+    "last_usable": "2026-12-24T17:01:50+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-24T16:31:23+00:00",
+    "last_usable": "2026-12-24T17:01:50+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-24T16:31:23+00:00",
+    "last_usable": "2026-12-24T17:01:50+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-24T16:31:23+00:00",
+    "last_usable": "2026-12-24T17:01:50+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 276,
-    "last_usable": "2026-12-24T16:31:23+00:00",
+    "events": 277,
+    "last_usable": "2026-12-24T17:01:50+00:00",
     "outcome": "complete"
    }
   },
