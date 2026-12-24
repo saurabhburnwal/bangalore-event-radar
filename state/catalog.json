@@ -22570,13 +22570,12 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
+    "tech event in Bangalore"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
+   "score": 5.0,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -23160,6 +23159,53 @@
    "url": "https://luma.com/fwxra365",
    "venue": "1st Block Koramangala",
    "where": "1st Block Koramangala, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-24",
+   "food_drink": "",
+   "host": "Microsoft 365, Power Platform & Cloud Security UG- India",
+   "id": "meetup:317678162",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event",
+    "swag"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2027-01-09T09:30:00+05:30",
+   "summary": "We are excited to announce the **India Cloud Security Summit 2027 (#ICSS2027)**! Join us for a full day of technical learning, knowledge sharing, and community engagement with Microsoft MVPs, industry experts, cybersecurity professionals, and technology leaders from across the…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "India Cloud Security Summit 2027",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
+    "Cybersecurity",
+    "Data & Analytics"
+   ],
+   "url": "https://www.meetup.com/microsoft-365ug/events/317678162/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -26620,7 +26666,7 @@
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
-   "title": "MatruCare AI: 36-Hour National-Level Online Hackathon 2027",
+   "title": "CUREX 2k27: 36-Hour National-Level Online Hackathon 2027",
    "topics": [
     "AI & Agents",
     "Robotics & IoT",
@@ -26995,14 +27041,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-24T11:31:38+00:00",
+ "last_usable": "2026-12-24T12:01:47+00:00",
  "stats": {
   "active_events": 277,
   "avg_prize_inr": 413061,
   "hackathons": 206,
   "office_visits": 4,
   "organizers": 192,
-  "total_events": 615,
+  "total_events": 616,
   "total_prize_inr": 42545323
  },
  "usd_inr": 88,

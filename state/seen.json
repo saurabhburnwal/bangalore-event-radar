@@ -351,13 +351,6 @@
     "text": "The Robotics Colloquium:\nRead.\nResearch.\nDiscuss.\nInnovate.\nJoin us for a weekly hybrid research exchange on Robotics, Physical AI and Embodied Intelligence.\nEach session picks one influential paper, has a presenter break it down, and then opens up for discussion with researchers, students and industry professionals.\nPresenter: Sairaj Khope\nThis week's paper: WRAP Fixtureless Wrench-aware Multi-Robot Assembly Planning\nHere is the paper reference: https://arxiv.org/pdf/2609.29407\nWhat to expect (90 mins):\nPaper context and technical walkthrough\nOpen Q&A and interactive discussion\nAcademic and industry perspectives on real-world applications\nFor Offline Visitor: Once registration is approved, the venue location will be visible.",
     "v": 1
    },
-   "evt-EqysmZCr74LGR7h": {
-    "expires": 1798180566,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Curiosity Build: A LaserCube Build Jam\n📅 Thursday, 24 Dec 2026\n⏰ 3:30 PM – 5:30 PM\n📍 Param Innovation, 4, Yuvapatha, 31st Cross Road, 16th Main, 4th Block, Jayanagar, Bengaluru 560011\n🎟️ Free · Register: https://luma.com/zojyqlj3\nThere's a sealed box at Param Innovation.\nInside are dozens of curious questions, and nobody sees them until the day.\nAt Curiosity Build, we open the box together.\nYou pick any one question and spend the afternoon building an experience that answers it with a LaserCube, a laser projector you can program to draw light shows, animations and interactive visuals.\nYou won't know the brief until you arrive, and that's the point.",
-    "v": 1
-   },
    "evt-F0vJH9Vsp5qXM9e": {
     "expires": 1798114638,
     "ppi": false,
@@ -520,7 +513,7 @@
     "v": 1
    },
    "evt-dtbLWxDsfLmhgCd": {
-    "expires": 1798112008,
+    "expires": 1798218224,
     "ppi": false,
     "prize_inr": 0,
     "text": "Six seats.\nOne table.\nNo agenda.\nAn evening of strategy, bluffing and good conversation for a small group of leaders from India's tech ecosystem.\nHosted by Aditya Agarwal, aka 'Game master Gogo' and Vitthal Dhingra, \"Rookie-in-Residence\".\nThe evening:\n6.30 | Drinks and introductions\n7:00 | A quick warm-up game (rules take 2 minutes)\n8:15 | Dinner\n9:00 | The main game: Azul, Splendor\n10:00 | Open conversation\nGood to know:\nNo board game experience needed.\nAditya will walk everyone through the rules.\nNo pitches, no panels, no name tags.\nJust six interesting people around a table.\nSeats are limited, so please register only if you can make it.\nDinner and drinks are on us.",
@@ -706,6 +699,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "NewSpace India (NSI) supported by Spaceport SARABHAI in collaboration with Genex Space is hosting the NewSpace Entrepreneurship Meetup in Bengaluru bringing together aspiring entrepreneurs, startup founders and experts from the Indian space industry.\nJoin us for an evening of expert insights, industry perspectives and networ king to explore emerging business opportunities and understand how to build and grow a venture in the space sector.\nGet an exclusive experience of Genex Space’s Space Experience Centre and explore the fascinating world of space through immersive, hands-on exhibits!\nAgenda:\n6:00 – 7:00 PM: In-formal networking & High Tea",
+    "v": 1
+   },
+   "evt-vvBtjDp5msg2or7": {
+    "expires": 1798216300,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Founders & Investors Xplore (FIX) by CEDAT, In partnership with Bengaluru Bioinnovation Center\nFIX is an exclusive event that brings together founders, investors, mentors, experts, enablers, operators, professionals & freelancers\nFIX also features a live startup pitch session, where selected founders will get the chance to present their startups directly to investors and enablers of the startup ecosystem\nFounders will get live feedback, valuable connections and potential funding opportunities for their startup.\nAlong with that, they can explore the startup ecosystems and communities through CEDAT for their startup journey",
     "v": 1
    },
    "evt-wJPTZ2GOkqb1eez": {
@@ -2661,7 +2661,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T06:01:45.833409+00:00",
+   "missing_checked": "2026-12-24T12:01:47.680375+00:00",
    "org": "Syntax Hacks Team",
    "perks": "",
    "ppi": false,
@@ -5503,13 +5503,12 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
+    "tech event in Bangalore"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
+   "score": 5.0,
+   "sold_out": false,
    "source": "luma",
    "start": "2027-01-07T12:30:00+00:00",
    "summary": "Hey fellow researchers! A few of us working on AI research are catching up in Bangalore on Jan 7 at the Sherlock.sh office in HSR. Whether you're training models, implementing papers, experimenting with post-training, RL, world models, or exploring something entirely new, we'd…",
@@ -9283,7 +9282,7 @@
    "food_drink": "",
    "host": "Founders & Investors Xplore (FIX)",
    "kind": "",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-24",
    "listing_ids": [
     "luma:evt-vvBtjDp5msg2or7"
    ],
@@ -9292,7 +9291,6 @@
     "mode": "offline",
     "venue": "Kaarya Shared Workspaces"
    },
-   "missing_checked": "2026-12-24T09:01:55.076027+00:00",
    "org": "Founders & Investors Xplore (FIX), Akash Akku",
    "perks": "",
    "ppi": false,
@@ -10506,7 +10504,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T06:01:45.833409+00:00",
+   "missing_checked": "2026-12-24T12:01:47.680375+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -10532,6 +10530,54 @@
     "Data & Analytics"
    ],
    "url": "https://www.meetup.com/maharashtra-data-analytics-group-meetup-group/events/317670503/"
+  },
+  "meetup:317678162": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-24",
+   "food_drink": "",
+   "host": "Microsoft 365, Power Platform & Cloud Security UG- India",
+   "kind": "",
+   "last_seen": "2026-12-24",
+   "listing_ids": [
+    "meetup:317678162"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event",
+    "swag"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2027-01-09T09:30:00+05:30",
+   "summary": "We are excited to announce the **India Cloud Security Summit 2027 (#ICSS2027)**! Join us for a full day of technical learning, knowledge sharing, and community engagement with Microsoft MVPs, industry experts, cybersecurity professionals, and technology leaders from across the…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "India Cloud Security Summit 2027",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
+    "Cybersecurity",
+    "Data & Analytics"
+   ],
+   "url": "https://www.meetup.com/microsoft-365ug/events/317678162/"
   },
   "meetup:317685126": {
    "alerted": false,
@@ -12199,7 +12245,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T06:01:45.833409+00:00",
+   "missing_checked": "2026-12-24T12:01:47.680375+00:00",
    "queued": true,
    "reg_deadline": "2026-12-01T00:01:00+05:30",
    "source": "unstop",
@@ -12257,7 +12303,7 @@
     "mode": "hybrid",
     "venue": "Parul University"
    },
-   "missing_checked": "2026-12-24T06:01:45.833409+00:00",
+   "missing_checked": "2026-12-24T12:01:47.680375+00:00",
    "org": "Parul University (PU), Vadodara",
    "perks": "Trophy + Certificate of Appreciation",
    "ppi": false,
@@ -12515,7 +12561,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T06:01:45.833409+00:00",
+   "missing_checked": "2026-12-24T12:01:47.680375+00:00",
    "org": "College of Engineering (CEG), Guindy, Anna University",
    "perks": "Rs.3000 per track",
    "ppi": false,
@@ -21599,7 +21645,7 @@
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
-   "title": "MatruCare AI: 36-Hour National-Level Online Hackathon 2027",
+   "title": "CUREX 2k27: 36-Hour National-Level Online Hackathon 2027",
    "topics": [
     "AI & Agents",
     "Robotics & IoT",
@@ -21790,6 +21836,7 @@
   "css battle|2027-03-01": "unstop:1802090",
   "ctf capture flag|2027-01-06": "unstop:1782683",
   "curator software 1|2027-01-03": "luma:evt-mPyqnCI2217ETqu",
+  "curex 2k27 36 hour national level online hackathon 2027|2027-02-25": "unstop:1886805",
   "curiosity build lasercube build jam|2026-12-24": "meetup:317873312",
   "cyber chaupal 4th edition|2026-12-18": "luma:evt-7LwqRejlgYjumBz",
   "cyber cypher 6 0|2027-02-28": "unstop:1860418",
@@ -21924,6 +21971,7 @@
   "india ai fest 2027 ai hackathon|2027-02-18": "unstop:1814354",
   "india ai fest 2027 ai hackathon|2027-03-31": "unstop:1814354",
   "india ai open 2026 free ai talent contest students engineers|2026-12-26": "unstop:1820502",
+  "india cloud security summit 2027|2027-01-09": "meetup:317678162",
   "india got spot 1 0|2027-02-15": "unstop:1771992",
   "india got spot 1 0|2027-02-20": "unstop:1771992",
   "india got spot 1 0|2027-02-26": "unstop:1771992",
@@ -22165,8 +22213,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-24T11:31:38+00:00",
-  "last_usable": "2026-12-24T11:31:38+00:00",
+  "last_attempt": "2026-12-24T12:01:47+00:00",
+  "last_usable": "2026-12-24T12:01:47+00:00",
   "polls": [
    "2026-12-16T14:45:44+00:00",
    "2026-12-16T14:55:32+00:00",
@@ -22560,87 +22608,88 @@
    "2026-12-24T10:17:24+00:00",
    "2026-12-24T10:31:37+00:00",
    "2026-12-24T11:01:46+00:00",
-   "2026-12-24T11:31:38+00:00"
+   "2026-12-24T11:31:38+00:00",
+   "2026-12-24T12:01:47+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-24T11:31:38+00:00",
+    "last_usable": "2026-12-24T12:01:47+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-24T11:31:38+00:00",
+    "last_usable": "2026-12-24T12:01:47+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-24T11:31:38+00:00",
+    "last_usable": "2026-12-24T12:01:47+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-24T11:31:38+00:00",
+    "last_usable": "2026-12-24T12:01:47+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-24T11:31:38+00:00",
+    "last_usable": "2026-12-24T12:01:47+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-24T11:31:38+00:00",
+    "last_usable": "2026-12-24T12:01:47+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-24T11:31:38+00:00",
+    "last_usable": "2026-12-24T12:01:47+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-24T11:31:38+00:00",
+    "last_usable": "2026-12-24T12:01:47+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-24T11:31:38+00:00",
+    "last_usable": "2026-12-24T12:01:47+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-24T11:31:38+00:00",
+    "last_usable": "2026-12-24T12:01:47+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-24T11:31:38+00:00",
+    "last_usable": "2026-12-24T12:01:47+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-24T11:31:38+00:00",
+    "last_usable": "2026-12-24T12:01:47+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-24T11:31:38+00:00",
+    "last_usable": "2026-12-24T12:01:47+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-24T11:31:38+00:00",
+    "last_usable": "2026-12-24T12:01:47+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-24T11:31:38+00:00",
+    "last_usable": "2026-12-24T12:01:47+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 269,
-    "last_usable": "2026-12-24T11:31:38+00:00",
+    "last_usable": "2026-12-24T12:01:47+00:00",
     "outcome": "complete"
    }
   },
@@ -30417,6 +30466,22 @@
    "when": "2027-01-23T09:00:00+05:30",
    "when_label": "Sat 23 Jan · 09:00 IST",
    "where": "Prestige Ferns Galaxy, Bengaluru"
+  },
+  {
+   "category": "Online events",
+   "id": "meetup:317678162",
+   "reasons": [
+    "online tech event",
+    "swag"
+   ],
+   "reg_deadline": null,
+   "score": 10.0,
+   "source": "meetup",
+   "title": "India Cloud Security Summit 2027",
+   "url": "https://www.meetup.com/microsoft-365ug/events/317678162/",
+   "when": "2027-01-09T09:30:00+05:30",
+   "when_label": "Sat 9 Jan · 09:30 IST",
+   "where": "Online"
   }
  ],
  "reminders": {},
