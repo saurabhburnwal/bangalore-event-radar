@@ -23962,6 +23962,51 @@
    "end": "2027-01-10T00:00:00+05:30",
    "fee": "",
    "filling": false,
+   "first_seen": "2026-12-25",
+   "food_drink": "",
+   "host": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
+   "id": "unstop:1888814",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 3000,
+   "reasons": [
+    "hackathon, ₹3,000 prizes",
+    "team 1–2"
+   ],
+   "reg_deadline": "2027-01-10T00:00:00+05:30",
+   "rounds": "Results: Scores are evaluated, and winners are announced based on the final leaderboard. Submission Cooldown: Participants may submit once every 10 seconds per challenge. Brute-forcing the submission form is strictly prohibited. The scoreboard may be hidden during the final 20 minutes of the competition. The decisions of the organizers regarding scoring, rule violations, and final results will be final and binding.",
+   "score": 10.2,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Event Overview: Category: Technical Event Type: Inter-College Eligibility : Open to students from all colleges Date: 21st January 2027 Time: 10:00 AM – 12:00 PM Venue: CC Lab Mode: Offline Team Size: 1–3 Members (Solo participation allowed) Registration Fee: ₹200 per team Total…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "CTF – Capture The Flag",
+   "topics": [
+    "Cybersecurity",
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/ctf-capture-the-flag-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-nav-1888814",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-10T00:00:00+05:30",
+   "fee": "",
+   "filling": false,
    "first_seen": "2026-11-30",
    "food_drink": "",
    "host": "GLA University (GLAU), Uttar Pradesh",
@@ -24843,6 +24888,50 @@
    "url": "https://luma.com/uwjy8huc",
    "venue": "Vemana Institute of Technology",
    "where": "Vemana Institute of Technology, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bengaluru",
+   "end": "2027-01-16T07:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-25",
+   "food_drink": "",
+   "host": "QUAD AI",
+   "id": "luma:evt-aI3qcDFCCxlN4XK",
+   "kind": "hackathon",
+   "mode": "offline",
+   "office": false,
+   "org": "QUAD AI, Eleccio",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 100000,
+   "reasons": [
+    "₹1,00,000 prize pool",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 115.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-16T04:30:00+00:00",
+   "summary": "Open Terminal, India's hackathon tour, comes to Bengaluru on 5 March. This workshop is your first step. Quad AI and ELECCIO are hosting a hands-on workshop at our HSR campus to get you ready for Open Terminal Season 1. Learn what the hackathon is looking for, meet the ELECCIO…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Open Terminal Bengaluru: Pre-Hackathon Workshop | Quad AI x ELECCIO",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/g95x09fh",
+   "venue": "Quad AI School of Technology and Business | Bengaluru",
+   "where": "Quad AI School of Technology and Business | Bengaluru"
   },
   {
    "archived": false,
@@ -27438,15 +27527,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-24T19:01:52+00:00",
+ "last_usable": "2026-12-24T19:31:30+00:00",
  "stats": {
-  "active_events": 276,
-  "avg_prize_inr": 407125,
-  "hackathons": 204,
+  "active_events": 278,
+  "avg_prize_inr": 400540,
+  "hackathons": 206,
   "office_visits": 4,
-  "organizers": 191,
-  "total_events": 625,
-  "total_prize_inr": 43155323
+  "organizers": 193,
+  "total_events": 627,
+  "total_prize_inr": 43258323
  },
  "usd_inr": 88,
  "version": 1

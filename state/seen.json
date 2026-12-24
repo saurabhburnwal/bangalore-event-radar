@@ -477,6 +477,13 @@
     "text": "Funda.club and friends small meetup in HSR Layout, Bangalore.\nDinner/drinks.\nPlease RSVP for address.",
     "v": 1
    },
+   "evt-aI3qcDFCCxlN4XK": {
+    "expires": 1798237952,
+    "ppi": false,
+    "prize_inr": 100000,
+    "text": "Open Terminal, India's hackathon tour, comes to Bengaluru on 5 March.\nThis workshop is your first step.\nQuad AI and ELECCIO are hosting a hands-on workshop at our HSR campus to get you ready for Open Terminal Season 1.\nLearn what the hackathon is looking for, meet the ELECCIO team, and get a head start on the prototype you'll need to qualify.\nHOW IT WORKS\nPart 1: Workshop at Quad AI, HSR Layout (this event) on Saturday, 16 January\nPart 2: Open Terminal Bengaluru, an 8-hour offline hackathon at Microsoft's office, on Friday, 5 March\nWHAT TO EXPECT\nMeet the ELECCIO team in person and get your hackathon questions answered\n₹1 Lakh prize pool plus credits\nVenue: Quad AI School of Technology and Business, 27th Main Road, beside RBIH, 1st Sector, HSR Layout, Bengaluru 560102",
+    "v": 1
+   },
    "evt-aJwVTSmN12oUzKc": {
     "expires": 1798158895,
     "ppi": false,
@@ -730,7 +737,7 @@
    "1747120": {
     "rounds": "Offline Hackathon Round (in person) → Offline Finale at IIIT Bhubaneswar (in person)",
     "screen": false,
-    "u": "2026-12-23T17:42:45+05:30",
+    "u": "2026-12-25T00:51:37+05:30",
     "version": 1
    },
    "1747444": {
@@ -1631,6 +1638,12 @@
     "rounds": "",
     "screen": null,
     "u": "2026-12-24T23:12:01+05:30",
+    "version": 1
+   },
+   "1888850": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-25T00:49:39+05:30",
     "version": 1
    }
   }
@@ -7483,6 +7496,58 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/tpf2glez"
+  },
+  "luma:evt-aI3qcDFCCxlN4XK": {
+   "alerted": true,
+   "category": "Hackathons",
+   "correction_baseline": {
+    "listing": "luma:evt-aI3qcDFCCxlN4XK",
+    "venue": {
+     "listing": "luma:evt-aI3qcDFCCxlN4XK",
+     "value": "Quad AI School of Technology and Business | Bengaluru"
+    }
+   },
+   "end": "2027-01-16T07:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-25",
+   "food_drink": "",
+   "host": "QUAD AI",
+   "kind": "",
+   "last_seen": "2026-12-25",
+   "listing_ids": [
+    "luma:evt-aI3qcDFCCxlN4XK"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Quad AI School of Technology and Business | Bengaluru"
+   },
+   "org": "QUAD AI, Eleccio",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 100000,
+   "queued": false,
+   "reasons": [
+    "₹1,00,000 prize pool",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 115.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-01-16T04:30:00+00:00",
+   "summary": "Open Terminal, India's hackathon tour, comes to Bengaluru on 5 March. This workshop is your first step. Quad AI and ELECCIO are hosting a hands-on workshop at our HSR campus to get you ready for Open Terminal Season 1. Learn what the hackathon is looking for, meet the ELECCIO…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Open Terminal Bengaluru: Pre-Hackathon Workshop | Quad AI x ELECCIO",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/g95x09fh"
   },
   "luma:evt-aUFxHKTs9SmODiU": {
    "alerted": false,
@@ -21893,6 +21958,52 @@
     "Open Source"
    ],
    "url": "https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373"
+  },
+  "unstop:1888814": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-01-10T00:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-25",
+   "food_drink": "",
+   "host": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
+   "kind": "hackathon",
+   "last_seen": "2026-12-25",
+   "listing_ids": [
+    "unstop:1888814"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 3000,
+   "queued": true,
+   "reasons": [
+    "hackathon, ₹3,000 prizes",
+    "team 1–2"
+   ],
+   "reg_deadline": "2027-01-10T00:00:00+05:30",
+   "rounds": "Results: Scores are evaluated, and winners are announced based on the final leaderboard. Submission Cooldown: Participants may submit once every 10 seconds per challenge. Brute-forcing the submission form is strictly prohibited. The scoreboard may be hidden during the final 20 minutes of the competition. The decisions of the organizers regarding scoring, rule violations, and final results will be final and binding.",
+   "score": 10.2,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "Event Overview: Category: Technical Event Type: Inter-College Eligibility : Open to students from all colleges Date: 21st January 2027 Time: 10:00 AM – 12:00 PM Venue: CC Lab Mode: Offline Team Size: 1–3 Members (Solo participation allowed) Registration Fee: ₹200 per team Total…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "CTF – Capture The Flag",
+   "topics": [
+    "Cybersecurity",
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/ctf-capture-the-flag-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-nav-1888814"
   }
  },
  "fps": {
@@ -22078,6 +22189,7 @@
   "csai research winter 26|2026-12-08": "devpost:32350",
   "css battle|2027-03-01": "unstop:1802090",
   "ctf capture flag|2027-01-06": "unstop:1782683",
+  "ctf capture flag|2027-01-10": "unstop:1888814",
   "curator software 1|2027-01-03": "luma:evt-mPyqnCI2217ETqu",
   "curex 2k27 36 hour national level online hackathon 2027|2027-02-25": "unstop:1886805",
   "curiosity build lasercube build jam|2026-12-24": "meetup:317873312",
@@ -22291,6 +22403,7 @@
   "open source ai contribution clinic reproduce review improve|2026-12-20": "meetup:317480843",
   "open source ai contribution clinic reproduce review improve|2026-12-21": "meetup:317480843",
   "open source code camp 2 0 open source coding competition|2027-01-11": "unstop:1860594",
+  "open terminal pre hackathon workshop quad ai eleccio|2027-01-16": "luma:evt-aI3qcDFCCxlN4XK",
   "opencode 2026|2026-12-13": "unstop:1811349",
   "opencode 2026|2027-01-16": "unstop:1811349",
   "opengrid 1 0|2027-01-21": "unstop:1879273",
@@ -22462,8 +22575,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-24T19:01:52+00:00",
-  "last_usable": "2026-12-24T19:01:52+00:00",
+  "last_attempt": "2026-12-24T19:31:30+00:00",
+  "last_usable": "2026-12-24T19:31:30+00:00",
   "polls": [
    "2026-12-16T22:35:20+00:00",
    "2026-12-17T02:50:21+00:00",
@@ -22871,87 +22984,88 @@
    "2026-12-24T18:01:41+00:00",
    "2026-12-24T18:31:35+00:00",
    "2026-12-24T18:43:35+00:00",
-   "2026-12-24T19:01:52+00:00"
+   "2026-12-24T19:01:52+00:00",
+   "2026-12-24T19:31:30+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-24T19:01:52+00:00",
+    "last_usable": "2026-12-24T19:31:30+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-24T19:01:52+00:00",
+    "last_usable": "2026-12-24T19:31:30+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-24T19:01:52+00:00",
+    "last_usable": "2026-12-24T19:31:30+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-24T19:01:52+00:00",
+    "last_usable": "2026-12-24T19:31:30+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-24T19:01:52+00:00",
+    "last_usable": "2026-12-24T19:31:30+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-24T19:01:52+00:00",
+    "last_usable": "2026-12-24T19:31:30+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-24T19:01:52+00:00",
+    "last_usable": "2026-12-24T19:31:30+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-24T19:01:52+00:00",
+    "last_usable": "2026-12-24T19:31:30+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-24T19:01:52+00:00",
+    "last_usable": "2026-12-24T19:31:30+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-24T19:01:52+00:00",
+    "last_usable": "2026-12-24T19:31:30+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 61,
-    "last_usable": "2026-12-24T19:01:52+00:00",
+    "events": 62,
+    "last_usable": "2026-12-24T19:31:30+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-24T19:01:52+00:00",
+    "last_usable": "2026-12-24T19:31:30+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-24T19:01:52+00:00",
+    "last_usable": "2026-12-24T19:31:30+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-24T19:01:52+00:00",
+    "last_usable": "2026-12-24T19:31:30+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-24T19:01:52+00:00",
+    "last_usable": "2026-12-24T19:31:30+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 280,
-    "last_usable": "2026-12-24T19:01:52+00:00",
+    "events": 282,
+    "last_usable": "2026-12-24T19:31:30+00:00",
     "outcome": "complete"
    }
   },
