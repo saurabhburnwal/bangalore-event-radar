@@ -12417,7 +12417,7 @@
    "where": "Roastea - Curated Coffee And Tea Artisans, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -16245,52 +16245,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-30T23:59:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-16",
-   "food_drink": "",
-   "host": "Netaji Subhas University of Technology (NSUT), Delhi",
-   "id": "unstop:1866438",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Netaji Subhas University of Technology (NSUT), Delhi",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team 2–4"
-   ],
-   "reg_deadline": "2026-12-20T23:59:00+05:30",
-   "rounds": "Two rounds: Idea Presentation (5–6 slides) and a 4-day Build Sprint. Round 2 code must be developed during the official build window.",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "CodeSolstice CodeSolstice is a free, online hackathon where college students turn innovative ideas into impactful, working solutions. Themes Think, Don’t Just Ask Trust Issues Decode the Boring Worst Day Ever Wildcard Eligibility and Format Open to college students from any…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "DIGEST",
-   "title": "The CodeSolstice",
-   "topics": [
-    "AI & Agents",
-    "Web & Mobile",
-    "Design & Product"
-   ],
-   "url": "https://unstop.com/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2027-03-24T12:06:52+05:30",
    "fee": "",
    "filling": false,
@@ -18400,6 +18354,52 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/codepulse-48-national-hackathon-wecodecoders-1827866",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-30T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-16",
+   "food_drink": "",
+   "host": "Netaji Subhas University of Technology (NSUT), Delhi",
+   "id": "unstop:1866438",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Netaji Subhas University of Technology (NSUT), Delhi",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-25T17:00:00+05:30",
+   "rounds": "Two rounds: Idea Presentation (5–6 slides) and a 4-day Build Sprint. Round 2 code must be developed during the official build window.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "CodeSolstice CodeSolstice is a free, online hackathon where college students turn innovative ideas into impactful, working solutions. Themes Think, Don’t Just Ask Trust Issues Decode the Boring Worst Day Ever Wildcard Eligibility and Format Open to college students from any…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "DIGEST",
+   "title": "The CodeSolstice",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438",
    "venue": "",
    "where": "Online"
   },
@@ -26994,7 +26994,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-24T08:01:46+00:00",
+ "last_usable": "2026-12-24T08:31:43+00:00",
  "stats": {
   "active_events": 279,
   "avg_prize_inr": 409137,
