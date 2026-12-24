@@ -326,6 +326,9 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
             rec.pop("dropped", None)
         state.get("past", {}).pop(rid, None)
         if v.office:
+            # A venue revealed later can turn a silently handled event into an office visit.
+            if quiet and not rec.get("office") and not rec.get("office_alerted"):
+                rec["alerted"] = False
             rec["office"] = {"why": v.reasons[0], "where": messages.where(ev), "when_label": messages.when_label(ev)}
         else:
             rec.pop("office", None)
@@ -353,12 +356,19 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
     state["queue"] = list(pending.values())
     new_high.sort(key=lambda x: (x[0].mode == "online", -x[1].score))
 
-    def mark_alerted(ev, verdict, rid):
-        state["events"][rid].update(alerted=True, filling_alerted=verdict.filling)
-        corrections.observe(state["events"][rid], listings(ev))
+    def mark_alerted(ev, verdict, rid, silent=False):
+        rec = state["events"][rid]
+        rec.update(alerted=True, filling_alerted=verdict.filling)
+        corrections.observe(rec, listings(ev))
         pending.pop(rid, None)
-        if not quiet:
-            report.alerted.append(ev.title)
+        if silent:
+            return
+        report.alerted.append(ev.title)
+        if quiet:
+            rec["office_alerted"] = True
+            deadline = parse_dt(rec.get("reg_deadline"))
+            if deadline and deadline <= now + timedelta(hours=24):
+                rec["last_call_sent"] = rec["reg_deadline"]  # This alert already shows the deadline.
 
     def save_deliveries():
         state["queue"] = list(pending.values())
@@ -366,11 +376,14 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
             checkpoint()
 
     if quiet:
-        for ev, v, rid in new_high:
-            mark_alerted(ev, v, rid)
+        visits = [] if report.first_run else [item for item in new_high if item[1].office]
+        for item in new_high:
+            if item not in visits:
+                mark_alerted(*item, silent=True)
+        new_high = visits
         state["initialized"] = True
         pending.clear()  # Leave queued flags set, as after a completed digest.
-    elif (report.first_run and not report.errors) or len(new_high) > max_instant:
+    if (report.first_run and not report.errors and not quiet) or len(new_high) > max_instant:
         by_id = {ev.id: (ev, v, rid) for ev, v, rid in new_high}
         if report.first_run:
             available = (f"{len(new_high)} high-priority events are open right now:" if new_high

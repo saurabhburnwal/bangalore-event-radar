@@ -18,4 +18,6 @@ def data(name: str):
 
 @pytest.fixture(scope="session")
 def cfg():
-    return config.load()
+    settings = config.load()
+    settings["alerts"]["mode"] = "normal"  # quiet mode has its own tests
+    return settings

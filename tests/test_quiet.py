@@ -26,8 +26,7 @@ def gig():
                  description="Daily Pay: ₹750", kind="volunteer")
 
 
-def test_mode_config(tmp_path, cfg):
-    assert cfg["alerts"]["mode"] == "normal"
+def test_mode_config(tmp_path):
     path = tmp_path / "config.yaml"
     for body in ("{}", "alerts:", "alerts: {}", "alerts: {mode: normal}", "alerts: {mode: quiet}"):
         path.write_text(body)
@@ -77,7 +76,7 @@ def test_last_call_window_and_exclusions(quiet):
     state, bot = st.empty(), Mock()
     runner.poll({"gdg": []}, state, quiet, bot, NOW - timedelta(hours=1))
     deadline = NOW + DAY
-    visit = event("visit", venue="Google Ananta", reg_deadline=deadline)
+    visit = event("visit", ppi=True, reg_deadline=deadline)
     offer = event("offer", ppi=True, reg_deadline=deadline + timedelta(seconds=1))
     others = [
         event("ordinary", reg_deadline=deadline),
@@ -171,3 +170,71 @@ def test_quiet_digest_drops_reminders_of_past_years(quiet):
     state["reminders"] = {"Program|2025|open": "2025-03-01", "Program|2026|open": "2026-03-01"}
     runner.digest(state, quiet, Mock(), NOW)
     assert "Program|2025|open" not in state["reminders"] and "Program|2026|open" in state["reminders"]
+
+
+def test_new_office_visit_alerts_at_once_and_only_once(quiet):
+    state, bot = st.empty(), Mock()
+    old = event("old", venue="Google Ananta")
+    runner.poll({"gdg": [old]}, state, quiet, bot, NOW)
+    bot.send.assert_not_called()  # the first poll stays silent
+    batch = [old, event("visit", venue="Google Ananta"), event("prize", kind="hackathon", prize_inr=200000)]
+    report = runner.poll({"gdg": batch}, state, quiet, bot, NOW + timedelta(minutes=30))
+    bot.send.assert_called_once()
+    assert "OFFICE VISIT" in bot.send.call_args.args[0] and "Tech night visit" in bot.send.call_args.args[0]
+    assert report.alerted == ["Tech night visit"]
+    assert state["events"]["gdg:prize"]["alerted"] and not state["queue"]
+    runner.poll({"gdg": batch}, state, quiet, bot, NOW + timedelta(hours=1))
+    bot.send.assert_called_once()
+
+
+def test_office_alert_retries_after_a_failed_send(quiet):
+    state, bot = st.empty(), Mock()
+    state["initialized"] = True
+    visit = event("visit", venue="Google Ananta")
+    bot.send.side_effect = [RuntimeError("offline"), None]
+    for minutes, alerted in ((0, []), (30, [visit.title]), (60, [])):
+        assert runner.poll({"gdg": [visit]}, state, quiet, bot, NOW + timedelta(minutes=minutes)).alerted == alerted
+    assert bot.send.call_count == 2
+
+
+def test_office_venue_revealed_later_alerts_once_even_if_it_flickers(quiet):
+    state, bot = st.empty(), Mock()
+    state["initialized"] = True
+    ev = event("late", kind="hackathon", prize_inr=200000)
+    runner.poll({"gdg": [ev]}, state, quiet, bot, NOW)
+    bot.send.assert_not_called()
+    for hours, venue in enumerate(("Google Ananta", "", "Google Ananta"), 1):
+        ev.venue = venue
+        runner.poll({"gdg": [ev]}, state, quiet, bot, NOW + timedelta(hours=hours))
+    bot.send.assert_called_once()
+    assert "OFFICE VISIT" in bot.send.call_args.args[0]
+
+
+def test_office_alert_near_its_deadline_is_not_followed_by_a_last_call(quiet):
+    state, bot = st.empty(), Mock()
+    state["initialized"] = True
+    near = event("near", venue="Google Ananta", reg_deadline=NOW + timedelta(hours=5))
+    far = event("far", venue="Google Ananta", reg_deadline=NOW + 2 * DAY)
+    runner.poll({"gdg": [near, far]}, state, quiet, bot, NOW)
+    assert bot.send.call_count == 2 and "Last call" not in str(bot.send.call_args_list)
+    runner.poll({"gdg": [near, far]}, state, quiet, bot, NOW + timedelta(hours=1))
+    assert bot.send.call_count == 2
+    runner.poll({"gdg": [far]}, state, quiet, bot, NOW + timedelta(hours=30))
+    assert bot.send.call_count == 3 and "Last call" in bot.send.call_args.args[0]
+
+
+def test_many_new_office_visits_share_one_message(quiet):
+    state, bot = st.empty(), Mock()
+    state["initialized"] = True
+    quiet["alerts"]["max_instant_per_run"] = 2
+    runner.poll({"gdg": [event(str(i), venue="Google Ananta") for i in range(3)]}, state, quiet, bot, NOW)
+    bot.send.assert_called_once()
+    assert all(f"Tech night {i}" in bot.send.call_args.args[0] for i in range(3))
+
+
+def test_switching_to_quiet_does_not_repeat_known_office_visits(cfg, quiet):
+    state, bot = st.empty(), Mock()
+    visit = event("visit", venue="Google Ananta")
+    runner.poll({"gdg": [visit]}, state, cfg, Mock(), NOW)
+    runner.poll({"gdg": [visit]}, state, quiet, bot, NOW + timedelta(hours=1))
+    bot.send.assert_not_called()
