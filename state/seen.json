@@ -1324,7 +1324,7 @@
    "1856976": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-13T00:59:58+05:30",
+    "u": "2026-12-24T22:38:38+05:30",
     "version": 1
    },
    "1857150": {
@@ -1595,6 +1595,12 @@
     "rounds": "",
     "screen": null,
     "u": "2026-12-23T20:45:34+05:30",
+    "version": 1
+   },
+   "1884563": {
+    "rounds": "Oniine Round (PPT Submission Round) (online) → On-Site Campus Round (in person)",
+    "screen": true,
+    "u": "2026-12-24T22:43:58+05:30",
     "version": 1
    },
    "1884677": {
@@ -8691,7 +8697,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (5 spots left)"
+    "filling fast (4 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -14299,7 +14305,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T11:01:46.591472+00:00",
+   "missing_checked": "2026-12-24T17:31:30.389631+00:00",
    "org": "Rajiv Gandhi University of Knowledge Technologies (RGUKT), Nuzvid",
    "perks": "",
    "ppi": false,
@@ -16954,7 +16960,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T11:01:46.591472+00:00",
+   "missing_checked": "2026-12-24T17:31:30.389631+00:00",
    "org": "R.V. College of Engineering (RVCE), Bangalore",
    "perks": "n8n pro license for one month for each team member",
    "ppi": false,
@@ -22245,8 +22251,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-24T17:01:50+00:00",
-  "last_usable": "2026-12-24T17:01:50+00:00",
+  "last_attempt": "2026-12-24T17:31:30+00:00",
+  "last_usable": "2026-12-24T17:31:30+00:00",
   "polls": [
    "2026-12-16T22:35:20+00:00",
    "2026-12-17T02:50:21+00:00",
@@ -22649,87 +22655,88 @@
    "2026-12-24T15:31:55+00:00",
    "2026-12-24T16:01:43+00:00",
    "2026-12-24T16:31:23+00:00",
-   "2026-12-24T17:01:50+00:00"
+   "2026-12-24T17:01:50+00:00",
+   "2026-12-24T17:31:30+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-24T17:01:50+00:00",
+    "last_usable": "2026-12-24T17:31:30+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-24T17:01:50+00:00",
+    "last_usable": "2026-12-24T17:31:30+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-24T17:01:50+00:00",
+    "last_usable": "2026-12-24T17:31:30+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-24T17:01:50+00:00",
+    "last_usable": "2026-12-24T17:31:30+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-24T17:01:50+00:00",
+    "last_usable": "2026-12-24T17:31:30+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-24T17:01:50+00:00",
+    "last_usable": "2026-12-24T17:31:30+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-24T17:01:50+00:00",
+    "last_usable": "2026-12-24T17:31:30+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-24T17:01:50+00:00",
+    "last_usable": "2026-12-24T17:31:30+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-24T17:01:50+00:00",
+    "last_usable": "2026-12-24T17:31:30+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-24T17:01:50+00:00",
+    "last_usable": "2026-12-24T17:31:30+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-24T17:01:50+00:00",
+    "last_usable": "2026-12-24T17:31:30+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-24T17:01:50+00:00",
+    "last_usable": "2026-12-24T17:31:30+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-24T17:01:50+00:00",
+    "last_usable": "2026-12-24T17:31:30+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-24T17:01:50+00:00",
+    "last_usable": "2026-12-24T17:31:30+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-24T17:01:50+00:00",
+    "last_usable": "2026-12-24T17:31:30+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 277,
-    "last_usable": "2026-12-24T17:01:50+00:00",
+    "events": 278,
+    "last_usable": "2026-12-24T17:31:30+00:00",
     "outcome": "complete"
    }
   },
