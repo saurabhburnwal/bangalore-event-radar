@@ -421,6 +421,13 @@
     "text": "Over December 2026, we flew in 18 exceptionally talented engineering students to build parts of the semiconductor tech tree in Bangalore, in a program called Junction\nOn 27th December, our participants will showcase their work at BIC in Indiranagar to fellow engineers, founders of deep tech and hardware companies, and the generally curious.\nJunction is made possible with the help of Crane and other contributors\nSchedule:\n2:00 PM: Doors open\n2:30 PM: Main event\n3:30 PM: Exhibition",
     "v": 1
    },
+   "evt-Vht3l6XEmyegpIE": {
+    "expires": 1798226239,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Your best reps know what wins in the moments that matter.\nMost of it was never written down, so your GTM AI never learns it.\nJoin a small group of Bangalore revenue leaders for an afternoon of learning and conversation on how to capture that tribal knowledge and turn it into guidance your reps actually use in live deals.\nAgenda\n3:45 PM Doors open, chai and snacks\n4:00 PM Welcome and opening view\n4:15 PM Learning session: why AI misses what top reps know\n4:45 PM Roundtable conversation at the tables\n5:30 PM Open discussion with the whole room\n6:00 PM Wrap and key takeaways\n6:10 PM Networking until 6:30",
+    "v": 1
+   },
    "evt-WNaCXtmZP2RjrCR": {
     "expires": 1798194708,
     "ppi": false,
@@ -573,13 +580,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "Building a consumer brand?\nBefore you spend more on product, packaging or ads, put it in front of real buyers.\nThis time, Reality Check by AI Garage returns with a special D2C Edition for founders building products people can discover, compare, try and buy.\nBring your product, prototype, samples, packaging, landing page or early brand.\nSit across from real consumers.\nFind out:\nWhat catches their attention\nWhat they think your product is\nWho they think it is for\nWhat they compare it with\nWhat feels trustworthy — or doesn't\nWhat they think it should cost\nWhat would stop them from buying\nWhat would make them try it today\nVenue partners\nRefreshment partners",
-    "v": 1
-   },
-   "evt-mOzUbrqClFWAdJU": {
-    "expires": 1798216857,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "These are the proposed talks:\n9:30-9:45 -  Cysinfo Overview - Monnappa K A\n9:45-10:30 - SWARM - Security Weakness Analyser for MQTT Reconnaissance and Mapping - Sanjay\n10:30-11:15 - Artex Unleashed: Exploring the Future of AI-Powered Pentesting - Prerna Shankar & Dilip Sai\n11:15-11:30 - Break\n11:30-13:15 - Agentic AI in Action: Malware Analysis, reverse engineering & Threat Hunting - Monnappa K A\n13:15-13:30 - Wrap-up\nJoin the Cysinfo Community: Stay in touch through our\n💬 WhatsApp Group: https://chat.whatsapp.com/LybelHfbIRC3Gt9iCanQGx\n📧 Mailing List: https://groups.google.com/forum/?fromgroups#!forum/cysinfo",
     "v": 1
    },
    "evt-mPyqnCI2217ETqu": {
@@ -1088,9 +1088,9 @@
     "version": 1
    },
    "1834806": {
-    "rounds": "",
-    "screen": null,
-    "u": "2026-12-23T22:32:41+05:30",
+    "rounds": "Assessment (online)",
+    "screen": false,
+    "u": "2026-12-24T23:31:11+05:30",
     "version": 1
    },
    "1835583": {
@@ -1619,6 +1619,12 @@
     "rounds": "PPT Submission through Unstop (online) → Offline Round (in person)",
     "screen": true,
     "u": "2026-12-24T21:20:48+05:30",
+    "version": 1
+   },
+   "1888478": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-24T23:12:01+05:30",
     "version": 1
    }
   }
@@ -2551,7 +2557,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T11:31:38.937111+00:00",
+   "missing_checked": "2026-12-24T18:01:41.413805+00:00",
    "org": "Cognizant",
    "perks": "",
    "ppi": false,
@@ -2644,7 +2650,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T11:31:38.937111+00:00",
+   "missing_checked": "2026-12-24T18:01:41.413805+00:00",
    "org": "LoveHack",
    "perks": "",
    "ppi": false,
@@ -3101,11 +3107,11 @@
    "correction_baseline": {
     "deadline": {
      "listing": "devpost:32230",
-     "value": "2026-12-31T18:29:00+00:00"
+     "value": "2027-01-21T18:29:00+00:00"
     },
     "listing": "devpost:32230"
    },
-   "end": "2026-12-31T23:59:00+05:30",
+   "end": "2027-01-21T23:59:00+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -3131,7 +3137,7 @@
     "₹4,40,000 prize pool",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-31T23:59:00+05:30",
+   "reg_deadline": "2027-01-21T23:59:00+05:30",
    "rounds": "",
    "score": 132.0,
    "sold_out": false,
@@ -7200,6 +7206,50 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/cqfgpalx"
+  },
+  "luma:evt-Vht3l6XEmyegpIE": {
+   "alerted": false,
+   "category": "Other events",
+   "end": "2027-01-08T12:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-24",
+   "food_drink": "both",
+   "host": "Events",
+   "kind": "",
+   "last_seen": "2026-12-24",
+   "listing_ids": [
+    "luma:evt-Vht3l6XEmyegpIE"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "KHB Games Village"
+   },
+   "org": "Events, Pramod, Kevin Lino",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-01-08T10:30:00+00:00",
+   "summary": "Your best reps know what wins in the moments that matter. Most of it was never written down, so your GTM AI never learns it. Join a small group of Bangalore revenue leaders for an afternoon of learning and conversation on how to capture that tribal knowledge and turn it into…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "'Teaching the Agent: Encoding Top-Rep Judgment into GTM AI",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/e1b6784v"
   },
   "luma:evt-WNaCXtmZP2RjrCR": {
    "alerted": true,
@@ -16619,7 +16669,7 @@
   "unstop:1845849": {
    "alerted": false,
    "category": "Online events",
-   "end": "2027-01-09T23:59:34+05:30",
+   "end": "2027-01-03T23:59:34+05:30",
    "fee": "₹300",
    "filling": false,
    "filling_alerted": false,
@@ -19066,7 +19116,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T11:31:38.937111+00:00",
+   "missing_checked": "2026-12-24T18:01:41.413805+00:00",
    "org": "Pravin Patil College of engineering and Technology Mira Bhayandar",
    "perks": "",
    "ppi": false,
@@ -21687,6 +21737,49 @@
     "Open Source"
    ],
    "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805"
+  },
+  "unstop:1888216": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-01-20T11:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-24",
+   "food_drink": "",
+   "host": "Indian Institute of Management (IIM), Sambalpur",
+   "kind": "hackathon",
+   "last_seen": "2026-12-24",
+   "listing_ids": [
+    "unstop:1888216"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Indian Institute of Management (IIM), Sambalpur",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 10000,
+   "queued": true,
+   "reasons": [
+    "hackathon, ₹10,000 prizes",
+    "team 1–3"
+   ],
+   "reg_deadline": "2027-01-07T22:59:00+05:30",
+   "rounds": "The competition consists of two rounds: a case solution PPT submission followed by a live online presentation before a panel of judges. Event Details & Flow Round 1: Case Solution PPT Submission (via Unstop) Round 2 : Live Online Presentation Important Dates Registration Deadline: 07 January 2027, 11:59 PM IST Round 1 Submission Window: 08 January 2027, 12:00 AM IST to 14 January 2027, 11:59 PM IST Round 1 Results Announcement: 16 January 2027, 06:00 PM IST Round 2 – Live Online Presentation: 20",
+   "score": 10.5,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "HACK-A-THON 7.0, presented by the Innovation and Entrepreneurship Cell (IEC), in association with I-Hub, IIM Sambalpur, is a business innovation challenge designed to encourage analytical thinking, strategic decision-making, creativity, and problem-solving. The competition…",
+   "team_max": 3,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "HACK-A-THON 7.0",
+   "topics": [],
+   "url": "https://unstop.com/hackathons/hack-a-thon-70-iim-sambalpur-1888216"
   }
  },
  "fps": {
@@ -21968,6 +22061,7 @@
   "hack mas|2026-12-29": "devfolio:hack-mas",
   "hack mas|2026-12-30": "devfolio:hack-mas",
   "hack on line|2027-02-28": "unstop:1859718",
+  "hack thon 7 0|2027-01-20": "unstop:1888216",
   "hack uttar pradesh 2026|2027-01-11": "unstop:1817499",
   "hack uttar pradesh 2026|2027-01-17": "unstop:1817499",
   "hack4service acesshack|2026-12-07": "devpost:32318",
@@ -22174,6 +22268,7 @@
   "tauras by revat crypto trading hackathon prove your edge then trade it live|2027-03-20": "unstop:1820715",
   "tauras by revat crypto trading hackathon prove your edge then trade it live|2027-03-22": "unstop:1820715",
   "tauras by revat crypto trading hackathon prove your edge then trade it live|2027-03-24": "unstop:1820715",
+  "teaching agent encoding top rep judgment into gtm ai|2027-01-08": "luma:evt-Vht3l6XEmyegpIE",
   "tech expo 2027|2027-01-29": "unstop:1771511",
   "tech talks drinks monty anna widenius|2027-01-07": "luma:evt-CpUgTJAiUuVOpEl",
   "techfiesta 27|2027-02-21": "unstop:1842625",
@@ -22251,8 +22346,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-24T17:31:30+00:00",
-  "last_usable": "2026-12-24T17:31:30+00:00",
+  "last_attempt": "2026-12-24T18:01:41+00:00",
+  "last_usable": "2026-12-24T18:01:41+00:00",
   "polls": [
    "2026-12-16T22:35:20+00:00",
    "2026-12-17T02:50:21+00:00",
@@ -22656,87 +22751,88 @@
    "2026-12-24T16:01:43+00:00",
    "2026-12-24T16:31:23+00:00",
    "2026-12-24T17:01:50+00:00",
-   "2026-12-24T17:31:30+00:00"
+   "2026-12-24T17:31:30+00:00",
+   "2026-12-24T18:01:41+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-24T17:31:30+00:00",
+    "last_usable": "2026-12-24T18:01:41+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-24T17:31:30+00:00",
+    "last_usable": "2026-12-24T18:01:41+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-24T17:31:30+00:00",
+    "last_usable": "2026-12-24T18:01:41+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-24T17:31:30+00:00",
+    "last_usable": "2026-12-24T18:01:41+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-24T17:31:30+00:00",
+    "last_usable": "2026-12-24T18:01:41+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-24T17:31:30+00:00",
+    "last_usable": "2026-12-24T18:01:41+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-24T17:31:30+00:00",
+    "last_usable": "2026-12-24T18:01:41+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-24T17:31:30+00:00",
+    "last_usable": "2026-12-24T18:01:41+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-24T17:31:30+00:00",
+    "last_usable": "2026-12-24T18:01:41+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-24T17:31:30+00:00",
+    "last_usable": "2026-12-24T18:01:41+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-24T17:31:30+00:00",
+    "last_usable": "2026-12-24T18:01:41+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-24T17:31:30+00:00",
+    "last_usable": "2026-12-24T18:01:41+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-24T17:31:30+00:00",
+    "last_usable": "2026-12-24T18:01:41+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-24T17:31:30+00:00",
+    "last_usable": "2026-12-24T18:01:41+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-24T17:31:30+00:00",
+    "last_usable": "2026-12-24T18:01:41+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 278,
-    "last_usable": "2026-12-24T17:31:30+00:00",
+    "events": 280,
+    "last_usable": "2026-12-24T18:01:41+00:00",
     "outcome": "complete"
    }
   },
