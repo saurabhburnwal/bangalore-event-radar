@@ -12461,7 +12461,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -12486,7 +12486,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -12505,7 +12505,7 @@
    "where": "1st Sector, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -12530,7 +12530,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -12550,7 +12550,7 @@
    "where": "Sherlock.sh India HQ, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Doopanahalli",
    "category": "Other events",
    "city": "Bengaluru",
@@ -12593,7 +12593,7 @@
    "where": "Doopanahalli, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -22424,7 +22424,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-01-21T12:00:00+05:30",
+   "end": "2027-01-21T17:00:00+05:30",
    "fee": "",
    "filling": false,
    "first_seen": "2026-12-22",
@@ -24242,7 +24242,7 @@
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "Ankit Harjai, Vatsal Srivastava, Elevate Ecosystem",
+   "org": "Ankit Harjai, Vatsal Srivastava, Elevate Ecosystem, Abilash",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -24268,8 +24268,8 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/k48qt98p",
-   "venue": "",
-   "where": "Bengaluru"
+   "venue": "HAL 2nd Stage",
+   "where": "HAL 2nd Stage, Bengaluru"
   },
   {
    "archived": false,
@@ -27263,13 +27263,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-24T14:01:51+00:00",
+ "last_usable": "2026-12-24T14:32:00+00:00",
  "stats": {
-  "active_events": 280,
+  "active_events": 278,
   "avg_prize_inr": 411974,
   "hackathons": 207,
   "office_visits": 4,
-  "organizers": 194,
+  "organizers": 193,
   "total_events": 621,
   "total_prize_inr": 42845323
  },
