@@ -1,6 +1,6 @@
 # Bangalore Event Radar status
 
-Latest poll on **24 Dec 2026, 09:32 IST**. Last usable poll on **24 Dec 2026, 09:32 IST**.
+Latest poll on **24 Dec 2026, 10:01 IST**. Last usable poll on **24 Dec 2026, 10:01 IST**.
 
 Coverage and freshness below are measured at the latest poll. Open the downloaded dashboard to see current freshness, including while workflows are idle.
 
@@ -8,26 +8,26 @@ Coverage and freshness below are measured at the latest poll. Open the downloade
 
 ## Hourly coverage
 
-97% coverage across 163 of 168 completed hours in the seven-day window. Longest gap observed was 4h 56m.
+97% coverage across 163 of 168 completed hours in the seven-day window. Longest gap observed was 4h 27m.
 
 | Source | Latest attempt | Listings | Last usable check (IST) | Freshness at poll |
 | --- | --- | ---: | --- | --- |
-| devevents | complete | 4 | 24 Dec 2026, 09:32 | Fresh |
-| devfolio | failed | 0 | 24 Dec 2026, 08:31 | Stale |
-| devpost | complete | 29 | 24 Dec 2026, 09:32 | Fresh |
-| fossunited | complete | 6 | 24 Dec 2026, 09:32 | Fresh |
-| gdg | complete | 0 | 24 Dec 2026, 09:32 | Fresh |
-| googlealerts | complete | 1 | 24 Dec 2026, 09:32 | Fresh |
-| hack2skill | complete | 4 | 24 Dec 2026, 09:32 | Fresh |
-| hackbriven | complete | 3 | 24 Dec 2026, 09:32 | Fresh |
-| hackerearth | complete | 4 | 24 Dec 2026, 09:32 | Fresh |
-| hasgeek | complete | 9 | 24 Dec 2026, 09:32 | Fresh |
-| luma | complete | 61 | 24 Dec 2026, 09:32 | Fresh |
-| meetup | complete | 18 | 24 Dec 2026, 09:32 | Fresh |
-| mlh | complete | 4 | 24 Dec 2026, 09:32 | Fresh |
-| reliefweb | complete | 0 | 24 Dec 2026, 09:32 | Fresh |
-| reskilll | complete | 2 | 24 Dec 2026, 09:32 | Fresh |
-| unstop | complete | 267 | 24 Dec 2026, 09:32 | Fresh |
+| devevents | complete | 4 | 24 Dec 2026, 10:01 | Fresh |
+| devfolio | complete | 24 | 24 Dec 2026, 10:01 | Fresh |
+| devpost | complete | 29 | 24 Dec 2026, 10:01 | Fresh |
+| fossunited | complete | 6 | 24 Dec 2026, 10:01 | Fresh |
+| gdg | complete | 0 | 24 Dec 2026, 10:01 | Fresh |
+| googlealerts | complete | 1 | 24 Dec 2026, 10:01 | Fresh |
+| hack2skill | complete | 4 | 24 Dec 2026, 10:01 | Fresh |
+| hackbriven | complete | 3 | 24 Dec 2026, 10:01 | Fresh |
+| hackerearth | complete | 4 | 24 Dec 2026, 10:01 | Fresh |
+| hasgeek | complete | 9 | 24 Dec 2026, 10:01 | Fresh |
+| luma | complete | 61 | 24 Dec 2026, 10:01 | Fresh |
+| meetup | complete | 18 | 24 Dec 2026, 10:01 | Fresh |
+| mlh | complete | 4 | 24 Dec 2026, 10:01 | Fresh |
+| reliefweb | complete | 0 | 24 Dec 2026, 10:01 | Fresh |
+| reskilll | complete | 2 | 24 Dec 2026, 10:01 | Fresh |
+| unstop | complete | 267 | 24 Dec 2026, 10:01 | Fresh |
 
 A feed is stale after 60 minutes. A partial result includes the listings from the pages that loaded.
 
