@@ -21434,7 +21434,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-02-18T23:59:00+05:30",
+   "end": "2027-03-31T23:59:00+05:30",
    "fee": "",
    "filling": false,
    "first_seen": "2026-12-23",
@@ -25369,6 +25369,50 @@
   },
   {
    "archived": false,
+   "area": "Bellandur",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-24",
+   "food_drink": "",
+   "host": "TechNexus Community",
+   "id": "meetup:317713039",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2027-01-23T09:00:00+05:30",
+   "summary": "Happy New Year 2027, **Nexans**! Presenting '**AI and You: Bengaluru**' - An exclusive conference for professionals & AI enthusiasts to learn about latest updates from Microsoft Ignite and the world of AI Venue has limited seats join our WhatsApp group to confirm participation…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI and You: Bengaluru",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity"
+   ],
+   "url": "https://www.meetup.com/technexus-community/events/317713039/",
+   "venue": "Prestige Ferns Galaxy, 6, 18, Bellandur Gate Rd, Bellandur, Bengaluru, Karnataka 560103, India",
+   "where": "Prestige Ferns Galaxy, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -26853,14 +26897,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-24T04:31:26+00:00",
+ "last_usable": "2026-12-24T05:01:45+00:00",
  "stats": {
-  "active_events": 276,
+  "active_events": 277,
   "avg_prize_inr": 415601,
   "hackathons": 205,
   "office_visits": 4,
-  "organizers": 189,
-  "total_events": 612,
+  "organizers": 190,
+  "total_events": 613,
   "total_prize_inr": 42391323
  },
  "usd_inr": 88,
