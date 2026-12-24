@@ -519,6 +519,13 @@
     "text": "Six seats.\nOne table.\nNo agenda.\nAn evening of strategy, bluffing and good conversation for a small group of leaders from India's tech ecosystem.\nHosted by Aditya Agarwal, aka 'Game master Gogo' and Vitthal Dhingra, \"Rookie-in-Residence\".\nThe evening:\n6.30 | Drinks and introductions\n7:00 | A quick warm-up game (rules take 2 minutes)\n8:15 | Dinner\n9:00 | The main game: Azul, Splendor\n10:00 | Open conversation\nGood to know:\nNo board game experience needed.\nAditya will walk everyone through the rules.\nNo pitches, no panels, no name tags.\nJust six interesting people around a table.\nSeats are limited, so please register only if you can make it.\nDinner and drinks are on us.",
     "v": 1
    },
+   "evt-eC2QnN38JltU3Fk": {
+    "expires": 1798204968,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "The Technology Landscape Roundtable: From the Practitioners and Founders\nTechnology is changing fast.\nThe people building it every day are the ones who see it most clearly.\nThis roundtable brings practitioners and founders together for an honest, grounded conversation about where technology is heading, what's working in practice, and what's still hard.\nThe format is a discussion, not a lecture, so you'll hear lived experience instead of hype.\nWhat we'll explore\nThe state of the technology landscape, as seen from the ground\nLessons from building and shipping products\nEmerging opportunities, and the challenges that come with them",
+    "v": 1
+   },
    "evt-epyuxtdgsXz2mSM": {
     "expires": 1798134474,
     "ppi": false,
@@ -742,7 +749,7 @@
    "1759192": {
     "rounds": "Submission through Unstop (online) → Offline Round (in person)",
     "screen": true,
-    "u": "2026-12-24T14:20:33+05:30",
+    "u": "2026-12-24T18:05:09+05:30",
     "version": 1
    },
    "1760483": {
@@ -977,12 +984,6 @@
     "rounds": "Code Contest (online) → Coding Round (in person)",
     "screen": true,
     "u": "2026-11-12T01:21:28+05:30",
-    "version": 1
-   },
-   "1806122": {
-    "rounds": "Project Submission (online)",
-    "screen": true,
-    "u": "2026-12-21T15:24:09+05:30",
     "version": 1
    },
    "1807596": {
@@ -2988,7 +2989,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T07:01:48.157729+00:00",
+   "missing_checked": "2026-12-24T13:01:50.028118+00:00",
    "org": "Perceive",
    "perks": "",
    "ppi": false,
@@ -5375,57 +5376,6 @@
    "topics": [],
    "url": "https://luma.com/3hbbl6fc"
   },
-  "luma:evt-3XOv6u9m2B2ONq6": {
-   "alerted": true,
-   "category": "Hackathons",
-   "correction_baseline": {
-    "listing": "luma:evt-3XOv6u9m2B2ONq6",
-    "venue": {
-     "listing": "luma:evt-3XOv6u9m2B2ONq6",
-     "value": "Roastea - Curated Coffee And Tea Artisans"
-    }
-   },
-   "end": "2026-12-17T13:00:00+00:00",
-   "filling": true,
-   "filling_alerted": true,
-   "first_seen": "2026-12-16",
-   "host": "Daksh",
-   "kind": "",
-   "last_seen": "2026-12-17",
-   "listing_ids": [
-    "luma:evt-3XOv6u9m2B2ONq6"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Roastea - Curated Coffee And Tea Artisans"
-   },
-   "org": "Daksh, Rod Rivera, Rasa, Souvik Ghosh",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "hackathon",
-    "filling fast (24 spots left)",
-    "team size not listed"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 115.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-17T07:30:00+00:00",
-   "summary": "",
-   "team_max": null,
-   "team_min": null,
-   "tier": "HIGH",
-   "title": "Voice Agent Hackathon",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/4kdbd79k"
-  },
   "luma:evt-3mjgy1ikcZRSy7U": {
    "alerted": false,
    "category": "Other events",
@@ -5540,7 +5490,7 @@
     "mode": "offline",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T07:01:48.157729+00:00",
+   "missing_checked": "2026-12-24T13:01:50.028118+00:00",
    "org": "Qdrant, Qdrant, Geek Room Team",
    "perks": "",
    "ppi": false,
@@ -5737,7 +5687,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (15 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7976,6 +7926,50 @@
    ],
    "url": "https://luma.com/uwszaqi8"
   },
+  "luma:evt-eC2QnN38JltU3Fk": {
+   "alerted": false,
+   "category": "Big-tech & networking",
+   "end": "2027-01-05T12:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-24",
+   "food_drink": "",
+   "host": "BHIVE STARTUP LABS",
+   "kind": "",
+   "last_seen": "2026-12-24",
+   "listing_ids": [
+    "luma:evt-eC2QnN38JltU3Fk"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "BHIVE Platinum Concorde Whitefield Campus"
+   },
+   "org": "BHIVE STARTUP LABS, Ravindra M.K, Vijetha Shastry",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-01-05T10:30:00+00:00",
+   "summary": "The Technology Landscape Roundtable: From the Practitioners and Founders Technology is changing fast. The people building it every day are the ones who see it most clearly. This roundtable brings practitioners and founders together for an honest, grounded conversation about…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "The Technology Landscape Roundtable: From the Practitioners and Founders",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/bhive-lrft"
+  },
   "luma:evt-fEdSIIgQNy6fqWB": {
    "alerted": false,
    "category": "Other events",
@@ -9467,7 +9461,7 @@
     "mode": "offline",
     "venue": "To Be Announced, Bangalore"
    },
-   "missing_checked": "2026-12-24T07:01:48.157729+00:00",
+   "missing_checked": "2026-12-24T13:01:50.028118+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -14328,7 +14322,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T07:01:48.157729+00:00",
+   "missing_checked": "2026-12-24T13:01:50.028118+00:00",
    "org": "Revat Crypto Fund",
    "perks": "",
    "ppi": true,
@@ -18660,7 +18654,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T07:01:48.157729+00:00",
+   "missing_checked": "2026-12-24T13:01:50.028118+00:00",
    "org": "Shree Venkateshwara Hi-Tech Engineering College",
    "perks": "Winner Certificate",
    "ppi": false,
@@ -21593,6 +21587,61 @@
    ],
    "url": "https://unstop.com/hackathons/dv-python-debugging-test-abes-engineering-college-1883172"
   },
+  "unstop:1883353": {
+   "alerted": true,
+   "category": "Online events",
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1883353",
+     "value": "2027-01-03T18:29:00+00:00"
+    },
+    "listing": "unstop:1883353"
+   },
+   "end": "2027-01-09T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-24",
+   "food_drink": "",
+   "host": "Honda Digital Innovation India Private Ltd",
+   "kind": "hackathon",
+   "last_seen": "2026-12-24",
+   "listing_ids": [
+    "unstop:1883353"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Honda Digital Innovation India Private Ltd",
+   "perks": "Top 3 Teams will get a cash prize worth INR 3 Lakhs! / All Top 25 finalists will receive a participation certificate!",
+   "ppi": true,
+   "prize_inr": 300000,
+   "queued": false,
+   "reasons": [
+    "internship/PPO offer",
+    "₹3,00,000 prize pool",
+    "team of 3"
+   ],
+   "reg_deadline": "2027-01-03T23:59:00+05:30",
+   "rounds": "Qualify online. Teams start with an online qualifier on Unstop. Eligibility Open to pre-final and final year college students from across India. Shortlisted teams must attend in person at IIT Hyderabad on 9 January 2027. Round 1: Online Qualifier Take the test right after you register, or any time until 4 January 2027. Round 2: 8-hour Mobile App Hackathon (IIT Hyderabad) Teams get 8 hours to build a working mobile app prototype, with two progress check-ins. Pickup details and the detailed schedu",
+   "score": 130.0,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "Qualify online. Get the challenge on the day. Build a mobile app in 8 hours. Honda Digital Innovation India (HDII) is a wholly owned subsidiary of Honda Motor Co., Ltd., established to drive digital innovation and create new mobility experiences for customers in India. The…",
+   "team_max": 3,
+   "team_min": 3,
+   "tier": "HIGH",
+   "title": "SOZO",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics",
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353"
+  },
   "unstop:1883713": {
    "alerted": false,
    "category": "Online events",
@@ -22254,6 +22303,7 @@
   "so you want to be founder entrepreneurship 101|2026-12-21": "luma:evt-jyLBFx8gvzUM6yq",
   "software architects meetup person on 19 december 2026|2026-12-19": "meetup:317478246",
   "solidworks|2027-03-04": "unstop:1799800",
+  "sozo|2027-01-09": "unstop:1883353",
   "space tech soiree industry nfs mixer|2027-01-08": "luma:evt-otutzks6YYtIqN7",
   "spice 01|2027-01-10": "unstop:1856934",
   "startup conclave 2026 global accelerator vision summit gavs|2026-12-26": "luma:evt-Mb3t0kbtPg5sZhZ",
@@ -22276,6 +22326,7 @@
   "tech expo 2027|2027-01-29": "unstop:1771511",
   "tech talks drinks monty anna widenius|2027-01-07": "luma:evt-CpUgTJAiUuVOpEl",
   "techfiesta 27|2027-02-21": "unstop:1842625",
+  "technology landscape roundtable from practitioners founders|2027-01-05": "luma:evt-eC2QnN38JltU3Fk",
   "teens ai global challenge 2027|2026-11-15": "devpost:31905",
   "testing safety open models trace refusal behaviour measure model responses strengthen safeguards|2027-01-15": "hasgeek:fifthelephant/ai-and-safety-workshop",
   "testing safety open models trace refusal behaviour measure model responses strengthen safeguards|2027-01-16": "hasgeek:fifthelephant/ai-and-safety-workshop",
@@ -22297,7 +22348,6 @@
   "virtual event new members discuss where when we can meet|2026-12-20": "meetup:317822752",
   "visas end to end work student startup family indo japan kai dec 2026|2026-12-20": "meetup:316455880",
   "visas end to end work student startup family indo japan kai dec 2026|2026-12-27": "meetup:316455880",
-  "voice agent hackathon|2026-12-17": "luma:evt-3XOv6u9m2B2ONq6",
   "voice ai mixer|2026-12-19": "luma:evt-lnArf4IsnCQ4OhX",
   "vytron 26 hackathon|2026-11-25": "unstop:1786652",
   "vytron 26 hackathon|2026-11-26": "unstop:1786652",
@@ -22350,8 +22400,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-24T12:31:45+00:00",
-  "last_usable": "2026-12-24T12:31:45+00:00",
+  "last_attempt": "2026-12-24T13:01:50+00:00",
+  "last_usable": "2026-12-24T13:01:50+00:00",
   "polls": [
    "2026-12-16T14:45:44+00:00",
    "2026-12-16T14:55:32+00:00",
@@ -22747,87 +22797,88 @@
    "2026-12-24T11:01:46+00:00",
    "2026-12-24T11:31:38+00:00",
    "2026-12-24T12:01:47+00:00",
-   "2026-12-24T12:31:45+00:00"
+   "2026-12-24T12:31:45+00:00",
+   "2026-12-24T13:01:50+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-24T12:31:45+00:00",
+    "last_usable": "2026-12-24T13:01:50+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-24T12:31:45+00:00",
+    "last_usable": "2026-12-24T13:01:50+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-24T12:31:45+00:00",
+    "last_usable": "2026-12-24T13:01:50+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-24T12:31:45+00:00",
+    "last_usable": "2026-12-24T13:01:50+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-24T12:31:45+00:00",
+    "last_usable": "2026-12-24T13:01:50+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-24T12:31:45+00:00",
+    "last_usable": "2026-12-24T13:01:50+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-24T12:31:45+00:00",
+    "last_usable": "2026-12-24T13:01:50+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-24T12:31:45+00:00",
+    "last_usable": "2026-12-24T13:01:50+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-24T12:31:45+00:00",
+    "last_usable": "2026-12-24T13:01:50+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-24T12:31:45+00:00",
+    "last_usable": "2026-12-24T13:01:50+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 61,
-    "last_usable": "2026-12-24T12:31:45+00:00",
+    "events": 62,
+    "last_usable": "2026-12-24T13:01:50+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-24T12:31:45+00:00",
+    "last_usable": "2026-12-24T13:01:50+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-24T12:31:45+00:00",
+    "last_usable": "2026-12-24T13:01:50+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-24T12:31:45+00:00",
+    "last_usable": "2026-12-24T13:01:50+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-24T12:31:45+00:00",
+    "last_usable": "2026-12-24T13:01:50+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 270,
-    "last_usable": "2026-12-24T12:31:45+00:00",
+    "events": 269,
+    "last_usable": "2026-12-24T13:01:50+00:00",
     "outcome": "complete"
    }
   },
@@ -23985,6 +24036,45 @@
    "start": "2026-11-30T09:30:00+00:00",
    "title": "Build a Useful App with Maths and AI",
    "url": "https://luma.com/9qgs29uy"
+  },
+  "luma:evt-3XOv6u9m2B2ONq6": {
+   "category": "Hackathons",
+   "end": "2026-12-17T13:00:00+00:00",
+   "first_seen": "2026-12-16",
+   "host": "Daksh",
+   "kind": "",
+   "last_seen": "2026-12-17",
+   "listing_ids": [
+    "luma:evt-3XOv6u9m2B2ONq6"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Roastea - Curated Coffee And Tea Artisans"
+   },
+   "org": "Daksh, Rod Rivera, Rasa, Souvik Ghosh",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "filling fast (24 spots left)",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 115.0,
+   "source": "luma",
+   "start": "2026-12-17T07:30:00+00:00",
+   "summary": "",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Voice Agent Hackathon",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/4kdbd79k"
   },
   "luma:evt-4ANIlwRxQCzqltG": {
    "category": "Big-tech & networking",
@@ -30666,6 +30756,21 @@
    "when": "2026-12-27T18:00:00+05:30",
    "when_label": "Sun 27 Dec · 18:00 IST",
    "where": "Online"
+  },
+  {
+   "category": "Big-tech & networking",
+   "id": "luma:evt-eC2QnN38JltU3Fk",
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "score": 5.0,
+   "source": "luma",
+   "title": "The Technology Landscape Roundtable: From the Practitioners and Founders",
+   "url": "https://luma.com/bhive-lrft",
+   "when": "2027-01-05T10:30:00+00:00",
+   "when_label": "Tue 5 Jan · 16:00 IST",
+   "where": "BHIVE Platinum Concorde Whitefield Campus, Bengaluru"
   }
  ],
  "reminders": {},

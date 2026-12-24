@@ -12372,13 +12372,13 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bengaluru",
    "end": "2026-12-17T13:00:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-16",
    "food_drink": "",
    "host": "Daksh",
@@ -18964,7 +18964,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (15 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -22015,6 +22015,53 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-01-09T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-24",
+   "food_drink": "",
+   "host": "Honda Digital Innovation India Private Ltd",
+   "id": "unstop:1883353",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Honda Digital Innovation India Private Ltd",
+   "perks": "Top 3 Teams will get a cash prize worth INR 3 Lakhs! / All Top 25 finalists will receive a participation certificate!",
+   "ppi": true,
+   "prize_inr": 300000,
+   "reasons": [
+    "internship/PPO offer",
+    "₹3,00,000 prize pool",
+    "team of 3"
+   ],
+   "reg_deadline": "2027-01-03T23:59:00+05:30",
+   "rounds": "Qualify online. Teams start with an online qualifier on Unstop. Eligibility Open to pre-final and final year college students from across India. Shortlisted teams must attend in person at IIT Hyderabad on 9 January 2027. Round 1: Online Qualifier Take the test right after you register, or any time until 4 January 2027. Round 2: 8-hour Mobile App Hackathon (IIT Hyderabad) Teams get 8 hours to build a working mobile app prototype, with two progress check-ins. Pickup details and the detailed schedu",
+   "score": 130.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Qualify online. Get the challenge on the day. Build a mobile app in 8 hours. Honda Digital Innovation India (HDII) is a wholly owned subsidiary of Honda Motor Co., Ltd., established to drive digital innovation and create new mobility experiences for customers in India. The…",
+   "team_max": 3,
+   "team_min": 3,
+   "tier": "HIGH",
+   "title": "SOZO",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics",
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/crp-sozo-honda-digital-innovation-india-private-ltd-1883353",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-01-10T23:59:00+05:30",
    "fee": "",
    "filling": false,
@@ -22325,6 +22372,49 @@
    "url": "https://unstop.com/hackathons/placement-readiness-challenge-quantitative-aptitude-logical-reasoning-unsaidtalks-education-1718550",
    "venue": "",
    "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "Whitefield",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2027-01-05T12:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-24",
+   "food_drink": "",
+   "host": "BHIVE STARTUP LABS",
+   "id": "luma:evt-eC2QnN38JltU3Fk",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "BHIVE STARTUP LABS, Ravindra M.K, Vijetha Shastry",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-05T10:30:00+00:00",
+   "summary": "The Technology Landscape Roundtable: From the Practitioners and Founders Technology is changing fast. The people building it every day are the ones who see it most clearly. This roundtable brings practitioners and founders together for an honest, grounded conversation about…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "The Technology Landscape Roundtable: From the Practitioners and Founders",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/bhive-lrft",
+   "venue": "BHIVE Platinum Concorde Whitefield Campus",
+   "where": "BHIVE Platinum Concorde Whitefield Campus, Bengaluru"
   },
   {
    "archived": false,
@@ -27172,15 +27262,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-24T12:31:45+00:00",
+ "last_usable": "2026-12-24T13:01:50+00:00",
  "stats": {
-  "active_events": 278,
-  "avg_prize_inr": 413061,
-  "hackathons": 206,
+  "active_events": 280,
+  "avg_prize_inr": 411974,
+  "hackathons": 207,
   "office_visits": 4,
-  "organizers": 193,
-  "total_events": 619,
-  "total_prize_inr": 42545323
+  "organizers": 194,
+  "total_events": 621,
+  "total_prize_inr": 42845323
  },
  "usd_inr": 88,
  "version": 1
