@@ -937,6 +937,12 @@
     "u": "2026-12-21T20:04:20+05:30",
     "version": 1
    },
+   "1794479": {
+    "rounds": "Round 1: Idea Submission (online) → On-Ground Final Round (in person)",
+    "screen": true,
+    "u": "2026-12-02T21:08:47+05:30",
+    "version": 1
+   },
    "1799091": {
     "rounds": "Idea Submission Round (online) → Online Elimination Round (online) → Offline Final Round (in person)",
     "screen": true,
@@ -1414,7 +1420,7 @@
    "1866332": {
     "rounds": "Shortlisting Round(PPT Submission) (in person)",
     "screen": false,
-    "u": "2026-12-25T00:03:23+05:30",
+    "u": "2026-12-25T00:27:00+05:30",
     "version": 1
    },
    "1866684": {
@@ -1618,7 +1624,7 @@
    "1887398": {
     "rounds": "Idea Submission – PPT Round (online) → PPT Evaluation & Shortlisting Round (in person) → Project Development – Building Phase (in person) → Offline Final Demo & Judging (in person)",
     "screen": true,
-    "u": "2026-12-25T00:04:48+05:30",
+    "u": "2026-12-25T00:22:18+05:30",
     "version": 1
    },
    "1888478": {
@@ -3030,7 +3036,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T13:01:50.028118+00:00",
+   "missing_checked": "2026-12-24T19:01:52.579916+00:00",
    "org": "Perceive",
    "perks": "",
    "ppi": false,
@@ -3119,7 +3125,7 @@
    "food_drink": "",
    "host": "AI SKILLS LAB KIET",
    "kind": "hackathon",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "listing_ids": [
     "devpost:32230"
    ],
@@ -5531,7 +5537,7 @@
     "mode": "offline",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T13:01:50.028118+00:00",
+   "missing_checked": "2026-12-24T19:01:52.579916+00:00",
    "org": "Qdrant, Qdrant, Geek Room Team",
    "perks": "",
    "ppi": false,
@@ -9361,7 +9367,7 @@
     "mode": "offline",
     "venue": "To Be Announced, Bangalore"
    },
-   "missing_checked": "2026-12-24T13:01:50.028118+00:00",
+   "missing_checked": "2026-12-24T19:01:52.579916+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -12864,7 +12870,7 @@
    "correction_baseline": {
     "deadline": {
      "listing": "unstop:1794479",
-     "value": "2026-12-24T18:29:00+00:00"
+     "value": "2026-12-31T18:29:47+00:00"
     },
     "listing": "unstop:1794479",
     "venue": {
@@ -12880,7 +12886,7 @@
    "food_drink": "",
    "host": "Faculty of Engineering and Technology, Jain Deemed to be University",
    "kind": "hackathon",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "listing_ids": [
     "unstop:1794479"
    ],
@@ -12898,7 +12904,7 @@
     "₹2,50,000 prize pool",
     "team 4–5"
    ],
-   "reg_deadline": "2026-12-24T23:59:00+05:30",
+   "reg_deadline": "2026-12-31T23:59:47+05:30",
    "rounds": "Round 1: Idea Submission (online) → On-Ground Final Round (in person)",
    "score": 122.5,
    "sold_out": false,
@@ -14222,7 +14228,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T13:01:50.028118+00:00",
+   "missing_checked": "2026-12-24T19:01:52.579916+00:00",
    "org": "Revat Crypto Fund",
    "perks": "",
    "ppi": true,
@@ -18556,7 +18562,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T13:01:50.028118+00:00",
+   "missing_checked": "2026-12-24T19:01:52.579916+00:00",
    "org": "Shree Venkateshwara Hi-Tech Engineering College",
    "perks": "Winner Certificate",
    "ppi": false,
@@ -22456,8 +22462,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-24T18:43:35+00:00",
-  "last_usable": "2026-12-24T18:43:35+00:00",
+  "last_attempt": "2026-12-24T19:01:52+00:00",
+  "last_usable": "2026-12-24T19:01:52+00:00",
   "polls": [
    "2026-12-16T22:35:20+00:00",
    "2026-12-17T02:50:21+00:00",
@@ -22864,87 +22870,88 @@
    "2026-12-24T17:31:30+00:00",
    "2026-12-24T18:01:41+00:00",
    "2026-12-24T18:31:35+00:00",
-   "2026-12-24T18:43:35+00:00"
+   "2026-12-24T18:43:35+00:00",
+   "2026-12-24T19:01:52+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-24T18:43:35+00:00",
+    "last_usable": "2026-12-24T19:01:52+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-24T18:43:35+00:00",
+    "last_usable": "2026-12-24T19:01:52+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-24T18:43:35+00:00",
+    "last_usable": "2026-12-24T19:01:52+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-24T18:43:35+00:00",
+    "last_usable": "2026-12-24T19:01:52+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-24T18:43:35+00:00",
+    "last_usable": "2026-12-24T19:01:52+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-24T18:43:35+00:00",
+    "last_usable": "2026-12-24T19:01:52+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-24T18:43:35+00:00",
+    "last_usable": "2026-12-24T19:01:52+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-24T18:43:35+00:00",
+    "last_usable": "2026-12-24T19:01:52+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-24T18:43:35+00:00",
+    "last_usable": "2026-12-24T19:01:52+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-24T18:43:35+00:00",
+    "last_usable": "2026-12-24T19:01:52+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-24T18:43:35+00:00",
+    "last_usable": "2026-12-24T19:01:52+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-24T18:43:35+00:00",
+    "last_usable": "2026-12-24T19:01:52+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-24T18:43:35+00:00",
+    "last_usable": "2026-12-24T19:01:52+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-24T18:43:35+00:00",
+    "last_usable": "2026-12-24T19:01:52+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-24T18:43:35+00:00",
+    "last_usable": "2026-12-24T19:01:52+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 279,
-    "last_usable": "2026-12-24T18:43:35+00:00",
+    "events": 280,
+    "last_usable": "2026-12-24T19:01:52+00:00",
     "outcome": "complete"
    }
   },

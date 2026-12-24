@@ -18088,50 +18088,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Hackathons",
-   "city": "Bangalore",
-   "end": "2027-02-20T20:00:00+05:30",
-   "fee": "₹1,000",
-   "filling": false,
-   "first_seen": "2026-11-11",
-   "food_drink": "",
-   "host": "Faculty of Engineering and Technology, Jain Deemed to be University",
-   "id": "unstop:1794479",
-   "kind": "hackathon",
-   "mode": "hybrid",
-   "office": false,
-   "org": "Faculty of Engineering and Technology, Jain Deemed to be University",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 250000,
-   "reasons": [
-    "₹2,50,000 prize pool",
-    "team 4–5"
-   ],
-   "reg_deadline": "2026-12-24T23:59:00+05:30",
-   "rounds": "Round 1: Idea Submission (online) → On-Ground Final Round (in person)",
-   "score": 122.5,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "INCEPTRIX 3.0 – Innovations Begin for a Better Nation 19th–20th February 2027 | JAIN (Deemed-to-be-University), Bengaluru INCEPTRIX 3.0 is the flagship innovation and technology hackathon organised by the Tech Council, Faculty of Engineering & Technology, JAIN…",
-   "team_max": 5,
-   "team_min": 4,
-   "tier": "HIGH",
-   "title": "Inceptrix 3.0",
-   "topics": [
-    "Fintech"
-   ],
-   "url": "https://unstop.com/hackathons/inceptrix-30-faculty-of-engineering-and-technology-jain-deemed-to-be-university-1794479",
-   "venue": "5th km, NH - 209,Jakkasandra Post, Bengaluru - Kanakapura Rd, Bengaluru, Karnataka, 562112",
-   "where": "5th km, Bangalore (hybrid)"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-01-01T23:59:00+05:30",
@@ -21299,6 +21255,50 @@
    "url": "https://unstop.com/hackathons/craft-n-code-iit-m-bs-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-ii-1868505",
    "venue": "IIIT Bhubaneswar",
    "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Hackathons",
+   "city": "Bangalore",
+   "end": "2027-02-20T20:00:00+05:30",
+   "fee": "₹1,000",
+   "filling": false,
+   "first_seen": "2026-11-11",
+   "food_drink": "",
+   "host": "Faculty of Engineering and Technology, Jain Deemed to be University",
+   "id": "unstop:1794479",
+   "kind": "hackathon",
+   "mode": "hybrid",
+   "office": false,
+   "org": "Faculty of Engineering and Technology, Jain Deemed to be University",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 250000,
+   "reasons": [
+    "₹2,50,000 prize pool",
+    "team 4–5"
+   ],
+   "reg_deadline": "2026-12-31T23:59:47+05:30",
+   "rounds": "Round 1: Idea Submission (online) → On-Ground Final Round (in person)",
+   "score": 122.5,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "INCEPTRIX 3.0 – Innovations Begin for a Better Nation 19th–20th February 2027 | JAIN (Deemed-to-be-University), Bengaluru INCEPTRIX 3.0 is the flagship innovation and technology hackathon organised by the Tech Council, Faculty of Engineering & Technology, JAIN…",
+   "team_max": 5,
+   "team_min": 4,
+   "tier": "HIGH",
+   "title": "Inceptrix 3.0",
+   "topics": [
+    "Fintech"
+   ],
+   "url": "https://unstop.com/hackathons/inceptrix-30-faculty-of-engineering-and-technology-jain-deemed-to-be-university-1794479",
+   "venue": "5th km, NH - 209,Jakkasandra Post, Bengaluru - Kanakapura Rd, Bengaluru, Karnataka, 562112",
+   "where": "5th km, Bangalore (hybrid)"
   },
   {
    "archived": false,
@@ -27438,7 +27438,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-24T18:43:35+00:00",
+ "last_usable": "2026-12-24T19:01:52+00:00",
  "stats": {
   "active_events": 276,
   "avg_prize_inr": 407125,
