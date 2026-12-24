@@ -618,7 +618,7 @@
     "v": 1
    },
    "evt-nVcQXFCt3ZO3dVT": {
-    "expires": 1798107884,
+    "expires": 1798199664,
     "ppi": false,
     "prize_inr": 0,
     "text": "Modal is coming to Bangalore 🇮🇳\nSamarth Singal, our Member of Technical Staff is in town, so we're hosting our first-ever engineering meetup in India!\nJoin AI engineers, researchers and founders from across Bangalore for an evening of short technical talks.\nCome hang out and talk about what you're building with AI, and the challenges you're tackling.\nSpeakers\nSamarth Singal, Modal: Maude - a tour of building complex agents like Claude with Modal!\nShashank Srikant, Manana Labs & MIT CSAIL: Patterns from production ML/AI systems\nPrakhar Srivastava, Flam AI: Serving real-time avatars at scale: what it takes to go from demo to enterprise-grade deployments\n7:30 PM: Food, drinks and hang",
@@ -1192,7 +1192,7 @@
    "1845920": {
     "rounds": "Online Round (online) → Grand Finale (in person)",
     "screen": true,
-    "u": "2026-12-24T12:17:43+05:30",
+    "u": "2026-12-24T16:00:50+05:30",
     "version": 1
    },
    "1845922": {
@@ -1354,7 +1354,7 @@
    "1861730": {
     "rounds": "Online Round (online) → Grand Finale (in person)",
     "screen": true,
-    "u": "2026-12-23T22:13:50+05:30",
+    "u": "2026-12-24T16:01:20+05:30",
     "version": 1
    },
    "1862660": {
@@ -16154,7 +16154,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T04:31:26.987915+00:00",
+   "missing_checked": "2026-12-24T10:31:37.295375+00:00",
    "org": "Anna University (AU), Chennai",
    "perks": "",
    "ppi": false,
@@ -16885,7 +16885,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T04:31:26.987915+00:00",
+   "missing_checked": "2026-12-24T10:31:37.295375+00:00",
    "org": "ScaleFox Media Private Limited",
    "perks": "",
    "ppi": false,
@@ -22165,8 +22165,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-24T10:17:24+00:00",
-  "last_usable": "2026-12-24T10:17:24+00:00",
+  "last_attempt": "2026-12-24T10:31:37+00:00",
+  "last_usable": "2026-12-24T10:31:37+00:00",
   "polls": [
    "2026-12-16T14:45:44+00:00",
    "2026-12-16T14:55:32+00:00",
@@ -22557,87 +22557,88 @@
    "2026-12-24T09:01:55+00:00",
    "2026-12-24T09:31:38+00:00",
    "2026-12-24T10:01:45+00:00",
-   "2026-12-24T10:17:24+00:00"
+   "2026-12-24T10:17:24+00:00",
+   "2026-12-24T10:31:37+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-24T10:17:24+00:00",
+    "last_usable": "2026-12-24T10:31:37+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-24T10:01:45+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-24T10:31:37+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 29,
-    "last_usable": "2026-12-24T10:17:24+00:00",
+    "last_usable": "2026-12-24T10:31:37+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-24T10:17:24+00:00",
+    "last_usable": "2026-12-24T10:31:37+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-24T10:17:24+00:00",
+    "last_usable": "2026-12-24T10:31:37+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-24T10:17:24+00:00",
+    "last_usable": "2026-12-24T10:31:37+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-24T10:17:24+00:00",
+    "last_usable": "2026-12-24T10:31:37+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-24T10:17:24+00:00",
+    "last_usable": "2026-12-24T10:31:37+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-24T10:17:24+00:00",
+    "last_usable": "2026-12-24T10:31:37+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-24T10:17:24+00:00",
+    "last_usable": "2026-12-24T10:31:37+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-24T10:17:24+00:00",
+    "last_usable": "2026-12-24T10:31:37+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-24T10:17:24+00:00",
+    "last_usable": "2026-12-24T10:31:37+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-24T10:17:24+00:00",
+    "last_usable": "2026-12-24T10:31:37+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-24T10:17:24+00:00",
+    "last_usable": "2026-12-24T10:31:37+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-24T10:17:24+00:00",
+    "last_usable": "2026-12-24T10:31:37+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 270,
-    "last_usable": "2026-12-24T10:17:24+00:00",
+    "last_usable": "2026-12-24T10:31:37+00:00",
     "outcome": "complete"
    }
   },
@@ -30423,8 +30424,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
