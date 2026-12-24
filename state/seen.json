@@ -387,7 +387,7 @@
     "v": 1
    },
    "evt-PhNwqnPA8UrRrS9": {
-    "expires": 1798123364,
+    "expires": 1798227740,
     "ppi": false,
     "prize_inr": 0,
     "text": "Let's take a break from our screens and spend a fun morning outdoors!\n🌿\nAs we get ready to welcome 2027, AWS User Group Bangalore and JS Lovers Bangalore invite you to a different kind of community meetup – The Builders' Day Out!\nWe'll create vision boards, play games, reflect on our goals, meet new people and enjoy some quality time together.\nNo laptops, no presentations, no formal tech talks – just creativity, conversations and good company!\nAgenda\n8:00 - 8:15 AM: Meet & Greet\n8:15 - 8:35 AM: Fun Icebreaker - Human Bingo\n8:35 - 9:20 AM: Create Your 2027 Vision Board\n9:20 - 9:35 AM: Short Break & Casual Conversations\nFeel free to bring a water bottle and a small snack for yourself or to share with fellow community members.",
@@ -1540,7 +1540,7 @@
    "1882095": {
     "rounds": "UnBound 1.0: 24-Hour Build (in person)",
     "screen": false,
-    "u": "2026-12-23T23:40:11+05:30",
+    "u": "2026-12-24T20:06:52+05:30",
     "version": 1
    },
    "1882169": {
@@ -1600,7 +1600,7 @@
    "1885153": {
     "rounds": "PPT Submission through Unstop (online) → Offline Round (in person)",
     "screen": true,
-    "u": "2026-12-24T19:54:18+05:30",
+    "u": "2026-12-24T20:21:14+05:30",
     "version": 1
    }
   }
@@ -16601,7 +16601,7 @@
   "unstop:1845849": {
    "alerted": false,
    "category": "Online events",
-   "end": "2027-01-03T23:59:09+05:30",
+   "end": "2027-01-09T23:59:34+05:30",
    "fee": "₹300",
    "filling": false,
    "filling_alerted": false,
@@ -21897,6 +21897,7 @@
   "elu build|2026-12-25": "unstop:1811493",
   "enigma ctf|2027-01-03": "unstop:1845849",
   "enigma ctf|2027-01-05": "unstop:1845849",
+  "enigma ctf|2027-01-09": "unstop:1845849",
   "enigma ctf|2027-12-24": "unstop:1845849",
   "enterprise ai meetup december edition|2026-12-19": "meetup:317653072",
   "enterprise ai roundtable|2027-01-07": "luma:evt-F0vJH9Vsp5qXM9e",
@@ -22230,11 +22231,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-24T14:32:00+00:00",
-  "last_usable": "2026-12-24T14:32:00+00:00",
+  "last_attempt": "2026-12-24T15:01:41+00:00",
+  "last_usable": "2026-12-24T15:01:41+00:00",
   "polls": [
-   "2026-12-16T14:45:44+00:00",
-   "2026-12-16T14:55:32+00:00",
    "2026-12-16T22:35:20+00:00",
    "2026-12-17T02:50:21+00:00",
    "2026-12-17T08:58:44+00:00",
@@ -22631,87 +22630,88 @@
    "2026-12-24T13:01:50+00:00",
    "2026-12-24T13:31:56+00:00",
    "2026-12-24T14:01:51+00:00",
-   "2026-12-24T14:32:00+00:00"
+   "2026-12-24T14:32:00+00:00",
+   "2026-12-24T15:01:41+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-24T14:32:00+00:00",
+    "last_usable": "2026-12-24T15:01:41+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-24T14:01:51+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-24T15:01:41+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-24T14:32:00+00:00",
+    "last_usable": "2026-12-24T15:01:41+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-24T14:32:00+00:00",
+    "last_usable": "2026-12-24T15:01:41+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-24T14:32:00+00:00",
+    "last_usable": "2026-12-24T15:01:41+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-24T14:32:00+00:00",
+    "last_usable": "2026-12-24T15:01:41+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-24T14:32:00+00:00",
+    "last_usable": "2026-12-24T15:01:41+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-24T14:32:00+00:00",
+    "last_usable": "2026-12-24T15:01:41+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-24T14:32:00+00:00",
+    "last_usable": "2026-12-24T15:01:41+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-24T14:32:00+00:00",
+    "last_usable": "2026-12-24T15:01:41+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-24T14:32:00+00:00",
+    "last_usable": "2026-12-24T15:01:41+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-24T14:32:00+00:00",
+    "last_usable": "2026-12-24T15:01:41+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-24T14:32:00+00:00",
+    "last_usable": "2026-12-24T15:01:41+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-24T14:32:00+00:00",
+    "last_usable": "2026-12-24T15:01:41+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-24T14:32:00+00:00",
+    "last_usable": "2026-12-24T15:01:41+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 275,
-    "last_usable": "2026-12-24T14:32:00+00:00",
+    "last_usable": "2026-12-24T15:01:41+00:00",
     "outcome": "complete"
    }
   },
@@ -30671,8 +30671,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
