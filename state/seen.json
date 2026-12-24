@@ -401,7 +401,7 @@
     "v": 1
    },
    "evt-U2iSUsLlGgCvtPP": {
-    "expires": 1798124845,
+    "expires": 1798223850,
     "ppi": false,
     "prize_inr": 0,
     "text": "2026 changed how things get designed and built.\nWith AI and modern tools moving so fast, the real edge going into 2027 is having strong design fundamentals and the taste to direct them well.\nJoin us at Tapas Reading Cafe on Saturday, Dec 26 (12 PM to 3 PM) for an intimate, beginner-friendly Design Curator session.\nWe'll walk through core design principles in a simple, interactive way and show you how to combine good taste with today's tools and AI.\nWhat we'll cover:\nDesign Fundamentals: Hierarchy, typography, spacing, and layout made simple through live interactive examples\nDeveloping Taste: How to train your eye and understand why certain designs feel calm, clear, and intentional\nSince we're hanging out at the cafe over lunch for about 3 hours, we just kindly ask that you order whatever food or coffee you like from the menu.",
@@ -2193,7 +2193,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T09:31:38.753288+00:00",
+   "missing_checked": "2026-12-24T15:31:55.427908+00:00",
    "org": "Cloud9",
    "perks": "",
    "ppi": false,
@@ -2435,7 +2435,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T09:31:38.753288+00:00",
+   "missing_checked": "2026-12-24T15:31:55.427908+00:00",
    "org": "Binnovative",
    "perks": "",
    "ppi": false,
@@ -9489,7 +9489,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T09:01:55.076027+00:00",
+   "missing_checked": "2026-12-24T15:31:55.427908+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -12366,7 +12366,7 @@
     "mode": "offline",
     "venue": "Vasantdada Patil Pratishthan's College of Engineering and Visual Arts, Sion Mumbai, Maharashtra"
    },
-   "missing_checked": "2026-12-24T09:01:55.076027+00:00",
+   "missing_checked": "2026-12-24T15:31:55.427908+00:00",
    "org": "Vasantdada Patil Pratishthan's College of Engineering and Visual Arts, Mumbai, Maharashtra",
    "perks": "Winner of Problem Statement 1 – Quasar 5.0 / Winner of Problem Statement 2 – Quasar 5.0 / Winner of Problem Statement 3 – Quasar 5.0 / Winner of Problem Statement 4 – Quasar 5.0 / Winner of Problem Statement 5 – Quasar 5.0",
    "ppi": false,
@@ -13969,7 +13969,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T09:01:55.076027+00:00",
+   "missing_checked": "2026-12-24T15:31:55.427908+00:00",
    "org": "HackWithPune",
    "perks": "Paid internship and Incubation opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -16738,7 +16738,7 @@
   "unstop:1845929": {
    "alerted": false,
    "category": "Online events",
-   "end": "2026-12-29T01:20:55+05:30",
+   "end": "2027-01-09T23:59:28+05:30",
    "fee": "₹300",
    "filling": false,
    "filling_alerted": false,
@@ -22095,6 +22095,7 @@
   "pulse quest|2026-12-24": "unstop:1845929",
   "pulse quest|2026-12-29": "unstop:1845929",
   "pulse quest|2027-01-03": "unstop:1845929",
+  "pulse quest|2027-01-09": "unstop:1845929",
   "python meetup|2027-01-16": "meetup:315439158",
   "quackathon 24 hour coding agent hackathon by produck|2027-01-06": "unstop:1864011",
   "quantfest|2027-02-05": "unstop:1868952",
@@ -22231,8 +22232,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-24T15:01:41+00:00",
-  "last_usable": "2026-12-24T15:01:41+00:00",
+  "last_attempt": "2026-12-24T15:31:55+00:00",
+  "last_usable": "2026-12-24T15:31:55+00:00",
   "polls": [
    "2026-12-16T22:35:20+00:00",
    "2026-12-17T02:50:21+00:00",
@@ -22631,87 +22632,88 @@
    "2026-12-24T13:31:56+00:00",
    "2026-12-24T14:01:51+00:00",
    "2026-12-24T14:32:00+00:00",
-   "2026-12-24T15:01:41+00:00"
+   "2026-12-24T15:01:41+00:00",
+   "2026-12-24T15:31:55+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 4,
-    "last_usable": "2026-12-24T15:01:41+00:00",
+    "last_usable": "2026-12-24T15:31:55+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-24T15:01:41+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-24T15:01:41+00:00",
+    "last_usable": "2026-12-24T15:31:55+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-24T15:01:41+00:00",
+    "last_usable": "2026-12-24T15:31:55+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-24T15:01:41+00:00",
+    "last_usable": "2026-12-24T15:31:55+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-24T15:01:41+00:00",
+    "last_usable": "2026-12-24T15:31:55+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-24T15:01:41+00:00",
+    "last_usable": "2026-12-24T15:31:55+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-24T15:01:41+00:00",
+    "last_usable": "2026-12-24T15:31:55+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-24T15:01:41+00:00",
+    "last_usable": "2026-12-24T15:31:55+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-24T15:01:41+00:00",
+    "last_usable": "2026-12-24T15:31:55+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-24T15:01:41+00:00",
+    "last_usable": "2026-12-24T15:31:55+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-24T15:01:41+00:00",
+    "last_usable": "2026-12-24T15:31:55+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-24T15:01:41+00:00",
+    "last_usable": "2026-12-24T15:31:55+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-24T15:01:41+00:00",
+    "last_usable": "2026-12-24T15:31:55+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-24T15:01:41+00:00",
+    "last_usable": "2026-12-24T15:31:55+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 275,
-    "last_usable": "2026-12-24T15:01:41+00:00",
+    "last_usable": "2026-12-24T15:31:55+00:00",
     "outcome": "complete"
    }
   },
@@ -30671,7 +30673,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
