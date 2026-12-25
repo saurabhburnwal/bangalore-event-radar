@@ -12990,7 +12990,7 @@
    "where": "Siddapura, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -20825,7 +20825,7 @@
    "city": "Bangalore",
    "end": null,
    "fee": "",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-16",
    "food_drink": "drinks",
    "host": "AWS SBG at Dayananda Sagar College of Engineering",
@@ -20838,11 +20838,11 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore"
+    "filling fast (25 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 105.0,
    "sold_out": false,
    "source": "meetup",
    "sources": [
@@ -20852,7 +20852,7 @@
    "summary": "Join us for **Coffee & Clarity**, a casual meetup by AWS Student Builder Group – DSCE! Connect with fellow builders, share ideas, explore opportunities, and enjoy meaningful conversations over a cup of coffee. Let's connect, collaborate, and grow together! 📅 31st December | ⏰…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "Coffee & Clarity",
    "topics": [
     "Cloud & DevOps"
@@ -22483,7 +22483,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (21 spots left)"
+    "filling fast (20 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -27608,7 +27608,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-25T11:01:41+00:00",
+ "last_usable": "2026-12-25T11:31:27+00:00",
  "stats": {
   "active_events": 280,
   "avg_prize_inr": 404132,

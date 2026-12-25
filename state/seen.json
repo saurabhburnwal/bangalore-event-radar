@@ -2323,7 +2323,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T05:02:03.374433+00:00",
+   "missing_checked": "2026-12-25T11:31:27.389779+00:00",
    "org": "XR Bootcamp",
    "perks": "",
    "ppi": false,
@@ -7604,7 +7604,7 @@
     "mode": "offline",
     "venue": "CMS Business School"
    },
-   "missing_checked": "2026-12-25T05:02:03.374433+00:00",
+   "missing_checked": "2026-12-25T11:31:27.389779+00:00",
    "queued": true,
    "reg_deadline": null,
    "source": "luma",
@@ -7637,7 +7637,7 @@
     "mode": "offline",
     "venue": "1st Block Koramangala"
    },
-   "missing_checked": "2026-12-25T05:02:03.374433+00:00",
+   "missing_checked": "2026-12-25T11:31:27.389779+00:00",
    "org": "Tech Coach Circle, Tech Coach Circle, Vivek Ganesan, Kiran Kashyap, Kamal Raj Sekar",
    "perks": "",
    "ppi": false,
@@ -7971,7 +7971,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (21 spots left)"
+    "filling fast (20 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -11562,12 +11562,19 @@
    "url": "https://www.meetup.com/dubaidata/events/317833552/"
   },
   "meetup:317847755": {
-   "alerted": false,
+   "alerted": true,
    "category": "Big-tech & networking",
+   "correction_baseline": {
+    "listing": "meetup:317847755",
+    "venue": {
+     "listing": "meetup:317847755",
+     "value": "Dayananda Sagar College of Engineering, Dayananda Sagar College of Engineering, Bangalore"
+    }
+   },
    "end": null,
    "fee": "",
-   "filling": false,
-   "filling_alerted": false,
+   "filling": true,
+   "filling_alerted": true,
    "first_seen": "2026-12-16",
    "food_drink": "drinks",
    "host": "AWS SBG at Dayananda Sagar College of Engineering",
@@ -11587,18 +11594,18 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "tech event in Bangalore"
+    "filling fast (25 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 105.0,
    "sold_out": false,
    "source": "meetup",
    "start": "2026-12-31T15:00:00+05:30",
    "summary": "Join us for **Coffee & Clarity**, a casual meetup by AWS Student Builder Group – DSCE! Connect with fellow builders, share ideas, explore opportunities, and enjoy meaningful conversations over a cup of coffee. Let's connect, collaborate, and grow together! 📅 31st December | ⏰…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "Coffee & Clarity",
    "topics": [
     "Cloud & DevOps"
@@ -14238,7 +14245,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T05:02:03.374433+00:00",
+   "missing_checked": "2026-12-25T11:31:27.389779+00:00",
    "org": "HackWithPune",
    "perks": "Paid internship and Incubation opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -14334,7 +14341,7 @@
    "filling_alerted": false,
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-23",
-   "missing_checked": "2026-12-25T05:02:03.374433+00:00",
+   "missing_checked": "2026-12-25T11:31:27.389779+00:00",
    "queued": true,
    "reg_deadline": "2026-11-23T21:00:00+05:30",
    "source": "unstop",
@@ -17574,52 +17581,6 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/justcodeit-hackathon-justcode-1850966"
-  },
-  "unstop:1851398": {
-   "alerted": false,
-   "category": "Online events",
-   "end": "2026-12-18T17:00:00+05:30",
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-09",
-   "food_drink": "",
-   "host": "klymb AI",
-   "kind": "hackathon",
-   "last_seen": "2026-12-18",
-   "listing_ids": [
-    "unstop:1851398"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "klymb AI",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "hackathon",
-    "team 1–3"
-   ],
-   "reg_deadline": "2026-12-18T17:00:00+05:30",
-   "rounds": "Single round: 48-hour online build.",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "unstop",
-   "start": null,
-   "summary": "Klymb AI Hackathon 2026 is a free, fully online 48-hour build for college students and working professionals. One hackathon, two ways to build. Pick yours. Way 1: Vibe Coding, Ship a Live Product: Build a complete, working product in 48 hours with the AI tools you choose…",
-   "team_max": 3,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Klymb AI Hackathon 2026: One Hackathon, Two Ways to Build",
-   "topics": [
-    "AI & Agents",
-    "Design & Product"
-   ],
-   "url": "https://unstop.com/hackathons/klymb-ai-hackathon-2026-one-hackathon-two-ways-to-build-klymb-ai-1851398"
   },
   "unstop:1852528": {
    "alerted": false,
@@ -22384,7 +22345,6 @@
   "justcodeit hackathon|2027-01-13": "unstop:1850966",
   "kalpa 2026 deep tech hackathon|2027-01-07": "unstop:1829531",
   "kalpa 2026 deep tech hackathon|2027-01-24": "unstop:1829531",
-  "klymb ai hackathon 2026 one hackathon two ways to build|2026-12-18": "unstop:1851398",
   "kode kurio|2027-01-06": "unstop:1880128",
   "ksug ai india 13 meetup hpe|2026-12-19": "meetup:316324557",
   "ksug ai india 13 meetup hpe|2027-01-16": "meetup:316324557",
@@ -22607,10 +22567,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T11:01:41+00:00",
-  "last_usable": "2026-12-25T11:01:41+00:00",
+  "last_attempt": "2026-12-25T11:31:27+00:00",
+  "last_usable": "2026-12-25T11:31:27+00:00",
   "polls": [
-   "2026-12-17T11:11:00+00:00",
    "2026-12-17T12:40:59+00:00",
    "2026-12-17T12:51:09+00:00",
    "2026-12-17T13:01:45+00:00",
@@ -23046,87 +23005,88 @@
    "2026-12-25T10:01:44+00:00",
    "2026-12-25T10:26:38+00:00",
    "2026-12-25T10:31:19+00:00",
-   "2026-12-25T11:01:41+00:00"
+   "2026-12-25T11:01:41+00:00",
+   "2026-12-25T11:31:27+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T11:01:41+00:00",
+    "last_usable": "2026-12-25T11:31:27+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-25T11:01:41+00:00",
+    "last_usable": "2026-12-25T11:31:27+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T11:01:41+00:00",
+    "last_usable": "2026-12-25T11:31:27+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T11:01:41+00:00",
+    "last_usable": "2026-12-25T11:31:27+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T11:01:41+00:00",
+    "last_usable": "2026-12-25T11:31:27+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-25T11:01:41+00:00",
+    "last_usable": "2026-12-25T11:31:27+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T11:01:41+00:00",
+    "last_usable": "2026-12-25T11:31:27+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T11:01:41+00:00",
+    "last_usable": "2026-12-25T11:31:27+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T11:01:41+00:00",
+    "last_usable": "2026-12-25T11:31:27+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T11:01:41+00:00",
+    "last_usable": "2026-12-25T11:31:27+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T11:01:41+00:00",
+    "last_usable": "2026-12-25T11:31:27+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-25T11:01:41+00:00",
+    "last_usable": "2026-12-25T11:31:27+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T11:01:41+00:00",
+    "last_usable": "2026-12-25T11:31:27+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T11:01:41+00:00",
+    "last_usable": "2026-12-25T11:31:27+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T11:01:41+00:00",
+    "last_usable": "2026-12-25T11:31:27+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 278,
-    "last_usable": "2026-12-25T11:01:41+00:00",
+    "events": 277,
+    "last_usable": "2026-12-25T11:31:27+00:00",
     "outcome": "complete"
    }
   },
@@ -31093,6 +31053,47 @@
    "title": "Java training Re-Exam",
    "topics": [],
    "url": "https://unstop.com/hackathons/java-training-re-exam-aditya-university-1849795"
+  },
+  "unstop:1851398": {
+   "category": "Online events",
+   "end": "2026-12-18T17:00:00+05:30",
+   "fee": "",
+   "first_seen": "2026-12-09",
+   "food_drink": "",
+   "host": "klymb AI",
+   "kind": "hackathon",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "unstop:1851398"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "klymb AI",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–3"
+   ],
+   "reg_deadline": "2026-12-18T17:00:00+05:30",
+   "rounds": "Single round: 48-hour online build.",
+   "score": 10.0,
+   "source": "unstop",
+   "start": null,
+   "summary": "Klymb AI Hackathon 2026 is a free, fully online 48-hour build for college students and working professionals. One hackathon, two ways to build. Pick yours. Way 1: Vibe Coding, Ship a Live Product: Build a complete, working product in 48 hours with the AI tools you choose…",
+   "team_max": 3,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Klymb AI Hackathon 2026: One Hackathon, Two Ways to Build",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/klymb-ai-hackathon-2026-one-hackathon-two-ways-to-build-klymb-ai-1851398"
   },
   "unstop:1852459": {
    "category": "Online events",
