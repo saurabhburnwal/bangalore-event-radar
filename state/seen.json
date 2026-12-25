@@ -2618,7 +2618,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T03:01:43.993004+00:00",
+   "missing_checked": "2026-12-25T09:02:05.043354+00:00",
    "org": "CodeTheCure",
    "perks": "",
    "ppi": false,
@@ -13809,7 +13809,7 @@
     "mode": "hybrid",
     "venue": "Indian Institute of Technology, Bhubaneswar"
    },
-   "missing_checked": "2026-12-25T03:01:43.993004+00:00",
+   "missing_checked": "2026-12-25T09:02:05.043354+00:00",
    "org": "Indian Institute of Technology (IIT), Bhubaneswar",
    "perks": "Shortlisted participants will be provided AI token for Round 2 / Swags, credits etc / Valid submissions from Round 1 will get Certificates",
    "ppi": false,
@@ -14085,7 +14085,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T03:01:43.993004+00:00",
+   "missing_checked": "2026-12-25T09:02:05.043354+00:00",
    "org": "Learnix Labs",
    "perks": "National Winner Certificate, featured on Learnix Labs official social media platforms, and priority consideration for future Learnix Labs opportunities. / Excellence Certificate and featured on Learnix Labs official social media platforms. / Merit Certificate and mention on Learnix Labs official social media platforms. / Top Performer Certificate, a free .xyz domain for the first year (worth $15),",
    "ppi": false,
@@ -17924,7 +17924,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T03:01:43.993004+00:00",
+   "missing_checked": "2026-12-25T09:02:05.043354+00:00",
    "org": "IBM User Group Jalandhar",
    "perks": "",
    "ppi": false,
@@ -22606,10 +22606,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T08:31:26+00:00",
-  "last_usable": "2026-12-25T08:31:26+00:00",
+  "last_attempt": "2026-12-25T09:02:05+00:00",
+  "last_usable": "2026-12-25T09:02:05+00:00",
   "polls": [
-   "2026-12-17T08:58:44+00:00",
    "2026-12-17T10:22:08+00:00",
    "2026-12-17T11:11:00+00:00",
    "2026-12-17T12:40:59+00:00",
@@ -23041,87 +23040,88 @@
    "2026-12-25T07:01:50+00:00",
    "2026-12-25T07:31:39+00:00",
    "2026-12-25T08:01:44+00:00",
-   "2026-12-25T08:31:26+00:00"
+   "2026-12-25T08:31:26+00:00",
+   "2026-12-25T09:02:05+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T08:31:26+00:00",
+    "last_usable": "2026-12-25T09:02:05+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-25T08:31:26+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T08:31:26+00:00",
+    "last_usable": "2026-12-25T09:02:05+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T08:31:26+00:00",
+    "last_usable": "2026-12-25T09:02:05+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T08:31:26+00:00",
+    "last_usable": "2026-12-25T09:02:05+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
-    "events": 2,
-    "last_usable": "2026-12-25T08:31:26+00:00",
+    "events": 0,
+    "last_usable": "2026-12-25T09:02:05+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T08:31:26+00:00",
+    "last_usable": "2026-12-25T09:02:05+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T08:31:26+00:00",
+    "last_usable": "2026-12-25T09:02:05+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T08:31:26+00:00",
+    "last_usable": "2026-12-25T09:02:05+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T08:31:26+00:00",
+    "last_usable": "2026-12-25T09:02:05+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T08:31:26+00:00",
+    "last_usable": "2026-12-25T09:02:05+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-25T08:31:26+00:00",
+    "last_usable": "2026-12-25T09:02:05+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T08:31:26+00:00",
+    "last_usable": "2026-12-25T09:02:05+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T08:31:26+00:00",
+    "last_usable": "2026-12-25T09:02:05+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T08:31:26+00:00",
+    "last_usable": "2026-12-25T09:02:05+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 278,
-    "last_usable": "2026-12-25T08:31:26+00:00",
+    "last_usable": "2026-12-25T09:02:05+00:00",
     "outcome": "complete"
    }
   },
@@ -31174,7 +31174,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
