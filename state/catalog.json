@@ -12860,13 +12860,13 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-18T14:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-13",
    "food_drink": "",
    "host": "Sloosh.ai",
@@ -13035,7 +13035,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -13078,49 +13078,6 @@
    "url": "https://unstop.com/hackathons/gronex-engineering-cup-2-production-incident-debugging-contest-gronex-1847086",
    "venue": "",
    "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2026-12-18T14:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-18",
-   "food_drink": "",
-   "host": "Startup Founders Meetups",
-   "id": "luma:evt-CccSSvXi9NElQWT",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Startup Founders Meetups, Akash Akku, CEDAT",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-18T12:30:00+00:00",
-   "summary": "Building a startup? Or already running one? Come join us at Startup Founders Meetup – a chill and meaningful gathering for Startup Founders, Co-Founders, Entrepreneurs, Business Owners and MSMEs This meetup is all about real talk, real connections, and real support. We’re…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Startup Founders Meetup by CEDAT",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/m88zjp19",
-   "venue": "IKP EDEN",
-   "where": "IKP EDEN, Bengaluru"
   },
   {
    "archived": false,
@@ -13207,6 +13164,49 @@
    "url": "https://luma.com/fgndo8ks",
    "venue": "Koramangala",
    "where": "Koramangala, Bengaluru"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-18T14:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "Startup Founders Meetups",
+   "id": "luma:evt-CccSSvXi9NElQWT",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Startup Founders Meetups, Akash Akku, CEDAT",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-18T12:30:00+00:00",
+   "summary": "Building a startup? Or already running one? Come join us at Startup Founders Meetup – a chill and meaningful gathering for Startup Founders, Co-Founders, Entrepreneurs, Business Owners and MSMEs This meetup is all about real talk, real connections, and real support. We’re…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Startup Founders Meetup by CEDAT",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/m88zjp19",
+   "venue": "IKP EDEN",
+   "where": "IKP EDEN, Bengaluru"
   },
   {
    "archived": true,
@@ -13426,7 +13426,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -25436,7 +25436,7 @@
     "team 1–4"
    ],
    "reg_deadline": "2027-01-18T00:00:00+05:30",
-   "rounds": "Find the Problem Before You Build In Round 1, your team talks to one person who does this work for about 20 minutes, has two short talks with others who do the same work, and tests whether a chat AI can already do the task. Rounds Round 1 – Idea (until 17 Jan, 11:59 PM; kickoff on YouTube Live on 11 Jan): Submit your idea and agent design, plus one page on what you learned from your three talks and your chat AI test. About 100 teams are shortlisted for the build. Round 2 – Build (22 Jan, 6 PM to",
+   "rounds": "Find the Problem Before You Build In Round 1, your team talks to one person who does this work for about 20 minutes, has two short talks with others who do the same work, and tests whether a chat AI can already do the task. Rounds Round 1 – Idea (until 17 Jan, 11:59 PM; kickoff on 11 Jan, 7 PM in the OfEd Hackathon room): Submit your idea and agent design, plus one page on what you learned from your three talks and your chat AI test. About 100 teams are shortlisted for the build. Round 2 – Build",
    "score": 11.2,
    "sold_out": false,
    "source": "unstop",
@@ -27651,7 +27651,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-25T14:01:53+00:00",
+ "last_usable": "2026-12-25T14:31:31+00:00",
  "stats": {
   "active_events": 280,
   "avg_prize_inr": 322871,

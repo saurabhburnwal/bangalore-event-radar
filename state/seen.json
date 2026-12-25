@@ -380,7 +380,7 @@
     "v": 1
    },
    "evt-NA8CtuznrVXqloG": {
-    "expires": 1798207364,
+    "expires": 1798304562,
     "ppi": false,
     "prize_inr": 0,
     "text": "Join the Collinear team and Bangalore’s AI community to connect with researchers, founders, engineers and security practitioners, including people from Google DeepMind, Salesforce, Hugging Face, Microsoft, Sarvam, SAP, Cisco and Adobe Research.\nWe’ll exchange ideas about evaluating agents beyond benchmarks, the environments they learn in, and making them reliable in the real world.\nSeats are limited - request to join.\nFeatured speaker\nNazneen Rajani is Co-founder and CEO of Collinear AI.\nHer work spans model evaluation, safety, alignment and post-training.\nBefore founding Collinear, she led post-training research at Hugging Face and Salesforce Research.\nDinner and networking",
@@ -924,7 +924,7 @@
    "1786992": {
     "rounds": "",
     "screen": false,
-    "u": "2026-12-25T19:08:23+05:30",
+    "u": "2026-12-25T19:53:10+05:30",
     "version": 1
    },
    "1786997": {
@@ -1332,7 +1332,7 @@
    "1857225": {
     "rounds": "Idea & Solution Submission (online)",
     "screen": true,
-    "u": "2026-12-23T23:14:49+05:30",
+    "u": "2026-12-25T19:57:28+05:30",
     "version": 1
    },
    "1858130": {
@@ -1363,6 +1363,12 @@
     "rounds": "PPT Submission Round (online) → Offline Round Grand Finale (in person)",
     "screen": true,
     "u": "2026-12-22T21:34:37+05:30",
+    "version": 1
+   },
+   "1861730": {
+    "rounds": "Online Round (online) → Grand Finale (in person)",
+    "screen": true,
+    "u": "2026-12-24T16:01:34+05:30",
     "version": 1
    },
    "1862660": {
@@ -1458,7 +1464,7 @@
    "1868991": {
     "rounds": "Submission through Unstop (online) → Offline Round (Bhopal M.P.) (in person)",
     "screen": true,
-    "u": "2026-12-25T19:01:58+05:30",
+    "u": "2026-12-25T19:41:28+05:30",
     "version": 1
    },
    "1870235": {
@@ -1609,12 +1615,6 @@
     "rounds": "",
     "screen": null,
     "u": "2026-12-23T20:39:36+05:30",
-    "version": 1
-   },
-   "1885153": {
-    "rounds": "PPT Submission through Unstop (online) → Offline Round (in person)",
-    "screen": true,
-    "u": "2026-12-25T05:35:54+05:30",
     "version": 1
    },
    "1887398": {
@@ -3044,7 +3044,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T08:01:44.934314+00:00",
+   "missing_checked": "2026-12-25T14:31:31.470906+00:00",
    "org": "Perceive",
    "perks": "",
    "ppi": false,
@@ -5377,55 +5377,6 @@
    "topics": [],
    "url": "https://luma.com/ouxulji8"
   },
-  "luma:evt-3N4J5bWs1kGhLOm": {
-   "alerted": true,
-   "category": "Other events",
-   "correction_baseline": {
-    "listing": "luma:evt-3N4J5bWs1kGhLOm",
-    "venue": {
-     "listing": "luma:evt-3N4J5bWs1kGhLOm",
-     "value": "ShopOS"
-    }
-   },
-   "end": "2026-12-18T14:30:00+00:00",
-   "fee": "",
-   "filling": true,
-   "filling_alerted": true,
-   "first_seen": "2026-12-13",
-   "food_drink": "",
-   "host": "Sloosh.ai",
-   "kind": "",
-   "last_seen": "2026-12-18",
-   "listing_ids": [
-    "luma:evt-3N4J5bWs1kGhLOm"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "ShopOS"
-   },
-   "org": "Sloosh.ai, baisakhi saha, Mansi Swami",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": false,
-   "reasons": [
-    "filling fast (6 spots left)"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-18T08:30:00+00:00",
-   "summary": "What Does Your Brand Taste Like? is back for Edition 02. Walk in with a brief, walk out with your entire New Year campaign, a cocktail that tastes like it, and a Christmas after-party to celebrate 🍾 🎬 Better shown than said - https://youtube.com/shorts/5MMP4L_6mRY AI HAS NEVER…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "HIGH",
-   "title": "What Does Your Brand Taste Like? Edition 02",
-   "topics": [],
-   "url": "https://luma.com/3hbbl6fc"
-  },
   "luma:evt-3mjgy1ikcZRSy7U": {
    "alerted": false,
    "category": "Other events",
@@ -5540,7 +5491,7 @@
     "mode": "offline",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T08:01:44.934314+00:00",
+   "missing_checked": "2026-12-25T14:31:31.470906+00:00",
    "org": "Qdrant, Qdrant, Geek Room Team",
    "perks": "",
    "ppi": false,
@@ -6017,50 +5968,6 @@
    ],
    "url": "https://luma.com/y8l4yera"
   },
-  "luma:evt-CccSSvXi9NElQWT": {
-   "alerted": false,
-   "category": "Big-tech & networking",
-   "end": "2026-12-18T14:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-18",
-   "food_drink": "",
-   "host": "Startup Founders Meetups",
-   "kind": "",
-   "last_seen": "2026-12-18",
-   "listing_ids": [
-    "luma:evt-CccSSvXi9NElQWT"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "IKP EDEN"
-   },
-   "org": "Startup Founders Meetups, Akash Akku, CEDAT",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-18T12:30:00+00:00",
-   "summary": "Building a startup? Or already running one? Come join us at Startup Founders Meetup – a chill and meaningful gathering for Startup Founders, Co-Founders, Entrepreneurs, Business Owners and MSMEs This meetup is all about real talk, real connections, and real support. We’re…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Startup Founders Meetup by CEDAT",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/m88zjp19"
-  },
   "luma:evt-CpUgTJAiUuVOpEl": {
    "alerted": false,
    "category": "Other events",
@@ -6260,7 +6167,7 @@
     "mode": "offline",
     "venue": "Bangalore Palace"
    },
-   "missing_checked": "2026-12-25T08:01:44.934314+00:00",
+   "missing_checked": "2026-12-25T14:31:31.470906+00:00",
    "org": "GAVS, Gowtham Abhimanyu",
    "perks": "",
    "ppi": false,
@@ -10912,50 +10819,6 @@
    ],
    "url": "https://www.meetup.com/aws-sbg-at-modern-inst-of-technology-and-research-centre/events/317797714/"
   },
-  "meetup:317800884": {
-   "alerted": false,
-   "category": "Online events",
-   "end": null,
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-18",
-   "food_drink": "",
-   "host": "Bitshala",
-   "kind": "",
-   "last_seen": "2026-12-18",
-   "listing_ids": [
-    "meetup:317800884"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": false,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-18T20:00:00+05:30",
-   "summary": "Bitshala Reading Club: A New Chapter Begins! We are thrilled to announce the launch of a brand-new season of the **Bitshala Reading Club**, where we dive deep into the most influential literature surrounding the Bitcoin ecosystem. This season, we are tackling one of the most…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Bitshala Reading Club",
-   "topics": [
-    "Cybersecurity"
-   ],
-   "url": "https://www.meetup.com/bitshala/events/317800884/"
-  },
   "meetup:317809375": {
    "alerted": true,
    "category": "Office visits",
@@ -14249,7 +14112,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T08:01:44.934314+00:00",
+   "missing_checked": "2026-12-25T14:31:31.470906+00:00",
    "org": "Revat Crypto Fund",
    "perks": "",
    "ppi": true,
@@ -16115,7 +15978,7 @@
     "team 1–4"
    ],
    "reg_deadline": "2027-01-18T00:00:00+05:30",
-   "rounds": "Find the Problem Before You Build In Round 1, your team talks to one person who does this work for about 20 minutes, has two short talks with others who do the same work, and tests whether a chat AI can already do the task. Rounds Round 1 – Idea (until 17 Jan, 11:59 PM; kickoff on YouTube Live on 11 Jan): Submit your idea and agent design, plus one page on what you learned from your three talks and your chat AI test. About 100 teams are shortlisted for the build. Round 2 – Build (22 Jan, 6 PM to",
+   "rounds": "Find the Problem Before You Build In Round 1, your team talks to one person who does this work for about 20 minutes, has two short talks with others who do the same work, and tests whether a chat AI can already do the task. Rounds Round 1 – Idea (until 17 Jan, 11:59 PM; kickoff on 11 Jan, 7 PM in the OfEd Hackathon room): Submit your idea and agent design, plus one page on what you learned from your three talks and your chat AI test. About 100 teams are shortlisted for the build. Round 2 – Build",
    "score": 11.2,
    "sold_out": false,
    "source": "unstop",
@@ -16872,52 +16735,6 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/build2hire-build-scalefox-media-private-limited-1846985"
-  },
-  "unstop:1847086": {
-   "alerted": false,
-   "category": "Online events",
-   "end": "2026-12-18T20:00:00+05:30",
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-07",
-   "food_drink": "",
-   "host": "Gronex",
-   "kind": "hackathon",
-   "last_seen": "2026-12-18",
-   "listing_ids": [
-    "unstop:1847086"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "Gronex",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "hackathon",
-    "solo only"
-   ],
-   "reg_deadline": "2026-12-18T18:00:00+05:30",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "unstop",
-   "start": null,
-   "summary": "Gronex Engineering Cup #2 is a free, public, 60-minute live production-incident contest hosted on Gronex (gronex.org), a practice platform for machine coding, low-level design and production debugging interviews. Contest Window: Friday 18 December 2026, 7:00 PM to 8:00 PM IST.…",
-   "team_max": 1,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Gronex Engineering Cup #2: Production Incident Debugging Contest",
-   "topics": [
-    "AI & Agents",
-    "Design & Product"
-   ],
-   "url": "https://unstop.com/hackathons/gronex-engineering-cup-2-production-incident-debugging-contest-gronex-1847086"
   },
   "unstop:1847407": {
    "alerted": false,
@@ -18438,7 +18255,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T08:01:44.934314+00:00",
+   "missing_checked": "2026-12-25T14:31:31.470906+00:00",
    "org": "Shree Venkateshwara Hi-Tech Engineering College",
    "perks": "Winner Certificate",
    "ppi": false,
@@ -21985,7 +21802,6 @@
   "biodiscovery exploring science life|2026-12-05": "devpost:32334",
   "bioforge 2026 interdisciplinary healthcare innovation hackathon|2026-12-30": "unstop:1819682",
   "bithunt 5 0|2027-01-10": "unstop:1888781",
-  "bitshala reading club|2026-12-18": "meetup:317800884",
   "black box protocol stage 03 system convergence|2026-12-27": "unstop:1745778",
   "blinkpals ai hackathon|2027-01-15": "unstop:1886554",
   "boardgame sunday|2026-12-20": "meetup:317629561",
@@ -22185,7 +22001,6 @@
   "global open source competition elite coders winter code|2026-11-29": "devpost:32267",
   "global perceive drawing challenge|2026-11-23": "devpost:32218",
   "goa buildathon 27|2027-01-17": "unstop:1789849",
-  "gronex engineering cup 2 production incident debugging contest|2026-12-18": "unstop:1847086",
   "hack day|2027-02-25": "unstop:1855031",
   "hack devengers 3 0|2027-01-23": "unstop:1869532",
   "hack devengers 3 0|2027-01-24": "unstop:1857389",
@@ -22390,7 +22205,6 @@
   "startup conclave 2026 global accelerator vision summit gavs|2026-12-26": "luma:evt-Mb3t0kbtPg5sZhZ",
   "startup day bhive founders festival|2027-01-16": "luma:evt-bhE94LuaYGn3xRJ",
   "startup ecosystem meetup by cedat|2026-12-23": "meetup:317352878",
-  "startup founders meetup by cedat|2026-12-18": "luma:evt-CccSSvXi9NElQWT",
   "startup meetup hsr edition|2026-12-19": "luma:evt-HTynFqAqwhMVtPN",
   "startup meetup koramangala edition|2026-12-19": "luma:evt-hda8NIiMHwG33x6",
   "startuplive 27|2027-01-30": "luma:evt-aUFxHKTs9SmODiU",
@@ -22463,7 +22277,6 @@
   "vytron 26 hackathon|2026-12-25": "unstop:1786652",
   "vytron 26 hackathon|2026-12-26": "unstop:1786652",
   "wefaro ai creator challenge 2027 win custom website brand identity|2027-01-10": "unstop:1870723",
-  "what does your brand taste like edition 02|2026-12-18": "luma:evt-3N4J5bWs1kGhLOm",
   "why learn bitcoin age ai emerging quantum technologies|2026-12-19": "meetup:317773490",
   "winter code 6 0|2027-01-10": "fossunited:https://www.winter-of-code-6.tech/",
   "winter code social 2026|2027-02-01": "unstop:1841253",
@@ -22483,11 +22296,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T14:01:53+00:00",
-  "last_usable": "2026-12-25T14:01:53+00:00",
+  "last_attempt": "2026-12-25T14:31:31+00:00",
+  "last_usable": "2026-12-25T14:31:31+00:00",
   "polls": [
-   "2026-12-17T14:11:00+00:00",
-   "2026-12-17T14:21:10+00:00",
    "2026-12-17T14:31:44+00:00",
    "2026-12-17T14:41:21+00:00",
    "2026-12-17T14:51:11+00:00",
@@ -22918,87 +22729,88 @@
    "2026-12-25T12:31:53+00:00",
    "2026-12-25T13:01:41+00:00",
    "2026-12-25T13:31:34+00:00",
-   "2026-12-25T14:01:53+00:00"
+   "2026-12-25T14:01:53+00:00",
+   "2026-12-25T14:31:31+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T14:01:53+00:00",
+    "last_usable": "2026-12-25T14:31:31+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-25T14:01:53+00:00",
+    "last_usable": "2026-12-25T14:31:31+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T14:01:53+00:00",
+    "last_usable": "2026-12-25T14:31:31+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T14:01:53+00:00",
+    "last_usable": "2026-12-25T14:31:31+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T14:01:53+00:00",
+    "last_usable": "2026-12-25T14:31:31+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-25T14:01:53+00:00",
+    "last_usable": "2026-12-25T14:31:31+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T14:01:53+00:00",
+    "last_usable": "2026-12-25T14:31:31+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T14:01:53+00:00",
+    "last_usable": "2026-12-25T14:31:31+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T14:01:53+00:00",
+    "last_usable": "2026-12-25T14:31:31+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T14:01:53+00:00",
+    "last_usable": "2026-12-25T14:31:31+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T14:01:53+00:00",
+    "last_usable": "2026-12-25T14:31:31+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-25T14:01:53+00:00",
+    "last_usable": "2026-12-25T14:31:31+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T14:01:53+00:00",
+    "last_usable": "2026-12-25T14:31:31+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T14:01:53+00:00",
+    "last_usable": "2026-12-25T14:31:31+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T14:01:53+00:00",
+    "last_usable": "2026-12-25T14:31:31+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 280,
-    "last_usable": "2026-12-25T14:01:53+00:00",
+    "last_usable": "2026-12-25T14:31:31+00:00",
     "outcome": "complete"
    }
   },
@@ -24177,6 +23989,43 @@
    ],
    "url": "https://luma.com/MBsummit-pipeshub"
   },
+  "luma:evt-3N4J5bWs1kGhLOm": {
+   "category": "Other events",
+   "end": "2026-12-18T14:30:00+00:00",
+   "fee": "",
+   "first_seen": "2026-12-13",
+   "food_drink": "",
+   "host": "Sloosh.ai",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "luma:evt-3N4J5bWs1kGhLOm"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "ShopOS"
+   },
+   "org": "Sloosh.ai, baisakhi saha, Mansi Swami",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (6 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "source": "luma",
+   "start": "2026-12-18T08:30:00+00:00",
+   "summary": "What Does Your Brand Taste Like? is back for Edition 02. Walk in with a brief, walk out with your entire New Year campaign, a cocktail that tastes like it, and a Christmas after-party to celebrate 🍾 🎬 Better shown than said - https://youtube.com/shorts/5MMP4L_6mRY AI HAS NEVER…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "What Does Your Brand Taste Like? Edition 02",
+   "topics": [],
+   "url": "https://luma.com/3hbbl6fc"
+  },
   "luma:evt-3WHWxQobnm083uE": {
    "end": "2026-11-30T12:30:00+00:00",
    "first_seen": "2026-11-30",
@@ -24985,6 +24834,45 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/cvxvpdb9"
+  },
+  "luma:evt-CccSSvXi9NElQWT": {
+   "category": "Big-tech & networking",
+   "end": "2026-12-18T14:30:00+00:00",
+   "fee": "",
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "Startup Founders Meetups",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "luma:evt-CccSSvXi9NElQWT"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "IKP EDEN"
+   },
+   "org": "Startup Founders Meetups, Akash Akku, CEDAT",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "luma",
+   "start": "2026-12-18T12:30:00+00:00",
+   "summary": "Building a startup? Or already running one? Come join us at Startup Founders Meetup – a chill and meaningful gathering for Startup Founders, Co-Founders, Entrepreneurs, Business Owners and MSMEs This meetup is all about real talk, real connections, and real support. We’re…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Startup Founders Meetup by CEDAT",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/m88zjp19"
   },
   "luma:evt-CnRccv6O4iUTQAf": {
    "category": "Big-tech & networking",
@@ -29574,6 +29462,45 @@
    ],
    "url": "https://www.meetup.com/microsoft-reactor-bengaluru/events/317792368/"
   },
+  "meetup:317800884": {
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "Bitshala",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "meetup:317800884"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-18T20:00:00+05:30",
+   "summary": "Bitshala Reading Club: A New Chapter Begins! We are thrilled to announce the launch of a brand-new season of the **Bitshala Reading Club**, where we dive deep into the most influential literature surrounding the Bitcoin ecosystem. This season, we are tackling one of the most…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Bitshala Reading Club",
+   "topics": [
+    "Cybersecurity"
+   ],
+   "url": "https://www.meetup.com/bitshala/events/317800884/"
+  },
   "meetup:317802901": {
    "category": "Online events",
    "end": null,
@@ -30973,6 +30900,47 @@
     "Data & Analytics"
    ],
    "url": "https://unstop.com/hackathons/comminent-presents-hacker-town-bmsce-ieee-student-branch-1844747"
+  },
+  "unstop:1847086": {
+   "category": "Online events",
+   "end": "2026-12-18T20:00:00+05:30",
+   "fee": "",
+   "first_seen": "2026-12-07",
+   "food_drink": "",
+   "host": "Gronex",
+   "kind": "hackathon",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "unstop:1847086"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Gronex",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-18T18:00:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "source": "unstop",
+   "start": null,
+   "summary": "Gronex Engineering Cup #2 is a free, public, 60-minute live production-incident contest hosted on Gronex (gronex.org), a practice platform for machine coding, low-level design and production debugging interviews. Contest Window: Friday 18 December 2026, 7:00 PM to 8:00 PM IST.…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Gronex Engineering Cup #2: Production Incident Debugging Contest",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/gronex-engineering-cup-2-production-incident-debugging-contest-gronex-1847086"
   },
   "unstop:1848111": {
    "category": "Online events",
