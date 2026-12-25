@@ -303,10 +303,10 @@
     "v": 1
    },
    "evt-4vhYRoaBGllStRT": {
-    "expires": 1798174172,
+    "expires": 1798278586,
     "ppi": false,
     "prize_inr": 0,
-    "text": "Hey fellow researchers!\nA few of us working on AI research are catching up in Bangalore on Jan 7 at the Sherlock.sh office in HSR.\nWhether you're training models, implementing papers, experimenting with post-training, RL, world models, or exploring something entirely new, we'd love to have you.\nYou don't need a published paper or a polished demo.\nWork in progress, weird experiments, and failed hypotheses are equally welcome.\nNo company pitches.\nJust good research, interesting people, and honest conversations.\nDemos by:\n@AbhishekKaushik - Diagnosing State validity in long horizon agent\nTBD\nTBD\nFood and drinks are on us.",
+    "text": "Hey fellow researchers!\nA few of us working on AI research are catching up in Bangalore on Jan 7 at the Sherlock.sh office in HSR.\nWhether you're training models, implementing papers, experimenting with post-training, RL, world models, or exploring something entirely new, we'd love to have you.\nYou don't need a published paper or a polished demo.\nWork in progress, weird experiments, and failed hypotheses are equally welcome.\nNo company pitches.\nJust good research, interesting people, and honest conversations.\n***LAST FEW DEMO SLOTS LEFT***\nWant to demo your AI research?\nFill out this Google Form to demo.\nFood and drinks are on us.",
     "v": 1
    },
    "evt-7iZUwWMdhIAAfOE": {
@@ -1080,7 +1080,7 @@
    "1830666": {
     "rounds": "Round 1: Online Project Screening (online) → Round 2: Grand Finale and Project Expo (in person)",
     "screen": true,
-    "u": "2026-12-24T11:16:12+05:30",
+    "u": "2026-12-25T10:10:37+05:30",
     "version": 1
    },
    "1832179": {
@@ -1368,7 +1368,7 @@
    "1858769": {
     "rounds": "Round 1: Online Project Screening (online) → Round 2: Grand Finale and Project Expo (in person)",
     "screen": true,
-    "u": "2026-12-24T11:15:17+05:30",
+    "u": "2026-12-25T10:11:02+05:30",
     "version": 1
    },
    "1859645": {
@@ -1548,7 +1548,7 @@
    "1879265": {
     "rounds": "Round 1: Idea PPT Submission (online) → INNERVE 11 - Grand Finale (Offline) (in person)",
     "screen": true,
-    "u": "2026-12-24T02:00:20+05:30",
+    "u": "2026-12-25T10:23:36+05:30",
     "version": 1
    },
    "1879955": {
@@ -2341,7 +2341,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T22:31:27.954359+00:00",
+   "missing_checked": "2026-12-25T05:02:03.374433+00:00",
    "org": "XR Bootcamp",
    "perks": "",
    "ppi": false,
@@ -7570,7 +7570,7 @@
     "mode": "offline",
     "venue": "CMS Business School"
    },
-   "missing_checked": "2026-12-24T22:31:27.954359+00:00",
+   "missing_checked": "2026-12-25T05:02:03.374433+00:00",
    "queued": true,
    "reg_deadline": null,
    "source": "luma",
@@ -7603,7 +7603,7 @@
     "mode": "offline",
     "venue": "1st Block Koramangala"
    },
-   "missing_checked": "2026-12-24T22:31:27.954359+00:00",
+   "missing_checked": "2026-12-25T05:02:03.374433+00:00",
    "org": "Tech Coach Circle, Tech Coach Circle, Vivek Ganesan, Kiran Kashyap, Kamal Raj Sekar",
    "perks": "",
    "ppi": false,
@@ -14166,7 +14166,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T22:01:47.029916+00:00",
+   "missing_checked": "2026-12-25T05:02:03.374433+00:00",
    "org": "HackWithPune",
    "perks": "Paid internship and Incubation opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -14262,7 +14262,7 @@
    "filling_alerted": false,
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-23",
-   "missing_checked": "2026-12-24T22:31:27.954359+00:00",
+   "missing_checked": "2026-12-25T05:02:03.374433+00:00",
    "queued": true,
    "reg_deadline": "2026-11-23T21:00:00+05:30",
    "source": "unstop",
@@ -22579,8 +22579,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T04:31:30+00:00",
-  "last_usable": "2026-12-25T04:31:30+00:00",
+  "last_attempt": "2026-12-25T05:02:03+00:00",
+  "last_usable": "2026-12-25T05:02:03+00:00",
   "polls": [
    "2026-12-17T08:58:44+00:00",
    "2026-12-17T10:22:08+00:00",
@@ -23006,87 +23006,88 @@
    "2026-12-25T03:01:43+00:00",
    "2026-12-25T03:31:28+00:00",
    "2026-12-25T04:01:42+00:00",
-   "2026-12-25T04:31:30+00:00"
+   "2026-12-25T04:31:30+00:00",
+   "2026-12-25T05:02:03+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T04:31:30+00:00",
+    "last_usable": "2026-12-25T05:02:03+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-25T04:31:30+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T04:31:30+00:00",
+    "last_usable": "2026-12-25T05:02:03+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T04:31:30+00:00",
+    "last_usable": "2026-12-25T05:02:03+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T04:31:30+00:00",
+    "last_usable": "2026-12-25T05:02:03+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-25T04:31:30+00:00",
+    "last_usable": "2026-12-25T05:02:03+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T04:31:30+00:00",
+    "last_usable": "2026-12-25T05:02:03+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T04:31:30+00:00",
+    "last_usable": "2026-12-25T05:02:03+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T04:31:30+00:00",
+    "last_usable": "2026-12-25T05:02:03+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T04:31:30+00:00",
+    "last_usable": "2026-12-25T05:02:03+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T04:31:30+00:00",
+    "last_usable": "2026-12-25T05:02:03+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-25T04:31:30+00:00",
+    "last_usable": "2026-12-25T05:02:03+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T04:31:30+00:00",
+    "last_usable": "2026-12-25T05:02:03+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T04:31:30+00:00",
+    "last_usable": "2026-12-25T05:02:03+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T04:31:30+00:00",
+    "last_usable": "2026-12-25T05:02:03+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 281,
-    "last_usable": "2026-12-25T04:31:30+00:00",
+    "last_usable": "2026-12-25T05:02:03+00:00",
     "outcome": "complete"
    }
   },
@@ -31087,7 +31088,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
