@@ -506,7 +506,7 @@
     "v": 1
    },
    "evt-dr41vTg1VtF9lRR": {
-    "expires": 1798155165,
+    "expires": 1798246968,
     "ppi": false,
     "prize_inr": 0,
     "text": "Agenda\neChai Ventures is hosting the next eChai Startup Demo Day in Bengaluru, HSR edition, for early-stage founders.\nWe start with quick introductions so everyone knows who is here.\nThen a few selected founders present one at a time, with their website or live product on screen.\nEach founder gets a few minutes, followed by questions and feedback from the group.\nHow many founders present depends on the turnout and how the conversation flows.\nIt is relaxed, open and free to attend.\nThere is also a Koramangala edition on the same day at Founder Startup House, with separate registration.\nKey details\nVenue: Urban Vault 477 HSR Layout, 477, 18th Cross Rd, Parangi Palaya, 1st Sector, HSR Layout, Bengaluru 560102",
@@ -524,6 +524,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "The Technology Landscape Roundtable: From the Practitioners and Founders\nTechnology is changing fast.\nThe people building it every day are the ones who see it most clearly.\nThis roundtable brings practitioners and founders together for an honest, grounded conversation about where technology is heading, what's working in practice, and what's still hard.\nThe format is a discussion, not a lecture, so you'll hear lived experience instead of hype.\nWhat we'll explore\nThe state of the technology landscape, as seen from the ground\nLessons from building and shipping products\nEmerging opportunities, and the challenges that come with them",
+    "v": 1
+   },
+   "evt-fDnrGuOyOM6v5pu": {
+    "expires": 1798247141,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "People say they want one thing and do another.\nIn the AI era, the products that win are the ones that understand real behavior, not stated intent.\nThis hands-on workshop gives you the frameworks, tear-downs, and ethical guardrails to design products and campaigns that change behavior without manipulation.\nWhat you'll walk away with\nA diagnostic decision tree for choosing the right behavioral framework\nWorking knowledge of COM-B, Fogg, Four Forces of Progress, and the Hook Model, including where each backfires\nThe 3B Framework (Behaviour, Barriers, Benefits) and its B2B translation\nA 6-lever Choice Architecture toolkit and a 3-question ethical test for nudge vs.",
     "v": 1
    },
    "evt-fEdSIIgQNy6fqWB": {
@@ -1625,7 +1632,7 @@
    "1885153": {
     "rounds": "PPT Submission through Unstop (online) → Offline Round (in person)",
     "screen": true,
-    "u": "2026-12-24T21:20:48+05:30",
+    "u": "2026-12-25T05:18:10+05:30",
     "version": 1
    },
    "1887398": {
@@ -2576,7 +2583,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T18:01:41.413805+00:00",
+   "missing_checked": "2026-12-25T00:01:47.235923+00:00",
    "org": "Cognizant",
    "perks": "",
    "ppi": false,
@@ -7940,6 +7947,50 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/bhive-lrft"
+  },
+  "luma:evt-fDnrGuOyOM6v5pu": {
+   "alerted": false,
+   "category": "Other events",
+   "end": "2027-03-13T14:00:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-25",
+   "food_drink": "",
+   "host": "Product Reactor",
+   "kind": "",
+   "last_seen": "2026-12-25",
+   "listing_ids": [
+    "luma:evt-fDnrGuOyOM6v5pu"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Craig Park Layout"
+   },
+   "org": "Product Reactor, Prabhakaran, Gyanesh Samanta",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-03-13T12:30:00+00:00",
+   "summary": "People say they want one thing and do another. In the AI era, the products that win are the ones that understand real behavior, not stated intent. This hands-on workshop gives you the frameworks, tear-downs, and ethical guardrails to design products and campaigns that change…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Consumer Behaviour in the AI Era for PMs",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/5gpfz78w"
   },
   "luma:evt-fEdSIIgQNy6fqWB": {
    "alerted": false,
@@ -14426,7 +14477,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T17:31:30.389631+00:00",
+   "missing_checked": "2026-12-25T00:01:47.235923+00:00",
    "org": "Rajiv Gandhi University of Knowledge Technologies (RGUKT), Nuzvid",
    "perks": "",
    "ppi": false,
@@ -17083,7 +17134,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T17:31:30.389631+00:00",
+   "missing_checked": "2026-12-25T00:01:47.235923+00:00",
    "org": "R.V. College of Engineering (RVCE), Bangalore",
    "perks": "n8n pro license for one month for each team member",
    "ppi": false,
@@ -19189,7 +19240,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T18:01:41.413805+00:00",
+   "missing_checked": "2026-12-25T00:01:47.235923+00:00",
    "org": "Pravin Patil College of engineering and Technology Mira Bhayandar",
    "perks": "",
    "ppi": false,
@@ -22165,6 +22216,7 @@
   "computational science challenge|2026-12-10": "devpost:32369",
   "compute energy meetup|2027-01-23": "luma:evt-9aYhJiCkNPHCbRv",
   "constructed 2026|2026-12-08": "devpost:32228",
+  "consumer behaviour ai era pms|2027-03-13": "luma:evt-fDnrGuOyOM6v5pu",
   "contextcon build|2026-12-19": "luma:evt-rOPE68JkusrdQN9",
   "contextcon remember everything|2026-11-07": "hackerearth:contextcon-remember-everything",
   "cosmothon junior|2026-12-20": "unstop:1867646",
@@ -22576,8 +22628,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-24T23:31:22+00:00",
-  "last_usable": "2026-12-24T23:31:22+00:00",
+  "last_attempt": "2026-12-25T00:01:47+00:00",
+  "last_usable": "2026-12-25T00:01:47+00:00",
   "polls": [
    "2026-12-17T02:50:21+00:00",
    "2026-12-17T08:58:44+00:00",
@@ -22993,87 +23045,88 @@
    "2026-12-24T22:01:47+00:00",
    "2026-12-24T22:31:27+00:00",
    "2026-12-24T23:01:45+00:00",
-   "2026-12-24T23:31:22+00:00"
+   "2026-12-24T23:31:22+00:00",
+   "2026-12-25T00:01:47+00:00"
   ],
   "sources": {
    "devevents": {
-    "events": 4,
-    "last_usable": "2026-12-24T23:31:22+00:00",
+    "events": 3,
+    "last_usable": "2026-12-25T00:01:47+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-24T23:31:22+00:00",
+    "last_usable": "2026-12-25T00:01:47+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-24T23:31:22+00:00",
+    "last_usable": "2026-12-25T00:01:47+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-24T23:31:22+00:00",
+    "last_usable": "2026-12-25T00:01:47+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-24T23:31:22+00:00",
+    "last_usable": "2026-12-25T00:01:47+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-24T23:31:22+00:00",
+    "last_usable": "2026-12-25T00:01:47+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-24T23:31:22+00:00",
+    "last_usable": "2026-12-25T00:01:47+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-24T23:31:22+00:00",
+    "last_usable": "2026-12-25T00:01:47+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-24T23:31:22+00:00",
+    "last_usable": "2026-12-25T00:01:47+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-24T23:31:22+00:00",
+    "last_usable": "2026-12-25T00:01:47+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 62,
-    "last_usable": "2026-12-24T23:31:22+00:00",
+    "events": 63,
+    "last_usable": "2026-12-25T00:01:47+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-24T23:31:22+00:00",
+    "last_usable": "2026-12-25T00:01:47+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-24T23:31:22+00:00",
+    "last_usable": "2026-12-25T00:01:47+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-24T23:31:22+00:00",
+    "last_usable": "2026-12-25T00:01:47+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-24T23:31:22+00:00",
+    "last_usable": "2026-12-25T00:01:47+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 282,
-    "last_usable": "2026-12-24T23:31:22+00:00",
+    "last_usable": "2026-12-25T00:01:47+00:00",
     "outcome": "complete"
    }
   },

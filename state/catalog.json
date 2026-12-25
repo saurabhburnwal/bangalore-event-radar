@@ -27392,6 +27392,49 @@
   {
    "archived": false,
    "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2027-03-13T14:00:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-25",
+   "food_drink": "",
+   "host": "Product Reactor",
+   "id": "luma:evt-fDnrGuOyOM6v5pu",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Product Reactor, Prabhakaran, Gyanesh Samanta",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-03-13T12:30:00+00:00",
+   "summary": "People say they want one thing and do another. In the AI era, the products that win are the ones that understand real behavior, not stated intent. This hands-on workshop gives you the frameworks, tear-downs, and ethical guardrails to design products and campaigns that change…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Consumer Behaviour in the AI Era for PMs",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/5gpfz78w",
+   "venue": "Craig Park Layout",
+   "where": "Craig Park Layout, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2027-05-14T18:29:00+00:00",
@@ -27527,14 +27570,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-24T23:31:22+00:00",
+ "last_usable": "2026-12-25T00:01:47+00:00",
  "stats": {
-  "active_events": 278,
+  "active_events": 279,
   "avg_prize_inr": 400540,
   "hackathons": 206,
   "office_visits": 4,
   "organizers": 193,
-  "total_events": 627,
+  "total_events": 628,
   "total_prize_inr": 43258323
  },
  "usd_inr": 88,
