@@ -71,7 +71,7 @@
    "flat-hack": {
     "city": "Noida",
     "desc": "Build. Launch. Earn. First to $100 wins. Most hackathons are a scam. You build for two days, pitch to judges, and go home with a certificate and zero rupees. Flat Hack is the opposite. 12 builders. 6 teams of 2. One flat in Noida. 36 hours, livestreamed. No judges. No pitch decks. No demo day theatre. The only metric is real revenue. The first team to make $100 in verified revenue wins a GPU worth Rs 80,000. If nobody reaches $100, the GPU stays with the organizers. That is the whole game. Who should apply: experienced builders only, this is not a beginner hackathon. You must attend in person in Noida for the full event. Existing products are welcome only if they have never made revenue, and only sales made during the event window count. Self payments, circular payments and refunded payments do not count. How it works: apply here, shortlisted teams attend a short online interview, and 6 teams are selected. Teams build and sell live during the event. Rest breaks are allowed, nobody has to stay awake the whole time. Applications are also open at flathack.space WhatsApp group for applicants and updates: https://chat.whatsapp.com/IQ1o1caoasrItIlFKatF1h",
-    "expires": 1798189291,
+    "expires": 1798212677,
     "location": "Noida, Uttar Pradesh, India",
     "prize_inr": 80000,
     "rounds": "How it works: apply here, shortlisted teams attend a short online interview, and 6 teams are selected.",
@@ -653,7 +653,7 @@
     "v": 1
    },
    "evt-pFCCjfNoIKByx9z": {
-    "expires": 1798191008,
+    "expires": 1798286390,
     "ppi": false,
     "prize_inr": 0,
     "text": "You can't build an interesting company if you're not an interesting person.\nCreativity comes from new experiences, talking to different people and doing things that have nothing to do with your startup.\nWhen your life is narrow, your thinking is narrow.\nJoin Bengaluru's top founders and builders for a Side Quest.\nPlay some games, have fun and get to know each other beyond what we're building!\nOptional: Want to get matched ahead of time?\nClaim your staaake username on www.staaake.com, add what you’re looking for and offering, and start getting matched before the event.\nFounders and investors, join our lists used at events and major tech conferences worldwide:\nSkip endless coffee meetings and connect with multiple people at once.",
@@ -924,7 +924,7 @@
    "1786992": {
     "rounds": "",
     "screen": false,
-    "u": "2026-12-16T09:12:11+05:30",
+    "u": "2026-12-25T14:55:28+05:30",
     "version": 1
    },
    "1786997": {
@@ -5265,7 +5265,7 @@
     "mode": "offline",
     "venue": "Srirampuram"
    },
-   "missing_checked": "2026-12-25T03:31:28.333198+00:00",
+   "missing_checked": "2026-12-25T09:31:30.792460+00:00",
    "org": "Airwallex, Shivam Desai, Rahul Kumar",
    "perks": "",
    "ppi": false,
@@ -5870,7 +5870,7 @@
     "mode": "offline",
     "venue": "Sector 6"
    },
-   "missing_checked": "2026-12-25T03:31:28.333198+00:00",
+   "missing_checked": "2026-12-25T09:31:30.792460+00:00",
    "org": "Bitcoincierge, Firefish, Bitshala Bitspace, Bitcoincierge",
    "perks": "",
    "ppi": false,
@@ -7494,12 +7494,19 @@
    "url": "https://luma.com/upeq1cj8"
   },
   "luma:evt-Yxg3UjdTOXaAFwE": {
-   "alerted": false,
+   "alerted": true,
    "category": "Other events",
+   "correction_baseline": {
+    "listing": "luma:evt-Yxg3UjdTOXaAFwE",
+    "venue": {
+     "listing": "luma:evt-Yxg3UjdTOXaAFwE",
+     "value": "Quad AI School of Technology and Business | Bengaluru"
+    }
+   },
    "end": "2027-01-09T08:00:00+00:00",
    "fee": "",
-   "filling": false,
-   "filling_alerted": false,
+   "filling": true,
+   "filling_alerted": true,
    "first_seen": "2026-12-23",
    "food_drink": "",
    "host": "Sam",
@@ -7519,18 +7526,18 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "tech event in Bangalore"
+    "filling fast (25 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 105.0,
    "sold_out": false,
    "source": "luma",
    "start": "2027-01-09T05:00:00+00:00",
    "summary": "Note: If you cant make it please deregister so someone else can attend 🙏 One person can run ten or more AI agents at the same time. Most of us still run one, and sit there watching it. In this free workshop you will learn to run many AI agents as one team. A manager agent hands…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "AI Agents Workshop: Run 10 AI agents as a team",
    "topics": [
     "AI & Agents"
@@ -14184,7 +14191,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T03:31:28.333198+00:00",
+   "missing_checked": "2026-12-25T09:31:30.792460+00:00",
    "org": "BuildX",
    "perks": "Paid Internship opportunities | Incubation Opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -14546,7 +14553,7 @@
    "food_drink": "",
    "host": "Rajiv Gandhi University of Knowledge Technologies (RGUKT), Nuzvid",
    "kind": "hackathon",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-25",
    "listing_ids": [
     "unstop:1820870"
    ],
@@ -14555,7 +14562,6 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T06:31:24.813656+00:00",
    "org": "Rajiv Gandhi University of Knowledge Technologies (RGUKT), Nuzvid",
    "perks": "",
    "ppi": false,
@@ -14565,7 +14571,7 @@
     "hackathon",
     "solo only"
    ],
-   "reg_deadline": "2026-12-20T23:59:00+05:30",
+   "reg_deadline": "2026-12-28T00:21:38+05:30",
    "rounds": "Welcome to AWS Winter League 2026 , a multi-stage technology competition designed to encourage students and aspiring developers to explore cloud computing, build real-world applications, and showcase their technical and creative skills using Amazon Web Services (AWS). Total Prize Pool: $10,000 USD 100 Best Participants | Rewards Worth Up to $100 Each THE THREE CHALLENGES AWS Winter League 2026 consists of three stages. Each challenge has a specific opening date and submission deadline. Submit yo",
    "score": 10.0,
    "sold_out": false,
@@ -16526,7 +16532,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T03:31:28.333198+00:00",
+   "missing_checked": "2026-12-25T09:31:30.792460+00:00",
    "org": "Pune Institute Of Computer Technology (PICT) Pune",
    "perks": "total prize pool",
    "ppi": false,
@@ -21221,7 +21227,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T03:31:28.333198+00:00",
+   "missing_checked": "2026-12-25T09:31:30.792460+00:00",
    "org": "Anil Neerukonda Institute of Technology and Sciences",
    "perks": "",
    "ppi": false,
@@ -21791,11 +21797,11 @@
    "correction_baseline": {
     "deadline": {
      "listing": "unstop:1886805",
-     "value": "2027-02-24T18:30:00+00:00"
+     "value": "2027-01-30T18:30:00+00:00"
     },
     "listing": "unstop:1886805"
    },
-   "end": "2027-02-25T00:00:00+05:30",
+   "end": "2027-01-31T00:00:00+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -21822,7 +21828,7 @@
     "team 1–4",
     "swag"
    ],
-   "reg_deadline": "2027-02-25T00:00:00+05:30",
+   "reg_deadline": "2027-01-31T00:00:00+05:30",
    "rounds": "Competition Structure – 3 Rounds Round 1: Idea & PPT Submission Participants must register for the hackathon and submit a PPT describing their proposed project idea, problem statement, proposed solution, technology stack, and implementation approach. Round 2: Evaluation & Shortlisting All submitted PPTs will be evaluated by the organising team based on innovation, feasibility, problem-solving approach, technical implementation, and potential impact. Shortlisted teams will qualify for the final h",
    "score": 115.2,
    "sold_out": false,
@@ -22220,6 +22226,7 @@
   "ctf capture flag|2027-01-06": "unstop:1782683",
   "ctf capture flag|2027-01-10": "unstop:1888814",
   "curator software 1|2027-01-03": "luma:evt-mPyqnCI2217ETqu",
+  "curex 2k27 36 hour national level online hackathon 2027|2027-01-31": "unstop:1886805",
   "curex 2k27 36 hour national level online hackathon 2027|2027-02-25": "unstop:1886805",
   "curiosity build lasercube build jam|2026-12-24": "meetup:317873312",
   "cyber chaupal 4th edition|2026-12-18": "luma:evt-7LwqRejlgYjumBz",
@@ -22606,8 +22613,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T09:02:05+00:00",
-  "last_usable": "2026-12-25T09:02:05+00:00",
+  "last_attempt": "2026-12-25T09:31:30+00:00",
+  "last_usable": "2026-12-25T09:31:30+00:00",
   "polls": [
    "2026-12-17T10:22:08+00:00",
    "2026-12-17T11:11:00+00:00",
@@ -23041,87 +23048,88 @@
    "2026-12-25T07:31:39+00:00",
    "2026-12-25T08:01:44+00:00",
    "2026-12-25T08:31:26+00:00",
-   "2026-12-25T09:02:05+00:00"
+   "2026-12-25T09:02:05+00:00",
+   "2026-12-25T09:31:30+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T09:02:05+00:00",
+    "last_usable": "2026-12-25T09:31:30+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-25T08:31:26+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-25T09:31:30+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T09:02:05+00:00",
+    "last_usable": "2026-12-25T09:31:30+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T09:02:05+00:00",
+    "last_usable": "2026-12-25T09:31:30+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T09:02:05+00:00",
+    "last_usable": "2026-12-25T09:31:30+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-25T09:02:05+00:00",
+    "last_usable": "2026-12-25T09:31:30+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T09:02:05+00:00",
+    "last_usable": "2026-12-25T09:31:30+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T09:02:05+00:00",
+    "last_usable": "2026-12-25T09:31:30+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T09:02:05+00:00",
+    "last_usable": "2026-12-25T09:31:30+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T09:02:05+00:00",
+    "last_usable": "2026-12-25T09:31:30+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T09:02:05+00:00",
+    "last_usable": "2026-12-25T09:31:30+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-25T09:02:05+00:00",
+    "last_usable": "2026-12-25T09:31:30+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T09:02:05+00:00",
+    "last_usable": "2026-12-25T09:31:30+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T09:02:05+00:00",
+    "last_usable": "2026-12-25T09:31:30+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T09:02:05+00:00",
+    "last_usable": "2026-12-25T09:31:30+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 278,
-    "last_usable": "2026-12-25T09:02:05+00:00",
+    "events": 279,
+    "last_usable": "2026-12-25T09:31:30+00:00",
     "outcome": "complete"
    }
   },
@@ -31174,8 +31182,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
