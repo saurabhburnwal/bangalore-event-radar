@@ -1158,7 +1158,7 @@
    "1841591": {
     "rounds": "Submission Round – Open Innovation (online) → Offline Round (in person)",
     "screen": true,
-    "u": "2026-12-24T22:21:25+05:30",
+    "u": "2026-12-25T11:51:35+05:30",
     "version": 1
    },
    "1842005": {
@@ -1182,7 +1182,7 @@
    "1843198": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-24T13:13:21+05:30",
+    "u": "2026-12-25T11:41:10+05:30",
     "version": 1
    },
    "1843390": {
@@ -1213,12 +1213,6 @@
     "rounds": "Online Quiz (online) → Offline Round (in person)",
     "screen": true,
     "u": "2026-12-13T09:05:47+05:30",
-    "version": 1
-   },
-   "1845920": {
-    "rounds": "Online Round (online) → Grand Finale (in person)",
-    "screen": true,
-    "u": "2026-12-24T16:00:50+05:30",
     "version": 1
    },
    "1845922": {
@@ -2583,7 +2577,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T00:01:47.235923+00:00",
+   "missing_checked": "2026-12-25T06:31:24.813656+00:00",
    "org": "Cognizant",
    "perks": "",
    "ppi": false,
@@ -9526,7 +9520,7 @@
    "food_drink": "",
    "host": "BangPypers - Bangalore Python Users Group",
    "kind": "",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-25",
    "listing_ids": [
     "meetup:315439158"
    ],
@@ -9535,7 +9529,6 @@
     "mode": "offline",
     "venue": "To Be Announced, Bangalore"
    },
-   "missing_checked": "2026-12-25T01:31:33.093572+00:00",
    "org": "",
    "perks": "",
    "ppi": false,
@@ -10832,24 +10825,31 @@
    "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317721101/"
   },
   "meetup:317724752": {
-   "alerted": false,
+   "alerted": true,
    "category": "Big-tech & networking",
+   "correction_baseline": {
+    "listing": "meetup:317724752",
+    "venue": {
+     "listing": "meetup:317724752",
+     "value": "Colive Jasper – PG & Hostel, Kadubeesanahalli, Sy No 90, Hobli, Varthur Rd, Kadubeesanahalli, Panathur, Bengaluru, Karnataka 560103, India"
+    }
+   },
    "end": null,
    "fee": "",
-   "filling": false,
-   "filling_alerted": false,
+   "filling": true,
+   "filling_alerted": true,
    "first_seen": "2026-12-20",
    "food_drink": "",
    "host": "PlayHouse - Bengaluru",
    "kind": "",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "listing_ids": [
     "meetup:317724752"
    ],
    "location": {
     "city": "Bengaluru",
     "mode": "offline",
-    "venue": "Manifest by TMN, 5th floor SMR Annexe, Hosa Road, 1st Cross Rd, Kasavanahalli, Valliyamma Layout, Bengaluru, Karnataka 560035, India"
+    "venue": "Colive Jasper – PG & Hostel, Kadubeesanahalli, Sy No 90, Hobli, Varthur Rd, Kadubeesanahalli, Panathur, Bengaluru, Karnataka 560103, India"
    },
    "org": "",
    "perks": "",
@@ -10857,19 +10857,19 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "tech event in Bangalore"
+    "filling fast (11 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 105.0,
    "sold_out": false,
    "source": "meetup",
-   "start": "2026-12-26T21:00:00+05:30",
-   "summary": "**..** **🎭 Trust • Strategy • Betrayal** ***Follow InstaGram @HSRmeetups for help, updates & upcoming events.*** ***Multiple Rounds of Following games to be played:*** **1\\. The Werewolf** **2\\. Blood On The Clocktower** **3\\. Two Rooms & A Boom** **4\\. Secret Hitler** ***(You…",
+   "start": "2026-12-27T17:00:00+05:30",
+   "summary": "***______*** **🌸** 100+ international award-winning board games, strangers turning into teammates, and a room full of people cheering together. *** Check IG **@HSRmeetups** for help, updates & upcoming events. *\\- the largest substance\\-free meetup community in Bangalore* *\\…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
-   "title": "SIS : Secret Identity Saturday, by HSRMEETUPS",
+   "tier": "HIGH",
+   "title": "International BG : Bellandur",
    "topics": [],
    "url": "https://www.meetup.com/playhouseblr/events/317724752/"
   },
@@ -11202,6 +11202,55 @@
     "Cloud & DevOps"
    ],
    "url": "https://luma.com/6bm9qxrq"
+  },
+  "meetup:317812525": {
+   "alerted": true,
+   "category": "Big-tech & networking",
+   "correction_baseline": {
+    "listing": "meetup:317812525",
+    "venue": {
+     "listing": "meetup:317812525",
+     "value": "Gateway at Whitefield, 2P9H+P44 Sai Serenity Layout, Whitefield, Virgonagar Industrial Estate, Aavalahalli, Bengaluru, Karnataka 560049, India"
+    }
+   },
+   "end": null,
+   "fee": "",
+   "filling": true,
+   "filling_alerted": true,
+   "first_seen": "2026-12-25",
+   "food_drink": "",
+   "host": "PlayHouse - Bengaluru",
+   "kind": "",
+   "last_seen": "2026-12-25",
+   "listing_ids": [
+    "meetup:317812525"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Gateway at Whitefield, 2P9H+P44 Sai Serenity Layout, Whitefield, Virgonagar Industrial Estate, Aavalahalli, Bengaluru, Karnataka 560049, India"
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": false,
+   "reasons": [
+    "filling fast (11 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-25T17:15:00+05:30",
+   "summary": "***______*** **🌸** 100+ international award-winning board games, strangers turning into teammates, and a room full of people cheering together. *** Check IG **@HSRmeetups** for help, updates & upcoming events. *\\- the largest substance\\-free meetup community in Bangalore* *\\…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "International BG : Whitefield",
+   "topics": [],
+   "url": "https://www.meetup.com/playhouseblr/events/317812525/"
   },
   "meetup:317818295": {
    "alerted": false,
@@ -14529,7 +14578,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T00:01:47.235923+00:00",
+   "missing_checked": "2026-12-25T06:31:24.813656+00:00",
    "org": "Rajiv Gandhi University of Knowledge Technologies (RGUKT), Nuzvid",
    "perks": "",
    "ppi": false,
@@ -17132,7 +17181,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T00:01:47.235923+00:00",
+   "missing_checked": "2026-12-25T06:31:24.813656+00:00",
    "org": "R.V. College of Engineering (RVCE), Bangalore",
    "perks": "n8n pro license for one month for each team member",
    "ppi": false,
@@ -19238,7 +19287,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T00:01:47.235923+00:00",
+   "missing_checked": "2026-12-25T06:31:24.813656+00:00",
    "org": "Pravin Patil College of engineering and Technology Mira Bhayandar",
    "perks": "",
    "ppi": false,
@@ -22391,6 +22440,8 @@
   "inr 10 5 lakh odisha energy innovation hackathon 2027 govt odisha paniit|2026-12-22": "unstop:1836876",
   "inr 10 5 lakh odisha energy innovation hackathon 2027 govt odisha paniit|2027-01-03": "unstop:1836876",
   "interactup nexus national hackathon|2026-12-31": "unstop:1828645",
+  "international bg bellandur|2026-12-27": "meetup:317724752",
+  "international bg whitefield|2026-12-25": "meetup:317812525",
   "intro to cloud aws fundamentals|2026-12-26": "meetup:317899242",
   "inventra 2026 national innovation hackathon|2026-12-24": "unstop:1866367",
   "invertix 27|2027-01-06": "unstop:1883068",
@@ -22625,8 +22676,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T06:01:39+00:00",
-  "last_usable": "2026-12-25T06:01:39+00:00",
+  "last_attempt": "2026-12-25T06:31:24+00:00",
+  "last_usable": "2026-12-25T06:31:24+00:00",
   "polls": [
    "2026-12-17T08:58:44+00:00",
    "2026-12-17T10:22:08+00:00",
@@ -23055,87 +23106,88 @@
    "2026-12-25T04:31:30+00:00",
    "2026-12-25T05:02:03+00:00",
    "2026-12-25T05:31:30+00:00",
-   "2026-12-25T06:01:39+00:00"
+   "2026-12-25T06:01:39+00:00",
+   "2026-12-25T06:31:24+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T06:01:39+00:00",
+    "last_usable": "2026-12-25T06:31:24+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-25T06:01:39+00:00",
+    "last_usable": "2026-12-25T06:31:24+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T06:01:39+00:00",
+    "last_usable": "2026-12-25T06:31:24+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T06:01:39+00:00",
+    "last_usable": "2026-12-25T06:31:24+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T06:01:39+00:00",
+    "last_usable": "2026-12-25T06:31:24+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-25T06:01:39+00:00",
+    "last_usable": "2026-12-25T06:31:24+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T06:01:39+00:00",
+    "last_usable": "2026-12-25T06:31:24+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T06:01:39+00:00",
+    "last_usable": "2026-12-25T06:31:24+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T06:01:39+00:00",
+    "last_usable": "2026-12-25T06:31:24+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T06:01:39+00:00",
+    "last_usable": "2026-12-25T06:31:24+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T06:01:39+00:00",
+    "last_usable": "2026-12-25T06:31:24+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 18,
-    "last_usable": "2026-12-25T06:01:39+00:00",
+    "events": 20,
+    "last_usable": "2026-12-25T06:31:24+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T06:01:39+00:00",
+    "last_usable": "2026-12-25T06:31:24+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T06:01:39+00:00",
+    "last_usable": "2026-12-25T06:31:24+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T06:01:39+00:00",
+    "last_usable": "2026-12-25T06:31:24+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 280,
-    "last_usable": "2026-12-25T06:01:39+00:00",
+    "events": 279,
+    "last_usable": "2026-12-25T06:31:24+00:00",
     "outcome": "complete"
    }
   },
