@@ -541,7 +541,7 @@
     "v": 1
    },
    "evt-gsTVdB8K30FPHFd": {
-    "expires": 1798209399,
+    "expires": 1798299390,
     "ppi": false,
     "prize_inr": 0,
     "text": "ಚಿಂತನ ಮಂಥನ\nThe Builders Roundtable\nFocused conversations on Product, Strategy and AI\nFor generations, people in Karnataka's villages gathered on the katte under the banyan tree.\nThey brought their problems, argued them out, and left with answers.\nNobody gave a talk.\nPeople just talked, as equals.\nThe Builders Roundtable brings that tradition to the people building India's next products.\nIt's India's first focused roundtable on Product, Strategy and AI: one table, 15 builders, and one hard problem each month.\nHow it works\nOne challenge per month.\nEach session works through a single \"gate\", a real decision point that product and business leaders face when building with AI.\nCoffee's on the table, and the conversation is the point.",
@@ -924,7 +924,7 @@
    "1786992": {
     "rounds": "",
     "screen": false,
-    "u": "2026-12-25T19:53:10+05:30",
+    "u": "2026-12-25T20:11:27+05:30",
     "version": 1
    },
    "1786997": {
@@ -1332,7 +1332,7 @@
    "1857225": {
     "rounds": "Idea & Solution Submission (online)",
     "screen": true,
-    "u": "2026-12-25T19:57:28+05:30",
+    "u": "2026-12-25T20:15:39+05:30",
     "version": 1
    },
    "1858130": {
@@ -1615,6 +1615,12 @@
     "rounds": "",
     "screen": null,
     "u": "2026-12-23T20:39:36+05:30",
+    "version": 1
+   },
+   "1885153": {
+    "rounds": "PPT Submission through TITANIUM 2027 WEBSITE only!! (online) → Offline Round (in person)",
+    "screen": true,
+    "u": "2026-12-25T20:12:58+05:30",
     "version": 1
    },
    "1887398": {
@@ -11197,51 +11203,6 @@
    ],
    "url": "https://www.meetup.com/aws-sbg-at-lalbhai-dalpatbhai-college-of-engineering/events/317831817/"
   },
-  "meetup:317833552": {
-   "alerted": false,
-   "category": "Online events",
-   "end": null,
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-18",
-   "food_drink": "",
-   "host": "DubAI and Data Professional",
-   "kind": "",
-   "last_seen": "2026-12-18",
-   "listing_ids": [
-    "meetup:317833552"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": false,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-18T19:00:00+04:00",
-   "summary": "Join Decoding Data Science for a free online panel on what worked in AI in 2026, what fell short, and what builders and teams can take into 2027. • Hits: Where did AI deliver measurable value and hold up in practice? • Misses: What did we overlook in evaluation, and which…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "2026 AI Year-in-Review: Hits & Misses",
-   "topics": [
-    "AI & Agents",
-    "Data & Analytics"
-   ],
-   "url": "https://www.meetup.com/dubaidata/events/317833552/"
-  },
   "meetup:317847755": {
    "alerted": true,
    "category": "Big-tech & networking",
@@ -13002,7 +12963,7 @@
     "mode": "hybrid",
     "venue": "Indira Gandhi Delhi Technical University for Women"
    },
-   "missing_checked": "2026-12-25T08:31:26.588106+00:00",
+   "missing_checked": "2026-12-25T15:01:31.060991+00:00",
    "org": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
    "perks": "Internship Opportunity + Exclusive Domain Credits + Goodies / Exclusive Domain Credits + Goodies",
    "ppi": false,
@@ -13390,7 +13351,7 @@
     "mode": "hybrid",
     "venue": "Dr. D. Y. Patil Institute of Technology"
    },
-   "missing_checked": "2026-12-25T08:31:26.588106+00:00",
+   "missing_checked": "2026-12-25T15:01:31.060991+00:00",
    "org": "Dr. DY Patil Institute of Technology",
    "perks": "Best overall solution, execution, impact and demo / Second-best overall project / Third-best overall project / AI & Agentic Systems track excellence / Cybersecurity & FinTech track excellence / GovTech track excellence / Smart Cities track excellence / Open Innovation, with extra weight on real, important problems",
    "ppi": false,
@@ -15479,7 +15440,7 @@
     "mode": "offline",
     "venue": "Malaviya National Institute of Technology (MNIT) Jaipur"
    },
-   "missing_checked": "2026-12-25T08:31:26.588106+00:00",
+   "missing_checked": "2026-12-25T15:01:31.060991+00:00",
    "org": "Malaviya National Institute of Technology (MNIT), Jaipur",
    "perks": "₹10,00,000+ Prize Pool – Win exciting cash prizes, exclusive goodies, E-Summit merchandise, technology credits, and other exciting rewards. Gain industry exposure, connect with tech leaders, and showcase your innovative solutions at GENISYS 2027 – The World's Largest Agentic AI Hackathon.",
    "ppi": false,
@@ -21737,7 +21698,6 @@
   "0xti 2 0|2027-01-31": "unstop:1888373",
   "100x ambition hackathon|2026-12-20": "luma:evt-S4a4EzObL2IgNwX",
   "12 days ai|2026-12-25": "devpost:32296",
-  "2026 ai year review hits misses|2026-12-18": "meetup:317833552",
   "30 day ai agent challenge build working ai agent get it verified ofed professionals|2027-01-07": "unstop:1850452",
   "aarambh hr hackathon|2027-01-31": "unstop:1853268",
   "acttrident ai hackathon 2026|2026-12-20": "unstop:1830923",
@@ -22296,12 +22256,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T14:31:31+00:00",
-  "last_usable": "2026-12-25T14:31:31+00:00",
+  "last_attempt": "2026-12-25T15:01:31+00:00",
+  "last_usable": "2026-12-25T15:01:31+00:00",
   "polls": [
-   "2026-12-17T14:31:44+00:00",
-   "2026-12-17T14:41:21+00:00",
-   "2026-12-17T14:51:11+00:00",
    "2026-12-17T15:02:17+00:00",
    "2026-12-17T15:11:06+00:00",
    "2026-12-17T15:21:07+00:00",
@@ -22730,87 +22687,88 @@
    "2026-12-25T13:01:41+00:00",
    "2026-12-25T13:31:34+00:00",
    "2026-12-25T14:01:53+00:00",
-   "2026-12-25T14:31:31+00:00"
+   "2026-12-25T14:31:31+00:00",
+   "2026-12-25T15:01:31+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T14:31:31+00:00",
+    "last_usable": "2026-12-25T15:01:31+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-25T14:31:31+00:00",
+    "last_usable": "2026-12-25T15:01:31+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T14:31:31+00:00",
+    "last_usable": "2026-12-25T15:01:31+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T14:31:31+00:00",
+    "last_usable": "2026-12-25T15:01:31+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T14:31:31+00:00",
+    "last_usable": "2026-12-25T15:01:31+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-25T14:31:31+00:00",
+    "last_usable": "2026-12-25T15:01:31+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T14:31:31+00:00",
+    "last_usable": "2026-12-25T15:01:31+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T14:31:31+00:00",
+    "last_usable": "2026-12-25T15:01:31+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T14:31:31+00:00",
+    "last_usable": "2026-12-25T15:01:31+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T14:31:31+00:00",
+    "last_usable": "2026-12-25T15:01:31+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T14:31:31+00:00",
+    "last_usable": "2026-12-25T15:01:31+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-25T14:31:31+00:00",
+    "last_usable": "2026-12-25T15:01:31+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T14:31:31+00:00",
+    "last_usable": "2026-12-25T15:01:31+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T14:31:31+00:00",
+    "last_usable": "2026-12-25T15:01:31+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T14:31:31+00:00",
+    "last_usable": "2026-12-25T15:01:31+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 280,
-    "last_usable": "2026-12-25T14:31:31+00:00",
+    "events": 281,
+    "last_usable": "2026-12-25T15:01:31+00:00",
     "outcome": "complete"
    }
   },
@@ -29537,6 +29495,46 @@
     "Cloud & DevOps"
    ],
    "url": "https://www.meetup.com/aws-sbg-at-st-josephs-college-engineering-technology-pailai/events/317802901/"
+  },
+  "meetup:317833552": {
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "DubAI and Data Professional",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "meetup:317833552"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-18T19:00:00+04:00",
+   "summary": "Join Decoding Data Science for a free online panel on what worked in AI in 2026, what fell short, and what builders and teams can take into 2027. • Hits: Where did AI deliver measurable value and hold up in practice? • Misses: What did we overlook in evaluation, and which…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "2026 AI Year-in-Review: Hits & Misses",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics"
+   ],
+   "url": "https://www.meetup.com/dubaidata/events/317833552/"
   },
   "unstop:1762519": {
    "end": "2026-11-30T10:29:00+05:30",
