@@ -611,7 +611,7 @@
     "v": 1
    },
    "evt-mqTvxhe6rF4iYsT": {
-    "expires": 1798212501,
+    "expires": 1798320494,
     "ppi": false,
     "prize_inr": 0,
     "text": "Most AI hackathons are about building applications on top of models.\nThis one is about training the models themselves.\nWe're bringing together AI researchers and ML engineers in Bangalore to train, fine-tune and experiment with V-JEPA - exploring how machines learn representations of the visual world.\n🌙 This is an overnight hackathon!\nFood, snacks and refreshments will be served, with couches to crash on and dedicated nap rooms available.\nFeel free to stay overnight, experiment, collaborate and hack at your own pace.\nResearch tracks:\nSelf-supervised video representation learning\nContrastive learning and post-training\n📍 Sherlock.sh HQ, HSR Layout, Bangalore",
@@ -660,7 +660,7 @@
     "v": 1
    },
    "evt-qqAHT75JEDkuGAt": {
-    "expires": 1798212377,
+    "expires": 1798302344,
     "ppi": false,
     "prize_inr": 0,
     "text": "Join us for eChai's Startup Open House in Bengaluru.\nAn easy, informal gathering with founders and startup folks from across the city.\nWalk in, meet people building interesting things, and join the conversations.\nWhether you are starting up, scaling, or simply curious about the ecosystem, you will fit right in.\nCome say hello and share what you are working on.\nMore details: https://echai.ventures/events/echai-s-startup-open-house-in-bengaluru-dec-27-2026",
@@ -2624,7 +2624,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T09:02:05.043354+00:00",
+   "missing_checked": "2026-12-25T15:31:25.398330+00:00",
    "org": "CodeTheCure",
    "perks": "",
    "ppi": false,
@@ -6330,48 +6330,6 @@
    ],
    "url": "https://luma.com/browse-alx5"
   },
-  "luma:evt-L2dlPAwDBTmaGns": {
-   "alerted": false,
-   "category": "Other events",
-   "end": "2026-12-18T15:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-15",
-   "food_drink": "",
-   "host": "Sudipta",
-   "kind": "",
-   "last_seen": "2026-12-18",
-   "listing_ids": [
-    "luma:evt-L2dlPAwDBTmaGns"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "1st Sector"
-   },
-   "org": "Sudipta, QUAD AI",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-18T10:30:00+00:00",
-   "summary": "🎤 ALFAAZ – UNFILTERED An evening where talent takes the stage and entertainment has no limits! Get ready for a night filled with music, dance, laughter and creativity. From energetic dance performances and soulful singing to hilarious stand-up comedy and expressive poetry…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "ALFAAZ | UNFILTERED",
-   "topics": [],
-   "url": "https://luma.com/ebpzx9hl"
-  },
   "luma:evt-LH2Iiaum0C7Ulfi": {
    "alerted": false,
    "category": "Big-tech & networking",
@@ -6600,50 +6558,6 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/lae7gzfc"
-  },
-  "luma:evt-Pqebmc8HxoDtQ6j": {
-   "alerted": false,
-   "category": "Big-tech & networking",
-   "end": "2026-12-18T15:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-17",
-   "food_drink": "",
-   "host": "Buella Kavya J",
-   "kind": "",
-   "last_seen": "2026-12-18",
-   "listing_ids": [
-    "luma:evt-Pqebmc8HxoDtQ6j"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "HAL 2nd Stage"
-   },
-   "org": "Buella Kavya J, Sumanyu Madaan, Paras Mehta",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-18T13:30:00+00:00",
-   "summary": "mylynk.ai invites you to an evening of networking and festive cheer as the year draws to a close. Join us for an informal gathering of Founders, CTOs, and leaders and build meaningful professional connections. A little about us: mylynk.ai is an AI Native Recruitment agency with…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Leaders' Catch-Up at mylynk.ai, Bangalore",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/rdhqk7nz"
   },
   "luma:evt-RHfdCGQxrBUilIB": {
    "alerted": false,
@@ -12273,7 +12187,7 @@
    "ppi": false,
    "prize_inr": 145000,
    "queued": true,
-   "reg_deadline": "2026-12-26T12:59:00+05:30",
+   "reg_deadline": "2026-12-26T06:59:00+05:30",
    "rounds": "Initial Idea Submission (PPT) (online) → Grand Finale (in person)",
    "sold_out": false,
    "source": "unstop",
@@ -13460,7 +13374,7 @@
     "mode": "hybrid",
     "venue": "Indian Institute of Technology, Bhubaneswar"
    },
-   "missing_checked": "2026-12-25T09:02:05.043354+00:00",
+   "missing_checked": "2026-12-25T15:31:25.398330+00:00",
    "org": "Indian Institute of Technology (IIT), Bhubaneswar",
    "perks": "Shortlisted participants will be provided AI token for Round 2 / Swags, credits etc / Valid submissions from Round 1 will get Certificates",
    "ppi": false,
@@ -13736,7 +13650,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T09:02:05.043354+00:00",
+   "missing_checked": "2026-12-25T15:31:25.398330+00:00",
    "org": "Learnix Labs",
    "perks": "National Winner Certificate, featured on Learnix Labs official social media platforms, and priority consideration for future Learnix Labs opportunities. / Excellence Certificate and featured on Learnix Labs official social media platforms. / Merit Certificate and mention on Learnix Labs official social media platforms. / Top Performer Certificate, a free .xyz domain for the first year (worth $15),",
    "ppi": false,
@@ -17482,7 +17396,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T09:02:05.043354+00:00",
+   "missing_checked": "2026-12-25T15:31:25.398330+00:00",
    "org": "IBM User Group Jalandhar",
    "perks": "",
    "ppi": false,
@@ -21733,7 +21647,6 @@
   "ai you|2027-01-23": "meetup:317713039",
   "aidatatech connect global virtual networking event ai data tech pros|2026-12-24": "meetup:316292663",
   "airwallex ai exchange sf|2027-01-19": "luma:evt-0YeW2NNEHSZl3HB",
-  "alfaaz unfiltered|2026-12-18": "luma:evt-L2dlPAwDBTmaGns",
   "all agents festive christmas party ai people|2026-12-21": "luma:evt-X75odvjGrNOogdS",
   "apex ctf|2026-12-20": "unstop:1820854",
   "api to agent turn your product s api into mcp server|2026-12-19": "meetup:317736305",
@@ -22039,7 +21952,6 @@
   "ksug ai india 13 meetup hpe|2026-12-19": "meetup:316324557",
   "ksug ai india 13 meetup hpe|2027-01-16": "meetup:316324557",
   "larpathon|2026-12-22": "devpost:32390",
-  "leaders catch up mylynk ai|2026-12-18": "luma:evt-Pqebmc8HxoDtQ6j",
   "learn ar specs|2026-12-22": "devpost:32423",
   "learn ethical hacking|2026-12-19": "meetup:317625551",
   "learn ethical hacking|2026-12-20": "meetup:317639909",
@@ -22256,12 +22168,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T15:01:31+00:00",
-  "last_usable": "2026-12-25T15:01:31+00:00",
+  "last_attempt": "2026-12-25T15:31:25+00:00",
+  "last_usable": "2026-12-25T15:31:25+00:00",
   "polls": [
-   "2026-12-17T15:02:17+00:00",
-   "2026-12-17T15:11:06+00:00",
-   "2026-12-17T15:21:07+00:00",
    "2026-12-17T15:31:34+00:00",
    "2026-12-17T15:41:08+00:00",
    "2026-12-17T15:44:02+00:00",
@@ -22688,87 +22597,88 @@
    "2026-12-25T13:31:34+00:00",
    "2026-12-25T14:01:53+00:00",
    "2026-12-25T14:31:31+00:00",
-   "2026-12-25T15:01:31+00:00"
+   "2026-12-25T15:01:31+00:00",
+   "2026-12-25T15:31:25+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T15:01:31+00:00",
+    "last_usable": "2026-12-25T15:31:25+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-25T15:01:31+00:00",
+    "last_usable": "2026-12-25T15:31:25+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T15:01:31+00:00",
+    "last_usable": "2026-12-25T15:31:25+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T15:01:31+00:00",
+    "last_usable": "2026-12-25T15:31:25+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T15:01:31+00:00",
+    "last_usable": "2026-12-25T15:31:25+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-25T15:01:31+00:00",
+    "last_usable": "2026-12-25T15:31:25+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T15:01:31+00:00",
+    "last_usable": "2026-12-25T15:31:25+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T15:01:31+00:00",
+    "last_usable": "2026-12-25T15:31:25+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T15:01:31+00:00",
+    "last_usable": "2026-12-25T15:31:25+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T15:01:31+00:00",
+    "last_usable": "2026-12-25T15:31:25+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T15:01:31+00:00",
+    "last_usable": "2026-12-25T15:31:25+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-25T15:01:31+00:00",
+    "last_usable": "2026-12-25T15:31:25+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T15:01:31+00:00",
+    "last_usable": "2026-12-25T15:31:25+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T15:01:31+00:00",
+    "last_usable": "2026-12-25T15:31:25+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T15:01:31+00:00",
+    "last_usable": "2026-12-25T15:31:25+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 281,
-    "last_usable": "2026-12-25T15:01:31+00:00",
+    "last_usable": "2026-12-25T15:31:25+00:00",
     "outcome": "complete"
    }
   },
@@ -25370,6 +25280,43 @@
    ],
    "url": "https://luma.com/uuafm68r"
   },
+  "luma:evt-L2dlPAwDBTmaGns": {
+   "category": "Other events",
+   "end": "2026-12-18T15:30:00+00:00",
+   "fee": "",
+   "first_seen": "2026-12-15",
+   "food_drink": "",
+   "host": "Sudipta",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "luma:evt-L2dlPAwDBTmaGns"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "1st Sector"
+   },
+   "org": "Sudipta, QUAD AI",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "luma",
+   "start": "2026-12-18T10:30:00+00:00",
+   "summary": "🎤 ALFAAZ – UNFILTERED An evening where talent takes the stage and entertainment has no limits! Get ready for a night filled with music, dance, laughter and creativity. From energetic dance performances and soulful singing to hilarious stand-up comedy and expressive poetry…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "ALFAAZ | UNFILTERED",
+   "topics": [],
+   "url": "https://luma.com/ebpzx9hl"
+  },
   "luma:evt-L5G2oZA7pfSVxo4": {
    "category": "Big-tech & networking",
    "end": "2026-12-05T14:30:00+00:00",
@@ -25550,6 +25497,45 @@
    "title": "Build a software factory that one-shots a CRM | Hack Hour by Observal",
    "topics": [],
    "url": "https://luma.com/MBsummit-observal"
+  },
+  "luma:evt-Pqebmc8HxoDtQ6j": {
+   "category": "Big-tech & networking",
+   "end": "2026-12-18T15:30:00+00:00",
+   "fee": "",
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "Buella Kavya J",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "luma:evt-Pqebmc8HxoDtQ6j"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "HAL 2nd Stage"
+   },
+   "org": "Buella Kavya J, Sumanyu Madaan, Paras Mehta",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "luma",
+   "start": "2026-12-18T13:30:00+00:00",
+   "summary": "mylynk.ai invites you to an evening of networking and festive cheer as the year draws to a close. Join us for an informal gathering of Founders, CTOs, and leaders and build meaningful professional connections. A little about us: mylynk.ai is an AI Native Recruitment agency with…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Leaders' Catch-Up at mylynk.ai, Bangalore",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/rdhqk7nz"
   },
   "luma:evt-QbFYhUXXU2YEvXj": {
    "category": "Other events",
