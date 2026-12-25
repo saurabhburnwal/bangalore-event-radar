@@ -12946,13 +12946,13 @@
    "where": "1st Sector, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-18T13:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-16",
    "food_drink": "",
    "host": "Crossroads",
@@ -13081,49 +13081,6 @@
   },
   {
    "archived": false,
-   "area": "Koramangala",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-18T13:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-05",
-   "food_drink": "drinks",
-   "host": "PurpleSynapz",
-   "id": "luma:evt-7LwqRejlgYjumBz",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "PurpleSynapz",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-18T12:30:00+00:00",
-   "summary": "Where Cybersecurity Minds Meet Join Bengaluru’s cybersecurity community for a relaxed, authentic evening over chai. No presentations. No product pitches. No ticking off attendance checkboxes. This is purely a human, open-heart connection for folks who want to build a real…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Cyber Chaupal - Bengaluru (4th Edition)",
-   "topics": [
-    "Cybersecurity"
-   ],
-   "url": "https://luma.com/fgndo8ks",
-   "venue": "Koramangala",
-   "where": "Koramangala, Bengaluru"
-  },
-  {
-   "archived": false,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -13207,6 +13164,49 @@
    "url": "https://luma.com/erzjbksy",
    "venue": "Indira Nagar 1st Stage",
    "where": "Indira Nagar 1st Stage, Bengaluru"
+  },
+  {
+   "archived": true,
+   "area": "Koramangala",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-18T13:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-05",
+   "food_drink": "drinks",
+   "host": "PurpleSynapz",
+   "id": "luma:evt-7LwqRejlgYjumBz",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "PurpleSynapz",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-18T12:30:00+00:00",
+   "summary": "Where Cybersecurity Minds Meet Join Bengaluru’s cybersecurity community for a relaxed, authentic evening over chai. No presentations. No product pitches. No ticking off attendance checkboxes. This is purely a human, open-heart connection for folks who want to build a real…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Cyber Chaupal - Bengaluru (4th Edition)",
+   "topics": [
+    "Cybersecurity"
+   ],
+   "url": "https://luma.com/fgndo8ks",
+   "venue": "Koramangala",
+   "where": "Koramangala, Bengaluru"
   },
   {
    "archived": false,
@@ -13296,7 +13296,7 @@
    "where": "HAL 2nd Stage, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -27561,7 +27561,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-25T13:01:41+00:00",
+ "last_usable": "2026-12-25T13:31:34+00:00",
  "stats": {
   "active_events": 278,
   "avg_prize_inr": 324926,
