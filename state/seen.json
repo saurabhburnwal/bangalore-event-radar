@@ -1386,7 +1386,7 @@
    "1863289": {
     "rounds": "Offline Round (in person) → Offline Round (in person) → Online Round (online)",
     "screen": false,
-    "u": "2026-12-16T23:02:41+05:30",
+    "u": "2026-12-25T13:55:16+05:30",
     "version": 1
    },
    "1863433": {
@@ -1422,7 +1422,7 @@
    "1866332": {
     "rounds": "Shortlisting Round(PPT Submission) (in person)",
     "screen": false,
-    "u": "2026-12-25T00:27:00+05:30",
+    "u": "2026-12-25T13:55:47+05:30",
     "version": 1
    },
    "1866684": {
@@ -12668,23 +12668,6 @@
    "title": "Quasar 5.0: 36-Hour International Hackathon",
    "url": "https://unstop.com/hackathons/quasar-50-36-hour-international-hackathon-vasantdada-patil-pratishthans-college-of-engineering-and-visual-art-1772406"
   },
-  "unstop:1772496": {
-   "alerted": false,
-   "end": "2026-12-18T14:00:00+05:30",
-   "filling_alerted": false,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-11-27",
-   "listing_ids": [
-    "unstop:1772496"
-   ],
-   "missing_checked": "2026-12-18T03:31:28.153387+00:00",
-   "queued": true,
-   "reg_deadline": "2026-11-27T23:59:00+05:30",
-   "source": "unstop",
-   "start": null,
-   "title": "K Hacks 4.0",
-   "url": "https://unstop.com/hackathons/k-hacks-40-anna-university-au-chennai-1772496"
-  },
   "unstop:1773120": {
    "alerted": true,
    "category": "Online events",
@@ -13329,7 +13312,7 @@
     "mode": "hybrid",
     "venue": "Indira Gandhi Delhi Technical University for Women"
    },
-   "missing_checked": "2026-12-25T02:01:42.417376+00:00",
+   "missing_checked": "2026-12-25T08:31:26.588106+00:00",
    "org": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
    "perks": "Internship Opportunity + Exclusive Domain Credits + Goodies / Exclusive Domain Credits + Goodies",
    "ppi": false,
@@ -13717,7 +13700,7 @@
     "mode": "hybrid",
     "venue": "Dr. D. Y. Patil Institute of Technology"
    },
-   "missing_checked": "2026-12-25T02:01:42.417376+00:00",
+   "missing_checked": "2026-12-25T08:31:26.588106+00:00",
    "org": "Dr. DY Patil Institute of Technology",
    "perks": "Best overall solution, execution, impact and demo / Second-best overall project / Third-best overall project / AI & Agentic Systems track excellence / Cybersecurity & FinTech track excellence / GovTech track excellence / Smart Cities track excellence / Open Innovation, with extra weight on real, important problems",
    "ppi": false,
@@ -15807,7 +15790,7 @@
     "mode": "offline",
     "venue": "Malaviya National Institute of Technology (MNIT) Jaipur"
    },
-   "missing_checked": "2026-12-25T02:01:42.417376+00:00",
+   "missing_checked": "2026-12-25T08:31:26.588106+00:00",
    "org": "Malaviya National Institute of Technology (MNIT), Jaipur",
    "perks": "₹10,00,000+ Prize Pool – Win exciting cash prizes, exclusive goodies, E-Summit merchandise, technology credits, and other exciting rewards. Gain industry exposure, connect with tech leaders, and showcase your innovative solutions at GENISYS 2027 – The World's Largest Agentic AI Hackathon.",
    "ppi": false,
@@ -16306,7 +16289,7 @@
     "team 1–4"
    ],
    "reg_deadline": "2027-01-18T00:00:00+05:30",
-   "rounds": "Rounds Round 1 – Idea (until 18 Jan; kickoff on YouTube Live on 11 Jan): Submit a one-page approach and your agent design. About 100 teams are shortlisted for the build. Round 2 – Build (22 Jan, 6 PM to 24 Jan, 6 PM): 48 hours to build on OfEd (ofed.app). Round 3 – Finale (27 Jan, 6 PM, online): The top 10 teams demo live to the jury. Results: 27 Jan, at the finale.",
+   "rounds": "Find the Problem Before You Build In Round 1, your team talks to one person who does this work for about 20 minutes, has two short talks with others who do the same work, and tests whether a chat AI can already do the task. Rounds Round 1 – Idea (until 17 Jan, 11:59 PM; kickoff on YouTube Live on 11 Jan): Submit your idea and agent design, plus one page on what you learned from your three talks and your chat AI test. About 100 teams are shortlisted for the build. Round 2 – Build (22 Jan, 6 PM to",
    "score": 11.2,
    "sold_out": false,
    "source": "unstop",
@@ -16315,7 +16298,7 @@
    "team_max": 4,
    "team_min": 1,
    "tier": "DIGEST",
-   "title": "OfEd Agent Engineering Hackathon 2027: Data, Evals & Optimisation – Build and Measure AI Agents",
+   "title": "OfEd Agent Engineering Hackathon 2027: Find a Real Problem, Build an AI Agent, Prove It Works",
    "topics": [
     "AI & Agents",
     "Climate & Health",
@@ -22398,7 +22381,6 @@
   "joystix winter game jam|2027-01-05": "unstop:1870928",
   "justcodeit hackathon|2026-12-31": "unstop:1850966",
   "justcodeit hackathon|2027-01-13": "unstop:1850966",
-  "k hacks 4 0|2026-12-18": "unstop:1772496",
   "kalpa 2026 deep tech hackathon|2027-01-07": "unstop:1829531",
   "kalpa 2026 deep tech hackathon|2027-01-24": "unstop:1829531",
   "klymb ai hackathon 2026 one hackathon two ways to build|2026-12-18": "unstop:1851398",
@@ -22446,6 +22428,7 @@
   "odisha energy innovation challenge hackathon 2027|2026-12-15": "unstop:1836876",
   "ofed agent engineering hackathon 2026 data evals optimisation build measure ai agents|2026-12-23": "unstop:1840412",
   "ofed agent engineering hackathon 2027 data evals optimisation build measure ai agents|2027-01-27": "unstop:1840412",
+  "ofed agent engineering hackathon 2027 find real problem build ai agent prove it works|2027-01-27": "unstop:1840412",
   "open agentic web challenge|2026-11-11": "devpost:32026",
   "open source 101|2026-12-21": "meetup:317827387",
   "open source ai contribution clinic reproduce review improve|2026-12-20": "meetup:317480843",
@@ -22623,8 +22606,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T08:01:44+00:00",
-  "last_usable": "2026-12-25T08:01:44+00:00",
+  "last_attempt": "2026-12-25T08:31:26+00:00",
+  "last_usable": "2026-12-25T08:31:26+00:00",
   "polls": [
    "2026-12-17T08:58:44+00:00",
    "2026-12-17T10:22:08+00:00",
@@ -23057,87 +23040,88 @@
    "2026-12-25T06:31:24+00:00",
    "2026-12-25T07:01:50+00:00",
    "2026-12-25T07:31:39+00:00",
-   "2026-12-25T08:01:44+00:00"
+   "2026-12-25T08:01:44+00:00",
+   "2026-12-25T08:31:26+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T08:01:44+00:00",
+    "last_usable": "2026-12-25T08:31:26+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-25T08:01:44+00:00",
+    "last_usable": "2026-12-25T08:31:26+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T08:01:44+00:00",
+    "last_usable": "2026-12-25T08:31:26+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T08:01:44+00:00",
+    "last_usable": "2026-12-25T08:31:26+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T08:01:44+00:00",
+    "last_usable": "2026-12-25T08:31:26+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-25T08:01:44+00:00",
+    "last_usable": "2026-12-25T08:31:26+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T08:01:44+00:00",
+    "last_usable": "2026-12-25T08:31:26+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T08:01:44+00:00",
+    "last_usable": "2026-12-25T08:31:26+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T08:01:44+00:00",
+    "last_usable": "2026-12-25T08:31:26+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T08:01:44+00:00",
+    "last_usable": "2026-12-25T08:31:26+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T08:01:44+00:00",
+    "last_usable": "2026-12-25T08:31:26+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-25T08:01:44+00:00",
+    "last_usable": "2026-12-25T08:31:26+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T08:01:44+00:00",
+    "last_usable": "2026-12-25T08:31:26+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T08:01:44+00:00",
+    "last_usable": "2026-12-25T08:31:26+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T08:01:44+00:00",
+    "last_usable": "2026-12-25T08:31:26+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 278,
-    "last_usable": "2026-12-25T08:01:44+00:00",
+    "last_usable": "2026-12-25T08:31:26+00:00",
     "outcome": "complete"
    }
   },
@@ -29679,6 +29663,19 @@
    "start": null,
    "title": "Hack Era 2.0",
    "url": "https://unstop.com/hackathons/hack-era-20-erazone-1771785"
+  },
+  "unstop:1772496": {
+   "end": "2026-12-18T14:00:00+05:30",
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-11-27",
+   "listing_ids": [
+    "unstop:1772496"
+   ],
+   "reg_deadline": "2026-11-27T23:59:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "K Hacks 4.0",
+   "url": "https://unstop.com/hackathons/k-hacks-40-anna-university-au-chennai-1772496"
   },
   "unstop:1775207": {
    "end": "2026-12-13T22:00:00+05:30",
