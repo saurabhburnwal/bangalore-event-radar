@@ -2907,7 +2907,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T23:31:22.822148+00:00",
+   "missing_checked": "2026-12-25T06:01:39.114604+00:00",
    "org": "VidOpt LLC",
    "perks": "",
    "ppi": false,
@@ -3544,6 +3544,51 @@
     "AI & Agents"
    ],
    "url": "https://ai-for-humanity.devpost.com/"
+  },
+  "devpost:32296": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-01-14T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-25",
+   "food_drink": "",
+   "host": "Westwood AI Club",
+   "kind": "hackathon",
+   "last_seen": "2026-12-25",
+   "listing_ids": [
+    "devpost:32296"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Westwood AI Club",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2027-01-14T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "start": "2026-12-25T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Machine Learning/AI, Open Ended",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "12 days of AI",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://12-days-of-ai.devpost.com/"
   },
   "devpost:32309": {
    "alerted": false,
@@ -7653,7 +7698,7 @@
     "mode": "offline",
     "venue": "BHIVE Platinum Concorde Whitefield Campus"
    },
-   "missing_checked": "2026-12-24T23:31:22.822148+00:00",
+   "missing_checked": "2026-12-25T06:01:39.114604+00:00",
    "org": "BHIVE STARTUP LABS, Ravindra M.K, Vijetha Shastry",
    "perks": "",
    "ppi": false,
@@ -16260,7 +16305,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T23:31:22.822148+00:00",
+   "missing_checked": "2026-12-25T06:01:39.114604+00:00",
    "org": "Anna University (AU), Chennai",
    "perks": "",
    "ppi": false,
@@ -16992,7 +17037,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T23:31:22.822148+00:00",
+   "missing_checked": "2026-12-25T06:01:39.114604+00:00",
    "org": "ScaleFox Media Private Limited",
    "perks": "",
    "ppi": false,
@@ -22014,6 +22059,7 @@
  "fps": {
   "0xti 2 0|2027-01-31": "unstop:1888373",
   "100x ambition hackathon|2026-12-20": "luma:evt-S4a4EzObL2IgNwX",
+  "12 days ai|2026-12-25": "devpost:32296",
   "2026 ai year review hits misses|2026-12-18": "meetup:317833552",
   "30 day ai agent challenge build working ai agent get it verified ofed professionals|2027-01-07": "unstop:1850452",
   "aarambh hr hackathon|2027-01-31": "unstop:1853268",
@@ -22579,8 +22625,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T05:31:30+00:00",
-  "last_usable": "2026-12-25T05:31:30+00:00",
+  "last_attempt": "2026-12-25T06:01:39+00:00",
+  "last_usable": "2026-12-25T06:01:39+00:00",
   "polls": [
    "2026-12-17T08:58:44+00:00",
    "2026-12-17T10:22:08+00:00",
@@ -23008,87 +23054,88 @@
    "2026-12-25T04:01:42+00:00",
    "2026-12-25T04:31:30+00:00",
    "2026-12-25T05:02:03+00:00",
-   "2026-12-25T05:31:30+00:00"
+   "2026-12-25T05:31:30+00:00",
+   "2026-12-25T06:01:39+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T05:31:30+00:00",
+    "last_usable": "2026-12-25T06:01:39+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-25T05:31:30+00:00",
+    "last_usable": "2026-12-25T06:01:39+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T05:31:30+00:00",
+    "last_usable": "2026-12-25T06:01:39+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T05:31:30+00:00",
+    "last_usable": "2026-12-25T06:01:39+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T05:31:30+00:00",
+    "last_usable": "2026-12-25T06:01:39+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-25T05:31:30+00:00",
+    "last_usable": "2026-12-25T06:01:39+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T05:31:30+00:00",
+    "last_usable": "2026-12-25T06:01:39+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T05:31:30+00:00",
+    "last_usable": "2026-12-25T06:01:39+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T05:31:30+00:00",
+    "last_usable": "2026-12-25T06:01:39+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T05:31:30+00:00",
+    "last_usable": "2026-12-25T06:01:39+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T05:31:30+00:00",
+    "last_usable": "2026-12-25T06:01:39+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-25T05:31:30+00:00",
+    "last_usable": "2026-12-25T06:01:39+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T05:31:30+00:00",
+    "last_usable": "2026-12-25T06:01:39+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T05:31:30+00:00",
+    "last_usable": "2026-12-25T06:01:39+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T05:31:30+00:00",
+    "last_usable": "2026-12-25T06:01:39+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 280,
-    "last_usable": "2026-12-25T05:31:30+00:00",
+    "last_usable": "2026-12-25T06:01:39+00:00",
     "outcome": "complete"
    }
   },
