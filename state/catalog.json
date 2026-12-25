@@ -21481,6 +21481,47 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2027-01-02T10:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-25",
+   "food_drink": "both",
+   "host": "OSCode",
+   "id": "luma:evt-ynD9bj6rj5T8bpv",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "OSCode, Abhishek, Voqalize Technologies",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 100000,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-02T04:30:00+00:00",
+   "summary": "Build With Voqalize An In-Person, Hands-on Building Experience in Bangalore Voqalize Presents Developers Assemble | Powered by OSCode Build With Voqalize is a hands-on pre-event experience for the Developers Assemble Virtual Buildathon, designed to help developers, students and…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Build With Voqalize",
+   "topics": [],
+   "url": "https://luma.com/tfu3yl4j",
+   "venue": "Obeya Gusto ಒಬೆಯ ಗಸ್ಟೊ",
+   "where": "Obeya Gusto ಒಬೆಯ ಗಸ್ಟೊ, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "HSR Layout",
    "category": "Other events",
    "city": "Bengaluru",
@@ -27739,15 +27780,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-25T17:31:34+00:00",
+ "last_usable": "2026-12-25T18:01:41+00:00",
  "stats": {
-  "active_events": 282,
-  "avg_prize_inr": 322871,
+  "active_events": 283,
+  "avg_prize_inr": 320807,
   "hackathons": 208,
   "office_visits": 4,
-  "organizers": 196,
-  "total_events": 632,
-  "total_prize_inr": 34547224
+  "organizers": 197,
+  "total_events": 633,
+  "total_prize_inr": 34647224
  },
  "usd_inr": 88,
  "version": 1

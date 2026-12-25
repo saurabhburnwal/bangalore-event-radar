@@ -728,6 +728,13 @@
     "prize_inr": 0,
     "text": "Some of the biggest youtube channels on the internet have never shown you a face.\nYou don’t know who runs them.\nYou watched anyway.\nex.\nBright Side (44.5M subscribers), Lofi Girl (15.8M), Mr.\nNightmare (7.2M), Casually Explained (4.2M), Escaping Ordinary (1.8M subscribers from just 16 videos) are some Faceless channels on Youtube.\nWe are targeting long form content, so the idea is you need to hold attention for atleast >11 minutes.\n**WHAT THIS IS NOT**\nThis is not AI Video Hackathon, you can use AI, and we promote the use of AI but the ingredient is not AI, it's the human ingenuineity and creativity.\nPrize Distribution (TBA)",
     "v": 1
+   },
+   "evt-ynD9bj6rj5T8bpv": {
+    "expires": 1798310563,
+    "ppi": false,
+    "prize_inr": 100000,
+    "text": "Build With Voqalize\nAn In-Person, Hands-on Building Experience in Bangalore\nVoqalize Presents Developers Assemble | Powered by OSCode\nBuild With Voqalize is a hands-on pre-event experience for the Developers Assemble Virtual Buildathon, designed to help developers, students and builders in Bangalore explore Voqalize's technology, understand its capabilities and get started with building real-world applications.\nGet ready for a day full of learning, building, mentorship and networking at the Voqalize office in HSR Layout, Bangalore!\nYou'll get direct guidance from Voqalize's founders, leaders, engineers and industry experts through product demonstrations, technical walkthroughs and hands-on building sessions.\n₹1,00,000 Prize Pool up for grabs.\nLunch and beverages are on us!",
+    "v": 1
    }
   },
   "meetup": {},
@@ -9189,6 +9196,48 @@
    "title": "The Changing DNA of Software Engineering!",
    "topics": [],
    "url": "https://luma.com/arj5ata1"
+  },
+  "luma:evt-ynD9bj6rj5T8bpv": {
+   "alerted": false,
+   "category": "Other events",
+   "end": "2027-01-02T10:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-25",
+   "food_drink": "both",
+   "host": "OSCode",
+   "kind": "",
+   "last_seen": "2026-12-25",
+   "listing_ids": [
+    "luma:evt-ynD9bj6rj5T8bpv"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Obeya Gusto ಒಬೆಯ ಗಸ್ಟೊ"
+   },
+   "org": "OSCode, Abhishek, Voqalize Technologies",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 100000,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-01-02T04:30:00+00:00",
+   "summary": "Build With Voqalize An In-Person, Hands-on Building Experience in Bangalore Voqalize Presents Developers Assemble | Powered by OSCode Build With Voqalize is a hands-on pre-event experience for the Developers Assemble Virtual Buildathon, designed to help developers, students and…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Build With Voqalize",
+   "topics": [],
+   "url": "https://luma.com/tfu3yl4j"
   },
   "luma:evt-zYn9WQhWYkqWfLk": {
    "alerted": false,
@@ -21736,6 +21785,7 @@
   "build setu 2026 national prototype ai hackathon|2027-01-08": "unstop:1837448",
   "build setu 2026 national prototype ai hackathon|2027-01-10": "unstop:1837448",
   "build setu 2026 national prototype ai hackathon|2027-01-14": "unstop:1837448",
+  "build voqalize|2027-01-02": "luma:evt-ynD9bj6rj5T8bpv",
   "build your bharat|2027-03-24": "unstop:1853486",
   "build2hire|2027-02-11": "unstop:1846985",
   "buildandbreak india national hackathon|2027-01-30": "unstop:1881636",
@@ -22210,12 +22260,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T17:31:34+00:00",
-  "last_usable": "2026-12-25T17:31:34+00:00",
+  "last_attempt": "2026-12-25T18:01:41+00:00",
+  "last_usable": "2026-12-25T18:01:41+00:00",
   "polls": [
-   "2026-12-17T17:31:34+00:00",
-   "2026-12-17T17:41:03+00:00",
-   "2026-12-17T17:51:08+00:00",
    "2026-12-17T18:01:46+00:00",
    "2026-12-17T18:11:34+00:00",
    "2026-12-17T18:21:17+00:00",
@@ -22631,87 +22678,88 @@
    "2026-12-25T16:01:47+00:00",
    "2026-12-25T16:31:30+00:00",
    "2026-12-25T17:01:45+00:00",
-   "2026-12-25T17:31:34+00:00"
+   "2026-12-25T17:31:34+00:00",
+   "2026-12-25T18:01:41+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T17:31:34+00:00",
+    "last_usable": "2026-12-25T18:01:41+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-25T17:31:34+00:00",
+    "last_usable": "2026-12-25T18:01:41+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T17:31:34+00:00",
+    "last_usable": "2026-12-25T18:01:41+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T17:31:34+00:00",
+    "last_usable": "2026-12-25T18:01:41+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T17:31:34+00:00",
+    "last_usable": "2026-12-25T18:01:41+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-25T17:31:34+00:00",
+    "last_usable": "2026-12-25T18:01:41+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T17:31:34+00:00",
+    "last_usable": "2026-12-25T18:01:41+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T17:31:34+00:00",
+    "last_usable": "2026-12-25T18:01:41+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T17:31:34+00:00",
+    "last_usable": "2026-12-25T18:01:41+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T17:31:34+00:00",
+    "last_usable": "2026-12-25T18:01:41+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 63,
-    "last_usable": "2026-12-25T17:31:34+00:00",
+    "events": 64,
+    "last_usable": "2026-12-25T18:01:41+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 19,
-    "last_usable": "2026-12-25T17:31:34+00:00",
+    "events": 18,
+    "last_usable": "2026-12-25T18:01:41+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T17:31:34+00:00",
+    "last_usable": "2026-12-25T18:01:41+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T17:31:34+00:00",
+    "last_usable": "2026-12-25T18:01:41+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T17:31:34+00:00",
+    "last_usable": "2026-12-25T18:01:41+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 281,
-    "last_usable": "2026-12-25T17:31:34+00:00",
+    "last_usable": "2026-12-25T18:01:41+00:00",
     "outcome": "complete"
    }
   },
