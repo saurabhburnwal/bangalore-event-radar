@@ -709,7 +709,7 @@
     "v": 1
    },
    "evt-vRhmuDw6rhx7Nua": {
-    "expires": 1798192396,
+    "expires": 1798296794,
     "ppi": false,
     "prize_inr": 0,
     "text": "NewSpace India (NSI) supported by Spaceport SARABHAI in collaboration with Genex Space is hosting the NewSpace Entrepreneurship Meetup in Bengaluru bringing together aspiring entrepreneurs, startup founders and experts from the Indian space industry.\nJoin us for an evening of expert insights, industry perspectives and networ king to explore emerging business opportunities and understand how to build and grow a venture in the space sector.\nGet an exclusive experience of Genex Space’s Space Experience Centre and explore the fascinating world of space through immersive, hands-on exhibits!\nAgenda:\n6:00 – 7:00 PM: In-formal networking & High Tea",
@@ -924,7 +924,7 @@
    "1786992": {
     "rounds": "",
     "screen": false,
-    "u": "2026-12-25T14:55:28+05:30",
+    "u": "2026-12-25T15:25:30+05:30",
     "version": 1
    },
    "1786997": {
@@ -1518,7 +1518,7 @@
    "1875729": {
     "rounds": "Round 1 - Idea Submission (in person) → Round 2A - Prototype Build (in person) → Round 2B - Online Jury Meetings (online) → Round 2C – Improve & Demo Video (in person) → Finalist Preparation (in person) → Round 3 - Grand Finale (in person)",
     "screen": false,
-    "u": "2026-12-22T22:50:59+05:30",
+    "u": "2026-12-25T15:17:39+05:30",
     "version": 1
    },
    "1876816": {
@@ -19866,7 +19866,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T04:01:42.488779+00:00",
+   "missing_checked": "2026-12-25T10:01:44.266644+00:00",
    "org": "Dr.Virendra Swarup Institute of Computer Studies",
    "perks": "",
    "ppi": false,
@@ -22613,8 +22613,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T09:31:30+00:00",
-  "last_usable": "2026-12-25T09:31:30+00:00",
+  "last_attempt": "2026-12-25T10:01:44+00:00",
+  "last_usable": "2026-12-25T10:01:44+00:00",
   "polls": [
    "2026-12-17T10:22:08+00:00",
    "2026-12-17T11:11:00+00:00",
@@ -23049,87 +23049,88 @@
    "2026-12-25T08:01:44+00:00",
    "2026-12-25T08:31:26+00:00",
    "2026-12-25T09:02:05+00:00",
-   "2026-12-25T09:31:30+00:00"
+   "2026-12-25T09:31:30+00:00",
+   "2026-12-25T10:01:44+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T09:31:30+00:00",
+    "last_usable": "2026-12-25T10:01:44+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-25T09:31:30+00:00",
+    "last_usable": "2026-12-25T10:01:44+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T09:31:30+00:00",
+    "last_usable": "2026-12-25T10:01:44+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T09:31:30+00:00",
+    "last_usable": "2026-12-25T10:01:44+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T09:31:30+00:00",
+    "last_usable": "2026-12-25T10:01:44+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-25T09:31:30+00:00",
+    "last_usable": "2026-12-25T10:01:44+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T09:31:30+00:00",
+    "last_usable": "2026-12-25T10:01:44+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T09:31:30+00:00",
+    "last_usable": "2026-12-25T10:01:44+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T09:31:30+00:00",
+    "last_usable": "2026-12-25T10:01:44+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T09:31:30+00:00",
+    "last_usable": "2026-12-25T10:01:44+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T09:31:30+00:00",
+    "last_usable": "2026-12-25T10:01:44+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-25T09:31:30+00:00",
+    "last_usable": "2026-12-25T10:01:44+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T09:31:30+00:00",
+    "last_usable": "2026-12-25T10:01:44+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T09:31:30+00:00",
+    "last_usable": "2026-12-25T10:01:44+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T09:31:30+00:00",
+    "last_usable": "2026-12-25T10:01:44+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 279,
-    "last_usable": "2026-12-25T09:31:30+00:00",
+    "last_usable": "2026-12-25T10:01:44+00:00",
     "outcome": "complete"
    }
   },
