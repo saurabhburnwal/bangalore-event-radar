@@ -520,7 +520,7 @@
     "v": 1
    },
    "evt-dtbLWxDsfLmhgCd": {
-    "expires": 1798218224,
+    "expires": 1798324407,
     "ppi": false,
     "prize_inr": 0,
     "text": "Six seats.\nOne table.\nNo agenda.\nAn evening of strategy, bluffing and good conversation for a small group of leaders from India's tech ecosystem.\nHosted by Aditya Agarwal, aka 'Game master Gogo' and Vitthal Dhingra, \"Rookie-in-Residence\".\nThe evening:\n6.30 | Drinks and introductions\n7:00 | A quick warm-up game (rules take 2 minutes)\n8:15 | Dinner\n9:00 | The main game: Azul, Splendor\n10:00 | Open conversation\nGood to know:\nNo board game experience needed.\nAditya will walk everyone through the rules.\nNo pitches, no panels, no name tags.\nJust six interesting people around a table.\nSeats are limited, so please register only if you can make it.\nDinner and drinks are on us.",
@@ -1102,9 +1102,9 @@
     "version": 1
    },
    "1834806": {
-    "rounds": "",
-    "screen": null,
-    "u": "2026-12-24T23:32:17+05:30",
+    "rounds": "Preliminary Round – DataXScape2.0 (online)",
+    "screen": false,
+    "u": "2026-12-25T22:50:09+05:30",
     "version": 1
    },
    "1835583": {
@@ -1332,7 +1332,7 @@
    "1857150": {
     "rounds": "Hardware Domain Initial Screening (online)",
     "screen": true,
-    "u": "2026-12-25T22:23:52+05:30",
+    "u": "2026-12-25T22:42:29+05:30",
     "version": 1
    },
    "1857225": {
@@ -1417,12 +1417,6 @@
     "rounds": "Submission through Unstop (online) → Offline Round (Delhi NCR) (in person)",
     "screen": true,
     "u": "2026-12-22T01:10:56+05:30",
-    "version": 1
-   },
-   "1865683": {
-    "rounds": "Code Contest (online)",
-    "screen": true,
-    "u": "2026-12-15T21:30:09+05:30",
     "version": 1
    },
    "1866332": {
@@ -1626,7 +1620,7 @@
    "1885153": {
     "rounds": "PPT Submission through TITANIUM 2027 WEBSITE only!! (online) → Offline Round (in person)",
     "screen": true,
-    "u": "2026-12-25T20:12:58+05:30",
+    "u": "2026-12-25T22:31:47+05:30",
     "version": 1
    },
    "1887398": {
@@ -2341,7 +2335,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T11:31:27.389779+00:00",
+   "missing_checked": "2026-12-25T17:31:34.657119+00:00",
    "org": "XR Bootcamp",
    "perks": "",
    "ppi": false,
@@ -7347,7 +7341,7 @@
     "mode": "offline",
     "venue": "CMS Business School"
    },
-   "missing_checked": "2026-12-25T11:31:27.389779+00:00",
+   "missing_checked": "2026-12-25T17:31:34.657119+00:00",
    "queued": true,
    "reg_deadline": null,
    "source": "luma",
@@ -7380,7 +7374,7 @@
     "mode": "offline",
     "venue": "1st Block Koramangala"
    },
-   "missing_checked": "2026-12-25T11:31:27.389779+00:00",
+   "missing_checked": "2026-12-25T17:31:34.657119+00:00",
    "org": "Tech Coach Circle, Tech Coach Circle, Vivek Ganesan, Kiran Kashyap, Kamal Raj Sekar",
    "perks": "",
    "ppi": false,
@@ -7714,7 +7708,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (18 spots left)"
+    "filling fast (17 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13849,7 +13843,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T11:31:27.389779+00:00",
+   "missing_checked": "2026-12-25T17:31:34.657119+00:00",
    "org": "HackWithPune",
    "perks": "Paid internship and Incubation opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -13945,7 +13939,7 @@
    "filling_alerted": false,
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-23",
-   "missing_checked": "2026-12-25T11:31:27.389779+00:00",
+   "missing_checked": "2026-12-25T17:31:34.657119+00:00",
    "queued": true,
    "reg_deadline": "2026-11-23T21:00:00+05:30",
    "source": "unstop",
@@ -22216,11 +22210,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T17:01:45+00:00",
-  "last_usable": "2026-12-25T17:01:45+00:00",
+  "last_attempt": "2026-12-25T17:31:34+00:00",
+  "last_usable": "2026-12-25T17:31:34+00:00",
   "polls": [
-   "2026-12-17T17:11:33+00:00",
-   "2026-12-17T17:21:17+00:00",
    "2026-12-17T17:31:34+00:00",
    "2026-12-17T17:41:03+00:00",
    "2026-12-17T17:51:08+00:00",
@@ -22638,87 +22630,88 @@
    "2026-12-25T15:31:25+00:00",
    "2026-12-25T16:01:47+00:00",
    "2026-12-25T16:31:30+00:00",
-   "2026-12-25T17:01:45+00:00"
+   "2026-12-25T17:01:45+00:00",
+   "2026-12-25T17:31:34+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T17:01:45+00:00",
+    "last_usable": "2026-12-25T17:31:34+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-25T17:01:45+00:00",
+    "last_usable": "2026-12-25T17:31:34+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T17:01:45+00:00",
+    "last_usable": "2026-12-25T17:31:34+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T17:01:45+00:00",
+    "last_usable": "2026-12-25T17:31:34+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T17:01:45+00:00",
+    "last_usable": "2026-12-25T17:31:34+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-25T17:01:45+00:00",
+    "last_usable": "2026-12-25T17:31:34+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T17:01:45+00:00",
+    "last_usable": "2026-12-25T17:31:34+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T17:01:45+00:00",
+    "last_usable": "2026-12-25T17:31:34+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T17:01:45+00:00",
+    "last_usable": "2026-12-25T17:31:34+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T17:01:45+00:00",
+    "last_usable": "2026-12-25T17:31:34+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T17:01:45+00:00",
+    "last_usable": "2026-12-25T17:31:34+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-25T17:01:45+00:00",
+    "last_usable": "2026-12-25T17:31:34+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T17:01:45+00:00",
+    "last_usable": "2026-12-25T17:31:34+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T17:01:45+00:00",
+    "last_usable": "2026-12-25T17:31:34+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T17:01:45+00:00",
+    "last_usable": "2026-12-25T17:31:34+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 282,
-    "last_usable": "2026-12-25T17:01:45+00:00",
+    "events": 281,
+    "last_usable": "2026-12-25T17:31:34+00:00",
     "outcome": "complete"
    }
   },
