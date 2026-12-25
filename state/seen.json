@@ -344,6 +344,13 @@
     "text": "Meet the creator of MySQL and MariaDB, in Bengaluru.\nOn Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers.\nWhat's on:\nShort talks from engineers who run databases in production\nMonty on where MariaDB is heading next\nAsk Monty Anything: bring the question you've always wanted to ask him\nDrinks, bites and time to meet the people who build and run MariaDB\nWho it's for: developers, DBAs, SREs, architects and tech leads who work with MySQL or MariaDB, or who are curious about them.\nThe venue will be announced soon.",
     "v": 1
    },
+   "evt-ENhdmcxZVclKTO6": {
+    "expires": 1798315292,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Get curious.\nExperiment freely.\nBuild differently.\nJoin the OpenAI Student Collective at REVA University for another collaborative studio session.\nFrom building websites and AI agents to developing startup ideas or experimenting with new technologies, bring whatever you’re excited about.\nWhat to expect:\nWork on projects that interest you.\nDiscover new ways to use ChatGPT and Codex.\nOvercome challenges with collaborative support.\nExchange ideas with fellow builders.\nAccess Codex credits to keep building.\nJust 30 minutes of creativity, exploration and meaningful progress.\nOpen to all REVA University students, regardless of experience.",
+    "v": 1
+   },
    "evt-Ec7MhFtc7nxjFZd": {
     "expires": 1798229425,
     "ppi": false,
@@ -547,13 +554,6 @@
     "text": "ಚಿಂತನ ಮಂಥನ\nThe Builders Roundtable\nFocused conversations on Product, Strategy and AI\nFor generations, people in Karnataka's villages gathered on the katte under the banyan tree.\nThey brought their problems, argued them out, and left with answers.\nNobody gave a talk.\nPeople just talked, as equals.\nThe Builders Roundtable brings that tradition to the people building India's next products.\nIt's India's first focused roundtable on Product, Strategy and AI: one table, 15 builders, and one hard problem each month.\nHow it works\nOne challenge per month.\nEach session works through a single \"gate\", a real decision point that product and business leaders face when building with AI.\nCoffee's on the table, and the conversation is the point.",
     "v": 1
    },
-   "evt-gx6jnDCC506stlw": {
-    "expires": 1798219205,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Beyond Compliance: The Future of Finance, Data Governance & Well-being\nPartnering for a Stronger Business Ecosystem\nAn exclusive evening of insights, conversations and meaningful networking, hosted by The Startup Zone, in association with IDFC FIRST Bank.\nThe professional landscape for Chartered Accountants is evolving rapidly.\nArtificial Intelligence is transforming accounting and auditing practices, data protection regulations are creating new advisory opportunities, and the growing demands of professional life are making personal well-being more important than ever.\nBeyond Compliance brings together the CA fraternity for an evening of insightful discussions, expert perspectives and meaningful professional connections.\nAn evening of conversations, connections and refreshment\nVenue: Fortius Origin, IDFC FIRSTWINGS Startup Lounge, Koramangala, Bengaluru",
-    "v": 1
-   },
    "evt-hMFxPIMzgex30WE": {
     "expires": 1798236698,
     "ppi": false,
@@ -583,7 +583,7 @@
     "v": 1
    },
    "evt-kfYcWGIaJlpK8LH": {
-    "expires": 1798215099,
+    "expires": 1798312276,
     "ppi": false,
     "prize_inr": 0,
     "text": "Bengaluru, join us for a free, invite-only meetup of  Startup founders, technical builders, and investors shaping the next wave of innovation across AI, SaaS, D2C, and FinTech.\nThis is more than a panel or pitch night - it’s a curated, hands-on format designed to spark real conversations, candid feedback, and meaningful connections.\nWhat to Expect?\nInvestor Insights: Practical lessons from 4 seasoned investors actively backing startups.\nFounder Pitches: 5 selected founders will pitch their ideas live and get real-time feedback.\nCandid Conversations: Open discussions on startup/investment challenges, scaling, and fundraising.\nVenue Partner: BHIVE Workspace",
@@ -1158,7 +1158,7 @@
    "1842145": {
     "rounds": "Idea Submission (online) → Offline Hackathon (in person)",
     "screen": true,
-    "u": "2026-12-25T12:50:53+05:30",
+    "u": "2026-12-25T21:38:59+05:30",
     "version": 1
    },
    "1842626": {
@@ -1249,6 +1249,12 @@
     "rounds": "",
     "screen": null,
     "u": "2026-12-25T21:07:49+05:30",
+    "version": 1
+   },
+   "1850696": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-25T22:00:35+05:30",
     "version": 1
    },
    "1851287": {
@@ -6155,6 +6161,48 @@
    "topics": [],
    "url": "https://luma.com/sq8pgj9o"
   },
+  "luma:evt-ENhdmcxZVclKTO6": {
+   "alerted": false,
+   "category": "Other events",
+   "end": "2027-01-08T07:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-25",
+   "food_drink": "",
+   "host": "OpenAI Student Collective at REVA University, Bengaluru",
+   "kind": "",
+   "last_seen": "2026-12-25",
+   "listing_ids": [
+    "luma:evt-ENhdmcxZVclKTO6"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Yelahanka Yelahanka"
+   },
+   "org": "OpenAI Student Collective at REVA University, Bengaluru, Somesh.S.Talligeri, Sanjay S",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-01-08T07:00:00+00:00",
+   "summary": "Get curious. Experiment freely. Build differently. Join the OpenAI Student Collective at REVA University for another collaborative studio session. From building websites and AI agents to developing startup ideas or experimenting with new technologies, bring whatever you’re…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Studio Hour #03 — Build Beyond Limits",
+   "topics": [],
+   "url": "https://luma.com/3mqdvqib"
+  },
   "luma:evt-EgYLlXFwjQDjmAp": {
    "alerted": false,
    "category": "Other events",
@@ -6558,50 +6606,6 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/lae7gzfc"
-  },
-  "luma:evt-RHfdCGQxrBUilIB": {
-   "alerted": false,
-   "category": "Big-tech & networking",
-   "end": "2026-12-18T16:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-09",
-   "food_drink": "both",
-   "host": "Incentiv <> Mervex",
-   "kind": "",
-   "last_seen": "2026-12-18",
-   "listing_ids": [
-    "luma:evt-RHfdCGQxrBUilIB"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Indira Nagar 1st Stage"
-   },
-   "org": "Incentiv <> Mervex, Yash Agarwal, Riya Madnani, Harsh Agarwal, Diganth",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-18T12:30:00+00:00",
-   "summary": "Founders’ Night Off | Bengaluru Startup Mixer & Game Night One more before 2027. A table of founders. A round of Mafia. Someone taking Catan far too seriously. Incentiv and Mervex are bringing together Bengaluru’s startup founders and a handful of early-stage investors for an…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Founders' Night Off",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/erzjbksy"
   },
   "luma:evt-S4a4EzObL2IgNwX": {
    "alerted": true,
@@ -19375,7 +19379,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T10:01:44.266644+00:00",
+   "missing_checked": "2026-12-25T16:31:30.960519+00:00",
    "org": "Dr.Virendra Swarup Institute of Computer Studies",
    "perks": "",
    "ppi": false,
@@ -21895,7 +21899,6 @@
   "founders day|2027-01-30": "luma:evt-uNz78DPtI4jBBe8",
   "founders investors xplore by cedat|2026-12-26": "luma:evt-diQrkQXluPnv4ol",
   "founders investors xplore fix by cedat|2027-01-09": "luma:evt-vvBtjDp5msg2or7",
-  "founders night off|2026-12-18": "luma:evt-RHfdCGQxrBUilIB",
   "founders raising san francisco|2026-12-24": "luma:evt-Mchbb6fBOCnWgZe",
   "frontier 26|2026-12-04": "devpost:32093",
   "frontier|2026-12-17": "unstop:1842146",
@@ -22125,6 +22128,7 @@
   "startup meetup koramangala edition|2026-12-19": "luma:evt-hda8NIiMHwG33x6",
   "startuplive 27|2027-01-30": "luma:evt-aUFxHKTs9SmODiU",
   "stem tomorrow|2026-11-30": "devpost:32261",
+  "studio hour 03 build beyond limits|2027-01-08": "luma:evt-ENhdmcxZVclKTO6",
   "studio session let s build together|2026-12-22": "luma:evt-AdBLM14gFqTjWSN",
   "superkreatives buildathon|2026-12-20": "unstop:1867890",
   "susegad sprint 2027|2027-04-22": "devfolio:susegad-sprint-1",
@@ -22212,12 +22216,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T16:01:47+00:00",
-  "last_usable": "2026-12-25T16:01:47+00:00",
+  "last_attempt": "2026-12-25T16:31:30+00:00",
+  "last_usable": "2026-12-25T16:31:30+00:00",
   "polls": [
-   "2026-12-17T16:11:03+00:00",
-   "2026-12-17T16:21:09+00:00",
-   "2026-12-17T16:31:21+00:00",
    "2026-12-17T16:41:16+00:00",
    "2026-12-17T16:51:13+00:00",
    "2026-12-17T17:01:39+00:00",
@@ -22638,87 +22639,88 @@
    "2026-12-25T14:31:31+00:00",
    "2026-12-25T15:01:31+00:00",
    "2026-12-25T15:31:25+00:00",
-   "2026-12-25T16:01:47+00:00"
+   "2026-12-25T16:01:47+00:00",
+   "2026-12-25T16:31:30+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T16:01:47+00:00",
+    "last_usable": "2026-12-25T16:31:30+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-25T16:01:47+00:00",
+    "last_usable": "2026-12-25T16:31:30+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T16:01:47+00:00",
+    "last_usable": "2026-12-25T16:31:30+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T16:01:47+00:00",
+    "last_usable": "2026-12-25T16:31:30+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T16:01:47+00:00",
+    "last_usable": "2026-12-25T16:31:30+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-25T16:01:47+00:00",
+    "last_usable": "2026-12-25T16:31:30+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T16:01:47+00:00",
+    "last_usable": "2026-12-25T16:31:30+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T16:01:47+00:00",
+    "last_usable": "2026-12-25T16:31:30+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T16:01:47+00:00",
+    "last_usable": "2026-12-25T16:31:30+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T16:01:47+00:00",
+    "last_usable": "2026-12-25T16:31:30+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T16:01:47+00:00",
+    "last_usable": "2026-12-25T16:31:30+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-25T16:01:47+00:00",
+    "last_usable": "2026-12-25T16:31:30+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T16:01:47+00:00",
+    "last_usable": "2026-12-25T16:31:30+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T16:01:47+00:00",
+    "last_usable": "2026-12-25T16:31:30+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T16:01:47+00:00",
+    "last_usable": "2026-12-25T16:31:30+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 281,
-    "last_usable": "2026-12-25T16:01:47+00:00",
+    "events": 282,
+    "last_usable": "2026-12-25T16:31:30+00:00",
     "outcome": "complete"
    }
   },
@@ -25687,6 +25689,45 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/bptsx8u2"
+  },
+  "luma:evt-RHfdCGQxrBUilIB": {
+   "category": "Big-tech & networking",
+   "end": "2026-12-18T16:30:00+00:00",
+   "fee": "",
+   "first_seen": "2026-12-09",
+   "food_drink": "both",
+   "host": "Incentiv <> Mervex",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "luma:evt-RHfdCGQxrBUilIB"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Indira Nagar 1st Stage"
+   },
+   "org": "Incentiv <> Mervex, Yash Agarwal, Riya Madnani, Harsh Agarwal, Diganth",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "luma",
+   "start": "2026-12-18T12:30:00+00:00",
+   "summary": "Founders’ Night Off | Bengaluru Startup Mixer & Game Night One more before 2027. A table of founders. A round of Mafia. Someone taking Catan far too seriously. Incentiv and Mervex are bringing together Bengaluru’s startup founders and a handful of early-stage investors for an…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Founders' Night Off",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/erzjbksy"
   },
   "luma:evt-SDYZGejB8o0GMd1": {
    "category": "Hackathons",

@@ -13080,49 +13080,6 @@
    "where": "Online"
   },
   {
-   "archived": false,
-   "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2026-12-18T16:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-09",
-   "food_drink": "both",
-   "host": "Incentiv <> Mervex",
-   "id": "luma:evt-RHfdCGQxrBUilIB",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Incentiv <> Mervex, Yash Agarwal, Riya Madnani, Harsh Agarwal, Diganth",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-18T12:30:00+00:00",
-   "summary": "Founders’ Night Off | Bengaluru Startup Mixer & Game Night One more before 2027. A table of founders. A round of Mafia. Someone taking Catan far too seriously. Incentiv and Mervex are bringing together Bengaluru’s startup founders and a handful of early-stage investors for an…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Founders' Night Off",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/erzjbksy",
-   "venue": "Indira Nagar 1st Stage",
-   "where": "Indira Nagar 1st Stage, Bengaluru"
-  },
-  {
    "archived": true,
    "area": "Koramangala",
    "category": "Other events",
@@ -13207,6 +13164,49 @@
    "url": "https://luma.com/m88zjp19",
    "venue": "IKP EDEN",
    "where": "IKP EDEN, Bengaluru"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-18T16:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-09",
+   "food_drink": "both",
+   "host": "Incentiv <> Mervex",
+   "id": "luma:evt-RHfdCGQxrBUilIB",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Incentiv <> Mervex, Yash Agarwal, Riya Madnani, Harsh Agarwal, Diganth",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-18T12:30:00+00:00",
+   "summary": "Founders’ Night Off | Bengaluru Startup Mixer & Game Night One more before 2027. A table of founders. A round of Mafia. Someone taking Catan far too seriously. Incentiv and Mervex are bringing together Bengaluru’s startup founders and a handful of early-stage investors for an…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Founders' Night Off",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/erzjbksy",
+   "venue": "Indira Nagar 1st Stage",
+   "where": "Indira Nagar 1st Stage, Bengaluru"
   },
   {
    "archived": true,
@@ -23170,6 +23170,50 @@
   },
   {
    "archived": false,
+   "area": "Yelahanka",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2027-01-08T07:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-25",
+   "food_drink": "",
+   "host": "OpenAI Student Collective at REVA University, Bengaluru",
+   "id": "luma:evt-ENhdmcxZVclKTO6",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "OpenAI Student Collective at REVA University, Bengaluru, Somesh.S.Talligeri, Sanjay S",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-08T07:00:00+00:00",
+   "summary": "Get curious. Experiment freely. Build differently. Join the OpenAI Student Collective at REVA University for another collaborative studio session. From building websites and AI agents to developing startup ideas or experimenting with new technologies, bring whatever you’re…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Studio Hour #03 — Build Beyond Limits",
+   "topics": [
+    "AI & Agents",
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/3mqdvqib",
+   "venue": "Yelahanka Yelahanka",
+   "where": "Yelahanka Yelahanka, Bengaluru"
+  },
+  {
+   "archived": false,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -27695,14 +27739,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-25T16:01:47+00:00",
+ "last_usable": "2026-12-25T16:31:30+00:00",
  "stats": {
-  "active_events": 281,
+  "active_events": 282,
   "avg_prize_inr": 322871,
   "hackathons": 208,
   "office_visits": 4,
-  "organizers": 195,
-  "total_events": 631,
+  "organizers": 196,
+  "total_events": 632,
   "total_prize_inr": 34547224
  },
  "usd_inr": 88,
