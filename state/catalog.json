@@ -7812,7 +7812,7 @@
    "where": "Enzyme HSR 17 - Coworking Office Space near me - Bangalore, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bangalore",
@@ -21390,6 +21390,52 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-01-31T13:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-25",
+   "food_drink": "",
+   "host": "Rajalakshmi Engineering College (REC), Chennai",
+   "id": "unstop:1888373",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Rajalakshmi Engineering College (REC), Chennai",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 300000,
+   "reasons": [
+    "₹3,00,000 prize pool",
+    "team 3–4"
+   ],
+   "reg_deadline": "2027-01-01T12:12:53+05:30",
+   "rounds": "The competition consists of two intense 24-hour rounds: Prelims: Online CTF qualifying round. Finals: Offline CTF at Rajalakshmi Engineering College, Chennai. The top 50 teams from the online prelims will qualify for the offline finals and battle it out for the championship. CTF Challenge Categories Participants can explore challenges across the following domains: Web Exploitation Reverse Engineering OSINT (Open Source Intelligence) Digital Forensics Steganography Pwn / Binary Exploitation Misce",
+   "score": 125.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "0xTi CTF 2027 is an inter-college Capture The Flag competition designed to challenge participants' practical cybersecurity knowledge, analytical thinking, and problem-solving abilities. Participants will compete in teams to solve a wide range of cybersecurity challenges…",
+   "team_max": 4,
+   "team_min": 3,
+   "tier": "HIGH",
+   "title": "0xTi 2.0",
+   "topics": [
+    "Cybersecurity",
+    "Web & Mobile",
+    "Open Source"
+   ],
+   "url": "https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-01-01T23:45:00+05:30",
    "fee": "",
    "filling": false,
@@ -22437,7 +22483,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (23 spots left)"
+    "filling fast (22 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -22637,52 +22683,6 @@
    "url": "https://luma.com/modal-bhbu",
    "venue": "Kalyan Nagar",
    "where": "Kalyan Nagar, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2027-01-31T13:00:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-25",
-   "food_drink": "",
-   "host": "Rajalakshmi Engineering College (REC), Chennai",
-   "id": "unstop:1888373",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Rajalakshmi Engineering College (REC), Chennai",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 300000,
-   "reasons": [
-    "₹3,00,000 prize pool",
-    "team 3–4"
-   ],
-   "reg_deadline": "2027-01-07T00:00:00+05:30",
-   "rounds": "The competition consists of two intense 24-hour rounds: Prelims: Online CTF qualifying round. Finals: Offline CTF at Rajalakshmi Engineering College, Chennai. The top 50 teams from the online prelims will qualify for the offline finals and battle it out for the championship. CTF Challenge Categories Participants can explore challenges across the following domains: Web Exploitation Reverse Engineering OSINT (Open Source Intelligence) Digital Forensics Steganography Pwn / Binary Exploitation Misce",
-   "score": 125.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "0xTi CTF 2027 is an inter-college Capture The Flag competition designed to challenge participants' practical cybersecurity knowledge, analytical thinking, and problem-solving abilities. Participants will compete in teams to solve a wide range of cybersecurity challenges…",
-   "team_max": 4,
-   "team_min": 3,
-   "tier": "HIGH",
-   "title": "0xTi 2.0",
-   "topics": [
-    "Cybersecurity",
-    "Web & Mobile",
-    "Open Source"
-   ],
-   "url": "https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373",
-   "venue": "",
-   "where": "Online"
   },
   {
    "archived": false,
@@ -27608,7 +27608,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-25T06:31:24+00:00",
+ "last_usable": "2026-12-25T07:01:50+00:00",
  "stats": {
   "active_events": 280,
   "avg_prize_inr": 404132,
