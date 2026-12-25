@@ -896,48 +896,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-18T23:59:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-04",
-   "food_drink": "",
-   "host": "GlobalInnovationLeague",
-   "id": "devpost:32265",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "GlobalInnovationLeague",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-18T23:59:00+05:30",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devpost",
-   "sources": [
-    "devpost"
-   ],
-   "start": "2026-11-29T00:00:00+05:30",
-   "summary": "Themes: AR/VR, Beginner Friendly, Education",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Innovate for Impact",
-   "topics": [],
-   "url": "https://innovate-for-impact-32265.devpost.com/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-31T23:59:00+05:30",
    "fee": "",
    "filling": false,
@@ -1018,6 +976,48 @@
     "AI & Agents"
    ],
    "url": "https://artificiathon-2026.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-18T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-04",
+   "food_drink": "",
+   "host": "GlobalInnovationLeague",
+   "id": "devpost:32265",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "GlobalInnovationLeague",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-18T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-11-29T00:00:00+05:30",
+   "summary": "Themes: AR/VR, Beginner Friendly, Education",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Innovate for Impact",
+   "topics": [],
+   "url": "https://innovate-for-impact-32265.devpost.com/",
    "venue": "",
    "where": "Online"
   },
@@ -5381,7 +5381,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -7507,7 +7507,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -13513,7 +13513,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Sarjapur",
    "category": "Office visits",
    "city": "Bangalore",
@@ -13557,7 +13557,7 @@
    "where": "The Hub, Bangalore"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -27780,15 +27780,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-25T18:01:41+00:00",
+ "last_usable": "2026-12-25T18:31:44+00:00",
  "stats": {
-  "active_events": 283,
-  "avg_prize_inr": 320807,
-  "hackathons": 208,
+  "active_events": 279,
+  "avg_prize_inr": 321936,
+  "hackathons": 204,
   "office_visits": 4,
-  "organizers": 197,
+  "organizers": 193,
   "total_events": 633,
-  "total_prize_inr": 34647224
+  "total_prize_inr": 34447224
  },
  "usd_inr": 88,
  "version": 1

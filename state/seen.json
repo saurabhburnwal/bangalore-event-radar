@@ -1060,12 +1060,6 @@
     "u": "2026-12-21T17:16:50+05:30",
     "version": 1
    },
-   "1826867": {
-    "rounds": "Online Round (online) → Offline Round (in person)",
-    "screen": true,
-    "u": "2026-12-25T18:41:13+05:30",
-    "version": 1
-   },
    "1828118": {
     "rounds": "Mandatory Task 1 (online) → Team Formation (online) → Mandatory Task 2 (online) → PPT Submission (online) → Offline Round (in person)",
     "screen": true,
@@ -1082,12 +1076,6 @@
     "rounds": "🚨 MANDATORY TASK 1 (online) → PPT + Project Submission Round (online) → Final Evaluation - 8 HR Offline Round (in person)",
     "screen": true,
     "u": "2026-12-19T11:44:17+05:30",
-    "version": 1
-   },
-   "1830666": {
-    "rounds": "Round 1: Online Project Screening (online) → Round 2: Grand Finale and Project Expo (in person)",
-    "screen": true,
-    "u": "2026-12-25T10:10:37+05:30",
     "version": 1
    },
    "1832179": {
@@ -1180,12 +1168,6 @@
     "u": "2026-12-25T18:19:13+05:30",
     "version": 1
    },
-   "1843390": {
-    "rounds": "Round 2 - Idea Submission, Prototype & PPT (online) → Finale Round (in person)",
-    "screen": true,
-    "u": "2026-12-20T22:21:17+05:30",
-    "version": 1
-   },
    "1844726": {
     "rounds": "Round 1 : Online Assessment (online) → Round 2 : Grand Finale (Offline) (in person)",
     "screen": true,
@@ -1196,12 +1178,6 @@
     "rounds": "ROUND 1 – THE QUALIFIER (online) → Finale - The Coding Gauntlet (in person)",
     "screen": true,
     "u": "2026-12-24T11:19:20+05:30",
-    "version": 1
-   },
-   "1844916": {
-    "rounds": "Round 1 – Online Idea Submission (online) → Grand Finale – Offline Hackathon (in person)",
-    "screen": true,
-    "u": "2026-12-24T13:37:37+05:30",
     "version": 1
    },
    "1844967": {
@@ -1250,12 +1226,6 @@
     "rounds": "Online idea screening (Round 1) (online) → Offline Round (Round 2) (in person) → Offline Round - Final Demo and pitch (Round 3) (in person)",
     "screen": true,
     "u": "2026-12-24T09:18:42+05:30",
-    "version": 1
-   },
-   "1850647": {
-    "rounds": "",
-    "screen": null,
-    "u": "2026-12-25T21:07:49+05:30",
     "version": 1
    },
    "1850696": {
@@ -1366,12 +1336,6 @@
     "u": "2026-12-23T23:38:42+05:30",
     "version": 1
    },
-   "1858769": {
-    "rounds": "Round 1: Online Project Screening (online) → Round 2: Grand Finale and Project Expo (in person)",
-    "screen": true,
-    "u": "2026-12-25T10:11:02+05:30",
-    "version": 1
-   },
    "1859645": {
     "rounds": "PPT Submission Round (online) → Offline Round Grand Finale (in person)",
     "screen": true,
@@ -1453,7 +1417,7 @@
    "1867333": {
     "rounds": "Project Submission Round (online) → Offline Hackathon at Microsoft Offices — Shortlisted Teams (in person)",
     "screen": true,
-    "u": "2026-12-20T22:39:32+05:30",
+    "u": "2026-12-25T23:58:16+05:30",
     "version": 1
    },
    "1867659": {
@@ -1520,12 +1484,6 @@
     "rounds": "Online Screening (online) → Offline Coding Contest (in person) → Knockout Stage (in person) → Grand Finale (in person)",
     "screen": true,
     "u": "2026-12-21T23:22:14+05:30",
-    "version": 1
-   },
-   "1875729": {
-    "rounds": "Round 1 - Idea Submission (in person) → Round 2A - Prototype Build (in person) → Round 2B - Online Jury Meetings (online) → Round 2C – Improve & Demo Video (in person) → Finalist Preparation (in person) → Round 3 - Grand Finale (in person)",
-    "screen": false,
-    "u": "2026-12-25T15:37:59+05:30",
     "version": 1
    },
    "1876816": {
@@ -1752,7 +1710,7 @@
    "food_drink": "",
    "host": "",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devevents:react-meetup-111-317858357"
    ],
@@ -1796,7 +1754,7 @@
    "food_drink": "",
    "host": "JavaScript Meetup",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devevents:zero-to-rust-a-practical-kickoff-for-developers-317773395",
     "meetup:317773395"
@@ -1887,7 +1845,7 @@
    "food_drink": "",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devfolio:hack-mas"
    ],
@@ -1970,7 +1928,7 @@
    "food_drink": "",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devfolio:innerve-11"
    ],
@@ -2004,7 +1962,7 @@
    "food_drink": "",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devfolio:makeathon-9"
    ],
@@ -2047,7 +2005,7 @@
    "food_drink": "",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devfolio:skyvex"
    ],
@@ -2127,51 +2085,6 @@
    "topics": [],
    "url": "https://susegad-sprint-1.devfolio.co/"
   },
-  "devfolio:thunder-code-season": {
-   "alerted": false,
-   "category": "Online events",
-   "end": "2026-12-18T18:30:00+00:00",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-08",
-   "host": "",
-   "kind": "hackathon",
-   "last_seen": "2026-12-09",
-   "listing_ids": [
-    "devfolio:thunder-code-season"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "missing_checked": "2026-12-18T14:01:54.084275+00:00",
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "hackathon",
-    "team 1–4"
-   ],
-   "reg_deadline": "2026-12-09T18:30:00+00:00",
-   "rounds": "The competition will have 3 rounds: PPT Presentation Video Demonstration Final Presentation Registration is completely FREE.",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devfolio",
-   "start": "2026-12-10T18:30:00+00:00",
-   "summary": "PatronuX Thunder Coder Season 1 A 24-hour national-level online hackathon organized by PatronuX, where students from across India can participate individually or in teams of 1–4 members. The competition will have 3 rounds: PPT Presentation Video Demonstration Final Presentation…",
-   "team_max": 4,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Thunder Code Season 01",
-   "topics": [
-    "Design & Product",
-    "AI & Agents"
-   ],
-   "url": "https://thunder-code-season.devfolio.co/"
-  },
   "devpost:30359": {
    "alerted": false,
    "category": "Online events",
@@ -2183,7 +2096,7 @@
    "food_drink": "",
    "host": "Hyperlattice",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:30359"
    ],
@@ -2281,7 +2194,7 @@
    "food_drink": "",
    "host": "Innovation Hacks",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:31641"
    ],
@@ -2387,7 +2300,7 @@
    "food_drink": "",
    "host": "Twilio",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:31893"
    ],
@@ -2856,7 +2769,7 @@
    "food_drink": "",
    "host": "Hackspire AI",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32134"
    ],
@@ -3002,7 +2915,7 @@
    "food_drink": "",
    "host": "nebius",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32197"
    ],
@@ -3094,7 +3007,7 @@
    "food_drink": "",
    "host": "LeapOn",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32228"
    ],
@@ -3276,49 +3189,6 @@
    "topics": [],
    "url": "https://stem-for-tomorrow.devpost.com/"
   },
-  "devpost:32265": {
-   "alerted": false,
-   "category": "Online events",
-   "end": "2026-12-18T23:59:00+05:30",
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-04",
-   "food_drink": "",
-   "host": "GlobalInnovationLeague",
-   "kind": "hackathon",
-   "last_seen": "2026-12-18",
-   "listing_ids": [
-    "devpost:32265"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "GlobalInnovationLeague",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-18T23:59:00+05:30",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devpost",
-   "start": "2026-11-29T00:00:00+05:30",
-   "summary": "Themes: AR/VR, Beginner Friendly, Education",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Innovate for Impact",
-   "topics": [],
-   "url": "https://innovate-for-impact-32265.devpost.com/"
-  },
   "devpost:32267": {
    "alerted": false,
    "category": "Online events",
@@ -3330,7 +3200,7 @@
    "food_drink": "",
    "host": "elite coders",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32267"
    ],
@@ -3375,7 +3245,7 @@
    "food_drink": "",
    "host": "NeuroAI Initiative",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32274"
    ],
@@ -3421,7 +3291,7 @@
    "food_drink": "",
    "host": "GlobalInnovationLeague",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32282"
    ],
@@ -3466,7 +3336,7 @@
    "food_drink": "",
    "host": "GlobalInnovationLeague",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32284"
    ],
@@ -3512,7 +3382,7 @@
    "food_drink": "",
    "host": "GlobalInnovationLeague",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32285"
    ],
@@ -3557,7 +3427,7 @@
    "food_drink": "",
    "host": "Westwood AI Club",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32296"
    ],
@@ -3640,52 +3510,6 @@
    ],
    "url": "https://codeathon-27.devpost.com/"
   },
-  "devpost:32318": {
-   "alerted": false,
-   "category": "Online events",
-   "end": "2026-12-18T23:59:00+05:30",
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-07",
-   "food_drink": "",
-   "host": "Hack4Service",
-   "kind": "hackathon",
-   "last_seen": "2026-12-19",
-   "listing_ids": [
-    "devpost:32318"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "Hack4Service",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 3080,
-   "queued": true,
-   "reasons": [
-    "hackathon, ₹3,080 prizes",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-18T23:59:00+05:30",
-   "rounds": "",
-   "score": 10.2,
-   "sold_out": false,
-   "source": "devpost",
-   "start": "2026-12-07T00:00:00+05:30",
-   "summary": "Themes: Design, Education, Health",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Hack4Service: AcessHack",
-   "topics": [
-    "Design & Product",
-    "Climate & Health"
-   ],
-   "url": "https://hack4service-neurohack.devpost.com/"
-  },
   "devpost:32319": {
    "alerted": true,
    "category": "Online events",
@@ -3704,7 +3528,7 @@
    "food_drink": "",
    "host": "ForgeHacks",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32319"
    ],
@@ -3749,7 +3573,7 @@
    "food_drink": "",
    "host": "GlobalInnovationLeague",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32334"
    ],
@@ -3794,7 +3618,7 @@
    "food_drink": "",
    "host": "GlobalInnovationLeague",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32335"
    ],
@@ -3840,7 +3664,7 @@
    "food_drink": "",
    "host": "GlobalInnovationLeague",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32337"
    ],
@@ -3885,7 +3709,7 @@
    "food_drink": "",
    "host": "NUS Fintech Society",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32340"
    ],
@@ -3930,7 +3754,7 @@
    "food_drink": "",
    "host": "Open Health AI Collective",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32343"
    ],
@@ -3976,7 +3800,7 @@
    "food_drink": "",
    "host": "Cal Poly San Luis Obispo",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32350"
    ],
@@ -4021,7 +3845,7 @@
    "food_drink": "",
    "host": "GlobalInnovationLeague",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32355"
    ],
@@ -4064,7 +3888,7 @@
    "food_drink": "",
    "host": "GlobalInnovationLeague",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32369"
    ],
@@ -4109,7 +3933,7 @@
    "food_drink": "",
    "host": "GlobalInnovationLeague",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32370"
    ],
@@ -4154,7 +3978,7 @@
    "food_drink": "",
    "host": "GlobalInnovationLeague",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32372"
    ],
@@ -4199,7 +4023,7 @@
    "food_drink": "",
    "host": "Moss",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32377"
    ],
@@ -4298,7 +4122,7 @@
    "food_drink": "",
    "host": "Checkpoint",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32395"
    ],
@@ -4398,7 +4222,7 @@
    "food_drink": "",
    "host": "Devpost",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32423"
    ],
@@ -4444,7 +4268,7 @@
    "food_drink": "",
    "host": "Devpost",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32430"
    ],
@@ -4489,7 +4313,7 @@
    "food_drink": "",
    "host": "CiV",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devpost:32435"
    ],
@@ -4534,7 +4358,7 @@
    "food_drink": "",
    "host": "College of Engineering Vadakara",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "fossunited:https://fossunited.org/c/college-of-engineering-vadakara/Doomsday-X-FOSS"
    ],
@@ -4579,7 +4403,7 @@
    "food_drink": "",
    "host": "FOSS Event Grants",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "fossunited:https://www.winter-of-code-6.tech/"
    ],
@@ -4622,7 +4446,7 @@
    "first_seen": "2026-12-17",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "hack2skill:agentic-architect-accelerator-in"
    ],
@@ -4667,7 +4491,7 @@
    "food_drink": "",
    "host": "Lex Fortis Ventures",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "hackbriven:build-with-code-x-live-online-workshop"
    ],
@@ -4754,7 +4578,7 @@
    "food_drink": "",
    "host": "Lex Fortis Ventures",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "hackbriven:hack-the-future-2027-cyber-security-workshop"
    ],
@@ -4843,7 +4667,7 @@
    "food_drink": "",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "hackerearth:contextcon-remember-everything"
    ],
@@ -4888,7 +4712,7 @@
    "food_drink": "",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "hackerearth:forge-2027"
    ],
@@ -4973,7 +4797,7 @@
    "first_seen": "2026-12-18",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "hackerearth:google-operations-center-codequest-front-end-developer-specialist"
    ],
@@ -5015,7 +4839,7 @@
    "first_seen": "2026-12-18",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2"
    ],
@@ -5060,7 +4884,7 @@
    "first_seen": "2026-12-13",
    "host": "fifthelephant",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "hasgeek:fifthelephant/ai-and-safety-workshop"
    ],
@@ -5101,7 +4925,7 @@
    "first_seen": "2026-12-14",
    "host": "fifthelephant",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "hasgeek:fifthelephant/the-fifth-elephant-sponsorship-deck"
    ],
@@ -5145,7 +4969,7 @@
    "first_seen": "2026-11-19",
    "host": "fifthelephant",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "hasgeek:fifthelephant/winter-2027"
    ],
@@ -5186,7 +5010,7 @@
    "first_seen": "2026-12-18",
    "host": "rootconf",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "hasgeek:rootconf/platform-engineering-meet-up-jan-9"
    ],
@@ -5227,7 +5051,7 @@
    "first_seen": "2026-12-16",
    "host": "rustbangalore",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "hasgeek:rustbangalore/january-2027-rustacean-meetup"
    ],
@@ -5314,7 +5138,7 @@
    "food_drink": "",
    "host": "Product Reactor",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-1J5sVzP9ZLKuQ0C"
    ],
@@ -5452,7 +5276,7 @@
    "food_drink": "both",
    "host": "Sherlock.sh",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-4vhYRoaBGllStRT"
    ],
@@ -5642,7 +5466,7 @@
    "food_drink": "",
    "host": "TENCYS",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-7iZUwWMdhIAAfOE"
    ],
@@ -5783,6 +5607,7 @@
     "mode": "offline",
     "venue": "HAL 2nd Stage"
    },
+   "missing_checked": "2026-12-25T18:31:44.440278+00:00",
    "org": "Ankit Harjai, Vatsal Srivastava, Elevate Ecosystem, Abilash",
    "perks": "",
    "ppi": false,
@@ -5820,7 +5645,7 @@
    "food_drink": "",
    "host": "Growth Signal",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-A0hZTyGrgrVNZfy"
    ],
@@ -5948,7 +5773,7 @@
    "food_drink": "both",
    "host": "AI Dev Circle",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-BHWGVdKOFSYjwsX"
    ],
@@ -5992,7 +5817,7 @@
    "food_drink": "drinks",
    "host": "MariaDB Foundation",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-CpUgTJAiUuVOpEl",
     "meetup:317764408"
@@ -6173,7 +5998,7 @@
    "food_drink": "",
    "host": "OpenAI Student Collective at REVA University, Bengaluru",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-ENhdmcxZVclKTO6"
    ],
@@ -6258,7 +6083,7 @@
    "food_drink": "food",
    "host": "Unsiloed Events",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-F0vJH9Vsp5qXM9e"
    ],
@@ -6436,7 +6261,7 @@
    "food_drink": "",
    "host": "Akash Akku",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-Mb3t0kbtPg5sZhZ"
    ],
@@ -6532,7 +6357,7 @@
    "food_drink": "food",
    "host": "Collinear AI",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-NA8CtuznrVXqloG"
    ],
@@ -6722,7 +6547,7 @@
    "food_drink": "both",
    "host": "Dev Ramnane",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-TWoUw00js0bKEdb"
    ],
@@ -6919,7 +6744,7 @@
    "food_drink": "both",
    "host": "IDTA",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-UlYaEI0cuZqZGrA"
    ],
@@ -7015,7 +6840,7 @@
    "food_drink": "both",
    "host": "Events",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-Vht3l6XEmyegpIE"
    ],
@@ -7066,7 +6891,7 @@
    "food_drink": "both",
    "host": "AI Garage 🇮🇳",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-WNaCXtmZP2RjrCR"
    ],
@@ -7110,7 +6935,7 @@
    "food_drink": "",
    "host": "Women in Product Marketing™",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-WvKqz41eXCujIP4"
    ],
@@ -7198,7 +7023,7 @@
    "food_drink": "drinks",
    "host": "Sloosh.ai",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-XlD3FjIiAGqvfCV"
    ],
@@ -7249,7 +7074,7 @@
    "food_drink": "",
    "host": "Sam",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-Yxg3UjdTOXaAFwE"
    ],
@@ -7300,7 +7125,7 @@
    "food_drink": "",
    "host": "QUAD AI",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-aI3qcDFCCxlN4XK"
    ],
@@ -7560,7 +7385,7 @@
    "food_drink": "",
    "host": "Founders & Investors Xplore (FIX)",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-diQrkQXluPnv4ol"
    ],
@@ -7604,7 +7429,7 @@
    "food_drink": "",
    "host": "eChai Ventures",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-dr41vTg1VtF9lRR"
    ],
@@ -7700,7 +7525,7 @@
    "food_drink": "",
    "host": "BHIVE STARTUP LABS",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-eC2QnN38JltU3Fk"
    ],
@@ -7744,7 +7569,7 @@
    "food_drink": "",
    "host": "Product Reactor",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-fDnrGuOyOM6v5pu"
    ],
@@ -7788,7 +7613,7 @@
    "food_drink": "",
    "host": "OpenAI Student Collective at Alliance University",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-fEdSIIgQNy6fqWB"
    ],
@@ -7884,7 +7709,7 @@
    "food_drink": "drinks",
    "host": "Studio NAVAKA",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-gsTVdB8K30FPHFd"
    ],
@@ -7973,7 +7798,7 @@
    "food_drink": "both",
    "host": "NVIDIA",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-hMFxPIMzgex30WE"
    ],
@@ -8065,7 +7890,7 @@
    "food_drink": "drinks",
    "host": "Aishwarya srinivasan",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-iDUfsWBIsJjZ93J"
    ],
@@ -8134,7 +7959,7 @@
    "food_drink": "both",
    "host": "Secure AI Futures Lab | SAFL",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-iyMibWHknFmupqw"
    ],
@@ -8222,7 +8047,7 @@
    "food_drink": "",
    "host": "The Startup Tales",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-kfYcWGIaJlpK8LH"
    ],
@@ -8394,7 +8219,7 @@
    "food_drink": "both",
    "host": "AI Garage 🇮🇳",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-m5FQuTffDaTSU3h"
    ],
@@ -8447,6 +8272,7 @@
     "mode": "offline",
     "venue": "Vemana Institute of Technology"
    },
+   "missing_checked": "2026-12-25T18:31:44.440278+00:00",
    "org": "Cysinfo",
    "perks": "",
    "ppi": false,
@@ -8489,7 +8315,7 @@
    "food_drink": "both",
    "host": "Aretaxia",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-mPyqnCI2217ETqu"
    ],
@@ -8539,7 +8365,7 @@
    "food_drink": "both",
    "host": "Sherlock.sh",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-mqTvxhe6rF4iYsT"
    ],
@@ -8590,7 +8416,7 @@
    "food_drink": "both",
    "host": "Modal",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-nVcQXFCt3ZO3dVT"
    ],
@@ -8677,7 +8503,7 @@
    "first_seen": "2026-12-05",
    "host": "Future AGI",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-onVWx4DzQncQE0s"
    ],
@@ -8721,7 +8547,7 @@
    "food_drink": "",
    "host": "IDTA",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-otutzks6YYtIqN7"
    ],
@@ -8765,7 +8591,7 @@
    "food_drink": "drinks",
    "host": "staaake",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-pFCCjfNoIKByx9z"
    ],
@@ -8809,7 +8635,7 @@
    "food_drink": "",
    "host": "eChai Ventures",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-qqAHT75JEDkuGAt"
    ],
@@ -8895,7 +8721,7 @@
    "food_drink": "",
    "host": "eChai Ventures",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-ta8UEIzKno2LCGj"
    ],
@@ -8989,7 +8815,7 @@
    "food_drink": "",
    "host": "16VC",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-uNz78DPtI4jBBe8"
    ],
@@ -9078,7 +8904,7 @@
    "food_drink": "both",
    "host": "Bruno",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-wJPTZ2GOkqb1eez"
    ],
@@ -9123,7 +8949,7 @@
    "food_drink": "",
    "host": "Vaibhav Maheshwari",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-wLjEssETlCjpjdN"
    ],
@@ -9175,6 +9001,7 @@
     "mode": "offline",
     "venue": "43 Workspace"
    },
+   "missing_checked": "2026-12-25T18:31:44.440278+00:00",
    "org": "Forward Deployed Engineering India, Pavan Viralam",
    "perks": "",
    "ppi": false,
@@ -9208,7 +9035,7 @@
    "food_drink": "both",
    "host": "OSCode",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-ynD9bj6rj5T8bpv"
    ],
@@ -9295,7 +9122,7 @@
    "food_drink": "",
    "host": "BangPypers - Bangalore Python Users Group",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "meetup:315439158"
    ],
@@ -9391,7 +9218,7 @@
    "food_drink": "food",
    "host": "KSUG.AI India",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "meetup:316324557"
    ],
@@ -9950,7 +9777,7 @@
    "food_drink": "food",
    "host": "GeekyAnts Events Meetup Group",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-brQeOvRjnkmTtGu",
     "meetup:317574640"
@@ -10333,7 +10160,7 @@
    "food_drink": "",
    "host": "Microsoft 365, Power Platform & Cloud Security UG- India",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "meetup:317678162"
    ],
@@ -10474,7 +10301,7 @@
    "food_drink": "",
    "host": "TechNexus Community",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "meetup:317713039"
    ],
@@ -10519,7 +10346,7 @@
    "food_drink": "",
    "host": "Bangalore Ethical Hacking Meetup",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "meetup:317721101"
    ],
@@ -10572,7 +10399,7 @@
    "food_drink": "",
    "host": "PlayHouse - Bengaluru",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "meetup:317724752"
    ],
@@ -10847,7 +10674,7 @@
    "food_drink": "",
    "host": "AWS UG BLR meet-ups",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "devevents:the-builders-day-out-317809375",
     "luma:evt-PhNwqnPA8UrRrS9",
@@ -10994,7 +10821,7 @@
    "food_drink": "food",
    "host": "DevDay - Bangalore",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "meetup:317820228"
    ],
@@ -11129,7 +10956,7 @@
    "food_drink": "",
    "host": "Bangalore Startup Founder 101",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "meetup:317827946"
    ],
@@ -11225,7 +11052,7 @@
    "food_drink": "drinks",
    "host": "AWS SBG at Dayananda Sagar College of Engineering",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "meetup:317847755"
    ],
@@ -11454,7 +11281,7 @@
    "food_drink": "",
    "host": "Jawaharlal Nehru Technological University (JNTUH), Hyderabad",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1652247"
    ],
@@ -11502,7 +11329,7 @@
    "food_drink": "",
    "host": "UnsaidTalks Education",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1718550"
    ],
@@ -11547,7 +11374,7 @@
    "food_drink": "",
    "host": "Together We Solve",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1730263"
    ],
@@ -11595,7 +11422,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1730325"
    ],
@@ -11638,7 +11465,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1735451"
    ],
@@ -11686,7 +11513,7 @@
    "food_drink": "",
    "host": "TECHhelp4U",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1745778"
    ],
@@ -11722,7 +11549,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1745935"
    ],
@@ -11765,7 +11592,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1746142"
    ],
@@ -11810,7 +11637,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1746232"
    ],
@@ -11855,7 +11682,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1746233"
    ],
@@ -11900,7 +11727,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1746234"
    ],
@@ -11945,7 +11772,7 @@
    "food_drink": "",
    "host": "Mastermind Research Technologies",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1746846"
    ],
@@ -12001,7 +11828,7 @@
    "food_drink": "",
    "host": "Bidaya",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1759619"
    ],
@@ -12049,7 +11876,7 @@
    "food_drink": "",
    "host": "Rabinja Squad",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1761846"
    ],
@@ -12117,7 +11944,7 @@
    "food_drink": "",
    "host": "Symbiosis University of Applied Sciences (SUAS), Indore, Madhya Pradesh",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1770707"
    ],
@@ -12195,7 +12022,7 @@
    "food_drink": "",
    "host": "Swastik Community",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1771992"
    ],
@@ -12229,7 +12056,7 @@
    "food_drink": "",
    "host": "Cobuild",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1772164"
    ],
@@ -12263,7 +12090,7 @@
    "food_drink": "",
    "host": "Bharati Vidyapeeth (Deemed to be University)",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1772235"
    ],
@@ -12640,7 +12467,7 @@
    "food_drink": "",
    "host": "Hoollow",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1787722"
    ],
@@ -12688,7 +12515,7 @@
    "food_drink": "",
    "host": "Goa Buildathon",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1789849"
    ],
@@ -12735,7 +12562,7 @@
    "food_drink": "",
    "host": "Faculty of Engineering and Technology, Jain Deemed to be University",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1794479"
    ],
@@ -12780,7 +12607,7 @@
    "food_drink": "",
    "host": "THE CODE VIBES",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1794889"
    ],
@@ -12919,7 +12746,7 @@
    "food_drink": "",
    "host": "Geek Room",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1799091"
    ],
@@ -12995,7 +12822,7 @@
    "food_drink": "",
    "host": "Army Institute of technology, Pune",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1799762"
    ],
@@ -13042,7 +12869,7 @@
    "food_drink": "",
    "host": "Army Institute of technology, Pune",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1799765"
    ],
@@ -13088,7 +12915,7 @@
    "food_drink": "",
    "host": "Army Institute of technology, Pune",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1799800"
    ],
@@ -13140,7 +12967,7 @@
    "food_drink": "",
    "host": "Galuxium",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1800395"
    ],
@@ -13205,7 +13032,7 @@
    "food_drink": "",
    "host": "Army Institute of Technology (AIT), Pune",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1802090"
    ],
@@ -13423,7 +13250,7 @@
    "food_drink": "",
    "host": "Chandigarh University (CU), Ajitgarh, Punjab",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1809486"
    ],
@@ -13499,7 +13326,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Bombay",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1811016"
    ],
@@ -13546,7 +13373,7 @@
    "food_drink": "",
    "host": "Indian Institute of Information Technology (IIIT), Allahabad",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1811349"
    ],
@@ -13686,7 +13513,7 @@
    "food_drink": "",
    "host": "Internet and Mobile Association of India",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1814354"
    ],
@@ -13789,7 +13616,7 @@
    "food_drink": "",
    "host": "Riwa Creatives",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1817499"
    ],
@@ -13931,7 +13758,7 @@
    "food_drink": "",
    "host": "Pranveer Singh Institute of Technology (PSIT), Kanpur",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1817757"
    ],
@@ -13967,20 +13794,6 @@
     "Startups & Founders"
    ],
    "url": "https://unstop.com/hackathons/nurn-2026-national-innovation-technology-challenge-pranveer-singh-institute-of-technology-psit-kanpur-1817757"
-  },
-  "unstop:1819296": {
-   "alerted": true,
-   "end": "2026-12-18T23:59:00+05:30",
-   "filling_alerted": false,
-   "first_seen": "2026-11-19",
-   "last_seen": "2026-11-20",
-   "missing_checked": "2026-12-18T17:43:17.773135+00:00",
-   "queued": false,
-   "reg_deadline": "2026-11-20T23:59:41+05:30",
-   "source": "unstop",
-   "start": null,
-   "title": "TrueFoundry Forge-a-thon | Techfest, IIT Bombay 2026-27",
-   "url": "https://unstop.com/hackathons/truefoundry-forge-a-thon-techfest-iit-bombay-2026-27-techfest-iit-bombay-1819296"
   },
   "unstop:1819682": {
    "alerted": false,
@@ -14201,7 +14014,7 @@
    "food_drink": "",
    "host": "Rajiv Gandhi University of Knowledge Technologies (RGUKT), Nuzvid",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1820870"
    ],
@@ -14256,6 +14069,7 @@
     "mode": "online",
     "venue": ""
    },
+   "missing_checked": "2026-12-25T18:31:44.440278+00:00",
    "org": "Campus Code",
    "perks": "Unstop goodies + .xyz domain (1 year) / .xyz domain (1 year, one per team) / Appreciation certificate / Participation certificate / 250 free one-month n8n Cloud Pro licences for participants / Up to 10 free one-year Scrimba Pro subscriptions for winners",
    "ppi": false,
@@ -14537,7 +14351,7 @@
    "food_drink": "",
    "host": "Proton Solutions",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1826401"
    ],
@@ -14646,7 +14460,7 @@
    "food_drink": "",
    "host": "Proton Solutions",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1827472"
    ],
@@ -14756,7 +14570,7 @@
    "food_drink": "",
    "host": "InteractUp",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1828645"
    ],
@@ -14862,7 +14676,7 @@
    "food_drink": "",
    "host": "Kairos Creative",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1829531"
    ],
@@ -14899,58 +14713,6 @@
    ],
    "url": "https://unstop.com/hackathons/kalpa-2026-deep-tech-hackathon-kairos-creative-1829531"
   },
-  "unstop:1829674": {
-   "alerted": true,
-   "category": "Online events",
-   "correction_baseline": {
-    "deadline": {
-     "listing": "unstop:1829674",
-     "value": "2026-12-18T18:30:00+00:00"
-    },
-    "listing": "unstop:1829674"
-   },
-   "end": "2026-12-19T00:00:00+05:30",
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-11-30",
-   "food_drink": "",
-   "host": "Proton Solutions",
-   "kind": "hackathon",
-   "last_seen": "2026-12-18",
-   "listing_ids": [
-    "unstop:1829674"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "Proton Solutions",
-   "perks": "",
-   "ppi": true,
-   "prize_inr": 24000,
-   "queued": true,
-   "reasons": [
-    "internship/PPO offer",
-    "team 1–2"
-   ],
-   "reg_deadline": "2026-12-19T00:00:00+05:30",
-   "rounds": "How the Hackathon Works Stage 1 – Initial Registration 27 November – 14 December 2026 Interested participants must register through Unstop. Stage 2 – Actual Registration 15 December – 20 December 2026 After the initial registration period ends, participants will receive an official email with the actual registration link and further instructions. Stage 3 – Three-Day Hackathon 21 December – 23 December 2026 Confirmed participants will receive the starter AI Agent source code and technical guideli",
-   "score": 111.2,
-   "sold_out": false,
-   "source": "unstop",
-   "start": null,
-   "summary": "AI Agent Development & Enhancement Hackathon 2026 Organised by Proton Solutions About the Hackathon Welcome to the AI Agent Development & Enhancement Hackathon 2026 , organised by Proton Solutions! This hackathon provides an opportunity for students, developers, programmers and…",
-   "team_max": 2,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "AI Agent Development & Enhancement Hackathon",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://unstop.com/hackathons/ai-agent-development-enhancement-hackathon-proton-solutions-1829674"
-  },
   "unstop:1830705": {
    "alerted": true,
    "category": "Online events",
@@ -14969,7 +14731,7 @@
    "food_drink": "",
    "host": "HackWithPune",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1830705"
    ],
@@ -15066,7 +14828,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1831381"
    ],
@@ -15111,7 +14873,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1831389"
    ],
@@ -15154,7 +14916,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1831390"
    ],
@@ -15199,7 +14961,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1831393"
    ],
@@ -15244,7 +15006,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1831394"
    ],
@@ -15287,7 +15049,7 @@
    "food_drink": "",
    "host": "GLA University (GLAU), Uttar Pradesh",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1831784"
    ],
@@ -15337,7 +15099,7 @@
    "food_drink": "",
    "host": "BuildX",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1832178"
    ],
@@ -15391,7 +15153,7 @@
    "food_drink": "",
    "host": "Cyber HX",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1832268"
    ],
@@ -15613,7 +15375,7 @@
    "food_drink": "",
    "host": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1837310"
    ],
@@ -15665,7 +15427,7 @@
    "food_drink": "",
    "host": "Gyan Setu",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1837448"
    ],
@@ -15721,7 +15483,7 @@
    "food_drink": "",
    "host": "haX baby",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1838869"
    ],
@@ -15776,7 +15538,7 @@
    "food_drink": "",
    "host": "Gradient Learnings",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1839499"
    ],
@@ -15876,7 +15638,7 @@
    "food_drink": "",
    "host": "XEROX",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1839978"
    ],
@@ -15924,7 +15686,7 @@
    "food_drink": "",
    "host": "Ofpeople Foundation",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1840412"
    ],
@@ -16022,7 +15784,7 @@
    "food_drink": "",
    "host": "Code Social",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1841253"
    ],
@@ -16067,7 +15829,7 @@
    "food_drink": "",
    "host": "ExoQuest",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1841367"
    ],
@@ -16224,7 +15986,7 @@
    "food_drink": "",
    "host": "Beunwrapd",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1844080"
    ],
@@ -16261,66 +16023,6 @@
    ],
    "url": "https://unstop.com/hackathons/beyond-limits-2027-beunwrapd-1844080"
   },
-  "unstop:1844651": {
-   "alerted": true,
-   "category": "Office visits",
-   "correction_baseline": {
-    "deadline": {
-     "listing": "unstop:1844651",
-     "value": "2026-12-18T18:30:00+00:00"
-    },
-    "listing": "unstop:1844651",
-    "venue": {
-     "listing": "unstop:1844651",
-     "value": "The Hub, Sy No 8 & 8/2, Ambalipura Village, Varthur Hobli, Sarjapur Main Road, Bengaluru, Karnataka 560103"
-    }
-   },
-   "end": "2026-12-19T00:00:00+05:30",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-05",
-   "host": "Workelate",
-   "kind": "hackathon",
-   "last_seen": "2026-12-11",
-   "listing_ids": [
-    "unstop:1844651"
-   ],
-   "location": {
-    "city": "Bangalore",
-    "mode": "offline",
-    "venue": "The Hub, Sy No 8 & 8/2, Ambalipura Village, Varthur Hobli, Sarjapur Main Road, Bengaluru, Karnataka 560103"
-   },
-   "missing_checked": "2026-12-18T13:31:28.067621+00:00",
-   "office": {
-    "when_label": "apply by Sat 19 Dec · 00:00 IST",
-    "where": "The Hub, Bangalore",
-    "why": "at Paytm office"
-   },
-   "org": "Workelate",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": false,
-   "reasons": [
-    "at Paytm office",
-    "solo only"
-   ],
-   "reg_deadline": "2026-12-19T00:00:00+05:30",
-   "rounds": "Only shortlisted and confirmed applicants will be eligible to participate. Shortlisted candidates will receive participation confirmation and further event instructions. Important: There will be no preliminary coding assessment, online technical test or technical interview as part of the registration and selection process. Final demonstration and presentation. The evaluation jury's decision will be final. Submission of an updated resume through Unstop is mandatory. Only shortlisted and confirmed",
-   "score": 130.0,
-   "sold_out": false,
-   "source": "unstop",
-   "start": null,
-   "summary": "About the Event WorkElate, in collaboration with Paytm as the venue partner, presents Build & Hired Sprint 2.0 , a one-day, in-person developer hiring hackathon designed for experienced software professionals. The event brings together 30–40 selected developers with 1–5 years…",
-   "team_max": 1,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "Build & Hired Sprint",
-   "topics": [
-    "Web & Mobile"
-   ],
-   "url": "https://unstop.com/hackathons/build-hired-sprint-workelate-1844651"
-  },
   "unstop:1845013": {
    "alerted": true,
    "category": "Online events",
@@ -16340,7 +16042,7 @@
    "host": "WeCodeCoders",
    "kind": "hackathon",
    "last_call_sent": "2026-12-26T04:30:28+05:30",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1845013"
    ],
@@ -16386,7 +16088,7 @@
    "food_drink": "",
    "host": "BuildVerse Community",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1845342"
    ],
@@ -16434,7 +16136,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Hyderabad",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1845849"
    ],
@@ -16480,7 +16182,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Hyderabad",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1845850"
    ],
@@ -16535,6 +16237,7 @@
     "mode": "online",
     "venue": ""
    },
+   "missing_checked": "2026-12-25T18:31:44.440278+00:00",
    "org": "Indian Institute of Technology (IIT), Hyderabad",
    "perks": "",
    "ppi": false,
@@ -16571,7 +16274,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Hyderabad",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1845929"
    ],
@@ -16617,7 +16320,7 @@
    "food_drink": "",
    "host": "Code-A-Nova",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1846518"
    ],
@@ -16766,7 +16469,7 @@
    "food_drink": "",
    "host": "BuildX",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1847820"
    ],
@@ -16820,7 +16523,7 @@
    "food_drink": "",
    "host": "National Institute of Technology (NIT), Tiruchirappalli",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1847928"
    ],
@@ -16865,7 +16568,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Madras",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1849206"
    ],
@@ -16964,7 +16667,7 @@
    "food_drink": "",
    "host": "HackWithPune",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1849847"
    ],
@@ -17053,7 +16756,7 @@
    "food_drink": "",
    "host": "Ofpeople Foundation",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1850452"
    ],
@@ -17149,7 +16852,7 @@
    "food_drink": "",
    "host": "JustCode",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1850966"
    ],
@@ -17287,7 +16990,7 @@
    "food_drink": "",
    "host": "Mishuk Labs",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1853268"
    ],
@@ -17339,7 +17042,7 @@
    "food_drink": "",
    "host": "Next Bharat Ventures",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1853486"
    ],
@@ -17385,7 +17088,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Jodhpur",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1853976"
    ],
@@ -17430,7 +17133,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Jodhpur",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1854313"
    ],
@@ -17579,7 +17282,7 @@
    "food_drink": "",
    "host": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1854921"
    ],
@@ -17624,7 +17327,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Jodhpur",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1855031"
    ],
@@ -17713,7 +17416,7 @@
    "food_drink": "",
    "host": "AI Charge labs",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1856637"
    ],
@@ -17758,7 +17461,7 @@
    "food_drink": "",
    "host": "HiDevs",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1856898"
    ],
@@ -17804,7 +17507,7 @@
    "food_drink": "",
    "host": "Pepper Build",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1856934"
    ],
@@ -17852,7 +17555,7 @@
    "food_drink": "",
    "host": "Devengers",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1857389"
    ],
@@ -17962,7 +17665,7 @@
    "food_drink": "",
    "host": "DevHarbour",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1859609"
    ],
@@ -18008,7 +17711,7 @@
    "food_drink": "",
    "host": "Hack On-Line",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1859718"
    ],
@@ -18110,7 +17813,7 @@
    "food_drink": "",
    "host": "Mukesh Patel School of Technology Management & Engineering",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1860418"
    ],
@@ -18404,7 +18107,7 @@
    "food_drink": "",
    "host": "Bharat Academix",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1863062"
    ],
@@ -18452,7 +18155,7 @@
    "food_drink": "",
    "host": "Indian Institute of Information Technology (IIIT), Allahabad",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1863695"
    ],
@@ -18498,7 +18201,7 @@
    "food_drink": "",
    "host": "Produck",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1864011"
    ],
@@ -18591,7 +18294,7 @@
    "food_drink": "",
    "host": "Indian Institute of Information Technology (IIIT), Allahabad",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1865172"
    ],
@@ -18825,7 +18528,7 @@
    "food_drink": "",
    "host": "Product Space",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1867330"
    ],
@@ -18879,7 +18582,7 @@
    "food_drink": "",
    "host": "Product Space",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1867352"
    ],
@@ -18932,7 +18635,7 @@
    "food_drink": "",
    "host": "Product Space",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1867451"
    ],
@@ -18985,7 +18688,7 @@
    "food_drink": "",
    "host": "Product Space",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1867476"
    ],
@@ -19128,7 +18831,7 @@
    "food_drink": "",
    "host": "Unstop Igniters Club SRM AP",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1868053"
    ],
@@ -19181,7 +18884,7 @@
    "food_drink": "",
    "host": "WeCodeCoders",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1868247"
    ],
@@ -19227,7 +18930,7 @@
    "food_drink": "",
    "host": "SRM Institute of Science and Technology (SRMIST), Kattankulathur, Chennai",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1868404"
    ],
@@ -19273,7 +18976,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1868505"
    ],
@@ -19316,7 +19019,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1868952"
    ],
@@ -19368,7 +19071,7 @@
    "food_drink": "",
    "host": "JustCode",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1869009"
    ],
@@ -19461,7 +19164,7 @@
    "food_drink": "",
    "host": "Centre of Excellence on Biologically inspired Robots and Drones (CoE-BIRD), IIT Delhi",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1869836"
    ],
@@ -19509,7 +19212,7 @@
    "food_drink": "",
    "host": "EkamApps",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1870094"
    ],
@@ -19563,7 +19266,7 @@
    "food_drink": "",
    "host": "BuildX",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1870113"
    ],
@@ -19617,7 +19320,7 @@
    "food_drink": "",
    "host": "ELLUSION THE TECHNICAL SOCIETY",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1870235"
    ],
@@ -19664,7 +19367,7 @@
    "food_drink": "",
    "host": "Code-A-Nova",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1870719"
    ],
@@ -19712,7 +19415,7 @@
    "food_drink": "",
    "host": "WEFARO",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1870723"
    ],
@@ -19758,7 +19461,7 @@
    "food_drink": "",
    "host": "Delhi Technological University (DTU), New Delhi",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1870928"
    ],
@@ -19803,7 +19506,7 @@
    "food_drink": "",
    "host": "Jaypee Institute of Information Technology (JIIT), Noida",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1871073"
    ],
@@ -19899,7 +19602,7 @@
    "food_drink": "",
    "host": "JustCode",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1872189"
    ],
@@ -19951,7 +19654,7 @@
    "food_drink": "",
    "host": "YSecCyber Institute",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1874207"
    ],
@@ -20005,7 +19708,7 @@
    "food_drink": "",
    "host": "Hirext Intelligence Private Limited",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1874279"
    ],
@@ -20104,7 +19807,7 @@
    "food_drink": "",
    "host": "DataNovathon",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1874525"
    ],
@@ -20157,7 +19860,7 @@
    "food_drink": "",
    "host": "WeCodeCoders",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1874736"
    ],
@@ -20210,7 +19913,7 @@
    "food_drink": "",
    "host": "HackWithPune",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1874819"
    ],
@@ -20256,7 +19959,7 @@
    "food_drink": "",
    "host": "Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1874821"
    ],
@@ -20301,7 +20004,7 @@
    "food_drink": "",
    "host": "ABES Engineering College",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1875904"
    ],
@@ -20346,7 +20049,7 @@
    "food_drink": "",
    "host": "ABES Engineering College",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1875971"
    ],
@@ -20391,7 +20094,7 @@
    "food_drink": "",
    "host": "Invoqe",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1876152"
    ],
@@ -20439,7 +20142,7 @@
    "food_drink": "",
    "host": "Catalyst Crew Dev Community",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1877113"
    ],
@@ -20482,7 +20185,7 @@
    "food_drink": "",
    "host": "ABES Engineering College",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1877348"
    ],
@@ -20527,7 +20230,7 @@
    "food_drink": "",
    "host": "ABES Engineering College",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1877356"
    ],
@@ -20579,7 +20282,7 @@
    "food_drink": "",
    "host": "Zetheta Algorithms Pvt. Ltd",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1877958"
    ],
@@ -20634,7 +20337,7 @@
    "food_drink": "",
    "host": "Product Space",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1878413"
    ],
@@ -20680,7 +20383,7 @@
    "food_drink": "",
    "host": "Indian Institute of Information Technology (IIIT), Allahabad",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1878816"
    ],
@@ -20726,7 +20429,7 @@
    "food_drink": "",
    "host": "HackHire",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1879273"
    ],
@@ -20818,7 +20521,7 @@
    "food_drink": "",
    "host": "InfoTechiezz",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1880853"
    ],
@@ -20873,7 +20576,7 @@
    "food_drink": "",
    "host": "Product Space",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1881048"
    ],
@@ -20918,7 +20621,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1881125"
    ],
@@ -20971,7 +20674,7 @@
    "food_drink": "",
    "host": "Xyron.one",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1881178"
    ],
@@ -21026,7 +20729,7 @@
    "food_drink": "",
    "host": "BuildX",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1881636"
    ],
@@ -21073,7 +20776,7 @@
    "food_drink": "",
    "host": "Jeppiaar Engineering College (JEC), Chennai",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1883068"
    ],
@@ -21118,7 +20821,7 @@
    "food_drink": "",
    "host": "ABES Engineering College",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1883172"
    ],
@@ -21171,7 +20874,7 @@
    "food_drink": "",
    "host": "Honda Digital Innovation India Private Ltd",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1883353"
    ],
@@ -21219,7 +20922,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Kharagpur",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1883713"
    ],
@@ -21267,7 +20970,7 @@
    "food_drink": "",
    "host": "LNM Institute of Information Technology (LNMIIT), Jaipur",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1883952"
    ],
@@ -21313,7 +21016,7 @@
    "food_drink": "",
    "host": "Blinkpals",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1886554"
    ],
@@ -21365,7 +21068,7 @@
    "food_drink": "",
    "host": "MatruCare AI",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1886805"
    ],
@@ -21421,7 +21124,7 @@
    "food_drink": "",
    "host": "JustCode",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1887116"
    ],
@@ -21466,7 +21169,7 @@
    "food_drink": "",
    "host": "Indian Institute of Management (IIM), Sambalpur",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1888216"
    ],
@@ -21516,7 +21219,7 @@
    "food_drink": "",
    "host": "Rajalakshmi Engineering College (REC), Chennai",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1888373"
    ],
@@ -21563,7 +21266,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Dharwad",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1888781"
    ],
@@ -21608,7 +21311,7 @@
    "food_drink": "",
    "host": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1888814"
    ],
@@ -21661,7 +21364,7 @@
    "food_drink": "",
    "host": "SSOJET",
    "kind": "hackathon",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1889873"
    ],
@@ -21713,8 +21416,6 @@
   "agentic commerce how best consumer brands put ai to work|2027-01-21": "luma:evt-TWoUw00js0bKEdb",
   "agentic product hackathon|2026-12-27": "unstop:1867451",
   "agentra 2k26|2026-12-04": "devpost:31641",
-  "ai agent development enhancement hackathon|2026-12-14": "unstop:1829674",
-  "ai agent development enhancement hackathon|2026-12-19": "unstop:1829674",
   "ai agent hackathon 2026|2026-12-27": "unstop:1852831",
   "ai agent innovation challenge 2026|2026-12-25": "unstop:1860307",
   "ai agent innovation challenge 2026|2026-12-29": "unstop:1860307",
@@ -21780,7 +21481,6 @@
   "build ai pico space program|2026-11-18": "devpost:31886",
   "build claw|2027-01-13": "luma:evt-hMFxPIMzgex30WE",
   "build code live online workshop|2027-01-02": "hackbriven:build-with-code-x-live-online-workshop",
-  "build hired sprint|2026-12-19": "unstop:1844651",
   "build nova 2 0|2026-12-24": "unstop:1854919",
   "build setu 2026 national prototype ai hackathon|2027-01-08": "unstop:1837448",
   "build setu 2026 national prototype ai hackathon|2027-01-10": "unstop:1837448",
@@ -21976,7 +21676,6 @@
   "hack thon 7 0|2027-01-20": "unstop:1888216",
   "hack uttar pradesh 2026|2027-01-11": "unstop:1817499",
   "hack uttar pradesh 2026|2027-01-17": "unstop:1817499",
-  "hack4service acesshack|2026-12-07": "devpost:32318",
   "hackastra1 0|2027-02-07": "unstop:1870235",
   "hackathon codechallenges|2026-12-23": "unstop:1850693",
   "hackbeyondborders hackathon|2027-01-09": "unstop:1868247",
@@ -22022,7 +21721,6 @@
   "ingenium pragyan 27 hardware hackathon|2027-02-21": "unstop:1847928",
   "inner circle hack 26|2027-01-01": "unstop:1871073",
   "innerve 11 0|2027-01-29": "devfolio:innerve-11",
-  "innovate impact|2026-11-29": "devpost:32265",
   "inr 10 5 lakh odisha energy innovation hackathon 2027 govt odisha paniit|2026-12-22": "unstop:1836876",
   "inr 10 5 lakh odisha energy innovation hackathon 2027 govt odisha paniit|2027-01-03": "unstop:1836876",
   "interactup nexus national hackathon|2026-12-31": "unstop:1828645",
@@ -22190,9 +21888,7 @@
   "teens ai global challenge 2027|2026-11-15": "devpost:31905",
   "testing safety open models trace refusal behaviour measure model responses strengthen safeguards|2027-01-15": "hasgeek:fifthelephant/ai-and-safety-workshop",
   "testing safety open models trace refusal behaviour measure model responses strengthen safeguards|2027-01-16": "hasgeek:fifthelephant/ai-and-safety-workshop",
-  "thunder code season 01|2026-12-11": "devfolio:thunder-code-season",
   "token talks from prompt to production 60 minutes google antigravity|2026-12-22": "meetup:317685126",
-  "truefoundry forge thon techfest iit bombay 2026 27|2026-12-18": "unstop:1819296",
   "tryhackingme hackathon|2026-12-19": "unstop:1826567",
   "tryhackingme hackathon|2026-12-24": "unstop:1826567",
   "tryhackingme hackathon|2026-12-28": "unstop:1826567",
@@ -22260,13 +21956,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T18:01:41+00:00",
-  "last_usable": "2026-12-25T18:01:41+00:00",
+  "last_attempt": "2026-12-25T18:31:44+00:00",
+  "last_usable": "2026-12-25T18:31:44+00:00",
   "polls": [
-   "2026-12-17T18:01:46+00:00",
-   "2026-12-17T18:11:34+00:00",
-   "2026-12-17T18:21:17+00:00",
-   "2026-12-17T18:31:39+00:00",
    "2026-12-17T18:41:12+00:00",
    "2026-12-17T18:51:12+00:00",
    "2026-12-17T19:01:44+00:00",
@@ -22679,87 +22371,88 @@
    "2026-12-25T16:31:30+00:00",
    "2026-12-25T17:01:45+00:00",
    "2026-12-25T17:31:34+00:00",
-   "2026-12-25T18:01:41+00:00"
+   "2026-12-25T18:01:41+00:00",
+   "2026-12-25T18:31:44+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T18:01:41+00:00",
+    "last_usable": "2026-12-25T18:31:44+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-25T18:01:41+00:00",
+    "last_usable": "2026-12-25T18:31:44+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T18:01:41+00:00",
+    "last_usable": "2026-12-25T18:31:44+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T18:01:41+00:00",
+    "last_usable": "2026-12-25T18:31:44+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T18:01:41+00:00",
+    "last_usable": "2026-12-25T18:31:44+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-25T18:01:41+00:00",
+    "last_usable": "2026-12-25T18:31:44+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T18:01:41+00:00",
+    "last_usable": "2026-12-25T18:31:44+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T18:01:41+00:00",
+    "last_usable": "2026-12-25T18:31:44+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T18:01:41+00:00",
+    "last_usable": "2026-12-25T18:31:44+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T18:01:41+00:00",
+    "last_usable": "2026-12-25T18:31:44+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 64,
-    "last_usable": "2026-12-25T18:01:41+00:00",
+    "last_usable": "2026-12-25T18:31:44+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-25T18:01:41+00:00",
+    "last_usable": "2026-12-25T18:31:44+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T18:01:41+00:00",
+    "last_usable": "2026-12-25T18:31:44+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T18:01:41+00:00",
+    "last_usable": "2026-12-25T18:31:44+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T18:01:41+00:00",
+    "last_usable": "2026-12-25T18:31:44+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 281,
-    "last_usable": "2026-12-25T18:01:41+00:00",
+    "events": 269,
+    "last_usable": "2026-12-25T18:31:44+00:00",
     "outcome": "complete"
    }
   },
@@ -22880,6 +22573,45 @@
     "AI & Agents"
    ],
    "url": "https://promptwaves.devfolio.co/"
+  },
+  "devfolio:thunder-code-season": {
+   "category": "Online events",
+   "end": "2026-12-18T18:30:00+00:00",
+   "first_seen": "2026-12-08",
+   "host": "",
+   "kind": "hackathon",
+   "last_seen": "2026-12-09",
+   "listing_ids": [
+    "devfolio:thunder-code-season"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-09T18:30:00+00:00",
+   "rounds": "The competition will have 3 rounds: PPT Presentation Video Demonstration Final Presentation Registration is completely FREE.",
+   "score": 10.0,
+   "source": "devfolio",
+   "start": "2026-12-10T18:30:00+00:00",
+   "summary": "PatronuX Thunder Coder Season 1 A 24-hour national-level online hackathon organized by PatronuX, where students from across India can participate individually or in teams of 1–4 members. The competition will have 3 rounds: PPT Presentation Video Demonstration Final Presentation…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Thunder Code Season 01",
+   "topics": [
+    "Design & Product",
+    "AI & Agents"
+   ],
+   "url": "https://thunder-code-season.devfolio.co/"
   },
   "devfolio:udaya-2-o": {
    "end": "2026-12-04T14:15:00+00:00",
@@ -23345,6 +23077,44 @@
    "topics": [],
    "url": "https://techarenax-vcc-s01.devpost.com/"
   },
+  "devpost:32265": {
+   "category": "Online events",
+   "end": "2026-12-18T23:59:00+05:30",
+   "fee": "",
+   "first_seen": "2026-12-04",
+   "food_drink": "",
+   "host": "GlobalInnovationLeague",
+   "kind": "hackathon",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "devpost:32265"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "GlobalInnovationLeague",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-18T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "source": "devpost",
+   "start": "2026-11-29T00:00:00+05:30",
+   "summary": "Themes: AR/VR, Beginner Friendly, Education",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Innovate for Impact",
+   "topics": [],
+   "url": "https://innovate-for-impact-32265.devpost.com/"
+  },
   "devpost:32272": {
    "category": "Online events",
    "end": "2026-12-13T23:59:00+05:30",
@@ -23383,6 +23153,47 @@
     "Web & Mobile"
    ],
    "url": "https://ai-sprouts-winter-hackathon.devpost.com/"
+  },
+  "devpost:32318": {
+   "category": "Online events",
+   "end": "2026-12-18T23:59:00+05:30",
+   "fee": "",
+   "first_seen": "2026-12-07",
+   "food_drink": "",
+   "host": "Hack4Service",
+   "kind": "hackathon",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "devpost:32318"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Hack4Service",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 3080,
+   "reasons": [
+    "hackathon, ₹3,080 prizes",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-18T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.2,
+   "source": "devpost",
+   "start": "2026-12-07T00:00:00+05:30",
+   "summary": "Themes: Design, Education, Health",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Hack4Service: AcessHack",
+   "topics": [
+    "Design & Product",
+    "Climate & Health"
+   ],
+   "url": "https://hack4service-neurohack.devpost.com/"
   },
   "devpost:32326": {
    "category": "Online events",
@@ -30364,6 +30175,16 @@
    "title": "Campus to Cloud Hackathon",
    "url": "https://unstop.com/hackathons/campus-to-cloud-hackathon-iit-bombay-1818968"
   },
+  "unstop:1819296": {
+   "end": "2026-12-18T23:59:00+05:30",
+   "first_seen": "2026-11-19",
+   "last_seen": "2026-11-20",
+   "reg_deadline": "2026-11-20T23:59:41+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "TrueFoundry Forge-a-thon | Techfest, IIT Bombay 2026-27",
+   "url": "https://unstop.com/hackathons/truefoundry-forge-a-thon-techfest-iit-bombay-2026-27-techfest-iit-bombay-1819296"
+  },
   "unstop:1820028": {
    "category": "Hackathons",
    "end": "2026-12-12T00:00:00+05:30",
@@ -30833,6 +30654,46 @@
    "title": "NOVATRIX 2026 | Open Innovation Hackathon",
    "url": "https://unstop.com/hackathons/novatrix-2026-altairx-tech-1829639"
   },
+  "unstop:1829674": {
+   "category": "Online events",
+   "end": "2026-12-19T00:00:00+05:30",
+   "fee": "",
+   "first_seen": "2026-11-30",
+   "food_drink": "",
+   "host": "Proton Solutions",
+   "kind": "hackathon",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "unstop:1829674"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Proton Solutions",
+   "perks": "",
+   "ppi": true,
+   "prize_inr": 24000,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–2"
+   ],
+   "reg_deadline": "2026-12-19T00:00:00+05:30",
+   "rounds": "How the Hackathon Works Stage 1 – Initial Registration 27 November – 14 December 2026 Interested participants must register through Unstop. Stage 2 – Actual Registration 15 December – 20 December 2026 After the initial registration period ends, participants will receive an official email with the actual registration link and further instructions. Stage 3 – Three-Day Hackathon 21 December – 23 December 2026 Confirmed participants will receive the starter AI Agent source code and technical guideli",
+   "score": 111.2,
+   "source": "unstop",
+   "start": null,
+   "summary": "AI Agent Development & Enhancement Hackathon 2026 Organised by Proton Solutions About the Hackathon Welcome to the AI Agent Development & Enhancement Hackathon 2026 , organised by Proton Solutions! This hackathon provides an opportunity for students, developers, programmers and…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "AI Agent Development & Enhancement Hackathon",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://unstop.com/hackathons/ai-agent-development-enhancement-hackathon-proton-solutions-1829674"
+  },
   "unstop:1829921": {
    "category": "Online events",
    "end": "2026-12-13T23:59:00+05:30",
@@ -30965,6 +30826,49 @@
     "AI & Agents"
    ],
    "url": "https://unstop.com/hackathons/cosmothon-cosmino-1843777"
+  },
+  "unstop:1844651": {
+   "category": "Office visits",
+   "end": "2026-12-19T00:00:00+05:30",
+   "first_seen": "2026-12-05",
+   "host": "Workelate",
+   "kind": "hackathon",
+   "last_seen": "2026-12-11",
+   "listing_ids": [
+    "unstop:1844651"
+   ],
+   "location": {
+    "city": "Bangalore",
+    "mode": "offline",
+    "venue": "The Hub, Sy No 8 & 8/2, Ambalipura Village, Varthur Hobli, Sarjapur Main Road, Bengaluru, Karnataka 560103"
+   },
+   "office": {
+    "when_label": "apply by Sat 19 Dec · 00:00 IST",
+    "where": "The Hub, Bangalore",
+    "why": "at Paytm office"
+   },
+   "org": "Workelate",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "at Paytm office",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-19T00:00:00+05:30",
+   "rounds": "Only shortlisted and confirmed applicants will be eligible to participate. Shortlisted candidates will receive participation confirmation and further event instructions. Important: There will be no preliminary coding assessment, online technical test or technical interview as part of the registration and selection process. Final demonstration and presentation. The evaluation jury's decision will be final. Submission of an updated resume through Unstop is mandatory. Only shortlisted and confirmed",
+   "score": 130.0,
+   "source": "unstop",
+   "start": null,
+   "summary": "About the Event WorkElate, in collaboration with Paytm as the venue partner, presents Build & Hired Sprint 2.0 , a one-day, in-person developer hiring hackathon designed for experienced software professionals. The event brings together 30–40 selected developers with 1–5 years…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "Build & Hired Sprint",
+   "topics": [
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/build-hired-sprint-workelate-1844651"
   },
   "unstop:1844747": {
    "category": "Hackathons",
