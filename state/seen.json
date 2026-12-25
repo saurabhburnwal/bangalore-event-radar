@@ -71,7 +71,7 @@
    "flat-hack": {
     "city": "Noida",
     "desc": "Build. Launch. Earn. First to $100 wins. Most hackathons are a scam. You build for two days, pitch to judges, and go home with a certificate and zero rupees. Flat Hack is the opposite. 12 builders. 6 teams of 2. One flat in Noida. 36 hours, livestreamed. No judges. No pitch decks. No demo day theatre. The only metric is real revenue. The first team to make $100 in verified revenue wins a GPU worth Rs 80,000. If nobody reaches $100, the GPU stays with the organizers. That is the whole game. Who should apply: experienced builders only, this is not a beginner hackathon. You must attend in person in Noida for the full event. Existing products are welcome only if they have never made revenue, and only sales made during the event window count. Self payments, circular payments and refunded payments do not count. How it works: apply here, shortlisted teams attend a short online interview, and 6 teams are selected. Teams build and sell live during the event. Rest breaks are allowed, nobody has to stay awake the whole time. Applications are also open at flathack.space WhatsApp group for applicants and updates: https://chat.whatsapp.com/IQ1o1caoasrItIlFKatF1h",
-    "expires": 1798212677,
+    "expires": 1798236091,
     "location": "Noida, Uttar Pradesh, India",
     "prize_inr": 80000,
     "rounds": "How it works: apply here, shortlisted teams attend a short online interview, and 6 teams are selected.",
@@ -715,18 +715,18 @@
     "text": "NewSpace India (NSI) supported by Spaceport SARABHAI in collaboration with Genex Space is hosting the NewSpace Entrepreneurship Meetup in Bengaluru bringing together aspiring entrepreneurs, startup founders and experts from the Indian space industry.\nJoin us for an evening of expert insights, industry perspectives and networ king to explore emerging business opportunities and understand how to build and grow a venture in the space sector.\nGet an exclusive experience of Genex Space’s Space Experience Centre and explore the fascinating world of space through immersive, hands-on exhibits!\nAgenda:\n6:00 – 7:00 PM: In-formal networking & High Tea",
     "v": 1
    },
-   "evt-vvBtjDp5msg2or7": {
-    "expires": 1798216300,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Founders & Investors Xplore (FIX) by CEDAT, In partnership with Bengaluru Bioinnovation Center\nFIX is an exclusive event that brings together founders, investors, mentors, experts, enablers, operators, professionals & freelancers\nFIX also features a live startup pitch session, where selected founders will get the chance to present their startups directly to investors and enablers of the startup ecosystem\nFounders will get live feedback, valuable connections and potential funding opportunities for their startup.\nAlong with that, they can explore the startup ecosystems and communities through CEDAT for their startup journey",
-    "v": 1
-   },
    "evt-wJPTZ2GOkqb1eez": {
     "expires": 1798256322,
     "ppi": false,
     "prize_inr": 0,
     "text": "Bruno Product Hackathon 2027\nThink.\nBuild.\nInnovate.\nJoin us for a one-day hackathon at Bruno's Bengaluru office, where builders come together to solve product challenges around Bruno and build working prototypes using AI.\nWhat's in it for you?\n🏆 ₹1,35,000 total prize pool\nAccess to AI-powered development tools\nShowcase your solution to a panel of judges\nNetwork with the Bruno team and fellow developers\nParticipation certificates, lunch and refreshments\nHow does it work?\nRound 1: Solve the given problem statement, build a prototype, and submit a demo video.\nRound 2: The top 10 finalists present their solutions, and three winners are selected.\n📍 Bruno Office, Bengaluru",
+    "v": 1
+   },
+   "evt-wLjEssETlCjpjdN": {
+    "expires": 1798313196,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Some of the biggest youtube channels on the internet have never shown you a face.\nYou don’t know who runs them.\nYou watched anyway.\nex.\nBright Side (44.5M subscribers), Lofi Girl (15.8M), Mr.\nNightmare (7.2M), Casually Explained (4.2M), Escaping Ordinary (1.8M subscribers from just 16 videos) are some Faceless channels on Youtube.\nWe are targeting long form content, so the idea is you need to hold attention for atleast >11 minutes.\n**WHAT THIS IS NOT**\nThis is not AI Video Hackathon, you can use AI, and we promote the use of AI but the ingredient is not AI, it's the human ingenuineity and creativity.\nPrize Distribution (TBA)",
     "v": 1
    }
   },
@@ -1248,7 +1248,7 @@
    "1850647": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-23T19:02:27+05:30",
+    "u": "2026-12-25T21:07:49+05:30",
     "version": 1
    },
    "1851287": {
@@ -1338,7 +1338,7 @@
    "1858130": {
     "rounds": "Problem Validation & Technical Review (in person) → Final On-Campus Hackathon (in person)",
     "screen": false,
-    "u": "2026-12-23T12:29:35+05:30",
+    "u": "2026-12-25T21:25:22+05:30",
     "version": 1
    },
    "1858148": {
@@ -5271,7 +5271,7 @@
     "mode": "offline",
     "venue": "Srirampuram"
    },
-   "missing_checked": "2026-12-25T09:31:30.792460+00:00",
+   "missing_checked": "2026-12-25T16:01:47.119986+00:00",
    "org": "Airwallex, Shivam Desai, Rahul Kumar",
    "perks": "",
    "ppi": false,
@@ -5733,7 +5733,7 @@
     "mode": "offline",
     "venue": "Sector 6"
    },
-   "missing_checked": "2026-12-25T09:31:30.792460+00:00",
+   "missing_checked": "2026-12-25T16:01:47.119986+00:00",
    "org": "Bitcoincierge, Firefish, Bitshala Bitspace, Bitcoincierge",
    "perks": "",
    "ppi": false,
@@ -9106,6 +9106,49 @@
     "Design & Product"
    ],
    "url": "https://luma.com/6wjswjqu"
+  },
+  "luma:evt-wLjEssETlCjpjdN": {
+   "alerted": false,
+   "category": "Hackathons",
+   "end": "2027-01-09T14:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-25",
+   "food_drink": "",
+   "host": "Vaibhav Maheshwari",
+   "kind": "",
+   "last_seen": "2026-12-25",
+   "listing_ids": [
+    "luma:evt-wLjEssETlCjpjdN"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Hal II"
+   },
+   "org": "Vaibhav Maheshwari, HIGHON AI",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2027-01-09T05:30:00+00:00",
+   "summary": "Some of the biggest youtube channels on the internet have never shown you a face. You don’t know who runs them. You watched anyway. ex. Bright Side (44.5M subscribers), Lofi Girl (15.8M), Mr. Nightmare (7.2M), Casually Explained (4.2M), Escaping Ordinary (1.8M subscribers from…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Face Off Automation: Create Youtube Channel Hackathon",
+   "topics": [],
+   "url": "https://luma.com/my1u7via"
   },
   "luma:evt-xdKd4ALSJMENSMT": {
    "alerted": false,
@@ -13749,7 +13792,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T09:31:30.792460+00:00",
+   "missing_checked": "2026-12-25T16:01:47.119986+00:00",
    "org": "BuildX",
    "perks": "Paid Internship opportunities | Incubation Opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -16090,7 +16133,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T09:31:30.792460+00:00",
+   "missing_checked": "2026-12-25T16:01:47.119986+00:00",
    "org": "Pune Institute Of Computer Technology (PICT) Pune",
    "perks": "total prize pool",
    "ppi": false,
@@ -20693,7 +20736,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T09:31:30.792460+00:00",
+   "missing_checked": "2026-12-25T16:01:47.119986+00:00",
    "org": "Anil Neerukonda Institute of Technology and Sciences",
    "perks": "",
    "ppi": false,
@@ -21834,6 +21877,7 @@
   "enigma ctf|2027-12-24": "unstop:1845849",
   "enterprise ai meetup december edition|2026-12-19": "meetup:317653072",
   "enterprise ai roundtable|2027-01-07": "luma:evt-F0vJH9Vsp5qXM9e",
+  "face off automation create youtube channel hackathon|2027-01-09": "luma:evt-wLjEssETlCjpjdN",
   "fifth elephant sponsorship prospectus engage data ai practitioners|2026-09-15": "hasgeek:fifthelephant/the-fifth-elephant-sponsorship-deck",
   "fifth elephant winter edition 2026 discover new ideas networks|2027-01-22": "hasgeek:fifthelephant/winter-2027",
   "finance game theory competition|2027-02-14": "unstop:1837310",
@@ -22168,14 +22212,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T15:31:25+00:00",
-  "last_usable": "2026-12-25T15:31:25+00:00",
+  "last_attempt": "2026-12-25T16:01:47+00:00",
+  "last_usable": "2026-12-25T16:01:47+00:00",
   "polls": [
-   "2026-12-17T15:31:34+00:00",
-   "2026-12-17T15:41:08+00:00",
-   "2026-12-17T15:44:02+00:00",
-   "2026-12-17T15:51:22+00:00",
-   "2026-12-17T16:01:45+00:00",
    "2026-12-17T16:11:03+00:00",
    "2026-12-17T16:21:09+00:00",
    "2026-12-17T16:31:21+00:00",
@@ -22598,87 +22637,88 @@
    "2026-12-25T14:01:53+00:00",
    "2026-12-25T14:31:31+00:00",
    "2026-12-25T15:01:31+00:00",
-   "2026-12-25T15:31:25+00:00"
+   "2026-12-25T15:31:25+00:00",
+   "2026-12-25T16:01:47+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T15:31:25+00:00",
+    "last_usable": "2026-12-25T16:01:47+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-25T15:31:25+00:00",
+    "last_usable": "2026-12-25T16:01:47+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T15:31:25+00:00",
+    "last_usable": "2026-12-25T16:01:47+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T15:31:25+00:00",
+    "last_usable": "2026-12-25T16:01:47+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T15:31:25+00:00",
+    "last_usable": "2026-12-25T16:01:47+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-25T15:31:25+00:00",
+    "last_usable": "2026-12-25T16:01:47+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T15:31:25+00:00",
+    "last_usable": "2026-12-25T16:01:47+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T15:31:25+00:00",
+    "last_usable": "2026-12-25T16:01:47+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T15:31:25+00:00",
+    "last_usable": "2026-12-25T16:01:47+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T15:31:25+00:00",
+    "last_usable": "2026-12-25T16:01:47+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T15:31:25+00:00",
+    "last_usable": "2026-12-25T16:01:47+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-25T15:31:25+00:00",
+    "last_usable": "2026-12-25T16:01:47+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T15:31:25+00:00",
+    "last_usable": "2026-12-25T16:01:47+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T15:31:25+00:00",
+    "last_usable": "2026-12-25T16:01:47+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T15:31:25+00:00",
+    "last_usable": "2026-12-25T16:01:47+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 281,
-    "last_usable": "2026-12-25T15:31:25+00:00",
+    "last_usable": "2026-12-25T16:01:47+00:00",
     "outcome": "complete"
    }
   },
