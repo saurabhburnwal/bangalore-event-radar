@@ -13209,7 +13209,7 @@
    "where": "Koramangala, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Indiranagar",
    "category": "Other events",
    "city": "Bengaluru",
@@ -13234,7 +13234,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -22483,7 +22483,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (19 spots left)"
+    "filling fast (18 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -23341,6 +23341,50 @@
    "url": "https://luma.com/xhjtd8nu",
    "venue": "laksmipuram",
    "where": "laksmipuram, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-10T07:30:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-25",
+   "food_drink": "",
+   "host": "Indian Institute of Technology (IIT), Dharwad",
+   "id": "unstop:1888781",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Indian Institute of Technology (IIT), Dharwad",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 3–4"
+   ],
+   "reg_deadline": "2027-01-08T19:00:00+05:30",
+   "rounds": "BITHUNT 5.0 is a two-round event combining coding, problem-solving, aptitude, teamwork, and adventure. Round 1: Online DSA + Aptitude Quiz. Round 2: On-campus coding-based treasure hunt. Top 12 teams from Round 1 qualify for Round 2. Organisers' and judges' decisions are final. Event Format: Round 1 – Online DSA + Aptitude Quiz: Number of Questions: 30. The top 12 teams will qualify for Round 2. Round 2 – The BitChase (Offline): Date: 29 January 2027. Stages & Timelines: Registration: Deadline: ",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "BITHUNT 5.0 is a two-round event combining coding, problem-solving, aptitude, teamwork, and adventure. The event tests participants' DSA knowledge, logical thinking, problem-solving abilities, and real-time collaboration. Round 1: Online DSA + Aptitude Quiz. Round 2: On-campus…",
+   "team_max": 4,
+   "team_min": 3,
+   "tier": "DIGEST",
+   "title": "BitHunt 5.0",
+   "topics": [
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/bithunt-50-indian-institute-of-technology-iit-dharwad-1888781",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -27159,6 +27203,52 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-02-28T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-25",
+   "food_drink": "",
+   "host": "SSOJET",
+   "id": "unstop:1889873",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "SSOJET",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 105000,
+   "reasons": [
+    "₹1,05,000 prize pool",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-02-21T23:59:00+05:30",
+   "rounds": "Prizes 1st: INR 50,000 2nd: INR 25,000 3rd: INR 15,000 4th: INR 10,000 5th: INR 5,000 A certificate for every valid entry Key dates Registration: open now, closes 21 February 2027 Hackathon starts: 1 January 2027 Submission deadline: 28 February 2027, 11:59 PM IST Results: 15 March 2027 What to build A B2B SaaS product that solves a real business problem (for example, internal tools, approval workflows, team dashboards or customer portals). Judging (100 points) SSOJet implementation: 25 Use case",
+   "score": 115.2,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "SSOJet Hackathon India 2027 is an online, free-to-enter hackathon for students, recent graduates and developers across India. Build a B2B SaaS application with secure enterprise sign-in using the official SSOJet SDK, and compete for cash prizes, certificates and a career…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "SSOJet Hackathon India 2027: Build a B2B SaaS App",
+   "topics": [
+    "Web & Mobile",
+    "Design & Product",
+    "Startups & Founders"
+   ],
+   "url": "https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-02-25T23:59:00+05:30",
    "fee": "",
    "filling": false,
@@ -27561,15 +27651,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-25T13:31:34+00:00",
+ "last_usable": "2026-12-25T14:01:53+00:00",
  "stats": {
-  "active_events": 278,
-  "avg_prize_inr": 324926,
-  "hackathons": 205,
+  "active_events": 280,
+  "avg_prize_inr": 322871,
+  "hackathons": 207,
   "office_visits": 4,
-  "organizers": 192,
-  "total_events": 628,
-  "total_prize_inr": 34442224
+  "organizers": 194,
+  "total_events": 630,
+  "total_prize_inr": 34547224
  },
  "usd_inr": 88,
  "version": 1

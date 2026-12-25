@@ -394,7 +394,7 @@
     "v": 1
    },
    "evt-TWoUw00js0bKEdb": {
-    "expires": 1798205494,
+    "expires": 1798313492,
     "ppi": false,
     "prize_inr": 0,
     "text": "Learn from experts on how AI native brands are improving ROAS, revenue and delighting consumers\n12:30 – 1:30 PM: Registration & Lunch\n1:30 – 1:45 PM: Keynote by Sagepilot\n1:45 – 2:15 PM: Fireside chat with founders of Your Basil, TenXYou and a VC — Practical lessons of AI use across your organisation: what’s working and what’s not\n2:15 – 2:30 PM: Keynote by Meta\n2:30 – 3:30 PM: Demo of Sagepilot — Taking your AI coworkers live in 30 mins\n3:30 – 4:00 PM: Best practices & Q&A — Automating support & marketing, abandoned cart calls, improving ROAS, CSAT and other metrics that matter\n4:00 PM onwards: High Tea & Networking",
@@ -924,7 +924,7 @@
    "1786992": {
     "rounds": "",
     "screen": false,
-    "u": "2026-12-25T19:00:38+05:30",
+    "u": "2026-12-25T19:08:23+05:30",
     "version": 1
    },
    "1786997": {
@@ -1458,7 +1458,7 @@
    "1868991": {
     "rounds": "Submission through Unstop (online) → Offline Round (Bhopal M.P.) (in person)",
     "screen": true,
-    "u": "2026-12-25T18:53:52+05:30",
+    "u": "2026-12-25T19:01:58+05:30",
     "version": 1
    },
    "1870235": {
@@ -1633,6 +1633,12 @@
     "rounds": "",
     "screen": null,
     "u": "2026-12-25T00:49:39+05:30",
+    "version": 1
+   },
+   "1889657": {
+    "rounds": "",
+    "screen": false,
+    "u": "2026-12-25T19:24:40+05:30",
     "version": 1
    }
   }
@@ -5284,56 +5290,6 @@
    ],
    "url": "https://luma.com/zq35sbf2"
   },
-  "luma:evt-10pJiChS6fyS0sZ": {
-   "alerted": true,
-   "category": "Other events",
-   "correction_baseline": {
-    "listing": "luma:evt-10pJiChS6fyS0sZ",
-    "venue": {
-     "listing": "luma:evt-10pJiChS6fyS0sZ",
-     "value": "BHIVE Platinum 100ft Road, Indiranagar"
-    }
-   },
-   "end": "2026-12-18T14:00:00+00:00",
-   "fee": "",
-   "filling": false,
-   "filling_alerted": true,
-   "first_seen": "2026-12-15",
-   "food_drink": "",
-   "host": "Java Capital",
-   "kind": "",
-   "last_seen": "2026-12-18",
-   "listing_ids": [
-    "luma:evt-10pJiChS6fyS0sZ"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "BHIVE Platinum 100ft Road, Indiranagar"
-   },
-   "org": "Java Capital, Kritik Rajgaria",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "luma",
-   "start": "2026-12-18T13:00:00+00:00",
-   "summary": "Java Capital invests through SEBI-registered AIFs: CSQUARE VENTURE PARTNERS FUND I (IN/AIF1/21-22/0965) & ONEPOINT44 FUND 3 (IN/AIF1/26-27/2148). Deep Tech Fridays An open weekly gathering for founders, builders, investors, and researchers passionate about deep tech. Every…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Deep-Tech Fridays by Java Capital",
-   "topics": [],
-   "url": "https://luma.com/buzot6mz"
-  },
   "luma:evt-1J5sVzP9ZLKuQ0C": {
    "alerted": false,
    "category": "Big-tech & networking",
@@ -7927,7 +7883,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (19 spots left)"
+    "filling fast (18 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12615,7 +12571,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T07:31:39.401703+00:00",
+   "missing_checked": "2026-12-25T14:01:53.306859+00:00",
    "org": "College of Engineering (CEG), Guindy, Anna University",
    "perks": "Rs.3000 per track",
    "ppi": false,
@@ -12705,7 +12661,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T07:31:39.401703+00:00",
+   "missing_checked": "2026-12-25T14:01:53.306859+00:00",
    "queued": true,
    "reg_deadline": "2026-12-03T00:00:00+05:30",
    "source": "unstop",
@@ -12731,7 +12687,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T07:31:39.401703+00:00",
+   "missing_checked": "2026-12-25T14:01:53.306859+00:00",
    "org": "Indian Institute of Technology (IIT), Madras",
    "perks": "",
    "ppi": false,
@@ -12772,7 +12728,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T07:31:39.401703+00:00",
+   "missing_checked": "2026-12-25T14:01:53.306859+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T20:00:00+05:30",
    "source": "unstop",
@@ -13107,7 +13063,7 @@
     "mode": "hybrid",
     "venue": "Shiv Nadar University, Chennai"
    },
-   "missing_checked": "2026-12-25T07:31:39.401703+00:00",
+   "missing_checked": "2026-12-25T14:01:53.306859+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T23:59:00+05:30",
    "source": "unstop",
@@ -21814,6 +21770,51 @@
    ],
    "url": "https://unstop.com/hackathons/0xti-20-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888373"
   },
+  "unstop:1888781": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-01-10T07:30:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-25",
+   "food_drink": "",
+   "host": "Indian Institute of Technology (IIT), Dharwad",
+   "kind": "hackathon",
+   "last_seen": "2026-12-25",
+   "listing_ids": [
+    "unstop:1888781"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Indian Institute of Technology (IIT), Dharwad",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "hackathon",
+    "team 3–4"
+   ],
+   "reg_deadline": "2027-01-08T19:00:00+05:30",
+   "rounds": "BITHUNT 5.0 is a two-round event combining coding, problem-solving, aptitude, teamwork, and adventure. Round 1: Online DSA + Aptitude Quiz. Round 2: On-campus coding-based treasure hunt. Top 12 teams from Round 1 qualify for Round 2. Organisers' and judges' decisions are final. Event Format: Round 1 – Online DSA + Aptitude Quiz: Number of Questions: 30. The top 12 teams will qualify for Round 2. Round 2 – The BitChase (Offline): Date: 29 January 2027. Stages & Timelines: Registration: Deadline: ",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "BITHUNT 5.0 is a two-round event combining coding, problem-solving, aptitude, teamwork, and adventure. The event tests participants' DSA knowledge, logical thinking, problem-solving abilities, and real-time collaboration. Round 1: Online DSA + Aptitude Quiz. Round 2: On-campus…",
+   "team_max": 4,
+   "team_min": 3,
+   "tier": "DIGEST",
+   "title": "BitHunt 5.0",
+   "topics": [
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/bithunt-50-indian-institute-of-technology-iit-dharwad-1888781"
+  },
   "unstop:1888814": {
    "alerted": false,
    "category": "Online events",
@@ -21859,6 +21860,60 @@
     "Web & Mobile"
    ],
    "url": "https://unstop.com/hackathons/ctf-capture-the-flag-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-nav-1888814"
+  },
+  "unstop:1889873": {
+   "alerted": true,
+   "category": "Online events",
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1889873",
+     "value": "2027-02-21T18:29:00+00:00"
+    },
+    "listing": "unstop:1889873"
+   },
+   "end": "2027-02-28T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-25",
+   "food_drink": "",
+   "host": "SSOJET",
+   "kind": "hackathon",
+   "last_seen": "2026-12-25",
+   "listing_ids": [
+    "unstop:1889873"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "SSOJET",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 105000,
+   "queued": false,
+   "reasons": [
+    "₹1,05,000 prize pool",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-02-21T23:59:00+05:30",
+   "rounds": "Prizes 1st: INR 50,000 2nd: INR 25,000 3rd: INR 15,000 4th: INR 10,000 5th: INR 5,000 A certificate for every valid entry Key dates Registration: open now, closes 21 February 2027 Hackathon starts: 1 January 2027 Submission deadline: 28 February 2027, 11:59 PM IST Results: 15 March 2027 What to build A B2B SaaS product that solves a real business problem (for example, internal tools, approval workflows, team dashboards or customer portals). Judging (100 points) SSOJet implementation: 25 Use case",
+   "score": 115.2,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "SSOJet Hackathon India 2027 is an online, free-to-enter hackathon for students, recent graduates and developers across India. Build a B2B SaaS application with secure enterprise sign-in using the official SSOJet SDK, and compete for cash prizes, certificates and a career…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "SSOJet Hackathon India 2027: Build a B2B SaaS App",
+   "topics": [
+    "Web & Mobile",
+    "Design & Product",
+    "Startups & Founders"
+   ],
+   "url": "https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873"
   }
  },
  "fps": {
@@ -21929,6 +21984,7 @@
   "big o battle|2027-02-25": "unstop:1854313",
   "biodiscovery exploring science life|2026-12-05": "devpost:32334",
   "bioforge 2026 interdisciplinary healthcare innovation hackathon|2026-12-30": "unstop:1819682",
+  "bithunt 5 0|2027-01-10": "unstop:1888781",
   "bitshala reading club|2026-12-18": "meetup:317800884",
   "black box protocol stage 03 system convergence|2026-12-27": "unstop:1745778",
   "blinkpals ai hackathon|2027-01-15": "unstop:1886554",
@@ -22055,7 +22111,6 @@
   "data blitz 2026|2027-01-11": "unstop:1865172",
   "data rl meetup|2026-12-20": "luma:evt-dsXRhP74k7wi4kj",
   "dataquest 2027|2027-01-24": "unstop:1883713",
-  "deep tech fridays by java capital|2026-12-18": "luma:evt-10pJiChS6fyS0sZ",
   "defy 27|2026-12-15": "unstop:1806122",
   "deloitte tohmatsu morning pitch india december 2026 edition infrastructure environment impact deep tech|2026-12-23": "luma:evt-SHH6UmrBQfslaWM",
   "dev winter creativity|2026-12-02": "devpost:32134",
@@ -22331,6 +22386,7 @@
   "sozo|2027-01-09": "unstop:1883353",
   "space tech soiree industry nfs mixer|2027-01-08": "luma:evt-otutzks6YYtIqN7",
   "spice 01|2027-01-10": "unstop:1856934",
+  "ssojet hackathon india 2027 build b2b saas app|2027-02-28": "unstop:1889873",
   "startup conclave 2026 global accelerator vision summit gavs|2026-12-26": "luma:evt-Mb3t0kbtPg5sZhZ",
   "startup day bhive founders festival|2027-01-16": "luma:evt-bhE94LuaYGn3xRJ",
   "startup ecosystem meetup by cedat|2026-12-23": "meetup:317352878",
@@ -22427,13 +22483,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T13:31:34+00:00",
-  "last_usable": "2026-12-25T13:31:34+00:00",
+  "last_attempt": "2026-12-25T14:01:53+00:00",
+  "last_usable": "2026-12-25T14:01:53+00:00",
   "polls": [
-   "2026-12-17T13:31:45+00:00",
-   "2026-12-17T13:41:14+00:00",
-   "2026-12-17T13:51:16+00:00",
-   "2026-12-17T14:01:36+00:00",
    "2026-12-17T14:11:00+00:00",
    "2026-12-17T14:21:10+00:00",
    "2026-12-17T14:31:44+00:00",
@@ -22865,87 +22917,88 @@
    "2026-12-25T12:02:03+00:00",
    "2026-12-25T12:31:53+00:00",
    "2026-12-25T13:01:41+00:00",
-   "2026-12-25T13:31:34+00:00"
+   "2026-12-25T13:31:34+00:00",
+   "2026-12-25T14:01:53+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T13:31:34+00:00",
+    "last_usable": "2026-12-25T14:01:53+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-25T13:31:34+00:00",
+    "last_usable": "2026-12-25T14:01:53+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T13:31:34+00:00",
+    "last_usable": "2026-12-25T14:01:53+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T13:31:34+00:00",
+    "last_usable": "2026-12-25T14:01:53+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T13:31:34+00:00",
+    "last_usable": "2026-12-25T14:01:53+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-25T13:31:34+00:00",
+    "last_usable": "2026-12-25T14:01:53+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T13:31:34+00:00",
+    "last_usable": "2026-12-25T14:01:53+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T13:31:34+00:00",
+    "last_usable": "2026-12-25T14:01:53+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T13:31:34+00:00",
+    "last_usable": "2026-12-25T14:01:53+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T13:31:34+00:00",
+    "last_usable": "2026-12-25T14:01:53+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T13:31:34+00:00",
+    "last_usable": "2026-12-25T14:01:53+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-25T13:31:34+00:00",
+    "last_usable": "2026-12-25T14:01:53+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T13:31:34+00:00",
+    "last_usable": "2026-12-25T14:01:53+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T13:31:34+00:00",
+    "last_usable": "2026-12-25T14:01:53+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T13:31:34+00:00",
+    "last_usable": "2026-12-25T14:01:53+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 277,
-    "last_usable": "2026-12-25T13:31:34+00:00",
+    "events": 280,
+    "last_usable": "2026-12-25T14:01:53+00:00",
     "outcome": "complete"
    }
   },
@@ -23971,6 +24024,44 @@
    "start": "2026-12-04T12:00:00+00:00",
    "title": "Bengaluru Meetup: AI in B2B Marketing & FIRE Goals for Founders",
    "url": "https://luma.com/hfhadvy1"
+  },
+  "luma:evt-10pJiChS6fyS0sZ": {
+   "category": "Other events",
+   "end": "2026-12-18T14:00:00+00:00",
+   "fee": "",
+   "first_seen": "2026-12-15",
+   "food_drink": "",
+   "host": "Java Capital",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "luma:evt-10pJiChS6fyS0sZ"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "BHIVE Platinum 100ft Road, Indiranagar"
+   },
+   "org": "Java Capital, Kritik Rajgaria",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "luma",
+   "start": "2026-12-18T13:00:00+00:00",
+   "summary": "Java Capital invests through SEBI-registered AIFs: CSQUARE VENTURE PARTNERS FUND I (IN/AIF1/21-22/0965) & ONEPOINT44 FUND 3 (IN/AIF1/26-27/2148). Deep Tech Fridays An open weekly gathering for founders, builders, investors, and researchers passionate about deep tech. Every…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Deep-Tech Fridays by Java Capital",
+   "topics": [],
+   "url": "https://luma.com/buzot6mz"
   },
   "luma:evt-17Jp4qFHC7CFfuo": {
    "category": "Other events",
