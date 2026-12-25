@@ -408,7 +408,7 @@
     "v": 1
    },
    "evt-U2iSUsLlGgCvtPP": {
-    "expires": 1798223850,
+    "expires": 1798321679,
     "ppi": false,
     "prize_inr": 0,
     "text": "2026 changed how things get designed and built.\nWith AI and modern tools moving so fast, the real edge going into 2027 is having strong design fundamentals and the taste to direct them well.\nJoin us at Tapas Reading Cafe on Saturday, Dec 26 (12 PM to 3 PM) for an intimate, beginner-friendly Design Curator session.\nWe'll walk through core design principles in a simple, interactive way and show you how to combine good taste with today's tools and AI.\nWhat we'll cover:\nDesign Fundamentals: Hierarchy, typography, spacing, and layout made simple through live interactive examples\nDeveloping Taste: How to train your eye and understand why certain designs feel calm, clear, and intentional\nSince we're hanging out at the cafe over lunch for about 3 hours, we just kindly ask that you order whatever food or coffee you like from the menu.",
@@ -1069,7 +1069,7 @@
    "1829233": {
     "rounds": "Submission through Unstop (online)",
     "screen": false,
-    "u": "2026-12-21T10:27:52+05:30",
+    "u": "2026-12-26T00:10:49+05:30",
     "version": 1
    },
    "1829321": {
@@ -2354,7 +2354,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T12:02:03.409636+00:00",
+   "missing_checked": "2026-12-25T18:42:23.749881+00:00",
    "org": "Teens in AI",
    "perks": "",
    "ppi": false,
@@ -13834,7 +13834,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T12:02:03.409636+00:00",
+   "missing_checked": "2026-12-25T18:42:23.749881+00:00",
    "org": "AccioJob",
    "perks": "Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month. / Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month",
    "ppi": true,
@@ -14304,7 +14304,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T12:02:03.409636+00:00",
+   "missing_checked": "2026-12-25T18:42:23.749881+00:00",
    "org": "Bharat Academix",
    "perks": "",
    "ppi": true,
@@ -15241,7 +15241,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T12:02:03.409636+00:00",
+   "missing_checked": "2026-12-25T18:42:23.749881+00:00",
    "org": "Ghanextech",
    "perks": "",
    "ppi": false,
@@ -17382,6 +17382,7 @@
     "mode": "online",
     "venue": ""
    },
+   "missing_checked": "2026-12-25T18:42:23.749881+00:00",
    "org": "Pragati university",
    "perks": "",
    "ppi": false,
@@ -21399,6 +21400,60 @@
     "Startups & Founders"
    ],
    "url": "https://unstop.com/hackathons/ssojet-hackathon-india-2027-build-a-b2b-saas-app-ssojet-1889873"
+  },
+  "unstop:1889876": {
+   "alerted": true,
+   "category": "Online events",
+   "correction_baseline": {
+    "deadline": {
+     "listing": "unstop:1889876",
+     "value": "2027-01-13T18:29:00+00:00"
+    },
+    "listing": "unstop:1889876"
+   },
+   "end": "2027-01-17T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-26",
+   "food_drink": "",
+   "host": "RANKUP",
+   "kind": "hackathon",
+   "last_seen": "2026-12-26",
+   "listing_ids": [
+    "unstop:1889876"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "RANKUP",
+   "perks": "One-month Claude subscription ,One .cv domain for one year, Interview opportunities with Pay3 for potential internships. / Rank-based certificates issued in coordination with RANKUP Skills and CodeStorm.",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": false,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-01-13T23:59:00+05:30",
+   "rounds": "Event Format Round 1: Idea and PPT Submission Participants must register individually or as a team. Top 50 teams will be shortlisted for the final round. Round 2: 24-Hour Online Hackathon Shortlisted teams will participate in the final 24-hour hackathon. Important Dates Registration Opens: 26 December 2026 Registration Closes: 13 January 2027 PPT Submission Deadline: 14 January 2027, 11:59 PM IST Top 50 Announcement: 15 January 2027 Final Hackathon: 17–18 January 2027 Final Results: Within 5–6 d",
+   "score": 110.0,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "CodeStorm X – AI Cybersecurity Open Innovation Hackathon CodeStorm X is an online AI-powered Cybersecurity Open Innovation Hackathon, organised collaboratively by RANKUP Skills and CodeStorm. The hackathon aims to bring together students, developers, innovators, and…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "CodeStorm X – AI Cybersecurity Open Innovation Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/codestorm-x-ai-cybersecurity-open-innovation-hackathon-rankup-1889876"
   }
  },
  "fps": {
@@ -21534,6 +21589,7 @@
   "coderrr hackathon 001 30 000 cash prize pool|2027-01-09": "unstop:1874821",
   "coderrr hackathon 001 30 000 cash prize pool|2027-01-19": "unstop:1874821",
   "codesolstice|2026-12-30": "unstop:1866438",
+  "codestorm ai cybersecurity open innovation hackathon|2027-01-17": "unstop:1889876",
   "codestorm|2027-01-20": "unstop:1854921",
   "codethecure winter hackathon advancing future oncology|2026-12-19": "devpost:32062",
   "codeunited india national hackathon|2026-12-13": "unstop:1817749",
@@ -21956,10 +22012,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T18:31:44+00:00",
-  "last_usable": "2026-12-25T18:31:44+00:00",
+  "last_attempt": "2026-12-25T18:42:23+00:00",
+  "last_usable": "2026-12-25T18:42:23+00:00",
   "polls": [
-   "2026-12-17T18:41:12+00:00",
    "2026-12-17T18:51:12+00:00",
    "2026-12-17T19:01:44+00:00",
    "2026-12-17T19:11:04+00:00",
@@ -22372,87 +22427,88 @@
    "2026-12-25T17:01:45+00:00",
    "2026-12-25T17:31:34+00:00",
    "2026-12-25T18:01:41+00:00",
-   "2026-12-25T18:31:44+00:00"
+   "2026-12-25T18:31:44+00:00",
+   "2026-12-25T18:42:23+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T18:31:44+00:00",
+    "last_usable": "2026-12-25T18:42:23+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-25T18:31:44+00:00",
+    "last_usable": "2026-12-25T18:42:23+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T18:31:44+00:00",
+    "last_usable": "2026-12-25T18:42:23+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T18:31:44+00:00",
+    "last_usable": "2026-12-25T18:42:23+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T18:31:44+00:00",
+    "last_usable": "2026-12-25T18:42:23+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-25T18:31:44+00:00",
+    "last_usable": "2026-12-25T18:42:23+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T18:31:44+00:00",
+    "last_usable": "2026-12-25T18:42:23+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T18:31:44+00:00",
+    "last_usable": "2026-12-25T18:42:23+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T18:31:44+00:00",
+    "last_usable": "2026-12-25T18:42:23+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T18:31:44+00:00",
+    "last_usable": "2026-12-25T18:42:23+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 64,
-    "last_usable": "2026-12-25T18:31:44+00:00",
+    "last_usable": "2026-12-25T18:42:23+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-25T18:31:44+00:00",
+    "last_usable": "2026-12-25T18:42:23+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T18:31:44+00:00",
+    "last_usable": "2026-12-25T18:42:23+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T18:31:44+00:00",
+    "last_usable": "2026-12-25T18:42:23+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T18:31:44+00:00",
+    "last_usable": "2026-12-25T18:42:23+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 269,
-    "last_usable": "2026-12-25T18:31:44+00:00",
+    "events": 270,
+    "last_usable": "2026-12-25T18:42:23+00:00",
     "outcome": "complete"
    }
   },
