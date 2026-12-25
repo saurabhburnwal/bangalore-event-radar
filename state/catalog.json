@@ -22339,7 +22339,7 @@
    "city": "Bengaluru",
    "end": "2027-01-05T12:30:00+00:00",
    "fee": "",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-24",
    "food_drink": "",
    "host": "BHIVE STARTUP LABS",
@@ -22352,11 +22352,11 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore"
+    "filling fast (23 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 105.0,
    "sold_out": false,
    "source": "luma",
    "sources": [
@@ -22366,7 +22366,7 @@
    "summary": "The Technology Landscape Roundtable: From the Practitioners and Founders Technology is changing fast. The people building it every day are the ones who see it most clearly. This roundtable brings practitioners and founders together for an honest, grounded conversation about…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "The Technology Landscape Roundtable: From the Practitioners and Founders",
    "topics": [
     "Startups & Founders"
@@ -22525,7 +22525,7 @@
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "Modal, Modal, Samarth Singal",
+   "org": "Modal, Modal, Samarth Singal, Adish Jain",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -27570,7 +27570,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-25T03:31:28+00:00",
+ "last_usable": "2026-12-25T04:01:42+00:00",
  "stats": {
   "active_events": 279,
   "avg_prize_inr": 400540,

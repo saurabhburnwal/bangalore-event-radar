@@ -310,7 +310,7 @@
     "v": 1
    },
    "evt-7iZUwWMdhIAAfOE": {
-    "expires": 1798170391,
+    "expires": 1798269409,
     "ppi": false,
     "prize_inr": 0,
     "text": "AI Career Lab is a one-day, hands-on lab by TENCYS in Whitefield, Bengaluru.\nEvery great career has a day one.\nThis is a chance to see how an enterprise really works, and to build something real with AI.\nWhat you'll do\nSee how an enterprise runs: a TENCYS consultant walks you through a real business process, end to end\nSpot where AI adds value: find the step where work waits\nBuild it and demo it: build an AI agent with TENCYS AI engineers, then demo it to people who hire\nWho it's for\nLearners at any stage: students, fresh graduates and working professionals.\nBuilders write the code.\nThe business-and-process role needs no coding.\nRegistering is not a seat confirmation: our team reviews every registration, and approved learners get a confirmation email with the exact venue and a setup guide.",
@@ -604,7 +604,7 @@
     "v": 1
    },
    "evt-mWwYkHDGEcsB8oh": {
-    "expires": 1798170820,
+    "expires": 1798269837,
     "ppi": false,
     "prize_inr": 0,
     "text": "The Next Beat: Music in the Age of AI\nAI is changing music.\nBut where is it actually taking the industry?\nFrom streaming and social platforms to generative AI, the music industry has gone through profound shifts over the past 15 years.\nSome changes have transformed the dominant way the industry works.\nOthers have opened up entirely new possibilities.\nIn this interactive session, we’ll step back from the latest AI headlines and look at the larger patterns of change shaping music and audio.\nTogether, we’ll trace major disruptions and inflection points from the past 15 years, unpack the forces that have driven these shifts, and look at the trends and signals emerging today.",
@@ -7905,12 +7905,19 @@
    "url": "https://luma.com/uwszaqi8"
   },
   "luma:evt-eC2QnN38JltU3Fk": {
-   "alerted": false,
+   "alerted": true,
    "category": "Big-tech & networking",
+   "correction_baseline": {
+    "listing": "luma:evt-eC2QnN38JltU3Fk",
+    "venue": {
+     "listing": "luma:evt-eC2QnN38JltU3Fk",
+     "value": "BHIVE Platinum Concorde Whitefield Campus"
+    }
+   },
    "end": "2027-01-05T12:30:00+00:00",
    "fee": "",
-   "filling": false,
-   "filling_alerted": false,
+   "filling": true,
+   "filling_alerted": true,
    "first_seen": "2026-12-24",
    "food_drink": "",
    "host": "BHIVE STARTUP LABS",
@@ -7930,18 +7937,18 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "tech event in Bangalore"
+    "filling fast (23 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 5.0,
+   "score": 105.0,
    "sold_out": false,
    "source": "luma",
    "start": "2027-01-05T10:30:00+00:00",
    "summary": "The Technology Landscape Roundtable: From the Practitioners and Founders Technology is changing fast. The people building it every day are the ones who see it most clearly. This roundtable brings practitioners and founders together for an honest, grounded conversation about…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "The Technology Landscape Roundtable: From the Practitioners and Founders",
    "topics": [
     "Startups & Founders"
@@ -8863,7 +8870,7 @@
     "mode": "offline",
     "venue": "Kalyan Nagar"
    },
-   "org": "Modal, Modal, Samarth Singal",
+   "org": "Modal, Modal, Samarth Singal, Adish Jain",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -19881,7 +19888,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T21:01:55.975659+00:00",
+   "missing_checked": "2026-12-25T04:01:42.488779+00:00",
    "org": "Dr.Virendra Swarup Institute of Computer Studies",
    "perks": "",
    "ppi": false,
@@ -22628,8 +22635,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T03:31:28+00:00",
-  "last_usable": "2026-12-25T03:31:28+00:00",
+  "last_attempt": "2026-12-25T04:01:42+00:00",
+  "last_usable": "2026-12-25T04:01:42+00:00",
   "polls": [
    "2026-12-17T08:58:44+00:00",
    "2026-12-17T10:22:08+00:00",
@@ -23053,87 +23060,88 @@
    "2026-12-25T02:01:42+00:00",
    "2026-12-25T02:31:24+00:00",
    "2026-12-25T03:01:43+00:00",
-   "2026-12-25T03:31:28+00:00"
+   "2026-12-25T03:31:28+00:00",
+   "2026-12-25T04:01:42+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T03:31:28+00:00",
+    "last_usable": "2026-12-25T04:01:42+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-25T03:31:28+00:00",
+    "last_usable": "2026-12-25T04:01:42+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T03:31:28+00:00",
+    "last_usable": "2026-12-25T04:01:42+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T03:31:28+00:00",
+    "last_usable": "2026-12-25T04:01:42+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T03:31:28+00:00",
+    "last_usable": "2026-12-25T04:01:42+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-25T03:31:28+00:00",
+    "last_usable": "2026-12-25T04:01:42+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T03:31:28+00:00",
+    "last_usable": "2026-12-25T04:01:42+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T03:31:28+00:00",
+    "last_usable": "2026-12-25T04:01:42+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T03:31:28+00:00",
+    "last_usable": "2026-12-25T04:01:42+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T03:31:28+00:00",
+    "last_usable": "2026-12-25T04:01:42+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T03:31:28+00:00",
+    "last_usable": "2026-12-25T04:01:42+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-25T03:31:28+00:00",
+    "last_usable": "2026-12-25T04:01:42+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T03:31:28+00:00",
+    "last_usable": "2026-12-25T04:01:42+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T03:31:28+00:00",
+    "last_usable": "2026-12-25T04:01:42+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T03:31:28+00:00",
+    "last_usable": "2026-12-25T04:01:42+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 281,
-    "last_usable": "2026-12-25T03:31:28+00:00",
+    "last_usable": "2026-12-25T04:01:42+00:00",
     "outcome": "complete"
    }
   },
