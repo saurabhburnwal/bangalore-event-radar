@@ -1155,12 +1155,6 @@
     "u": "2026-12-05T14:42:39+05:30",
     "version": 1
    },
-   "1841591": {
-    "rounds": "Submission Round – Open Innovation (online) → Offline Round (in person)",
-    "screen": true,
-    "u": "2026-12-25T11:51:35+05:30",
-    "version": 1
-   },
    "1842005": {
     "rounds": "",
     "screen": null,
@@ -1170,7 +1164,7 @@
    "1842145": {
     "rounds": "Idea Submission (online) → Offline Hackathon (in person)",
     "screen": true,
-    "u": "2026-12-23T19:29:02+05:30",
+    "u": "2026-12-25T12:50:53+05:30",
     "version": 1
    },
    "1842626": {
@@ -1213,6 +1207,12 @@
     "rounds": "Online Quiz (online) → Offline Round (in person)",
     "screen": true,
     "u": "2026-12-13T09:05:47+05:30",
+    "version": 1
+   },
+   "1845920": {
+    "rounds": "Online Round (online) → Grand Finale (in person)",
+    "screen": true,
+    "u": "2026-12-25T12:49:16+05:30",
     "version": 1
    },
    "1845922": {
@@ -1266,7 +1266,7 @@
    "1851375": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-21T14:55:19+05:30",
+    "u": "2026-12-25T12:32:56+05:30",
     "version": 1
    },
    "1851454": {
@@ -11230,7 +11230,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (11 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12761,7 +12761,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T01:18:51.944872+00:00",
+   "missing_checked": "2026-12-25T07:31:39.401703+00:00",
    "org": "College of Engineering (CEG), Guindy, Anna University",
    "perks": "Rs.3000 per track",
    "ppi": false,
@@ -12851,7 +12851,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T01:18:51.944872+00:00",
+   "missing_checked": "2026-12-25T07:31:39.401703+00:00",
    "queued": true,
    "reg_deadline": "2026-12-03T00:00:00+05:30",
    "source": "unstop",
@@ -12877,7 +12877,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T01:18:51.944872+00:00",
+   "missing_checked": "2026-12-25T07:31:39.401703+00:00",
    "org": "Indian Institute of Technology (IIT), Madras",
    "perks": "",
    "ppi": false,
@@ -12918,7 +12918,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T01:18:51.944872+00:00",
+   "missing_checked": "2026-12-25T07:31:39.401703+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T20:00:00+05:30",
    "source": "unstop",
@@ -13253,7 +13253,7 @@
     "mode": "hybrid",
     "venue": "Shiv Nadar University, Chennai"
    },
-   "missing_checked": "2026-12-25T01:18:51.944872+00:00",
+   "missing_checked": "2026-12-25T07:31:39.401703+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T23:59:00+05:30",
    "source": "unstop",
@@ -22623,8 +22623,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T07:01:50+00:00",
-  "last_usable": "2026-12-25T07:01:50+00:00",
+  "last_attempt": "2026-12-25T07:31:39+00:00",
+  "last_usable": "2026-12-25T07:31:39+00:00",
   "polls": [
    "2026-12-17T08:58:44+00:00",
    "2026-12-17T10:22:08+00:00",
@@ -23055,87 +23055,88 @@
    "2026-12-25T05:31:30+00:00",
    "2026-12-25T06:01:39+00:00",
    "2026-12-25T06:31:24+00:00",
-   "2026-12-25T07:01:50+00:00"
+   "2026-12-25T07:01:50+00:00",
+   "2026-12-25T07:31:39+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T07:01:50+00:00",
+    "last_usable": "2026-12-25T07:31:39+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-25T07:01:50+00:00",
+    "last_usable": "2026-12-25T07:31:39+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T07:01:50+00:00",
+    "last_usable": "2026-12-25T07:31:39+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T07:01:50+00:00",
+    "last_usable": "2026-12-25T07:31:39+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T07:01:50+00:00",
+    "last_usable": "2026-12-25T07:31:39+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-25T07:01:50+00:00",
+    "last_usable": "2026-12-25T07:31:39+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T07:01:50+00:00",
+    "last_usable": "2026-12-25T07:31:39+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T07:01:50+00:00",
+    "last_usable": "2026-12-25T07:31:39+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T07:01:50+00:00",
+    "last_usable": "2026-12-25T07:31:39+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T07:01:50+00:00",
+    "last_usable": "2026-12-25T07:31:39+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T07:01:50+00:00",
+    "last_usable": "2026-12-25T07:31:39+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-25T07:01:50+00:00",
+    "last_usable": "2026-12-25T07:31:39+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T07:01:50+00:00",
+    "last_usable": "2026-12-25T07:31:39+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T07:01:50+00:00",
+    "last_usable": "2026-12-25T07:31:39+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T07:01:50+00:00",
+    "last_usable": "2026-12-25T07:31:39+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 278,
-    "last_usable": "2026-12-25T07:01:50+00:00",
+    "last_usable": "2026-12-25T07:31:39+00:00",
     "outcome": "complete"
    }
   },
