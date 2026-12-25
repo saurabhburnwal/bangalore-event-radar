@@ -67,6 +67,18 @@ def test_volunteering_requires_compensation_for_role(score, details):
     assert score(ev(title="Event volunteers", mode="online", description=details, tech_source=True)).tier == IGNORE
 
 
+@pytest.mark.parametrize("open_to, dropped", [
+    (("School Students",), True), (("Experienced Professionals",), True), (("School Students", "Undergraduate"), True),
+    (("All",), False), ((), False), (("Postgraduate", "School Students"), False), (("Engineering Students", "Undergraduate"), False),
+])
+def test_events_closed_to_a_postgraduate_student_are_dropped(score, open_to, dropped):
+    v = score(ev(source="unstop", title="Tiny Online Hack", mode="online", kind="hackathon",
+                 prize_inr=8800000, prize_data=True, tech_source=True, open_to=open_to))
+    assert (v.tier == IGNORE) == dropped
+    if dropped:
+        assert v.reasons == ["only open to " + ", ".join(open_to)]
+
+
 def test_okta_developer_connect_goes_to_digest(score):
     v = score(ev(title="Okta Developer Connect Bengaluru", city="Bengaluru", org="Okta for Developers"))
     assert v.tier == DIGEST

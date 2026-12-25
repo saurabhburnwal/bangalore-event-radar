@@ -90,6 +90,8 @@ def parse(data: dict, usd_inr: float = 88) -> tuple[list[Event], int]:
             reg_deadline=parse_dt(regn.get("end_regn_dt")),
             team_min=parse_int(regn.get("min_team_size")),
             team_max=parse_int(regn.get("max_team_size")),
+            open_to=tuple(f["name"] for f in o.get("filters") or []
+                          if isinstance(f, dict) and f.get("type") == "eligible" and f.get("name")),
             extra={"registered": o.get("registerCount"), "updated": o.get("updated_at")},
         ))
     return out, int(d.get("last_page") or 1)

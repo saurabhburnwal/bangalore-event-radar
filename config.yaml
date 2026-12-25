@@ -235,6 +235,7 @@ scoring:
     - webinar
 
   # Descriptions with any of these are ignored: events closed to outsiders.
+  # Unstop also states who may enter; events closed to postgraduates are ignored in radar/score.py.
   restricted_keywords:
     - (exclusively|only) (open )?(to|for) [\w\s.,&()-]{0,60}(university|college|institute|campus)\)? students
     - (exclusively|only) (open )?(to|for) (the )?(students|employees|members) of

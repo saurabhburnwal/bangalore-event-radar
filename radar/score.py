@@ -13,6 +13,8 @@ HIGH, DIGEST, IGNORE = "HIGH", "DIGEST", "IGNORE"
 CAT_OFFICE = "Office visits"
 CAT_HACK = "Hackathons"
 CAT_VOLUNTEER = "Paid volunteering"
+# Unstop's audience names that include a postgraduate computing student or a recent graduate.
+_MAY_ENTER = {"All", "Postgraduate", "Engineering Students", "Fresher"}
 CAT_NET = "Big-tech & networking"
 CAT_OTHER = "Other events"
 CAT_ONLINE = "Online events"
@@ -201,6 +203,9 @@ class Scorer:
         s = self.s
         title = ev.title
         blob = " ".join([ev.title, ev.description, ev.perks])
+
+        if ev.open_to and not _MAY_ENTER.intersection(ev.open_to):
+            return Verdict(IGNORE, ["only open to " + ", ".join(ev.open_to)])
 
         m = self.restricted.search(ev.description) if self.restricted and ev.description else None
         mine_only = False

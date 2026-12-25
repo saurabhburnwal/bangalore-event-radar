@@ -49,6 +49,15 @@ def test_unstop_prizes_and_ppi():
     assert (inc.team_min, inc.team_max) == (4, 5) and (bs.team_min, bs.team_max) == (1, 1)
 
 
+def test_unstop_says_who_may_enter():
+    listing = data("unstop.json")
+    rows = listing["data"]["data"]
+    rows[0]["filters"] = [{"type": "eligible", "name": "School Students"}, {"type": "category", "name": "Coding"}, None]
+    rows[1]["filters"] = None
+    evs, _ = unstop.parse(listing)
+    assert evs[0].open_to == ("School Students",) and evs[1].open_to == ()
+
+
 def test_unstop_round_lists():
     # CODERED'26 (hybrid, Yelahanka): idea submission → online evaluation → on-campus sprint.
     d = unstop.parse_detail(data("unstop_competition_codered.json"))

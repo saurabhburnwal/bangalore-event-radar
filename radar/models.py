@@ -35,6 +35,7 @@ class Event:
     reg_deadline: datetime | None = None
     team_min: int | None = None   # allowed team size, when the source states it
     team_max: int | None = None
+    open_to: tuple[str, ...] = ()  # who may enter, in the source's words; empty when it does not say
     screening: bool | None = None # an online round comes first (None: the source lists no rounds)
     rounds: str = ""              # short round summary, e.g. "Idea Submission (online) → Grand Finale (offline)"
     extra: dict = field(default_factory=dict)
