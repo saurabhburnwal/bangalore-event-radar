@@ -167,6 +167,17 @@
     "team_min": 2,
     "v": 2
    },
+   "incursion-of-coders-hackathon-hour": {
+    "city": "Ujjain",
+    "desc": "One Arena. Eight relentless hours. Zero slide decks. **CODE_D_CODE Coding Club** (SOET Department, Vikram University, Ujjain) presents \"**INCURSION OF CODERS**\" — an 8-hour offline build hackathon. One arena. Eight relentless hours. Zero slide decks. Bring your sharpest stack, rally your squad, and build a working prototype that outlives the countdown. 📍** Event Details:** • Date: 4 January 2027 (8:00 AM – 4:00 PM) • Venue: SOET Auditorium & Labs, Vikram University, Ujjain • Mode: Offline (On-campus) • Team Size: Solo (1), Duo (2), or Trio (3) • Eligibility: Open to students from all colleges & universities • Refreshments: Lunch and snacks provided for all verified participants **🏆 Prizes & Rewards:** • Cash Prize Pool: ₹5,000 for the Top 3 Teams • AWS Credits: $25 for each winning team • Participation certificates for all verified attendees **⚖️ Judging Criteria:** • Working Prototype: 30% • Innovation: 25% • Technical Depth: 20% • Impact & Feasibility: 15% • Presentation: 10%",
+    "expires": 1798252274,
+    "location": "School Of Engineering And Technology, Samrat Vikramaditya Vishwavidyalaya Ujjain, Dewas Rd, opp. Petrol Pump University Campus, Vikram University, Ujjain, Madhya Pradesh, India",
+    "prize_inr": 442200,
+    "rounds": "It is an 8-hour offline build hackathon on 4 January 2027, starting at 08:00 AM (with final submission at 04:00 PM) at SOET Auditorium & Labs, Vikram University, Ujjain.",
+    "team_max": 3,
+    "team_min": 1,
+    "v": 2
+   },
    "innerve-11": {
     "city": "Pune",
     "desc": "Nerve to Innovate **Innerve 11** stands as **India’s Largest Student-Driven Hackathon**, proudly organized by the AIT Open Source Software Club at the prestigious **Army Institute of Technology (AIT), Pune**. This flagship innovation festival is dedicated to fueling creativity, empowering problem-solving, and fostering collaboration among the brightest student innovators across the country — all with **zero registration fees** to ensure open participation. > **Event Stages** **24-Hour Grand Finale Hackathon** January 29–30, 2027 Participants will pitch their ideas, refine them with mentor support, and battle it out in the intense 24-hour finale to build impactful, real-world solutions. > **Prize Pool** Innerve 11 boasts an extraordinary **₹12,00,000+ prize pool**, offering: - Cash prizes for the top-performing teams - Premium merchandise and exclusive Innerve goodies - Special sponsor-provided benefits, credits, and services - Additional cash rewards for solving **Custom Sponsor Problem Statements**, worth up to **₹15,000 each** > **Themes & Challenges** This edition features **nine exciting themes**, including two newly introduced domains, empowering participants to innovate acros",
@@ -196,17 +207,6 @@
     "location": "Kolkata, West Bengal, India",
     "prize_inr": 0,
     "rounds": "The final venue details will be announced soon.",
-    "team_max": 4,
-    "team_min": 1,
-    "v": 2
-   },
-   "off-the-way": {
-    "city": "Mumbai",
-    "desc": "A two hackathon + Workshop event for youth aged 13-20 A two day workshop + Hackathon event for youth aged 13-20.The event is for beginners and newcomers to tech and loves to make stuff. Event is divided into two parts workshop and hackathon. Workshop will be conducted on the first day and the hackathon on the second.",
-    "expires": 1798239694,
-    "location": "Mumbai, Maharashtra, India",
-    "prize_inr": 0,
-    "rounds": "",
     "team_max": 4,
     "team_min": 1,
     "v": 2
@@ -352,7 +352,7 @@
     "v": 1
    },
    "evt-Ec7MhFtc7nxjFZd": {
-    "expires": 1798229425,
+    "expires": 1798332009,
     "ppi": false,
     "prize_inr": 0,
     "text": "25 builders.\nOne house.\nThe last night of 2026.\nSay goodbye to 2026 with people who build things.\nWhen people who make apps finish a piece of work, they save it.\nThat save is called a \"commit\".\nSo \"Last Commit\" means the last thing you made this year, and we're throwing a party for it.\nSpend New Year's Eve at Hackyard House in Bengaluru, a house where young founders live and build their startups together.\nBring yourself and the story of what you made this year.\nWhat happens that night\nCome as your favourite error: a 404 T-shirt, a \"works on my machine\" sign, whatever broke you this year\nThe Commit Wall: write what you made in 2026 and add it to the git log of Bengaluru\nFree drinks, snacks and hot Maggi at midnight",
@@ -12305,7 +12305,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T14:01:53.306859+00:00",
+   "missing_checked": "2026-12-25T20:31:21.490578+00:00",
    "org": "Indian Institute of Technology (IIT), Madras",
    "perks": "",
    "ppi": false,
@@ -12346,7 +12346,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T14:01:53.306859+00:00",
+   "missing_checked": "2026-12-25T20:31:21.490578+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T20:00:00+05:30",
    "source": "unstop",
@@ -12681,7 +12681,7 @@
     "mode": "hybrid",
     "venue": "Shiv Nadar University, Chennai"
    },
-   "missing_checked": "2026-12-25T14:01:53.306859+00:00",
+   "missing_checked": "2026-12-25T20:31:21.490578+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T23:59:00+05:30",
    "source": "unstop",
@@ -21974,8 +21974,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T20:02:02+00:00",
-  "last_usable": "2026-12-25T20:02:02+00:00",
+  "last_attempt": "2026-12-25T20:31:21+00:00",
+  "last_usable": "2026-12-25T20:31:21+00:00",
   "polls": [
    "2026-12-17T20:31:29+00:00",
    "2026-12-17T21:01:39+00:00",
@@ -22387,87 +22387,88 @@
    "2026-12-25T18:42:23+00:00",
    "2026-12-25T19:01:40+00:00",
    "2026-12-25T19:31:42+00:00",
-   "2026-12-25T20:02:02+00:00"
+   "2026-12-25T20:02:02+00:00",
+   "2026-12-25T20:31:21+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T20:02:02+00:00",
+    "last_usable": "2026-12-25T20:31:21+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-25T19:31:42+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-25T20:31:21+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T20:02:02+00:00",
+    "last_usable": "2026-12-25T20:31:21+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T20:02:02+00:00",
+    "last_usable": "2026-12-25T20:31:21+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T20:02:02+00:00",
+    "last_usable": "2026-12-25T20:31:21+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-25T20:02:02+00:00",
+    "last_usable": "2026-12-25T20:31:21+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T20:02:02+00:00",
+    "last_usable": "2026-12-25T20:31:21+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T20:02:02+00:00",
+    "last_usable": "2026-12-25T20:31:21+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T20:02:02+00:00",
+    "last_usable": "2026-12-25T20:31:21+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T20:02:02+00:00",
+    "last_usable": "2026-12-25T20:31:21+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T20:02:02+00:00",
+    "last_usable": "2026-12-25T20:31:21+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-25T20:02:02+00:00",
+    "last_usable": "2026-12-25T20:31:21+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T20:02:02+00:00",
+    "last_usable": "2026-12-25T20:31:21+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T20:02:02+00:00",
+    "last_usable": "2026-12-25T20:31:21+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T20:02:02+00:00",
+    "last_usable": "2026-12-25T20:31:21+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 271,
-    "last_usable": "2026-12-25T20:02:02+00:00",
+    "last_usable": "2026-12-25T20:31:21+00:00",
     "outcome": "complete"
    }
   },
@@ -31273,8 +31274,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
