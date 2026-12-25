@@ -16,7 +16,7 @@
    "convergence2027": {
     "city": "Kalyani",
     "desc": "More than a hackathon. Titan-level mission. # **Welcome to Convergence 1.0** More than a hackathon. A Titan-level mission. Convergence 1.0 is the flagship 36-hour in-person hackathon organized by the **Coding Club JISCE** at **JIS College of Engineering, Kalyani**. Inspired by the bold, high-energy world of the Teen Titans, Convergence 1.0 brings together builders, designers, hackers, and creators under one roof to collaborate, ideate, and ship production-ready solutions. Assemble your squad, push your limits through the night, and turn wild ideas into real products. 36 hours on the clock. Mentors in your corner. The Tower awaits your arrival. --- ## Mission Intel * Event Dates: February 5th – 6th, 2027 * Duration: 36 Hours of Non-Stop Hacking * Mode: In-Person * Venue: JIS College of Engineering, Kalyani, West Bengal * Cost: Free for all accepted participants (meals, workspace, midnight fuel, and swag included) --- ## What Awaits You * The Arena: 36 continuous hours of building alongside the sharpest minds from campuses across the region. * Veteran Mentorship: Round-the-clock guidance from seasoned engineers, founders, and industry leaders to unblock, review, and elevate your buil",
-    "expires": 1798176673,
+    "expires": 1798198277,
     "location": "JIS College of Engineering, Barrackpore - Kalyani Expressway, Block A5, Block A, Kalyani, West Bengal, India",
     "prize_inr": 0,
     "rounds": "Veteran Mentorship: Round-the-clock guidance from seasoned engineers, founders, and industry leaders to unblock, review, and elevate your build.",
@@ -576,7 +576,7 @@
     "v": 1
    },
    "evt-iyMibWHknFmupqw": {
-    "expires": 1798176082,
+    "expires": 1798273284,
     "ppi": false,
     "prize_inr": 0,
     "text": "Join us for a day of engaging deeply with the current trends and the future of AI.\nWe will have talks, Q&As, presentations, and network sessions for the whole day.\nDate: Jan 16th, 2027, 10 am onwards.\nVenue: Secure AI Hub, Bengaluru (Location shared upon approval).\nTentative day schedule\n10:00-11:00 - Registration + tea/coffee + networking\n11:00-12:00 - Talks session 1 (including Q&As)\n12:00-13:00 - Lunch + networking\n13:00-14:00 - Talks session 2 (including Q&As)\n14:00-15:00 - Open discussion + networking\nAdmission is free of cost.\nSpots are limited and subject to approval.\nWe will prioritize researchers who are giving a talk or presenting their work.",
@@ -957,6 +957,12 @@
     "u": "2026-12-02T21:08:47+05:30",
     "version": 1
    },
+   "1794889": {
+    "rounds": "PPT SUBMISSION (online) → SHORTLISTED PARTCIPANT PLAY 24 HOUR HAKCATHON OFFLINE… (in person)",
+    "screen": true,
+    "u": "2026-12-25T10:56:29+05:30",
+    "version": 1
+   },
    "1799091": {
     "rounds": "Idea Submission Round (online) → Online Elimination Round (online) → Offline Final Round (in person)",
     "screen": true,
@@ -991,12 +997,6 @@
     "rounds": "Code Contest (online) → Coding Round (in person)",
     "screen": true,
     "u": "2026-11-12T01:21:28+05:30",
-    "version": 1
-   },
-   "1806122": {
-    "rounds": "Project Submission (online)",
-    "screen": true,
-    "u": "2026-12-24T19:24:36+05:30",
     "version": 1
    },
    "1807596": {
@@ -2440,7 +2440,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T23:31:22.822148+00:00",
+   "missing_checked": "2026-12-25T05:31:30.753578+00:00",
    "org": "Teens in AI",
    "perks": "",
    "ppi": false,
@@ -13046,7 +13046,7 @@
   "unstop:1794889": {
    "alerted": false,
    "category": "Online events",
-   "end": "2027-01-16T13:42:00+05:30",
+   "end": "2027-02-11T13:42:00+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -13059,9 +13059,9 @@
     "unstop:1794889"
    ],
    "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
+    "city": "New Delhi",
+    "mode": "offline",
+    "venue": "OFFLINE LOCATION TBA UPDATE SOON"
    },
    "org": "THE CODE VIBES",
    "perks": "The winners will get prize money worth INR 5000/ And Exclusive Unstop Goodies / The winners will get prize money worth INR 3000/ and exclusive unstop goodies / The winners will get prize money worth INR 2000/  GOODIES BY UNSTOP / goodies provided by unstop swag kit ( t shirt - pen - diary ) / EVERY PARTICIPANT RECEIEVED CERTIFICATE / 1 Month of premium AI access with exclusive tools and features f",
@@ -13074,14 +13074,14 @@
     "swag"
    ],
    "reg_deadline": "2027-01-10T00:01:00+05:30",
-   "rounds": "Hackathon Format The hackathon will be conducted online in the following stages: Round 1: Registration & Idea Submission Participants must register and submit their project idea, problem statement, proposed solution, and technology stack. Round 2: Development & Prototype Building Shortlisted or registered teams will work on developing their solutions and building a functional prototype. Round 3: Final Project Submission Teams must submit their project source code, GitHub repository, project pres",
+   "rounds": "PPT SUBMISSION (online) → SHORTLISTED PARTCIPANT PLAY 24 HOUR HAKCATHON OFFLINE… (in person)",
    "score": 15.8,
    "sold_out": false,
    "source": "unstop",
    "start": null,
    "summary": "About the Hackathon The Code Vibes proudly presents THE CODE VIBES HACKATHON 1.0, an online national-level hackathon designed to bring together students, developers, innovators, and problem-solvers from across India. The hackathon provides a platform to transform creative ideas…",
-   "team_max": 3,
-   "team_min": 1,
+   "team_max": 4,
+   "team_min": 2,
    "tier": "DIGEST",
    "title": "The Code Vibes Hackathon 2.0",
    "topics": [
@@ -14295,7 +14295,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T22:31:27.954359+00:00",
+   "missing_checked": "2026-12-25T05:31:30.753578+00:00",
    "org": "AccioJob",
    "perks": "Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month. / Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month",
    "ppi": true,
@@ -14765,7 +14765,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T23:01:45.377738+00:00",
+   "missing_checked": "2026-12-25T05:31:30.753578+00:00",
    "org": "Bharat Academix",
    "perks": "",
    "ppi": true,
@@ -15754,7 +15754,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T23:01:45.377738+00:00",
+   "missing_checked": "2026-12-25T05:31:30.753578+00:00",
    "org": "Ghanextech",
    "perks": "",
    "ppi": false,
@@ -18327,7 +18327,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-24T23:01:45.377738+00:00",
+   "missing_checked": "2026-12-25T05:31:30.753578+00:00",
    "org": "Baloon",
    "perks": "Internship Opportunity.",
    "ppi": false,
@@ -22579,8 +22579,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-25T05:02:03+00:00",
-  "last_usable": "2026-12-25T05:02:03+00:00",
+  "last_attempt": "2026-12-25T05:31:30+00:00",
+  "last_usable": "2026-12-25T05:31:30+00:00",
   "polls": [
    "2026-12-17T08:58:44+00:00",
    "2026-12-17T10:22:08+00:00",
@@ -23007,87 +23007,88 @@
    "2026-12-25T03:31:28+00:00",
    "2026-12-25T04:01:42+00:00",
    "2026-12-25T04:31:30+00:00",
-   "2026-12-25T05:02:03+00:00"
+   "2026-12-25T05:02:03+00:00",
+   "2026-12-25T05:31:30+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-25T05:02:03+00:00",
+    "last_usable": "2026-12-25T05:31:30+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-25T04:31:30+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-25T05:31:30+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-25T05:02:03+00:00",
+    "last_usable": "2026-12-25T05:31:30+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-25T05:02:03+00:00",
+    "last_usable": "2026-12-25T05:31:30+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-25T05:02:03+00:00",
+    "last_usable": "2026-12-25T05:31:30+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 2,
-    "last_usable": "2026-12-25T05:02:03+00:00",
+    "last_usable": "2026-12-25T05:31:30+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-25T05:02:03+00:00",
+    "last_usable": "2026-12-25T05:31:30+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-25T05:02:03+00:00",
+    "last_usable": "2026-12-25T05:31:30+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-25T05:02:03+00:00",
+    "last_usable": "2026-12-25T05:31:30+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-25T05:02:03+00:00",
+    "last_usable": "2026-12-25T05:31:30+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-25T05:02:03+00:00",
+    "last_usable": "2026-12-25T05:31:30+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-25T05:02:03+00:00",
+    "last_usable": "2026-12-25T05:31:30+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-25T05:02:03+00:00",
+    "last_usable": "2026-12-25T05:31:30+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-25T05:02:03+00:00",
+    "last_usable": "2026-12-25T05:31:30+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-25T05:02:03+00:00",
+    "last_usable": "2026-12-25T05:31:30+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 281,
-    "last_usable": "2026-12-25T05:02:03+00:00",
+    "events": 280,
+    "last_usable": "2026-12-25T05:31:30+00:00",
     "outcome": "complete"
    }
   },
@@ -31088,8 +31089,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
