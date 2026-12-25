@@ -22483,7 +22483,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (20 spots left)"
+    "filling fast (19 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -26524,53 +26524,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-01-31T00:00:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-11-11",
-   "food_drink": "",
-   "host": "Bidaya",
-   "id": "unstop:1759619",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Bidaya",
-   "perks": "$100,000 Total Prize Pool, Every participant will receive funding toward purchasing a domain for their project, with the total value of domain funding distributed across eligible participants. Participants can use their allocation to register a domain and take their project online. / Special Certificate + Bidaya Trebuchet Placement Priority.",
-   "ppi": false,
-   "prize_inr": 8800000,
-   "reasons": [
-    "₹88,00,000 prize pool",
-    "solo only"
-   ],
-   "reg_deadline": "2027-01-31T00:00:00+05:30",
-   "rounds": "JSONPlaceholder) Log 3 hours using hackatime Note: Your submission needs to be meaningful (eg. How Projects Are Judged: Projects will be reviewed based on: Creativity Technical execution How well the project connects to the Arctic theme Every submission will be reviewed by the judging team. Submission: Before the deadline, participants must submit: A live link to their website Their public GitHub repository An optional 60-second video explaining their project The submission deadline is strict, s",
-   "score": 135,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Welcome to The Arcticathon by Bidaya! A solo online hackathon where you’ll take an idea from a blank screen to a working, deployed website all on your own. About The Arcticathon: The Arcticathon is a student-focused online hackathon by Bidaya , built around the theme of the…",
-   "team_max": 1,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "The Arcticathon",
-   "topics": [
-    "AI & Agents",
-    "Data & Analytics",
-    "Web & Mobile",
-    "Design & Product"
-   ],
-   "url": "https://unstop.com/hackathons/the-arcticathon-bidaya-1759619",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2027-02-27T22:00:00+05:30",
    "fee": "",
    "filling": false,
@@ -27608,15 +27561,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-25T12:31:53+00:00",
+ "last_usable": "2026-12-25T13:01:41+00:00",
  "stats": {
-  "active_events": 279,
-  "avg_prize_inr": 404132,
-  "hackathons": 206,
+  "active_events": 278,
+  "avg_prize_inr": 324926,
+  "hackathons": 205,
   "office_visits": 4,
-  "organizers": 193,
-  "total_events": 629,
-  "total_prize_inr": 43242224
+  "organizers": 192,
+  "total_events": 628,
+  "total_prize_inr": 34442224
  },
  "usd_inr": 88,
  "version": 1
