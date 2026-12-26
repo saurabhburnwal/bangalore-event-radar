@@ -14352,50 +14352,6 @@
   {
    "archived": true,
    "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2026-12-19T10:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-17",
-   "food_drink": "drinks",
-   "host": "Dhruva P Gowda",
-   "id": "luma:evt-DAR9UhVvv2O5vMJ",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Dhruva P Gowda, Aditya, Prem Tawar",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T07:30:00+00:00",
-   "summary": "Bhishmaraj and I ran an AI safety meetup at the EA Summit recently and some really interesting discussions came out of it. We're running a version of that meetup again this Saturday. We'll split into smaller groups based on what people are interested in discussing, with a few…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "AI Alignment Meetup Bangalore",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/k20yj8z4",
-   "venue": "Matteo Coffea",
-   "where": "Matteo Coffea, Bengaluru"
-  },
-  {
-   "archived": true,
-   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-19T15:00:00+00:00",
@@ -14436,6 +14392,50 @@
    "url": "https://luma.com/5a5y0igr",
    "venue": "CONCEPT01",
    "where": "CONCEPT01, Bengaluru"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-19T10:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "drinks",
+   "host": "Dhruva P Gowda",
+   "id": "luma:evt-DAR9UhVvv2O5vMJ",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Dhruva P Gowda, Aditya, Prem Tawar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T07:30:00+00:00",
+   "summary": "Bhishmaraj and I ran an AI safety meetup at the EA Summit recently and some really interesting discussions came out of it. We're running a version of that meetup again this Saturday. We'll split into smaller groups based on what people are interested in discussing, with a few…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI Alignment Meetup Bangalore",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/k20yj8z4",
+   "venue": "Matteo Coffea",
+   "where": "Matteo Coffea, Bengaluru"
   },
   {
    "archived": true,
@@ -28308,7 +28308,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T15:01:35+00:00",
+ "last_usable": "2026-12-26T15:31:40+00:00",
  "stats": {
   "active_events": 285,
   "avg_prize_inr": 313934,
