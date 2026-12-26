@@ -14792,13 +14792,13 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-19T16:00:00+00:00",
    "fee": "₹500",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-13",
    "food_drink": "",
    "host": "Breakathon",
@@ -19844,7 +19844,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (3 spots left)"
+    "filling fast (1 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20942,50 +20942,6 @@
    "topics": [],
    "url": "https://unstop.com/hackathons/craft-n-code-west-bengal-international-institute-of-information-technology-iiit-bhubaneswar-1745935",
    "venue": "Jadavpur University",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2027-01-05T18:30:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-19",
-   "food_drink": "",
-   "host": "Delhi Technological University (DTU), New Delhi",
-   "id": "unstop:1870928",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Delhi Technological University (DTU), New Delhi",
-   "perks": "Top team(s) win tickets for IGDC",
-   "ppi": false,
-   "prize_inr": 5000,
-   "reasons": [
-    "hackathon, ₹5,000 prizes",
-    "team 1–5"
-   ],
-   "reg_deadline": "2026-12-31T00:35:29+05:30",
-   "rounds": "Judging Criteria: Originality Theme Implementation Visuals & Asset Harmony Gameplay & Fun Factor Polish & Completeness Submission Process: Requires documentation including credits, assets, and the compiled game; upload a Git repository link including all necessary game files.",
-   "score": 10.2,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Presented by JoyStix (DTU's Video Game Development Society) - a week-long online game development challenge open to students and indie developers across India. Participants work solo or in teams to conceptualize, design, and build a complete game based on the announced jam…",
-   "team_max": 5,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "JoyStix DTU Winter 2026 Game Jam",
-   "topics": [
-    "Design & Product"
-   ],
-   "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
-   "venue": "",
    "where": "Online"
   },
   {
@@ -22812,6 +22768,50 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-01-05T23:35:29+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Delhi Technological University (DTU), New Delhi",
+   "id": "unstop:1870928",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Delhi Technological University (DTU), New Delhi",
+   "perks": "Top team(s) win tickets for IGDC",
+   "ppi": false,
+   "prize_inr": 5000,
+   "reasons": [
+    "hackathon, ₹5,000 prizes",
+    "team 1–5"
+   ],
+   "reg_deadline": "2027-01-05T23:35:29+05:30",
+   "rounds": "Judging Criteria: Originality Theme Implementation Visuals & Asset Harmony Gameplay & Fun Factor Polish & Completeness Submission Process: Requires documentation including credits, assets, and the compiled game; upload a Git repository link including all necessary game files.",
+   "score": 10.2,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Presented by JoyStix (DTU's Video Game Development Society) - a week-long online game development challenge open to students and indie developers across India. Participants work solo or in teams to conceptualize, design, and build a complete game based on the announced jam…",
+   "team_max": 5,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "JoyStix DTU Winter 2026 Game Jam",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/joystix-winter-game-jam-dtu-new-delhi-1870928",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-01-19T10:43:00+05:30",
    "fee": "",
    "filling": false,
@@ -23236,7 +23236,7 @@
     "meetup"
    ],
    "start": "2027-01-07T14:00:00+00:00",
-   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: Short talks from…",
+   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: * Short talks from…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -28308,7 +28308,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T15:31:40+00:00",
+ "last_usable": "2026-12-26T16:01:48+00:00",
  "stats": {
   "active_events": 285,
   "avg_prize_inr": 313934,

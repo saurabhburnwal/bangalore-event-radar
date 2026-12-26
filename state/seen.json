@@ -2,6 +2,17 @@
  "cache": {
   "devevents": {},
   "devfolio": {
+   "coderave-2": {
+    "city": "",
+    "desc": "CODE • COLLABORATE • INNOVATE - The SLIET Annual Hackathon. # CODERAVE 2.0 ## National-Level Hybrid Hackathon **Organized by Internwell SLIET Club** **Venue:** Sant Longowal Institute of Engineering and Technology (SLIET), Longowal, Punjab **Mode:** Hybrid — Online (All India) + Offline (SLIET Campus) ### About the Hackathon Coderave 2.0 is a national-level hybrid hackathon designed to bring together innovative minds, passionate developers, designers, and problem-solvers to transform ideas into impactful technology solutions. Organized by Internwell SLIET Club, this edition offers students an opportunity to demonstrate their creativity, technical expertise, teamwork, and problem-solving abilities through a competitive, time-bound development experience. The hackathon welcomes teams from colleges and universities across India through its online participation track, while SLIET students can participate in the offline campus track. Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. Whether you are interested in web development, app de",
+    "expires": 1798322498,
+    "location": "",
+    "prize_inr": 0,
+    "rounds": "Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. - A maximum of 20 teams(not confirm) will be shortlisted nationally for the online track. - Shortlisted teams will pitch their PPT to the judges through an online meeting platform or offline. - Shortlisted teams will present their PPT in person on campus on 13 February. - Teams will develop and ",
+    "team_max": 6,
+    "team_min": 3,
+    "v": 2
+   },
    "convergence2027": {
     "city": "Kalyani",
     "desc": "More than a hackathon. Titan-level mission. # **Welcome to Convergence 1.0** More than a hackathon. A Titan-level mission. Convergence 1.0 is the flagship 36-hour in-person hackathon organized by the **Coding Club JISCE** at **JIS College of Engineering, Kalyani**. Inspired by the bold, high-energy world of the Teen Titans, Convergence 1.0 brings together builders, designers, hackers, and creators under one roof to collaborate, ideate, and ship production-ready solutions. Assemble your squad, push your limits through the night, and turn wild ideas into real products. 36 hours on the clock. Mentors in your corner. The Tower awaits your arrival. --- ## Mission Intel * Event Dates: February 5th – 6th, 2027 * Duration: 36 Hours of Non-Stop Hacking * Mode: In-Person * Venue: JIS College of Engineering, Kalyani, West Bengal * Cost: Free for all accepted participants (meals, workspace, midnight fuel, and swag included) --- ## What Awaits You * The Arena: 36 continuous hours of building alongside the sharpest minds from campuses across the region. * Veteran Mentorship: Round-the-clock guidance from seasoned engineers, founders, and industry leaders to unblock, review, and elevate your buil",
@@ -21,17 +32,6 @@
     "prize_inr": 0,
     "rounds": "Rounds & Duration: Round 1: Pre-Screening Round (Online): Teams will be shortlisted based on their idea presentation. Round 2: Offline Hackathon Round: Shortlisted teams will participate in the on-site hackathon. During the offline round, teams will be assessed at regular checkpoints to ensure consistent progress. All rounds must be completed within the officially communicated timelines. Attendance: Physical attendance at the venue is mandatory for all qualifying participants. Required submissio",
     "team_max": 5,
-    "team_min": 2,
-    "v": 2
-   },
-   "educathon": {
-    "city": "Kolkata",
-    "desc": "Learn. Build. Innovate. **EDUC-A-THON ’27 | 3rd Edition** Where ideas meet innovation. Following two successful editions, EDUC-A-THON returns with its third edition, bringing together passionate developers, designers, innovators, and aspiring entrepreneurs from across the country for an immersive offline hackathon in Kolkata. EDUC-A-THON ’27 is a platform for curious minds to collaborate, explore emerging technologies, tackle real-world challenges, and transform ambitious ideas into impactful solutions. Whether you're an experienced developer, a first-time hacker, a designer, or someone passionate about solving problems, EDUC-A-THON welcomes you to learn, experiment, and build alongside a vibrant community of innovators. Participants will have the opportunity to work on innovative projects, receive guidance from experienced mentors, connect with industry professionals, showcase their solutions to an expert judging panel, and compete for exciting rewards. Come with an idea. Leave with an impact. **Learn. Build. Innovate.**",
-    "expires": 1798320688,
-    "location": "Offbeat CCU | TopCat CCU, Topsia Road, Panchanna Pally, Topsia, Kolkata, West Bengal, India",
-    "prize_inr": 0,
-    "rounds": "",
-    "team_max": 4,
     "team_min": 2,
     "v": 2
    },
@@ -109,6 +109,17 @@
     "prize_inr": 0,
     "rounds": "Event Details - Mode: Online Preliminary Round + Offline Final Round - Final Venue: Karpagam Academy of Higher Education (KAHE), Coimbatore, Tamil Nadu - Final Duration: 36 Hours - Team Size: 2–5 members - Registration Fee: Free - Application Deadline: 28 December 2026 - Final-Round Dates: To be announced - Website: https://hacksprint.tech/ How It Works Round 1: Online Idea Submission & Screening Submit a PowerPoint presentation (PPT) outlining your project idea before the application deadline. ",
     "team_max": 5,
+    "team_min": 2,
+    "v": 2
+   },
+   "hacktonix-27": {
+    "city": "Kolkata",
+    "desc": "**Hacktonix** is a 24-hour live hackathon organised by Team XplOriCa at **Phoenix**, the annual techno-management fest of Future Institute of Engineering and Management. From brainstorming and coding to intense testing and pitching, Hacktonix is where creativity meets execution, all in a race against time. With mentorship from industry experts, exciting goodies, and a highly collaborative environment, it’s more of an adventure than just a competition. So techies, are you ready to take on the challenge at Hacktonix?",
+    "expires": 1798322497,
+    "location": "Kolkata, West Bengal, India",
+    "prize_inr": 0,
+    "rounds": "",
+    "team_max": 4,
     "team_min": 2,
     "v": 2
    },
@@ -209,17 +220,6 @@
     "rounds": "",
     "team_max": 4,
     "team_min": 2,
-    "v": 2
-   },
-   "susegad-sprint-1": {
-    "city": "",
-    "desc": "India's Elite Hybrid Hackathon — Where Goan Tech Meets Innovation Susegad Sprint 2027 is a hybrid hackathon organized by Diecaste, bringing together developers, students, and builders for a virtual sprint leading into an in-person Goa finale. Focused on Smart Tourism, Nomad OS, and Eco-Innovation, participants collaborate to build impactful tech solutions.",
-    "expires": 1798320690,
-    "location": "",
-    "prize_inr": 88000,
-    "rounds": "India's Elite Hybrid Hackathon — Where Goan Tech Meets Innovation Susegad Sprint 2027 is a hybrid hackathon organized by Diecaste, bringing together developers, students, and builders for a virtual sprint leading into an in-person Goa finale. It brings together developers, students, and builders for an exciting virtual sprint leading into an in-person finale in Goa, focusing on Smart Tourism, Nomad OS, Eco-Innovation, and open innovation. The hackathon begins on Apr 22, 2027 (12:00 AM IST) and f",
-    "team_max": 4,
-    "team_min": 1,
     "v": 2
    },
    "techacks05": {
@@ -506,7 +506,7 @@
     "v": 1
    },
    "evt-gsTVdB8K30FPHFd": {
-    "expires": 1798299390,
+    "expires": 1798389397,
     "ppi": false,
     "prize_inr": 0,
     "text": "ಚಿಂತನ ಮಂಥನ\nThe Builders Roundtable\nFocused conversations on Product, Strategy and AI\nFor generations, people in Karnataka's villages gathered on the katte under the banyan tree.\nThey brought their problems, argued them out, and left with answers.\nNobody gave a talk.\nPeople just talked, as equals.\nThe Builders Roundtable brings that tradition to the people building India's next products.\nIt's India's first focused roundtable on Product, Strategy and AI: one table, 15 builders, and one hard problem each month.\nHow it works\nOne challenge per month.\nEach session works through a single \"gate\", a real decision point that product and business leaders face when building with AI.\nCoffee's on the table, and the conversation is the point.",
@@ -524,6 +524,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "The age of autonomous agents is here and Bangalore is already building it.\nJoin NVIDIA for a hands-on walkthrough of what autonomous agents can do today, from software agents that work while you sleep to physical AI systems that reason and act in the real world.\nAt this session you will build using the NVIDIA stack, try NVIDIA technology through  live demos, and see what’s possible.\nWhat you’ll see and build:\nLong agents in action: An agent that monitors your inbox, reasons, and delivers a daily briefing.\nRuns 24/7, no input needed.\nPhysical AI demos: Robots moving from demos to the real world, with long agents as the intelligence layer.\n| Lunch\n| Networking over high tea",
+    "v": 1
+   },
+   "evt-hR0fST80VNlJLfy": {
+    "expires": 1798398742,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "❄️ WINTER: OVERFLOW — THE LAST COMMIT ’26 💻\nOne last challenge before we step into 2027!\nWrap up 2026 with a final showdown of knowledge, logic and technical skills.\nWINTER: OVERFLOW is a year-end HackerRank quiz competition designed for developers, coding enthusiasts and tech learners who want to challenge themselves and finish the year on a high note.\n🏆 PRIZES & REWARDS\nThe top 3 performers will each receive:\nHackerRank Credits worth ₹15,000.\nParticipation certificates for registered participants.\n💻 EVENT FORMAT\nPlatform: HackerRank\nCompetition type: Quiz-based challenge\nParticipation: Individual (no teams)",
     "v": 1
    },
    "evt-i8lNtl7RHcQRAa9": {
@@ -969,7 +976,7 @@
    "1801235": {
     "rounds": "Round 1(Online) (online) → Round 2(Offline for MUJ participants and online for others) (online) → Round 3(Offline for MUJ participants and online for others) (in person)",
     "screen": true,
-    "u": "2026-12-24T05:58:42+05:30",
+    "u": "2026-12-26T21:12:12+05:30",
     "version": 1
    },
    "1802089": {
@@ -1605,7 +1612,7 @@
    "1891302": {
     "rounds": "Round 1 :- Online - Innovation Pitch (online) → Round 2 :- Offline - MVP Pitch (in person) → Round 3 :- Offline - Grand Finale: Prototype Demonstration (in person)",
     "screen": true,
-    "u": "2026-12-26T20:44:15+05:30",
+    "u": "2026-12-26T21:08:36+05:30",
     "version": 1
    },
    "1892403": {
@@ -5247,7 +5254,7 @@
     "mode": "offline",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T09:31:30.813058+00:00",
+   "missing_checked": "2026-12-26T16:01:48.031466+00:00",
    "org": "Qdrant, Qdrant, Geek Room Team",
    "perks": "",
    "ppi": false,
@@ -5715,7 +5722,7 @@
    "sold_out": false,
    "source": "luma",
    "start": "2027-01-07T14:00:00+00:00",
-   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: Short talks from…",
+   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: * Short talks from…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -5827,7 +5834,7 @@
     "mode": "offline",
     "venue": "Bangalore Palace"
    },
-   "missing_checked": "2026-12-26T09:31:30.813058+00:00",
+   "missing_checked": "2026-12-26T16:01:48.031466+00:00",
    "org": "GAVS, Gowtham Abhimanyu",
    "perks": "",
    "ppi": false,
@@ -6229,57 +6236,6 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/yf4feo29"
-  },
-  "luma:evt-UG7n9cA93hd0P3N": {
-   "alerted": true,
-   "category": "Other events",
-   "correction_baseline": {
-    "listing": "luma:evt-UG7n9cA93hd0P3N",
-    "venue": {
-     "listing": "luma:evt-UG7n9cA93hd0P3N",
-     "value": "ITI Layout"
-    }
-   },
-   "end": "2026-12-19T16:00:00+00:00",
-   "fee": "₹500",
-   "filling": true,
-   "filling_alerted": true,
-   "first_seen": "2026-12-13",
-   "food_drink": "",
-   "host": "Breakathon",
-   "kind": "",
-   "last_seen": "2026-12-19",
-   "listing_ids": [
-    "luma:evt-UG7n9cA93hd0P3N"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "ITI Layout"
-   },
-   "org": "Breakathon, Ragesh Nair, Abhishek Dutta",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": false,
-   "reasons": [
-    "filling fast (10 spots left)"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-19T11:30:00+00:00",
-   "summary": "Think your AI agent is ready for the real world? Let's find out. After kicking off Breakathon in San Francisco, we're bringing it to Bengaluru. BREAKATHON is an in-person AI agent testing challenge for people who build agents. Bring your agent, or build one at the event, we…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "HIGH",
-   "title": "Breakathon by BotGauge and Nitrostack: Bring your agent. Lets break it.",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/xgwkct7n"
   },
   "luma:evt-UlYaEI0cuZqZGrA": {
    "alerted": false,
@@ -9204,7 +9160,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (3 spots left)"
+    "filling fast (1 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -11123,7 +11079,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T09:31:30.813058+00:00",
+   "missing_checked": "2026-12-26T16:01:48.031466+00:00",
    "org": "Indian Institute of Technology (IIT), Madras",
    "perks": "",
    "ppi": false,
@@ -11164,7 +11120,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T09:31:30.813058+00:00",
+   "missing_checked": "2026-12-26T16:01:48.031466+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T20:00:00+05:30",
    "source": "unstop",
@@ -11499,7 +11455,7 @@
     "mode": "hybrid",
     "venue": "Shiv Nadar University, Chennai"
    },
-   "missing_checked": "2026-12-26T09:31:30.813058+00:00",
+   "missing_checked": "2026-12-26T16:01:48.031466+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T23:59:00+05:30",
    "source": "unstop",
@@ -18016,7 +17972,7 @@
   "unstop:1870928": {
    "alerted": false,
    "category": "Online events",
-   "end": "2027-01-05T18:30:00+05:30",
+   "end": "2027-01-05T23:35:29+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -18042,7 +17998,7 @@
     "hackathon, ₹5,000 prizes",
     "team 1–5"
    ],
-   "reg_deadline": "2026-12-31T00:35:29+05:30",
+   "reg_deadline": "2027-01-05T23:35:29+05:30",
    "rounds": "Judging Criteria: Originality Theme Implementation Visuals & Asset Harmony Gameplay & Fun Factor Polish & Completeness Submission Process: Requires documentation including credits, assets, and the compiled game; upload a Git repository link including all necessary game files.",
    "score": 10.2,
    "sold_out": false,
@@ -20315,8 +20271,6 @@
   "blinkpals ai hackathon|2027-01-15": "unstop:1886554",
   "boardgame sunday|2026-12-20": "meetup:317629561",
   "brand rebrand 2026|2026-12-31": "unstop:1878816",
-  "breakathon by botgauge bring your agent lets break it|2026-12-19": "luma:evt-UG7n9cA93hd0P3N",
-  "breakathon by botgauge nitrostack bring your agent lets break it|2026-12-19": "luma:evt-UG7n9cA93hd0P3N",
   "bruno product hackathon 2027|2027-01-09": "luma:evt-wJPTZ2GOkqb1eez",
   "bug2gold|2026-12-22": "unstop:1850229",
   "build agents omega|2026-12-11": "luma:evt-onVWx4DzQncQE0s",
@@ -20784,10 +20738,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-26T15:31:40+00:00",
-  "last_usable": "2026-12-26T15:31:40+00:00",
+  "last_attempt": "2026-12-26T16:01:48+00:00",
+  "last_usable": "2026-12-26T16:01:48+00:00",
   "polls": [
-   "2026-12-18T15:31:45+00:00",
    "2026-12-18T16:01:52+00:00",
    "2026-12-18T16:31:27+00:00",
    "2026-12-18T17:02:12+00:00",
@@ -21198,87 +21151,88 @@
    "2026-12-26T14:02:05+00:00",
    "2026-12-26T14:31:37+00:00",
    "2026-12-26T15:01:35+00:00",
-   "2026-12-26T15:31:40+00:00"
+   "2026-12-26T15:31:40+00:00",
+   "2026-12-26T16:01:48+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-26T15:31:40+00:00",
+    "last_usable": "2026-12-26T16:01:48+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-26T15:31:40+00:00",
+    "last_usable": "2026-12-26T16:01:48+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-26T15:31:40+00:00",
+    "last_usable": "2026-12-26T16:01:48+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-26T15:31:40+00:00",
+    "last_usable": "2026-12-26T16:01:48+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-26T15:31:40+00:00",
+    "last_usable": "2026-12-26T16:01:48+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-26T15:31:40+00:00",
+    "last_usable": "2026-12-26T16:01:48+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-26T15:31:40+00:00",
+    "last_usable": "2026-12-26T16:01:48+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-26T15:31:40+00:00",
+    "last_usable": "2026-12-26T16:01:48+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-26T15:31:40+00:00",
+    "last_usable": "2026-12-26T16:01:48+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-26T15:31:40+00:00",
+    "last_usable": "2026-12-26T16:01:48+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 60,
-    "last_usable": "2026-12-26T15:31:40+00:00",
+    "events": 61,
+    "last_usable": "2026-12-26T16:01:48+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-26T15:31:40+00:00",
+    "last_usable": "2026-12-26T16:01:48+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-26T15:31:40+00:00",
+    "last_usable": "2026-12-26T16:01:48+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-26T15:31:40+00:00",
+    "last_usable": "2026-12-26T16:01:48+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-26T15:31:40+00:00",
+    "last_usable": "2026-12-26T16:01:48+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 279,
-    "last_usable": "2026-12-26T15:31:40+00:00",
+    "last_usable": "2026-12-26T16:01:48+00:00",
     "outcome": "complete"
    }
   },
@@ -25037,6 +24991,45 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/claude-Bangalore"
+  },
+  "luma:evt-UG7n9cA93hd0P3N": {
+   "category": "Other events",
+   "end": "2026-12-19T16:00:00+00:00",
+   "fee": "₹500",
+   "first_seen": "2026-12-13",
+   "food_drink": "",
+   "host": "Breakathon",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "luma:evt-UG7n9cA93hd0P3N"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "ITI Layout"
+   },
+   "org": "Breakathon, Ragesh Nair, Abhishek Dutta",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (10 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "source": "luma",
+   "start": "2026-12-19T11:30:00+00:00",
+   "summary": "Think your AI agent is ready for the real world? Let's find out. After kicking off Breakathon in San Francisco, we're bringing it to Bengaluru. BREAKATHON is an in-person AI agent testing challenge for people who build agents. Bring your agent, or build one at the event, we…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Breakathon by BotGauge and Nitrostack: Bring your agent. Lets break it.",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/xgwkct7n"
   },
   "luma:evt-V5DoxRCtUT5R1cN": {
    "end": "2026-12-04T14:30:00+00:00",
