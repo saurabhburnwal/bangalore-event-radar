@@ -14923,49 +14923,6 @@
    "where": "Srirampuram, Bengaluru"
   },
   {
-   "archived": false,
-   "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2026-12-19T17:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-17",
-   "food_drink": "",
-   "host": "Ajinkya",
-   "id": "luma:evt-gFAaW5kAMXhtQo8",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Ajinkya",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T12:30:00+00:00",
-   "summary": "Spend an evening connecting with peers, startup founders, swapping ideas, and sharing what’s on your mind over a delicious spread, with plenty of time to catch up, spark conversations, and enjoy the night. Join us and come ready for good food and fresh perspectives. 😁🤪",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Founder’s Meetup",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/2a1s3ns5",
-   "venue": "Spatium Southpark",
-   "where": "Spatium Southpark, Bengaluru"
-  },
-  {
    "archived": true,
    "area": "HSR Layout",
    "category": "Big-tech & networking",
@@ -15138,6 +15095,49 @@
    "url": "https://luma.com/wkfpjbpy",
    "venue": "Founder Startup House Bangalore",
    "where": "Founder Startup House Bangalore, Bengaluru"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-19T17:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "Ajinkya",
+   "id": "luma:evt-gFAaW5kAMXhtQo8",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Ajinkya",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T12:30:00+00:00",
+   "summary": "Spend an evening connecting with peers, startup founders, swapping ideas, and sharing what’s on your mind over a delicious spread, with plenty of time to catch up, spark conversations, and enjoy the night. Join us and come ready for good food and fresh perspectives. 😁🤪",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Founder’s Meetup",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/2a1s3ns5",
+   "venue": "Spatium Southpark",
+   "where": "Spatium Southpark, Bengaluru"
   },
   {
    "archived": false,
@@ -19292,54 +19292,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-27T00:00:05+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-11-11",
-   "food_drink": "",
-   "host": "Droidecks",
-   "id": "unstop:1786652",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Droidecks",
-   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
-   "ppi": false,
-   "prize_inr": 200000,
-   "reasons": [
-    "internship/PPO offer",
-    "₹2,00,000 prize pool",
-    "team 2–4"
-   ],
-   "reg_deadline": "2026-12-27T00:00:05+05:30",
-   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
-   "score": 125.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "HIGH",
-   "title": "VYTRON'26 Hackathon",
-   "topics": [
-    "AI & Agents",
-    "Cloud & DevOps",
-    "Web3 & Blockchain",
-    "Cybersecurity"
-   ],
-   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2027-01-03T18:00:00+05:30",
    "fee": "",
    "filling": false,
@@ -19755,7 +19707,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (17 spots left)"
+    "filling fast (16 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20130,6 +20082,54 @@
     "Fintech"
    ],
    "url": "https://unstop.com/hackathons/hacknova-national-level-innovation-and-technology-hackathon-bharat-academix-1863062",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-28T00:00:05+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-11-11",
+   "food_drink": "",
+   "host": "Droidecks",
+   "id": "unstop:1786652",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Droidecks",
+   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
+   "ppi": false,
+   "prize_inr": 200000,
+   "reasons": [
+    "internship/PPO offer",
+    "₹2,00,000 prize pool",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-28T00:00:05+05:30",
+   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
+   "score": 125.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "HIGH",
+   "title": "VYTRON'26 Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
+    "Web3 & Blockchain",
+    "Cybersecurity"
+   ],
+   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
    "venue": "",
    "where": "Online"
   },
@@ -22784,7 +22784,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (10 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -23280,7 +23280,7 @@
     "meetup"
    ],
    "start": "2027-01-07T14:00:00+00:00",
-   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: * Short talks from…",
+   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: Short talks from…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -28352,7 +28352,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T17:01:50+00:00",
+ "last_usable": "2026-12-26T17:31:28+00:00",
  "stats": {
   "active_events": 286,
   "avg_prize_inr": 313934,

@@ -387,7 +387,7 @@
     "v": 1
    },
    "evt-NA8CtuznrVXqloG": {
-    "expires": 1798304562,
+    "expires": 1798401758,
     "ppi": false,
     "prize_inr": 0,
     "text": "Join the Collinear team and Bangalore’s AI community to connect with researchers, founders, engineers and security practitioners, including people from Google DeepMind, Salesforce, Hugging Face, Microsoft, Sarvam, SAP, Cisco and Adobe Research.\nWe’ll exchange ideas about evaluating agents beyond benchmarks, the environments they learn in, and making them reliable in the real world.\nSeats are limited - request to join.\nFeatured speaker\nNazneen Rajani is Co-founder and CEO of Collinear AI.\nHer work spans model evaluation, safety, alignment and post-training.\nBefore founding Collinear, she led post-training research at Hugging Face and Salesforce Research.\nDinner and networking",
@@ -5722,7 +5722,7 @@
    "sold_out": false,
    "source": "luma",
    "start": "2027-01-07T14:00:00+00:00",
-   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: * Short talks from…",
+   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: Short talks from…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -6900,7 +6900,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (10 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7006,50 +7006,6 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/gcawftnm"
-  },
-  "luma:evt-gFAaW5kAMXhtQo8": {
-   "alerted": false,
-   "category": "Big-tech & networking",
-   "end": "2026-12-19T17:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-17",
-   "food_drink": "",
-   "host": "Ajinkya",
-   "kind": "",
-   "last_seen": "2026-12-19",
-   "listing_ids": [
-    "luma:evt-gFAaW5kAMXhtQo8"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Spatium Southpark"
-   },
-   "org": "Ajinkya",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-19T12:30:00+00:00",
-   "summary": "Spend an evening connecting with peers, startup founders, swapping ideas, and sharing what’s on your mind over a delicious spread, with plenty of time to catch up, spark conversations, and enjoy the night. Join us and come ready for good food and fresh perspectives. 😁🤪",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Founder’s Meetup",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/2a1s3ns5"
   },
   "luma:evt-gsTVdB8K30FPHFd": {
    "alerted": true,
@@ -7728,7 +7684,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (17 spots left)"
+    "filling fast (16 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -11177,11 +11133,11 @@
    "correction_baseline": {
     "deadline": {
      "listing": "unstop:1786652",
-     "value": "2026-12-26T18:30:05+00:00"
+     "value": "2026-12-27T18:30:05+00:00"
     },
     "listing": "unstop:1786652"
    },
-   "end": "2026-12-27T00:00:05+05:30",
+   "end": "2026-12-28T00:00:05+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -11208,7 +11164,7 @@
     "₹2,00,000 prize pool",
     "team 2–4"
    ],
-   "reg_deadline": "2026-12-27T00:00:05+05:30",
+   "reg_deadline": "2026-12-28T00:00:05+05:30",
    "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
    "score": 125.0,
    "sold_out": false,
@@ -19048,7 +19004,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T11:31:26.487888+00:00",
+   "missing_checked": "2026-12-26T17:31:28.501063+00:00",
    "org": "Anil Neerukonda Institute of Technology and Sciences",
    "perks": "",
    "ppi": false,
@@ -20477,7 +20433,6 @@
   "forge 2027|2026-12-16": "hackerearth:forge-2027",
   "forgehacks december 2026|2026-12-20": "devpost:32319",
   "forge|2027-01-12": "unstop:1787722",
-  "founder s meetup|2026-12-19": "luma:evt-gFAaW5kAMXhtQo8",
   "founder talks by cedat|2027-01-12": "luma:evt-J11FJ64BnDipdnG",
   "founders day|2026-12-19": "luma:evt-uNz78DPtI4jBBe8",
   "founders day|2027-01-30": "luma:evt-uNz78DPtI4jBBe8",
@@ -20764,6 +20719,7 @@
   "vytron 26 hackathon|2026-12-25": "unstop:1786652",
   "vytron 26 hackathon|2026-12-26": "unstop:1786652",
   "vytron 26 hackathon|2026-12-27": "unstop:1786652",
+  "vytron 26 hackathon|2026-12-28": "unstop:1786652",
   "wefaro ai creator challenge 2027 win custom website brand identity|2027-01-10": "unstop:1870723",
   "winter code 6 0|2027-01-10": "fossunited:https://www.winter-of-code-6.tech/",
   "winter code social 2026|2027-02-01": "unstop:1841253",
@@ -20782,10 +20738,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-26T17:01:50+00:00",
-  "last_usable": "2026-12-26T17:01:50+00:00",
+  "last_attempt": "2026-12-26T17:31:28+00:00",
+  "last_usable": "2026-12-26T17:31:28+00:00",
   "polls": [
-   "2026-12-18T17:02:12+00:00",
    "2026-12-18T17:31:42+00:00",
    "2026-12-18T17:43:17+00:00",
    "2026-12-18T18:01:47+00:00",
@@ -21196,87 +21151,88 @@
    "2026-12-26T15:31:40+00:00",
    "2026-12-26T16:01:48+00:00",
    "2026-12-26T16:31:27+00:00",
-   "2026-12-26T17:01:50+00:00"
+   "2026-12-26T17:01:50+00:00",
+   "2026-12-26T17:31:28+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-26T17:01:50+00:00",
+    "last_usable": "2026-12-26T17:31:28+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-26T17:01:50+00:00",
+    "last_usable": "2026-12-26T17:31:28+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-26T17:01:50+00:00",
+    "last_usable": "2026-12-26T17:31:28+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-26T17:01:50+00:00",
+    "last_usable": "2026-12-26T17:31:28+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-26T17:01:50+00:00",
+    "last_usable": "2026-12-26T17:31:28+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-26T17:01:50+00:00",
+    "last_usable": "2026-12-26T17:31:28+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-26T17:01:50+00:00",
+    "last_usable": "2026-12-26T17:31:28+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-26T17:01:50+00:00",
+    "last_usable": "2026-12-26T17:31:28+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-26T17:01:50+00:00",
+    "last_usable": "2026-12-26T17:31:28+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-26T17:01:50+00:00",
+    "last_usable": "2026-12-26T17:31:28+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-26T17:01:50+00:00",
+    "last_usable": "2026-12-26T17:31:28+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-26T17:01:50+00:00",
+    "last_usable": "2026-12-26T17:31:28+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-26T17:01:50+00:00",
+    "last_usable": "2026-12-26T17:31:28+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-26T17:01:50+00:00",
+    "last_usable": "2026-12-26T17:31:28+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-26T17:01:50+00:00",
+    "last_usable": "2026-12-26T17:31:28+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 279,
-    "last_usable": "2026-12-26T17:01:50+00:00",
+    "last_usable": "2026-12-26T17:31:28+00:00",
     "outcome": "complete"
    }
   },
@@ -25651,6 +25607,45 @@
     "Design & Product"
    ],
    "url": "https://luma.com/wbf978ej"
+  },
+  "luma:evt-gFAaW5kAMXhtQo8": {
+   "category": "Big-tech & networking",
+   "end": "2026-12-19T17:30:00+00:00",
+   "fee": "",
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "Ajinkya",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "luma:evt-gFAaW5kAMXhtQo8"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Spatium Southpark"
+   },
+   "org": "Ajinkya",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "luma",
+   "start": "2026-12-19T12:30:00+00:00",
+   "summary": "Spend an evening connecting with peers, startup founders, swapping ideas, and sharing what’s on your mind over a delicious spread, with plenty of time to catch up, spark conversations, and enjoy the night. Join us and come ready for good food and fresh perspectives. 😁🤪",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Founder’s Meetup",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/2a1s3ns5"
   },
   "luma:evt-h09lGbsuy9cv9BQ": {
    "category": "Hackathons",
