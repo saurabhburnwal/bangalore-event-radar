@@ -71,7 +71,7 @@
    "flat-hack": {
     "city": "Noida",
     "desc": "Build. Launch. Earn. First to $100 wins. Most hackathons are a scam. You build for two days, pitch to judges, and go home with a certificate and zero rupees. Flat Hack is the opposite. 12 builders. 6 teams of 2. One flat in Noida. 36 hours, livestreamed. No judges. No pitch decks. No demo day theatre. The only metric is real revenue. The first team to make $100 in verified revenue wins a GPU worth Rs 80,000. If nobody reaches $100, the GPU stays with the organizers. That is the whole game. Who should apply: experienced builders only, this is not a beginner hackathon. You must attend in person in Noida for the full event. Existing products are welcome only if they have never made revenue, and only sales made during the event window count. Self payments, circular payments and refunded payments do not count. How it works: apply here, shortlisted teams attend a short online interview, and 6 teams are selected. Teams build and sell live during the event. Rest breaks are allowed, nobody has to stay awake the whole time. Applications are also open at flathack.space WhatsApp group for applicants and updates: https://chat.whatsapp.com/IQ1o1caoasrItIlFKatF1h",
-    "expires": 1798259472,
+    "expires": 1798281078,
     "location": "Noida, Uttar Pradesh, India",
     "prize_inr": 80000,
     "rounds": "How it works: apply here, shortlisted teams attend a short online interview, and 6 teams are selected.",
@@ -457,7 +457,7 @@
     "v": 1
    },
    "evt-YOrHu85vq5vPxUE": {
-    "expires": 1798258943,
+    "expires": 1798348943,
     "ppi": false,
     "prize_inr": 0,
     "text": "Ship it or sell it before midnight.\nShip Night is a casual all-night build-and-sell night at Hackyard House in Bengaluru, hosted by the founders living in the house.\nBring your laptop and your product, and spend the evening building with us.\nTwo tracks\nShip: get a feature live tonight.\nSell: close a paying user tonight.\nHow it runs\nEvery rupee earned during the night goes up on the Revenue Wall, live.\nAt midnight it's Demo or Die: 90 seconds each to show what you shipped or sold.\nNo prizes and no judges, just the Demo or Die feeling.\nFree drinks and snacks all night.\nWe'll share what you ship and sell with the Hackyard network.",
@@ -674,7 +674,7 @@
     "v": 1
    },
    "evt-t5oSc1kHb85nsAX": {
-    "expires": 1798259411,
+    "expires": 1798357367,
     "ppi": false,
     "prize_inr": 0,
     "text": "Join the call: https://meet.google.com/qdg-hffa-itr\nMaking videos, films, games, images, music, apps or robots with AI?\nJoin creators from Bangalore and around the world for a free, live online sync-up.\nThis is an online event.\nIt takes place live in our Discord community.\nJoin here: https://discord.gg/Ybj9HMe4Y\nand join our WhatsApp Group: https://chat.whatsapp.com/HFU61CRJyw8C267yxcf4Ga\nHosted by Ilai Bachrach, AI expert and former Deloitte consultant, with influential guests from the AI world.\nWhat happens (30 minutes): intros, show & tell from creators, the newest AI tools and workflows, ideas and work exchange (collaborations, who's hiring, who's for hire), and an open discussion on the future of AI: abundance, meaning and purpose.",
@@ -5065,7 +5065,7 @@
     "mode": "offline",
     "venue": "Srirampuram"
    },
-   "missing_checked": "2026-12-25T22:31:22.504333+00:00",
+   "missing_checked": "2026-12-26T04:31:24.718438+00:00",
    "org": "Airwallex, Shivam Desai, Rahul Kumar",
    "perks": "",
    "ppi": false,
@@ -5527,7 +5527,7 @@
     "mode": "offline",
     "venue": "Sector 6"
    },
-   "missing_checked": "2026-12-25T22:31:22.504333+00:00",
+   "missing_checked": "2026-12-26T04:31:24.718438+00:00",
    "org": "Bitcoincierge, Firefish, Bitshala Bitspace, Bitcoincierge",
    "perks": "",
    "ppi": false,
@@ -9457,47 +9457,6 @@
    ],
    "url": "https://www.meetup.com/unite-build-xplore-u-b-x/events/317352878/"
   },
-  "meetup:317478246": {
-   "alerted": false,
-   "category": "Big-tech & networking",
-   "end": null,
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-11-20",
-   "host": "Software Architects Bangalore",
-   "kind": "",
-   "last_seen": "2026-12-08",
-   "listing_ids": [
-    "meetup:317478246"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "DevOn Software, 2A, Embassy Tech Village Rd, Devarabisanahalli, Bengaluru, Karnataka 560103, India"
-   },
-   "missing_checked": "2026-12-18T22:31:36.721218+00:00",
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-19T10:00:00+05:30",
-   "summary": "Excited to announce upcoming meetup will be held in-person on 19th December 2026. As usual, it will be full day event at Emagine (Formerly Devon office) in Bangalore. Calling out speakers to nominate for the talks, as the slots (4) are limited, please fill up at the earliest…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Software Architects Meetup (in-person) on 19-December-2026",
-   "topics": [],
-   "url": "https://www.meetup.com/softwarearchitectsbangalore/events/317478246/"
-  },
   "meetup:317480843": {
    "alerted": false,
    "category": "Online events",
@@ -12922,23 +12881,6 @@
    ],
    "url": "https://unstop.com/hackathons/galuxium-nexus-v3-the-global-ai-autonomous-systems-venture-saas-championship-galuxium-1800395"
   },
-  "unstop:1800629": {
-   "alerted": false,
-   "end": "2026-12-19T10:00:00+05:30",
-   "filling_alerted": false,
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-25",
-   "listing_ids": [
-    "unstop:1800629"
-   ],
-   "missing_checked": "2026-12-19T00:02:12.663213+00:00",
-   "queued": true,
-   "reg_deadline": "2026-11-25T23:59:00+05:30",
-   "source": "unstop",
-   "start": null,
-   "title": "HackKumbh 2026 : Tech For Humanity",
-   "url": "https://unstop.com/hackathons/hackkumbh-2026-tech-for-humanity-yeshwantrao-chavan-college-of-engineering-ycce-nagpur-1800629"
-  },
   "unstop:1802090": {
    "alerted": false,
    "category": "Online events",
@@ -13584,7 +13526,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T22:31:22.504333+00:00",
+   "missing_checked": "2026-12-26T04:31:24.718438+00:00",
    "org": "BuildX",
    "perks": "Paid Internship opportunities | Incubation Opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -14305,60 +14247,6 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/ai-codestorm-2026-proton-solutions-1826401"
-  },
-  "unstop:1826567": {
-   "alerted": true,
-   "category": "Online events",
-   "correction_baseline": {
-    "deadline": {
-     "listing": "unstop:1826567",
-     "value": "2026-12-07T07:30:00+00:00"
-    },
-    "listing": "unstop:1826567"
-   },
-   "end": "2026-12-19T10:01:00+05:30",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-11-25",
-   "host": "BuildX",
-   "kind": "hackathon",
-   "last_seen": "2026-12-07",
-   "listing_ids": [
-    "unstop:1826567"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "missing_checked": "2026-12-19T01:31:31.506447+00:00",
-   "org": "BuildX",
-   "perks": "10,000 Rs Prize Pool | Paid Internship opportunities / 5,000Rs Prize Pool | Paid Internship opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits / 15,000 Rs Prize Pool | Paid Internship opportunities",
-   "ppi": true,
-   "prize_inr": 0,
-   "queued": false,
-   "reasons": [
-    "internship/PPO offer",
-    "team 1–4"
-   ],
-   "reg_deadline": "2026-12-07T13:00:00+05:30",
-   "rounds": "Process Register for the event, join the official communication group and complete every announced round. Qualified participants will receive the instructions and submission details for the next stage. Note: Teams selected for Round 3 pay a participation fee of ₹399 per team — one payment for the whole team, not one each. Registering and Rounds 1 and 2 are free, and this is the only payment anywhere in this event. It falls due only once your team is selected for Round 3, so a team that is not se",
-   "score": 110.0,
-   "sold_out": false,
-   "source": "unstop",
-   "start": null,
-   "summary": "Join the official group for information and updates : https://chat.whatsapp.com/BKtkoqkr84cFEWVgHT4OhQ Benefits and Opportunities : Top three teams: Paid internship opportunities Top three teams : Incubation Opportunity Top three teams Prize Pool: 30,000 Rs Every participant…",
-   "team_max": 4,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "TryHackingMe Hackathon",
-   "topics": [
-    "AI & Agents",
-    "Fintech",
-    "Web & Mobile",
-    "Design & Product"
-   ],
-   "url": "https://unstop.com/hackathons/tryhackingme-hackathon-buildx-1826567"
   },
   "unstop:1827472": {
    "alerted": true,
@@ -15860,7 +15748,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T22:31:22.504333+00:00",
+   "missing_checked": "2026-12-26T04:31:24.718438+00:00",
    "org": "Pune Institute Of Computer Technology (PICT) Pune",
    "perks": "total prize pool",
    "ppi": false,
@@ -17107,7 +16995,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T22:01:40.165631+00:00",
+   "missing_checked": "2026-12-26T04:31:24.718438+00:00",
    "org": "IBM User Group Jalandhar",
    "perks": "",
    "ppi": false,
@@ -21656,7 +21544,6 @@
   "hackday 2 0|2026-12-20": "unstop:1773120",
   "hackfortomorrow hackathon|2027-01-12": "unstop:1869009",
   "hackfortomorrow hackathon|2027-01-23": "unstop:1869009",
-  "hackkumbh 2026 tech humanity|2026-12-19": "unstop:1800629",
   "hacknexus|2026-12-31": "unstop:1746846",
   "hacknexus|2027-01-15": "unstop:1746846",
   "hacknova 27 2 0|2027-02-07": "unstop:1772235",
@@ -21831,7 +21718,6 @@
   "skyvex 27|2026-12-15": "devfolio:skyvex",
   "smart infrastructure|2026-12-10": "devpost:32372",
   "so you want to be founder entrepreneurship 101|2026-12-21": "luma:evt-jyLBFx8gvzUM6yq",
-  "software architects meetup person on 19 december 2026|2026-12-19": "meetup:317478246",
   "solidworks|2027-03-04": "unstop:1799800",
   "sozo|2027-01-09": "unstop:1883353",
   "space tech soiree industry nfs mixer|2027-01-08": "luma:evt-otutzks6YYtIqN7",
@@ -21863,9 +21749,6 @@
   "testing safety open models trace refusal behaviour measure model responses strengthen safeguards|2027-01-15": "hasgeek:fifthelephant/ai-and-safety-workshop",
   "testing safety open models trace refusal behaviour measure model responses strengthen safeguards|2027-01-16": "hasgeek:fifthelephant/ai-and-safety-workshop",
   "token talks from prompt to production 60 minutes google antigravity|2026-12-22": "meetup:317685126",
-  "tryhackingme hackathon|2026-12-19": "unstop:1826567",
-  "tryhackingme hackathon|2026-12-24": "unstop:1826567",
-  "tryhackingme hackathon|2026-12-28": "unstop:1826567",
   "twilio voice ai hackathon|2026-12-01": "devpost:31893",
   "ui ux design challenge 2026 design future skillinf|2026-12-20": "unstop:1849209",
   "ui ux showdown|2027-02-07": "unstop:1881125",
@@ -21930,8 +21813,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-26T04:01:46+00:00",
-  "last_usable": "2026-12-26T04:01:46+00:00",
+  "last_attempt": "2026-12-26T04:31:24+00:00",
+  "last_usable": "2026-12-26T04:31:24+00:00",
   "polls": [
    "2026-12-18T04:31:53+00:00",
    "2026-12-18T05:01:53+00:00",
@@ -22343,87 +22226,88 @@
    "2026-12-26T02:31:24+00:00",
    "2026-12-26T03:01:40+00:00",
    "2026-12-26T03:31:26+00:00",
-   "2026-12-26T04:01:46+00:00"
+   "2026-12-26T04:01:46+00:00",
+   "2026-12-26T04:31:24+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-26T04:01:46+00:00",
+    "last_usable": "2026-12-26T04:31:24+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-26T04:01:46+00:00",
+    "last_usable": "2026-12-26T04:31:24+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-26T04:01:46+00:00",
+    "last_usable": "2026-12-26T04:31:24+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-26T04:01:46+00:00",
+    "last_usable": "2026-12-26T04:31:24+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-26T04:01:46+00:00",
+    "last_usable": "2026-12-26T04:31:24+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-26T04:01:46+00:00",
+    "last_usable": "2026-12-26T04:31:24+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-26T04:01:46+00:00",
+    "last_usable": "2026-12-26T04:31:24+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-26T04:01:46+00:00",
+    "last_usable": "2026-12-26T04:31:24+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-26T04:01:46+00:00",
+    "last_usable": "2026-12-26T04:31:24+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-26T04:01:46+00:00",
+    "last_usable": "2026-12-26T04:31:24+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-26T04:01:46+00:00",
+    "last_usable": "2026-12-26T04:31:24+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-26T04:01:46+00:00",
+    "last_usable": "2026-12-26T04:31:24+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-26T04:01:46+00:00",
+    "last_usable": "2026-12-26T04:31:24+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-26T04:01:46+00:00",
+    "last_usable": "2026-12-26T04:31:24+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-26T04:01:46+00:00",
+    "last_usable": "2026-12-26T04:31:24+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 270,
-    "last_usable": "2026-12-26T04:01:46+00:00",
+    "last_usable": "2026-12-26T04:31:24+00:00",
     "outcome": "complete"
    }
   },
@@ -28390,6 +28274,41 @@
    ],
    "url": "https://www.meetup.com/data-ai-forum/events/317450486/"
   },
+  "meetup:317478246": {
+   "category": "Big-tech & networking",
+   "end": null,
+   "first_seen": "2026-11-20",
+   "host": "Software Architects Bangalore",
+   "kind": "",
+   "last_seen": "2026-12-08",
+   "listing_ids": [
+    "meetup:317478246"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "DevOn Software, 2A, Embassy Tech Village Rd, Devarabisanahalli, Bengaluru, Karnataka 560103, India"
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-19T10:00:00+05:30",
+   "summary": "Excited to announce upcoming meetup will be held in-person on 19th December 2026. As usual, it will be full day event at Emagine (Formerly Devon office) in Bangalore. Calling out speakers to nominate for the talks, as the slots (4) are limited, please fill up at the earliest…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Software Architects Meetup (in-person) on 19-December-2026",
+   "topics": [],
+   "url": "https://www.meetup.com/softwarearchitectsbangalore/events/317478246/"
+  },
   "meetup:317480824": {
    "category": "Online events",
    "end": null,
@@ -29854,6 +29773,19 @@
    "title": "Agentware | 72-Hour Hackathon",
    "url": "https://unstop.com/hackathons/agentware-72-hour-hackathon-hackathon-raptors-1800324"
   },
+  "unstop:1800629": {
+   "end": "2026-12-19T10:00:00+05:30",
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-11-25",
+   "listing_ids": [
+    "unstop:1800629"
+   ],
+   "reg_deadline": "2026-11-25T23:59:00+05:30",
+   "source": "unstop",
+   "start": null,
+   "title": "HackKumbh 2026 : Tech For Humanity",
+   "url": "https://unstop.com/hackathons/hackkumbh-2026-tech-for-humanity-yeshwantrao-chavan-college-of-engineering-ycce-nagpur-1800629"
+  },
   "unstop:1803912": {
    "end": "2026-11-29T23:59:00+05:30",
    "first_seen": "2026-11-11",
@@ -30549,6 +30481,47 @@
    "team_min": 2,
    "title": "Zenith'2k26",
    "url": "https://unstop.com/hackathons/zenith2k26-mlr-institute-of-technology-mlrit-hyderabad-1826211"
+  },
+  "unstop:1826567": {
+   "category": "Online events",
+   "end": "2026-12-19T10:01:00+05:30",
+   "first_seen": "2026-11-25",
+   "host": "BuildX",
+   "kind": "hackathon",
+   "last_seen": "2026-12-07",
+   "listing_ids": [
+    "unstop:1826567"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "BuildX",
+   "perks": "10,000 Rs Prize Pool | Paid Internship opportunities / 5,000Rs Prize Pool | Paid Internship opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits / 15,000 Rs Prize Pool | Paid Internship opportunities",
+   "ppi": true,
+   "prize_inr": 0,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-07T13:00:00+05:30",
+   "rounds": "Process Register for the event, join the official communication group and complete every announced round. Qualified participants will receive the instructions and submission details for the next stage. Note: Teams selected for Round 3 pay a participation fee of ₹399 per team — one payment for the whole team, not one each. Registering and Rounds 1 and 2 are free, and this is the only payment anywhere in this event. It falls due only once your team is selected for Round 3, so a team that is not se",
+   "score": 110.0,
+   "source": "unstop",
+   "start": null,
+   "summary": "Join the official group for information and updates : https://chat.whatsapp.com/BKtkoqkr84cFEWVgHT4OhQ Benefits and Opportunities : Top three teams: Paid internship opportunities Top three teams : Incubation Opportunity Top three teams Prize Pool: 30,000 Rs Every participant…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "TryHackingMe Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Fintech",
+    "Web & Mobile",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/tryhackingme-hackathon-buildx-1826567"
   },
   "unstop:1827287": {
    "end": "2026-12-04T23:59:24+05:30",
