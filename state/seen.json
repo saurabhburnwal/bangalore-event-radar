@@ -345,7 +345,7 @@
     "v": 1
    },
    "evt-ENhdmcxZVclKTO6": {
-    "expires": 1798315292,
+    "expires": 1798414309,
     "ppi": false,
     "prize_inr": 0,
     "text": "Get curious.\nExperiment freely.\nBuild differently.\nJoin the OpenAI Student Collective at REVA University for another collaborative studio session.\nFrom building websites and AI agents to developing startup ideas or experimenting with new technologies, bring whatever you’re excited about.\nWhat to expect:\nWork on projects that interest you.\nDiscover new ways to use ChatGPT and Codex.\nOvercome challenges with collaborative support.\nExchange ideas with fellow builders.\nAccess Codex credits to keep building.\nJust 30 minutes of creativity, exploration and meaningful progress.\nOpen to all REVA University students, regardless of experience.",
@@ -394,7 +394,7 @@
     "v": 1
    },
    "evt-TWoUw00js0bKEdb": {
-    "expires": 1798313492,
+    "expires": 1798421495,
     "ppi": false,
     "prize_inr": 0,
     "text": "Learn from experts on how AI native brands are improving ROAS, revenue and delighting consumers\n12:30 – 1:30 PM: Registration & Lunch\n1:30 – 1:45 PM: Keynote by Sagepilot\n1:45 – 2:15 PM: Fireside chat with founders of Your Basil, TenXYou and a VC — Practical lessons of AI use across your organisation: what’s working and what’s not\n2:15 – 2:30 PM: Keynote by Meta\n2:30 – 3:30 PM: Demo of Sagepilot — Taking your AI coworkers live in 30 mins\n3:30 – 4:00 PM: Best practices & Q&A — Automating support & marketing, abandoned cart calls, improving ROAS, CSAT and other metrics that matter\n4:00 PM onwards: High Tea & Networking",
@@ -1477,6 +1477,12 @@
     "u": "2026-12-25T10:23:36+05:30",
     "version": 1
    },
+   "1879484": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-27T01:12:16+05:30",
+    "version": 1
+   },
    "1879955": {
     "rounds": "",
     "screen": null,
@@ -1613,6 +1619,12 @@
     "rounds": "",
     "screen": null,
     "u": "2026-12-26T22:22:51+05:30",
+    "version": 1
+   },
+   "1892683": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-27T01:27:13+05:30",
     "version": 1
    }
   }
@@ -2107,7 +2119,7 @@
    "food_drink": "",
    "host": "Cloud9",
    "kind": "hackathon",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-27",
    "listing_ids": [
     "devpost:31571"
    ],
@@ -2116,7 +2128,6 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T18:31:29.424273+00:00",
    "org": "Cloud9",
    "perks": "",
    "ppi": false,
@@ -2312,7 +2323,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T13:31:30.750836+00:00",
+   "missing_checked": "2026-12-26T20:01:50.316529+00:00",
    "org": "Teens in AI",
    "perks": "",
    "ppi": false,
@@ -5710,7 +5721,7 @@
    "sold_out": false,
    "source": "luma",
    "start": "2027-01-07T14:00:00+00:00",
-   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: Short talks from…",
+   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: * Short talks from…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -8106,7 +8117,7 @@
     "mode": "offline",
     "venue": "43 Workspace"
    },
-   "missing_checked": "2026-12-26T13:31:30.750836+00:00",
+   "missing_checked": "2026-12-26T20:01:50.316529+00:00",
    "org": "Forward Deployed Engineering India, Pavan Viralam",
    "perks": "",
    "ppi": false,
@@ -12623,7 +12634,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T13:31:30.750836+00:00",
+   "missing_checked": "2026-12-26T20:01:50.316529+00:00",
    "org": "Campus Code",
    "perks": "Unstop goodies + .xyz domain (1 year) / .xyz domain (1 year, one per team) / Appreciation certificate / Participation certificate / 250 free one-month n8n Cloud Pro licences for participants / Up to 10 free one-year Scrimba Pro subscriptions for winners",
    "ppi": false,
@@ -12815,7 +12826,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T13:31:30.750836+00:00",
+   "missing_checked": "2026-12-26T20:01:50.316529+00:00",
    "org": "Bharat Academix",
    "perks": "",
    "ppi": true,
@@ -20482,8 +20493,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-26T19:31:27+00:00",
-  "last_usable": "2026-12-26T19:31:27+00:00",
+  "last_attempt": "2026-12-26T20:01:50+00:00",
+  "last_usable": "2026-12-26T20:01:50+00:00",
   "polls": [
    "2026-12-18T20:31:32+00:00",
    "2026-12-18T21:01:40+00:00",
@@ -20895,87 +20906,88 @@
    "2026-12-26T18:01:40+00:00",
    "2026-12-26T18:31:29+00:00",
    "2026-12-26T19:01:43+00:00",
-   "2026-12-26T19:31:27+00:00"
+   "2026-12-26T19:31:27+00:00",
+   "2026-12-26T20:01:50+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-26T19:31:27+00:00",
+    "last_usable": "2026-12-26T20:01:50+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-26T19:31:27+00:00",
+    "last_usable": "2026-12-26T20:01:50+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-26T19:31:27+00:00",
+    "last_usable": "2026-12-26T20:01:50+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-26T19:31:27+00:00",
+    "last_usable": "2026-12-26T20:01:50+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-26T19:31:27+00:00",
+    "last_usable": "2026-12-26T20:01:50+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-26T19:31:27+00:00",
+    "last_usable": "2026-12-26T20:01:50+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-26T19:31:27+00:00",
+    "last_usable": "2026-12-26T20:01:50+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-26T19:31:27+00:00",
+    "last_usable": "2026-12-26T20:01:50+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-26T19:31:27+00:00",
+    "last_usable": "2026-12-26T20:01:50+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-26T19:31:27+00:00",
+    "last_usable": "2026-12-26T20:01:50+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-26T19:31:27+00:00",
+    "last_usable": "2026-12-26T20:01:50+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-26T19:31:27+00:00",
+    "last_usable": "2026-12-26T20:01:50+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-26T19:31:27+00:00",
+    "last_usable": "2026-12-26T20:01:50+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-26T19:31:27+00:00",
+    "last_usable": "2026-12-26T20:01:50+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-26T19:31:27+00:00",
+    "last_usable": "2026-12-26T20:01:50+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 273,
-    "last_usable": "2026-12-26T19:31:27+00:00",
+    "events": 275,
+    "last_usable": "2026-12-26T20:01:50+00:00",
     "outcome": "complete"
    }
   },
