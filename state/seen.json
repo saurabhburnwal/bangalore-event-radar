@@ -82,7 +82,7 @@
    "hack-mas": {
     "city": "",
     "desc": "# HACKMAS ### Code. Create. Celebrate. **The holiday season is here. It's time to build something extraordinary.** Presented by **jsmyn.labs**, hackmas is a two-day hackathon for students bringing together ambitious developers, designers, innovators, and problem-solvers to turn bold ideas into meaningful solutions. Scheduled for **30-31 December 2026**, hackmas is more than just another hackathon. It is an opportunity to experiment, collaborate, challenge conventional thinking, and push the boundaries of what can be created with technology. With a **prize pool worth ₹1,00,000**, exciting opportunities, and plenty of surprises in store, there's even more reason to bring your best ideas to the table. As the year comes to a close, we're bringing the builder community together for one final opportunity to create, compete, and celebrate innovation. ### WHAT TO EXPECT - **₹1,00,000 Prize Pool:** Compete for exciting rewards and recognition. - **A Community of Builders:** Connect, collaborate, and learn alongside talented innovators. - **Creative Freedom:** Explore ideas, experiment with technologies, and build solutions without limits. - **Recognition & Opportunities:** Showcase your wor",
-    "expires": 1798284679,
+    "expires": 1798308089,
     "location": "",
     "prize_inr": 88000,
     "rounds": "As the year comes to a close, we're bringing the builder community together for one final opportunity to create, compete, and celebrate innovation.",
@@ -646,7 +646,7 @@
     "v": 1
    },
    "evt-pFCCjfNoIKByx9z": {
-    "expires": 1798286390,
+    "expires": 1798381801,
     "ppi": false,
     "prize_inr": 0,
     "text": "You can't build an interesting company if you're not an interesting person.\nCreativity comes from new experiences, talking to different people and doing things that have nothing to do with your startup.\nWhen your life is narrow, your thinking is narrow.\nJoin Bengaluru's top founders and builders for a Side Quest.\nPlay some games, have fun and get to know each other beyond what we're building!\nOptional: Want to get matched ahead of time?\nClaim your staaake username on www.staaake.com, add what you’re looking for and offering, and start getting matched before the event.\nFounders and investors, join our lists used at events and major tech conferences worldwide:\nSkip endless coffee meetings and connect with multiple people at once.",
@@ -997,12 +997,6 @@
     "rounds": "Code Contest (online) → Coding Round (in person)",
     "screen": true,
     "u": "2026-11-12T01:21:28+05:30",
-    "version": 1
-   },
-   "1807596": {
-    "rounds": "Stage 1 – Idea Pitching & PPT Submission (Online Round) (online) → Round 2 – Offline Grand Finale (in person)",
-    "screen": true,
-    "u": "2026-12-02T14:49:45+05:30",
     "version": 1
    },
    "1809486": {
@@ -5538,7 +5532,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (11 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12327,59 +12321,6 @@
    ],
    "url": "https://unstop.com/hackathons/css-battle-solutions-2k27-army-institute-of-technology-ait-pune-1802090"
   },
-  "unstop:1803074": {
-   "alerted": true,
-   "category": "Online events",
-   "correction_baseline": {
-    "deadline": {
-     "listing": "unstop:1803074",
-     "value": "2026-12-15T18:30:00+00:00"
-    },
-    "listing": "unstop:1803074"
-   },
-   "end": "2026-12-19T17:15:00+05:30",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-11-11",
-   "host": "Skill2Career",
-   "kind": "hackathon",
-   "last_seen": "2026-12-15",
-   "listing_ids": [
-    "unstop:1803074"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "missing_checked": "2026-12-19T06:31:31.486263+00:00",
-   "org": "Skill2Career",
-   "perks": "Winner Certificate + Internship Opportunity / First Top Performance Certificate + Internship Opportunity / Second Top Performance Certificate + Internship Opportunity",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "internship/PPO offer",
-    "team 2–4"
-   ],
-   "reg_deadline": "2026-12-16T00:00:00+05:30",
-   "rounds": "",
-   "score": 110.0,
-   "sold_out": false,
-   "source": "unstop",
-   "start": null,
-   "summary": "FUTUREX 2026 – Innovating for Global Challenges What if your idea could help solve a real-world problem and contribute to a better future? Skill2Career, Ed-Tech platform presents FutureX 2026 , an innovation-driven Ideathon that brings together students to identify global…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "HIGH",
-   "title": "IDEATHON- FutureX: Innovating for Global Challenges",
-   "topics": [
-    "AI & Agents",
-    "Cybersecurity",
-    "Climate & Health"
-   ],
-   "url": "https://unstop.com/hackathons/ideathon-futurex-innovating-for-global-challenges-skill2career-1803074"
-  },
   "unstop:1805107": {
    "alerted": false,
    "category": "Online events",
@@ -18280,7 +18221,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T05:31:30.334864+00:00",
+   "missing_checked": "2026-12-26T12:01:38.717999+00:00",
    "org": "Dr.Virendra Swarup Institute of Computer Studies",
    "perks": "",
    "ppi": false,
@@ -21002,7 +20943,6 @@
   "hands on workshop on evaluating llm apps rag agents|2027-01-09": "meetup:317820228",
   "hirext dsa dangal 24 hour dsa hackathon 2027|2027-01-28": "unstop:1874279",
   "hirist techground|2026-12-19": "luma:evt-7B0GrEt5MRcrJgh",
-  "ideathon futurex innovating global challenges|2026-12-19": "unstop:1803074",
   "idta space tech frontiers india 2027|2027-01-08": "luma:evt-UlYaEI0cuZqZGrA",
   "inceptrix 3 0|2026-11-05": "devpost:32017",
   "inceptrix 3 0|2026-11-06": "devevents:inceptrix-3-0-qfewxceh",
@@ -21249,10 +21189,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-26T11:31:26+00:00",
-  "last_usable": "2026-12-26T11:31:26+00:00",
+  "last_attempt": "2026-12-26T12:01:38+00:00",
+  "last_usable": "2026-12-26T12:01:38+00:00",
   "polls": [
-   "2026-12-18T11:31:39+00:00",
    "2026-12-18T12:01:42+00:00",
    "2026-12-18T12:31:35+00:00",
    "2026-12-18T13:01:57+00:00",
@@ -21663,87 +21602,88 @@
    "2026-12-26T10:01:36+00:00",
    "2026-12-26T10:31:25+00:00",
    "2026-12-26T11:01:46+00:00",
-   "2026-12-26T11:31:26+00:00"
+   "2026-12-26T11:31:26+00:00",
+   "2026-12-26T12:01:38+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-26T11:31:26+00:00",
+    "last_usable": "2026-12-26T12:01:38+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-26T11:31:26+00:00",
+    "last_usable": "2026-12-26T12:01:38+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-26T11:31:26+00:00",
+    "last_usable": "2026-12-26T12:01:38+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-26T11:31:26+00:00",
+    "last_usable": "2026-12-26T12:01:38+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-26T11:31:26+00:00",
+    "last_usable": "2026-12-26T12:01:38+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-26T11:31:26+00:00",
+    "last_usable": "2026-12-26T12:01:38+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-26T11:31:26+00:00",
+    "last_usable": "2026-12-26T12:01:38+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-26T11:31:26+00:00",
+    "last_usable": "2026-12-26T12:01:38+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-26T11:31:26+00:00",
+    "last_usable": "2026-12-26T12:01:38+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-26T11:31:26+00:00",
+    "last_usable": "2026-12-26T12:01:38+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-26T11:31:26+00:00",
+    "last_usable": "2026-12-26T12:01:38+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-26T11:31:26+00:00",
+    "last_usable": "2026-12-26T12:01:38+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-26T11:31:26+00:00",
+    "last_usable": "2026-12-26T12:01:38+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-26T11:31:26+00:00",
+    "last_usable": "2026-12-26T12:01:38+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-26T11:31:26+00:00",
+    "last_usable": "2026-12-26T12:01:38+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 272,
-    "last_usable": "2026-12-26T11:31:26+00:00",
+    "events": 271,
+    "last_usable": "2026-12-26T12:01:38+00:00",
     "outcome": "complete"
    }
   },
@@ -29829,6 +29769,46 @@
    "start": null,
    "title": "HackKumbh 2026 : Tech For Humanity",
    "url": "https://unstop.com/hackathons/hackkumbh-2026-tech-for-humanity-yeshwantrao-chavan-college-of-engineering-ycce-nagpur-1800629"
+  },
+  "unstop:1803074": {
+   "category": "Online events",
+   "end": "2026-12-19T17:15:00+05:30",
+   "first_seen": "2026-11-11",
+   "host": "Skill2Career",
+   "kind": "hackathon",
+   "last_seen": "2026-12-15",
+   "listing_ids": [
+    "unstop:1803074"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Skill2Career",
+   "perks": "Winner Certificate + Internship Opportunity / First Top Performance Certificate + Internship Opportunity / Second Top Performance Certificate + Internship Opportunity",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "internship/PPO offer",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-16T00:00:00+05:30",
+   "rounds": "",
+   "score": 110.0,
+   "source": "unstop",
+   "start": null,
+   "summary": "FUTUREX 2026 – Innovating for Global Challenges What if your idea could help solve a real-world problem and contribute to a better future? Skill2Career, Ed-Tech platform presents FutureX 2026 , an innovation-driven Ideathon that brings together students to identify global…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "HIGH",
+   "title": "IDEATHON- FutureX: Innovating for Global Challenges",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity",
+    "Climate & Health"
+   ],
+   "url": "https://unstop.com/hackathons/ideathon-futurex-innovating-for-global-challenges-skill2career-1803074"
   },
   "unstop:1803912": {
    "end": "2026-11-29T23:59:00+05:30",
