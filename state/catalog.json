@@ -13344,6 +13344,48 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2026-12-28T18:29:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "",
+   "id": "hackerearth:bharatgen-hackathon-2026",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-28T18:29:00+00:00",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "hackerearth",
+   "sources": [
+    "hackerearth"
+   ],
+   "start": "2026-12-18T14:30:00+00:00",
+   "summary": "Patram 1.5 is BharatGen’s 7B open-weight model for reading documents. It looks at a page as an image..",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Patram Innovision Hackathon by BharatGen",
+   "topics": [],
+   "url": "https://www.hackerearth.com/challenges/hackathon/bharatgen-hackathon-2026/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-19T14:30:00+00:00",
    "fee": "",
    "filling": false,
@@ -13380,48 +13422,6 @@
     "Web3 & Blockchain"
    ],
    "url": "https://chain-forge.devfolio.co/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-28T18:29:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-19",
-   "food_drink": "",
-   "host": "",
-   "id": "hackerearth:bharatgen-hackathon-2026",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-28T18:29:00+00:00",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "hackerearth",
-   "sources": [
-    "hackerearth"
-   ],
-   "start": "2026-12-18T14:30:00+00:00",
-   "summary": "Patram 1.5 is BharatGen’s 7B open-weight model for reading documents. It looks at a page as an image..",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Patram Innovision Hackathon by BharatGen",
-   "topics": [],
-   "url": "https://www.hackerearth.com/challenges/hackathon/bharatgen-hackathon-2026/",
    "venue": "",
    "where": "Online"
   },
@@ -14924,6 +14924,49 @@
   },
   {
    "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-19T17:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "Ajinkya",
+   "id": "luma:evt-gFAaW5kAMXhtQo8",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Ajinkya",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T12:30:00+00:00",
+   "summary": "Spend an evening connecting with peers, startup founders, swapping ideas, and sharing what’s on your mind over a delicious spread, with plenty of time to catch up, spark conversations, and enjoy the night. Join us and come ready for good food and fresh perspectives. 😁🤪",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Founder’s Meetup",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/2a1s3ns5",
+   "venue": "Spatium Southpark",
+   "where": "Spatium Southpark, Bengaluru"
+  },
+  {
+   "archived": true,
    "area": "HSR Layout",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -14967,7 +15010,7 @@
    "where": "Enzyme HSR 22 - Flexible Office Space Solutions in HSR Layout, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "HSR Layout",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -15010,7 +15053,7 @@
    "where": "UrbanVault HSR Layout 477, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -15054,50 +15097,7 @@
    "where": "873, Bengaluru"
   },
   {
-   "archived": false,
-   "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2026-12-19T17:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-17",
-   "food_drink": "",
-   "host": "Ajinkya",
-   "id": "luma:evt-gFAaW5kAMXhtQo8",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Ajinkya",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T12:30:00+00:00",
-   "summary": "Spend an evening connecting with peers, startup founders, swapping ideas, and sharing what’s on your mind over a delicious spread, with plenty of time to catch up, spark conversations, and enjoy the night. Join us and come ready for good food and fresh perspectives. 😁🤪",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Founder’s Meetup",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/2a1s3ns5",
-   "venue": "Spatium Southpark",
-   "where": "Spatium Southpark, Bengaluru"
-  },
-  {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -18179,6 +18179,48 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-01-03T18:29:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-26",
+   "food_drink": "",
+   "host": "",
+   "id": "devfolio:uec-buildfest",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 2–4"
+   ],
+   "reg_deadline": "2027-01-03T18:29:00+00:00",
+   "rounds": "How It Works Phase 1 — Online Screening (Dec 15, 2026 – Jan 3, 2027): Form a team of 2–4 members under the Open Innovation theme. Shortlist Announcement (Jan 10, 2027): The top 20–25 teams (~80 finalists) will be shortlisted by our technical and advisory panel to advance to the on-campus finale. Phase 2 — 24-Hour Offline Finale (Jan 16–17, 2027 | UEC Campus, Ujjain): Shortlisted teams will build solutions from scratch on curated on-spot problem statements released at kickoff. The sprint features",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devfolio",
+   "sources": [
+    "devfolio"
+   ],
+   "start": "2026-12-24T18:30:00+00:00",
+   "summary": "24-Hour Flagship Offline Hackathon by GDG on Campus – UEC Ujjain UEC BuildFest is the flagship 24-hour offline hackathon hosted by Google Developer Group (GDG) on Campus – Ujjain Engineering College (UEC), Ujjain. Designed to push student developers beyond slide decks into…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "DIGEST",
+   "title": "UEC BuildFest Hackathon 2027",
+   "topics": [],
+   "url": "https://uec-buildfest.devfolio.co/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-01-06T10:01:00+05:30",
    "fee": "",
    "filling": false,
@@ -19802,7 +19844,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (5 spots left)"
+    "filling fast (4 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20495,6 +20537,51 @@
     "AI & Agents"
    ],
    "url": "https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-01T13:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-26",
+   "food_drink": "",
+   "host": "LGTM",
+   "id": "unstop:1887611",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "LGTM",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–5"
+   ],
+   "reg_deadline": "2026-12-29T23:59:00+05:30",
+   "rounds": "Over three days, participants will move from ideation and development to an eliminatory round and final project presentations before a jury. Compete through an eliminatory round and final project presentations. Final AI credit allocation and distribution details will be communicated to the winners. Participants must adhere to the challenge tracks and submission guidelines.",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Hack the New Year 2027 Kick off the new year by building something from scratch. Hack the New Year 2027 is a three-day online hackathon hosted by LGTM in collaboration with Nebius and Tavily . Bring your ideas, form a team, and turn them into working projects using the tools…",
+   "team_max": 5,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Hack The New Year 2027",
+   "topics": [
+    "AI & Agents",
+    "Startups & Founders"
+   ],
+   "url": "https://unstop.com/hackathons/hack-the-new-year-2027-lgtm-1887611",
    "venue": "",
    "where": "Online"
   },
@@ -21732,7 +21819,7 @@
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
-   "title": "Build With Voqalize",
+   "title": "Build With Voqalize 1.0",
    "topics": [],
    "url": "https://luma.com/tfu3yl4j",
    "venue": "Obeya Gusto ಒಬೆಯ ಗಸ್ಟೊ",
@@ -23149,7 +23236,7 @@
     "meetup"
    ],
    "start": "2027-01-07T14:00:00+00:00",
-   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: * Short talks from…",
+   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: Short talks from…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -24875,6 +24962,49 @@
    "url": "https://unstop.com/hackathons/quantfest-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhubanesw-1868952",
    "venue": "IIIT Bhubaneswar",
    "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2027-01-12T14:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-26",
+   "food_drink": "",
+   "host": "Let's Talk by CEDAT",
+   "id": "luma:evt-J11FJ64BnDipdnG",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Let's Talk by CEDAT, Akash Akku",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-12T12:30:00+00:00",
+   "summary": "Founder Talks is a platform where real stories are shared. It brings together people who have started something new, taken risks, faced challenges, and learned important lessons along the way. This event focuses on honest conversations — not just success, but also the…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Founder Talks by CEDAT",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/zegs6ntx",
+   "venue": "Adda space",
+   "where": "Adda space, Bengaluru"
   },
   {
    "archived": false,
@@ -28178,14 +28308,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T14:02:05+00:00",
+ "last_usable": "2026-12-26T14:31:37+00:00",
  "stats": {
-  "active_events": 285,
+  "active_events": 286,
   "avg_prize_inr": 313934,
-  "hackathons": 211,
+  "hackathons": 213,
   "office_visits": 3,
-  "organizers": 198,
-  "total_events": 642,
+  "organizers": 200,
+  "total_events": 645,
   "total_prize_inr": 34846724
  },
  "usd_inr": 88,
