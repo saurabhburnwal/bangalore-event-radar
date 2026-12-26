@@ -583,7 +583,7 @@
     "v": 1
    },
    "evt-mPyqnCI2217ETqu": {
-    "expires": 1798265504,
+    "expires": 1798362719,
     "ppi": false,
     "prize_inr": 0,
     "text": "2026 made it easier than ever to spin up an app with AI.\nGoing into 2027, the real shift isn't just about generating code anymore.\nIt's about how we customize software for ourselves, maintain it, share it, and rethink the interfaces we use every day.\nJoin us at Tapas Reading Cafe on Sunday, Jan 3 (12:30PM to 3:30 PM) for our Software Curator session.\nWe'll talk through where personal and malleable software is heading in 2027, and walk you through how we're building toward that inside our own tools.\nWhat we'll cover:\nBeyond Vibecoding: Why the focus is moving toward customization, distribution, and keeping your data yours\nSince we're hanging out at the cafe over lunch for about 3 hours, we just kindly ask that you order whatever food or coffee you like from the menu.",
@@ -1050,7 +1050,7 @@
    "1825823": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-21T17:16:50+05:30",
+    "u": "2026-12-26T11:41:11+05:30",
     "version": 1
    },
    "1828118": {
@@ -1386,7 +1386,7 @@
    "1865347": {
     "rounds": "Idea Submission Round (On Unstop) (online)",
     "screen": true,
-    "u": "2026-12-19T20:58:57+05:30",
+    "u": "2026-12-26T11:50:16+05:30",
     "version": 1
    },
    "1865420": {
@@ -5804,7 +5804,7 @@
    "sold_out": false,
    "source": "luma",
    "start": "2027-01-07T14:00:00+00:00",
-   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: * Short talks from…",
+   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: Short talks from…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -7136,7 +7136,7 @@
     "mode": "offline",
     "venue": "CMS Business School"
    },
-   "missing_checked": "2026-12-26T00:01:46.888239+00:00",
+   "missing_checked": "2026-12-26T06:31:45.020035+00:00",
    "queued": true,
    "reg_deadline": null,
    "source": "luma",
@@ -7169,7 +7169,7 @@
     "mode": "offline",
     "venue": "1st Block Koramangala"
    },
-   "missing_checked": "2026-12-26T00:01:46.888239+00:00",
+   "missing_checked": "2026-12-26T06:31:45.020035+00:00",
    "org": "Tech Coach Circle, Tech Coach Circle, Vivek Ganesan, Kiran Kashyap, Kamal Raj Sekar",
    "perks": "",
    "ppi": false,
@@ -9688,52 +9688,6 @@
    ],
    "url": "https://www.meetup.com/geekyants-events-meetup-group/events/317574640/"
   },
-  "meetup:317625551": {
-   "alerted": false,
-   "category": "Online events",
-   "end": null,
-   "fee": "₹1,000",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-13",
-   "food_drink": "",
-   "host": "Bangalore Ethical Hacking Meetup",
-   "kind": "",
-   "last_seen": "2026-12-19",
-   "listing_ids": [
-    "meetup:317625551"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-19T12:00:00+05:30",
-   "summary": "If you are interested in ethical hacking and dont know where to start then this course is for you Following modules are covered 1. Intro to Ethical hacking 2. Network hacking 3. Wifi hacking 4. Mobile Hacking 5. Website Hacking 6. System Hacking 7. Data Privacy All the above…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Learn Ethical Hacking",
-   "topics": [
-    "Cybersecurity",
-    "Data & Analytics",
-    "Web & Mobile"
-   ],
-   "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317625551/"
-  },
   "meetup:317629561": {
    "alerted": true,
    "category": "Big-tech & networking",
@@ -10259,6 +10213,52 @@
    "title": "International BG : Bellandur",
    "topics": [],
    "url": "https://www.meetup.com/playhouseblr/events/317724752/"
+  },
+  "meetup:317732418": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "₹1,000",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-26",
+   "food_drink": "",
+   "host": "Bangalore Ethical Hacking Meetup",
+   "kind": "",
+   "last_seen": "2026-12-26",
+   "listing_ids": [
+    "meetup:317732418"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-27T12:00:00+05:30",
+   "summary": "If you are interested in ethical hacking and dont know where to start then this course is for you Following modules are covered 1. Intro to Ethical hacking 2. Network hacking 3. Wifi hacking 4. Mobile Hacking 5. Website Hacking 6. System Hacking 7. Data Privacy All the above…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Learn Ethical Hacking",
+   "topics": [
+    "Cybersecurity",
+    "Data & Analytics",
+    "Web & Mobile"
+   ],
+   "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317732418/"
   },
   "meetup:317736305": {
    "alerted": false,
@@ -13569,7 +13569,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T00:01:46.888239+00:00",
+   "missing_checked": "2026-12-26T06:31:45.020035+00:00",
    "org": "HackWithPune",
    "perks": "Paid internship and Incubation opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -13651,7 +13651,7 @@
    "filling_alerted": false,
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-23",
-   "missing_checked": "2026-12-26T00:01:46.888239+00:00",
+   "missing_checked": "2026-12-26T06:31:45.020035+00:00",
    "queued": true,
    "reg_deadline": "2026-11-23T21:00:00+05:30",
    "source": "unstop",
@@ -21538,9 +21538,9 @@
   "ksug ai india 13 meetup hpe|2027-01-16": "meetup:316324557",
   "larpathon|2026-12-22": "devpost:32390",
   "learn ar specs|2026-12-22": "devpost:32423",
-  "learn ethical hacking|2026-12-19": "meetup:317625551",
   "learn ethical hacking|2026-12-20": "meetup:317639909",
   "learn ethical hacking|2026-12-26": "meetup:317721101",
+  "learn ethical hacking|2026-12-27": "meetup:317732418",
   "lighthouse hackathon|2027-01-10": "unstop:1809486",
   "lnmhacks 9 0 ctf 4 o|2027-01-21": "unstop:1883952",
   "mackathons primus 2026 70 000 prize pool hackathon|2026-12-30": "unstop:1867112",
@@ -21748,11 +21748,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-26T06:01:41+00:00",
-  "last_usable": "2026-12-26T06:01:41+00:00",
+  "last_attempt": "2026-12-26T06:31:45+00:00",
+  "last_usable": "2026-12-26T06:31:45+00:00",
   "polls": [
-   "2026-12-18T06:01:58+00:00",
-   "2026-12-18T06:31:37+00:00",
    "2026-12-18T07:01:59+00:00",
    "2026-12-18T07:31:34+00:00",
    "2026-12-18T08:02:05+00:00",
@@ -22162,87 +22160,88 @@
    "2026-12-26T04:31:24+00:00",
    "2026-12-26T05:01:37+00:00",
    "2026-12-26T05:31:30+00:00",
-   "2026-12-26T06:01:41+00:00"
+   "2026-12-26T06:01:41+00:00",
+   "2026-12-26T06:31:45+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-26T06:01:41+00:00",
+    "last_usable": "2026-12-26T06:31:45+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-26T06:01:41+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-26T06:01:41+00:00",
+    "last_usable": "2026-12-26T06:31:45+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-26T06:01:41+00:00",
+    "last_usable": "2026-12-26T06:31:45+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-26T06:01:41+00:00",
+    "last_usable": "2026-12-26T06:31:45+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-26T06:01:41+00:00",
+    "last_usable": "2026-12-26T06:31:45+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-26T06:01:41+00:00",
+    "last_usable": "2026-12-26T06:31:45+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-26T06:01:41+00:00",
+    "last_usable": "2026-12-26T06:31:45+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-26T06:01:41+00:00",
+    "last_usable": "2026-12-26T06:31:45+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-26T06:01:41+00:00",
+    "last_usable": "2026-12-26T06:31:45+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-26T06:01:41+00:00",
+    "last_usable": "2026-12-26T06:31:45+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 21,
-    "last_usable": "2026-12-26T06:01:41+00:00",
+    "events": 20,
+    "last_usable": "2026-12-26T06:31:45+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-26T06:01:41+00:00",
+    "last_usable": "2026-12-26T06:31:45+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-26T06:01:41+00:00",
+    "last_usable": "2026-12-26T06:31:45+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-26T06:01:41+00:00",
+    "last_usable": "2026-12-26T06:31:45+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 271,
-    "last_usable": "2026-12-26T06:01:41+00:00",
+    "events": 269,
+    "last_usable": "2026-12-26T06:31:45+00:00",
     "outcome": "complete"
    }
   },
@@ -28758,6 +28757,47 @@
    ],
    "url": "https://www.meetup.com/lead-with-tech-meetup-group/events/317618283/"
   },
+  "meetup:317625551": {
+   "category": "Online events",
+   "end": null,
+   "fee": "₹1,000",
+   "first_seen": "2026-12-13",
+   "food_drink": "",
+   "host": "Bangalore Ethical Hacking Meetup",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "meetup:317625551"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-19T12:00:00+05:30",
+   "summary": "If you are interested in ethical hacking and dont know where to start then this course is for you Following modules are covered 1. Intro to Ethical hacking 2. Network hacking 3. Wifi hacking 4. Mobile Hacking 5. Website Hacking 6. System Hacking 7. Data Privacy All the above…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Learn Ethical Hacking",
+   "topics": [
+    "Cybersecurity",
+    "Data & Analytics",
+    "Web & Mobile"
+   ],
+   "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317625551/"
+  },
   "meetup:317639892": {
    "category": "Other events",
    "end": null,
@@ -31257,7 +31297,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {

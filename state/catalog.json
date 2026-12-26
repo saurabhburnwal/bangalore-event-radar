@@ -14260,7 +14260,7 @@
    "where": "43 Workspace, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -19609,6 +19609,51 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": null,
+   "fee": "₹1,000",
+   "filling": false,
+   "first_seen": "2026-12-26",
+   "food_drink": "",
+   "host": "Bangalore Ethical Hacking Meetup",
+   "id": "meetup:317732418",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-27T12:00:00+05:30",
+   "summary": "If you are interested in ethical hacking and dont know where to start then this course is for you Following modules are covered 1. Intro to Ethical hacking 2. Network hacking 3. Wifi hacking 4. Mobile Hacking 5. Website Hacking 6. System Hacking 7. Data Privacy All the above…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Learn Ethical Hacking",
+   "topics": [
+    "Cybersecurity",
+    "Data & Analytics",
+    "Web & Mobile"
+   ],
+   "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317732418/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-01-03T23:59:00+05:30",
    "fee": "",
    "filling": false,
@@ -22970,7 +23015,7 @@
     "meetup"
    ],
    "start": "2027-01-07T14:00:00+00:00",
-   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: * Short talks from…",
+   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: Short talks from…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -27867,14 +27912,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T06:01:41+00:00",
+ "last_usable": "2026-12-26T06:31:45+00:00",
  "stats": {
   "active_events": 281,
   "avg_prize_inr": 321936,
   "hackathons": 206,
   "office_visits": 3,
   "organizers": 194,
-  "total_events": 635,
+  "total_events": 636,
   "total_prize_inr": 34447224
  },
  "usd_inr": 88,
