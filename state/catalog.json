@@ -19707,7 +19707,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (15 spots left)"
+    "filling fast (14 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -19783,7 +19783,7 @@
    "city": "Bengaluru",
    "end": null,
    "fee": "",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-20",
    "food_drink": "",
    "host": "PlayHouse - Bengaluru",
@@ -19796,13 +19796,12 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
+    "filling fast (1 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
+   "score": 105.0,
+   "sold_out": false,
    "source": "meetup",
    "sources": [
     "meetup"
@@ -19811,7 +19810,7 @@
    "summary": "***______*** **🌸** 100+ international award-winning board games, strangers turning into teammates, and a room full of people cheering together. *** Check IG **@HSRmeetups** for help, updates & upcoming events. *\\- the largest substance\\-free meetup community in Bangalore* *\\…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "International BG : Bellandur",
    "topics": [],
    "url": "https://www.meetup.com/playhouseblr/events/317724752/",
@@ -28352,7 +28351,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T17:40:22+00:00",
+ "last_usable": "2026-12-26T18:01:40+00:00",
  "stats": {
   "active_events": 286,
   "avg_prize_inr": 313934,

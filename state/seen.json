@@ -71,7 +71,7 @@
    "hack-mas": {
     "city": "",
     "desc": "# HACKMAS ### Code. Create. Celebrate. **The holiday season is here. It's time to build something extraordinary.** Presented by **jsmyn.labs**, hackmas is a two-day hackathon for students bringing together ambitious developers, designers, innovators, and problem-solvers to turn bold ideas into meaningful solutions. Scheduled for **30-31 December 2026**, hackmas is more than just another hackathon. It is an opportunity to experiment, collaborate, challenge conventional thinking, and push the boundaries of what can be created with technology. With a **prize pool worth ₹1,00,000**, exciting opportunities, and plenty of surprises in store, there's even more reason to bring your best ideas to the table. As the year comes to a close, we're bringing the builder community together for one final opportunity to create, compete, and celebrate innovation. ### WHAT TO EXPECT - **₹1,00,000 Prize Pool:** Compete for exciting rewards and recognition. - **A Community of Builders:** Connect, collaborate, and learn alongside talented innovators. - **Creative Freedom:** Explore ideas, experiment with technologies, and build solutions without limits. - **Recognition & Opportunities:** Showcase your wor",
-    "expires": 1798308089,
+    "expires": 1798329689,
     "location": "",
     "prize_inr": 88000,
     "rounds": "As the year comes to a close, we're bringing the builder community together for one final opportunity to create, compete, and celebrate innovation.",
@@ -7684,7 +7684,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (15 spots left)"
+    "filling fast (14 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9137,7 +9137,7 @@
    },
    "end": null,
    "fee": "",
-   "filling": false,
+   "filling": true,
    "filling_alerted": true,
    "first_seen": "2026-12-20",
    "food_drink": "",
@@ -9158,19 +9158,18 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
+    "filling fast (1 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
+   "score": 105.0,
+   "sold_out": false,
    "source": "meetup",
    "start": "2026-12-27T17:00:00+05:30",
    "summary": "***______*** **🌸** 100+ international award-winning board games, strangers turning into teammates, and a room full of people cheering together. *** Check IG **@HSRmeetups** for help, updates & upcoming events. *\\- the largest substance\\-free meetup community in Bangalore* *\\…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "International BG : Bellandur",
    "topics": [],
    "url": "https://www.meetup.com/playhouseblr/events/317724752/"
@@ -17643,7 +17642,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T12:01:38.717999+00:00",
+   "missing_checked": "2026-12-26T18:01:40.489182+00:00",
    "org": "Dr.Virendra Swarup Institute of Computer Studies",
    "perks": "",
    "ppi": false,
@@ -20738,10 +20737,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-26T17:40:22+00:00",
-  "last_usable": "2026-12-26T17:40:22+00:00",
+  "last_attempt": "2026-12-26T18:01:40+00:00",
+  "last_usable": "2026-12-26T18:01:40+00:00",
   "polls": [
-   "2026-12-18T17:43:17+00:00",
    "2026-12-18T18:01:47+00:00",
    "2026-12-18T18:31:38+00:00",
    "2026-12-18T19:01:36+00:00",
@@ -21152,87 +21150,88 @@
    "2026-12-26T16:31:27+00:00",
    "2026-12-26T17:01:50+00:00",
    "2026-12-26T17:31:28+00:00",
-   "2026-12-26T17:40:22+00:00"
+   "2026-12-26T17:40:22+00:00",
+   "2026-12-26T18:01:40+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-26T17:40:22+00:00",
+    "last_usable": "2026-12-26T18:01:40+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-26T17:40:22+00:00",
+    "last_usable": "2026-12-26T18:01:40+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-26T17:40:22+00:00",
+    "last_usable": "2026-12-26T18:01:40+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-26T17:40:22+00:00",
+    "last_usable": "2026-12-26T18:01:40+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-26T17:40:22+00:00",
+    "last_usable": "2026-12-26T18:01:40+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-26T17:40:22+00:00",
+    "last_usable": "2026-12-26T18:01:40+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-26T17:40:22+00:00",
+    "last_usable": "2026-12-26T18:01:40+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-26T17:40:22+00:00",
+    "last_usable": "2026-12-26T18:01:40+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-26T17:40:22+00:00",
+    "last_usable": "2026-12-26T18:01:40+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-26T17:40:22+00:00",
+    "last_usable": "2026-12-26T18:01:40+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-26T17:40:22+00:00",
+    "last_usable": "2026-12-26T18:01:40+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-26T17:40:22+00:00",
+    "last_usable": "2026-12-26T18:01:40+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-26T17:40:22+00:00",
+    "last_usable": "2026-12-26T18:01:40+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-26T17:40:22+00:00",
+    "last_usable": "2026-12-26T18:01:40+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-26T17:40:22+00:00",
+    "last_usable": "2026-12-26T18:01:40+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 279,
-    "last_usable": "2026-12-26T17:40:22+00:00",
+    "last_usable": "2026-12-26T18:01:40+00:00",
     "outcome": "complete"
    }
   },
