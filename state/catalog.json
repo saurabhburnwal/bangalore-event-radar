@@ -13734,7 +13734,7 @@
    "where": "1st Sector, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Bellandur",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -13759,7 +13759,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "meetup",
    "sources": [
     "meetup"
@@ -27826,7 +27826,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T03:01:40+00:00",
+ "last_usable": "2026-12-26T03:31:26+00:00",
  "stats": {
   "active_events": 281,
   "avg_prize_inr": 321936,
