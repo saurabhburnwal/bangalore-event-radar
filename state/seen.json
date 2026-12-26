@@ -295,13 +295,6 @@
     "text": "Product Managers Connect is a relaxed, high value networking meetup created exclusively for product managers.\nThe goal is simple: connect, exchange experiences, and build professional relationships with peers in the product community.\nWhat to expect\nA casual, conversation driven environment.\nDedicated space to meet fellow product managers from diverse industries.\nDiscussions around product challenges, tools, workflows, and career growth.\nOpportunities to discover collaborators, and mentors.\nWho should attend\nProduct managers of all levels who want to expand their network and engage with a community of people who understand the product craft.",
     "v": 1
    },
-   "evt-42yln4h87dlhoxd": {
-    "expires": 1798366442,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Shots by Taskies 4.0 💻\nCode.\nConnect.\nUnwind.\nNormal tech meetups have talks.\nWe’re doing things a little differently.\nJoin us for the 4th version of our event of live coding, friendly competition, drinks, food, and conversations with developers, builders, and curious minds across Bengaluru.\nThis time, we're bringing more challenges, more creative experiments, and more opportunities to build something cool together — with Taskies, the AI assistant by BhAI that lives on your laptop screen, helping bring ideas to life.\nWhat's in store?\n💻 Live coding challenges and creative problem-solving\n🏆 Friendly competition, unexpected twists, and bragging rights\n🍕 Food and non-alcoholic options",
-    "v": 1
-   },
    "evt-4vhYRoaBGllStRT": {
     "expires": 1798382486,
     "ppi": false,
@@ -1294,7 +1287,7 @@
    "1857150": {
     "rounds": "Hardware Domain Initial Screening (online)",
     "screen": true,
-    "u": "2026-12-26T19:43:56+05:30",
+    "u": "2026-12-26T20:16:42+05:30",
     "version": 1
    },
    "1857225": {
@@ -1537,6 +1530,12 @@
     "u": "2026-12-22T23:43:15+05:30",
     "version": 1
    },
+   "1882531": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-26T20:22:58+05:30",
+    "version": 1
+   },
    "1883942": {
     "rounds": "",
     "screen": null,
@@ -1601,6 +1600,12 @@
     "rounds": "",
     "screen": false,
     "u": "2026-12-25T19:24:40+05:30",
+    "version": 1
+   },
+   "1891302": {
+    "rounds": "Round 1 :- Online - Innovation Pitch (online) → Round 2 :- Offline - MVP Pitch (in person) → Round 3 :- Offline Grand Finale: Prototype Demonstration (in person)",
+    "screen": true,
+    "u": "2026-12-26T20:21:53+05:30",
     "version": 1
    },
    "1892403": {
@@ -5267,56 +5272,6 @@
    ],
    "url": "https://luma.com/search-blr"
   },
-  "luma:evt-7B0GrEt5MRcrJgh": {
-   "alerted": true,
-   "category": "Other events",
-   "correction_baseline": {
-    "listing": "luma:evt-7B0GrEt5MRcrJgh",
-    "venue": {
-     "listing": "luma:evt-7B0GrEt5MRcrJgh",
-     "value": "CONCEPT01"
-    }
-   },
-   "end": "2026-12-19T15:00:00+00:00",
-   "fee": "",
-   "filling": false,
-   "filling_alerted": true,
-   "first_seen": "2026-12-14",
-   "food_drink": "",
-   "host": "Natasha",
-   "kind": "",
-   "last_seen": "2026-12-19",
-   "listing_ids": [
-    "luma:evt-7B0GrEt5MRcrJgh"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "CONCEPT01"
-   },
-   "org": "Natasha, Saahi Dubey",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "luma",
-   "start": "2026-12-19T07:30:00+00:00",
-   "summary": "Tech has rebuilt how we bank, shop, travel and eat, yet getting hired still means a PDF, a job portal and a long wait for someone to write back. For this edition of hirist techground, we're opening up the hirist MCP and giving the people who've lived through that process one…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "The hirist techground",
-   "topics": [],
-   "url": "https://luma.com/5a5y0igr"
-  },
   "luma:evt-7iZUwWMdhIAAfOE": {
    "alerted": true,
    "category": "Other events",
@@ -5811,48 +5766,6 @@
     "Robotics & IoT"
    ],
    "url": "https://luma.com/5msj9ijs"
-  },
-  "luma:evt-EGIBFPe5fclq1Py": {
-   "alerted": false,
-   "category": "Other events",
-   "end": "2026-12-19T15:00:00+00:00",
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-17",
-   "food_drink": "",
-   "host": "Sridipto Ghosh",
-   "kind": "",
-   "last_seen": "2026-12-19",
-   "listing_ids": [
-    "luma:evt-EGIBFPe5fclq1Py"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Srirampuram"
-   },
-   "org": "Sridipto Ghosh, Sirsho Chakraborty, Phalgun Chidanand",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-19T12:00:00+00:00",
-   "summary": "What does it actually look like to build in SF inside YC? Join us for an honest evening about our time in Y Combinator's F26 batch in SF. We'll talk about building hardware, what changed once we got into YC, and what we're still figuring out. antimattr is building a voice-first…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "building inside YC - hosted by antimattr [YC F26]",
-   "topics": [],
-   "url": "https://luma.com/sq8pgj9o"
   },
   "luma:evt-ENhdmcxZVclKTO6": {
    "alerted": false,
@@ -9291,7 +9204,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (4 spots left)"
+    "filling fast (3 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -15073,7 +14986,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T08:31:28.198020+00:00",
+   "missing_checked": "2026-12-26T15:01:35.970521+00:00",
    "org": "R.V. College of Engineering (RVCE), Bangalore",
    "perks": "n8n pro license for one month for each team member",
    "ppi": false,
@@ -17134,7 +17047,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T08:31:28.198020+00:00",
+   "missing_checked": "2026-12-26T15:01:35.970521+00:00",
    "org": "Pravin Patil College of engineering and Technology Mira Bhayandar",
    "perks": "",
    "ppi": false,
@@ -20424,7 +20337,6 @@
   "builders day out|2026-12-26": "meetup:317809375",
   "builders roundtable s1 e1|2027-01-09": "luma:evt-gsTVdB8K30FPHFd",
   "buildfest 2026 national student hackathon|2026-12-28": "unstop:1814814",
-  "building inside yc hosted by antimattr yc f26|2026-12-19": "luma:evt-EGIBFPe5fclq1Py",
   "building next generation ai experiences ai dev circle zop dev|2027-01-09": "luma:evt-BHWGVdKOFSYjwsX",
   "buildoff 2026 autonomous garbage collecting robot challenge|2026-12-29": "unstop:1869836",
   "buildwithbold india 2026 national hackathon|2027-01-07": "unstop:1832178",
@@ -20632,7 +20544,6 @@
   "hackz 26|2027-01-30": "unstop:1776729",
   "hands on workshop on evaluating llm apps rag agents|2027-01-09": "meetup:317820228",
   "hirext dsa dangal 24 hour dsa hackathon 2027|2027-01-28": "unstop:1874279",
-  "hirist techground|2026-12-19": "luma:evt-7B0GrEt5MRcrJgh",
   "idta space tech frontiers india 2027|2027-01-08": "luma:evt-UlYaEI0cuZqZGrA",
   "inceptrix 3 0|2026-11-05": "devpost:32017",
   "inceptrix 3 0|2026-11-06": "devevents:inceptrix-3-0-qfewxceh",
@@ -20873,8 +20784,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-26T14:31:37+00:00",
-  "last_usable": "2026-12-26T14:31:37+00:00",
+  "last_attempt": "2026-12-26T15:01:35+00:00",
+  "last_usable": "2026-12-26T15:01:35+00:00",
   "polls": [
    "2026-12-18T15:01:46+00:00",
    "2026-12-18T15:31:45+00:00",
@@ -21286,87 +21197,88 @@
    "2026-12-26T13:01:39+00:00",
    "2026-12-26T13:31:30+00:00",
    "2026-12-26T14:02:05+00:00",
-   "2026-12-26T14:31:37+00:00"
+   "2026-12-26T14:31:37+00:00",
+   "2026-12-26T15:01:35+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-26T14:31:37+00:00",
+    "last_usable": "2026-12-26T15:01:35+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-26T14:31:37+00:00",
+    "last_usable": "2026-12-26T15:01:35+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-26T14:31:37+00:00",
+    "last_usable": "2026-12-26T15:01:35+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-26T14:31:37+00:00",
+    "last_usable": "2026-12-26T15:01:35+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-26T14:31:37+00:00",
+    "last_usable": "2026-12-26T15:01:35+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-26T14:31:37+00:00",
+    "last_usable": "2026-12-26T15:01:35+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-26T14:31:37+00:00",
+    "last_usable": "2026-12-26T15:01:35+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-26T14:31:37+00:00",
+    "last_usable": "2026-12-26T15:01:35+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-26T14:31:37+00:00",
+    "last_usable": "2026-12-26T15:01:35+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-26T14:31:37+00:00",
+    "last_usable": "2026-12-26T15:01:35+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 61,
-    "last_usable": "2026-12-26T14:31:37+00:00",
+    "events": 60,
+    "last_usable": "2026-12-26T15:01:35+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-26T14:31:37+00:00",
+    "last_usable": "2026-12-26T15:01:35+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-26T14:31:37+00:00",
+    "last_usable": "2026-12-26T15:01:35+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-26T14:31:37+00:00",
+    "last_usable": "2026-12-26T15:01:35+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-26T14:31:37+00:00",
+    "last_usable": "2026-12-26T15:01:35+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 277,
-    "last_usable": "2026-12-26T14:31:37+00:00",
+    "events": 279,
+    "last_usable": "2026-12-26T15:01:35+00:00",
     "outcome": "complete"
    }
   },
@@ -23074,6 +22986,44 @@
    "title": "Manus Fellow Event | Build with Manus AI @ Quad Bangalore",
    "url": "https://luma.com/0d2dgzm6"
   },
+  "luma:evt-7B0GrEt5MRcrJgh": {
+   "category": "Other events",
+   "end": "2026-12-19T15:00:00+00:00",
+   "fee": "",
+   "first_seen": "2026-12-14",
+   "food_drink": "",
+   "host": "Natasha",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "luma:evt-7B0GrEt5MRcrJgh"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "CONCEPT01"
+   },
+   "org": "Natasha, Saahi Dubey",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "source": "luma",
+   "start": "2026-12-19T07:30:00+00:00",
+   "summary": "Tech has rebuilt how we bank, shop, travel and eat, yet getting hired still means a PDF, a job portal and a long wait for someone to write back. For this edition of hirist techground, we're opening up the hirist MCP and giving the people who've lived through that process one…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "The hirist techground",
+   "topics": [],
+   "url": "https://luma.com/5a5y0igr"
+  },
   "luma:evt-7LwqRejlgYjumBz": {
    "category": "Other events",
    "end": "2026-12-18T13:30:00+00:00",
@@ -23926,6 +23876,43 @@
     "Cybersecurity"
    ],
    "url": "https://luma.com/b0vusjr0"
+  },
+  "luma:evt-EGIBFPe5fclq1Py": {
+   "category": "Other events",
+   "end": "2026-12-19T15:00:00+00:00",
+   "fee": "",
+   "first_seen": "2026-12-17",
+   "food_drink": "",
+   "host": "Sridipto Ghosh",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "luma:evt-EGIBFPe5fclq1Py"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Srirampuram"
+   },
+   "org": "Sridipto Ghosh, Sirsho Chakraborty, Phalgun Chidanand",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "luma",
+   "start": "2026-12-19T12:00:00+00:00",
+   "summary": "What does it actually look like to build in SF inside YC? Join us for an honest evening about our time in Y Combinator's F26 batch in SF. We'll talk about building hardware, what changed once we got into YC, and what we're still figuring out. antimattr is building a voice-first…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "building inside YC - hosted by antimattr [YC F26]",
+   "topics": [],
+   "url": "https://luma.com/sq8pgj9o"
   },
   "luma:evt-EIcpPs9wHEDkNCh": {
    "category": "Hackathons",

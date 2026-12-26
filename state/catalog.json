@@ -14350,50 +14350,6 @@
    "where": "Online"
   },
   {
-   "archived": false,
-   "area": "",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-19T15:00:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-14",
-   "food_drink": "",
-   "host": "Natasha",
-   "id": "luma:evt-7B0GrEt5MRcrJgh",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Natasha, Saahi Dubey",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T07:30:00+00:00",
-   "summary": "Tech has rebuilt how we bank, shop, travel and eat, yet getting hired still means a PDF, a job portal and a long wait for someone to write back. For this edition of hirist techground, we're opening up the hirist MCP and giving the people who've lived through that process one…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "The hirist techground",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/5a5y0igr",
-   "venue": "CONCEPT01",
-   "where": "CONCEPT01, Bengaluru"
-  },
-  {
    "archived": true,
    "area": "",
    "category": "Big-tech & networking",
@@ -14436,6 +14392,50 @@
    "url": "https://luma.com/k20yj8z4",
    "venue": "Matteo Coffea",
    "where": "Matteo Coffea, Bengaluru"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-19T15:00:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-14",
+   "food_drink": "",
+   "host": "Natasha",
+   "id": "luma:evt-7B0GrEt5MRcrJgh",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Natasha, Saahi Dubey",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T07:30:00+00:00",
+   "summary": "Tech has rebuilt how we bank, shop, travel and eat, yet getting hired still means a PDF, a job portal and a long wait for someone to write back. For this edition of hirist techground, we're opening up the hirist MCP and giving the people who've lived through that process one…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "The hirist techground",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/5a5y0igr",
+   "venue": "CONCEPT01",
+   "where": "CONCEPT01, Bengaluru"
   },
   {
    "archived": true,
@@ -14880,7 +14880,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -18048,6 +18048,48 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-01-03T18:29:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-26",
+   "food_drink": "",
+   "host": "",
+   "id": "devfolio:uec-buildfest",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 2–4"
+   ],
+   "reg_deadline": "2027-01-03T18:29:00+00:00",
+   "rounds": "How It Works Phase 1 — Online Screening (Dec 15, 2026 – Jan 3, 2027): Form a team of 2–4 members under the Open Innovation theme. Shortlist Announcement (Jan 10, 2027): The top 20–25 teams (~80 finalists) will be shortlisted by our technical and advisory panel to advance to the on-campus finale. Phase 2 — 24-Hour Offline Finale (Jan 16–17, 2027 | UEC Campus, Ujjain): Shortlisted teams will build solutions from scratch on curated on-spot problem statements released at kickoff. The sprint features",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devfolio",
+   "sources": [
+    "devfolio"
+   ],
+   "start": "2026-12-24T18:30:00+00:00",
+   "summary": "24-Hour Flagship Offline Hackathon by GDG on Campus – UEC Ujjain UEC BuildFest is the flagship 24-hour offline hackathon hosted by Google Developer Group (GDG) on Campus – Ujjain Engineering College (UEC), Ujjain. Designed to push student developers beyond slide decks into…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "DIGEST",
+   "title": "UEC BuildFest Hackathon 2027",
+   "topics": [],
+   "url": "https://uec-buildfest.devfolio.co/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-01-14T23:59:00+05:30",
    "fee": "",
    "filling": false,
@@ -18171,48 +18213,6 @@
     "Climate & Health"
    ],
    "url": "https://unstop.com/hackathons/ai-agent-innovation-challenge-2026-hp-tech-board-1860307",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2027-01-03T18:29:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-26",
-   "food_drink": "",
-   "host": "",
-   "id": "devfolio:uec-buildfest",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team 2–4"
-   ],
-   "reg_deadline": "2027-01-03T18:29:00+00:00",
-   "rounds": "How It Works Phase 1 — Online Screening (Dec 15, 2026 – Jan 3, 2027): Form a team of 2–4 members under the Open Innovation theme. Shortlist Announcement (Jan 10, 2027): The top 20–25 teams (~80 finalists) will be shortlisted by our technical and advisory panel to advance to the on-campus finale. Phase 2 — 24-Hour Offline Finale (Jan 16–17, 2027 | UEC Campus, Ujjain): Shortlisted teams will build solutions from scratch on curated on-spot problem statements released at kickoff. The sprint features",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devfolio",
-   "sources": [
-    "devfolio"
-   ],
-   "start": "2026-12-24T18:30:00+00:00",
-   "summary": "24-Hour Flagship Offline Hackathon by GDG on Campus – UEC Ujjain UEC BuildFest is the flagship 24-hour offline hackathon hosted by Google Developer Group (GDG) on Campus – Ujjain Engineering College (UEC), Ujjain. Designed to push student developers beyond slide decks into…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "DIGEST",
-   "title": "UEC BuildFest Hackathon 2027",
-   "topics": [],
-   "url": "https://uec-buildfest.devfolio.co/",
    "venue": "",
    "where": "Online"
   },
@@ -19844,7 +19844,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (4 spots left)"
+    "filling fast (3 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -28308,13 +28308,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T14:31:37+00:00",
+ "last_usable": "2026-12-26T15:01:35+00:00",
  "stats": {
-  "active_events": 286,
+  "active_events": 285,
   "avg_prize_inr": 313934,
-  "hackathons": 213,
+  "hackathons": 212,
   "office_visits": 3,
-  "organizers": 200,
+  "organizers": 199,
   "total_events": 645,
   "total_prize_inr": 34846724
  },
