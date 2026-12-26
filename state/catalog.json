@@ -14618,50 +14618,6 @@
   {
    "archived": true,
    "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2026-12-19T12:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-15",
-   "food_drink": "",
-   "host": "eCafe Community Bangalore Chapter",
-   "id": "luma:evt-VDAtKkyRb2HzFBf",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "eCafe Community Bangalore Chapter, Jitu Tiwary, Anitha, Himani Vishwakarma",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T10:30:00+00:00",
-   "summary": "Founder's Meetup | Bengaluru Building businesses is challenging. Building the right connections makes the journey better. Entrepreneur Cafe (eCafe) is bringing together founders, entrepreneurs, startup enthusiasts, and aspiring business builders for an evening of meaningful…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Founder's Meetup | Bengaluru",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/cqfgpalx",
-   "venue": "Hanto - Tranquil Centre",
-   "where": "Hanto - Tranquil Centre, Bengaluru"
-  },
-  {
-   "archived": true,
-   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-19T13:30:00+00:00",
@@ -14702,6 +14658,50 @@
    "url": "https://luma.com/claude-Bangalore",
    "venue": "South",
    "where": "South, Bengaluru"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-19T12:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-15",
+   "food_drink": "",
+   "host": "eCafe Community Bangalore Chapter",
+   "id": "luma:evt-VDAtKkyRb2HzFBf",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "eCafe Community Bangalore Chapter, Jitu Tiwary, Anitha, Himani Vishwakarma",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T10:30:00+00:00",
+   "summary": "Founder's Meetup | Bengaluru Building businesses is challenging. Building the right connections makes the journey better. Entrepreneur Cafe (eCafe) is bringing together founders, entrepreneurs, startup enthusiasts, and aspiring business builders for an evening of meaningful…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Founder's Meetup | Bengaluru",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/cqfgpalx",
+   "venue": "Hanto - Tranquil Centre",
+   "where": "Hanto - Tranquil Centre, Bengaluru"
   },
   {
    "archived": true,
@@ -19802,7 +19802,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (6 spots left)"
+    "filling fast (5 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -23149,7 +23149,7 @@
     "meetup"
    ],
    "start": "2027-01-07T14:00:00+00:00",
-   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: Short talks from…",
+   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: * Short talks from…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -26877,6 +26877,48 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-30T00:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-26",
+   "food_drink": "",
+   "host": "Anil Neerukonda Institute of Technology and Sciences",
+   "id": "unstop:1892385",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Anil Neerukonda Institute of Technology and Sciences",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 1500,
+   "reasons": [
+    "hackathon, ₹1,500 prizes",
+    "team 1–2"
+   ],
+   "reg_deadline": "2027-01-30T00:00:00+05:30",
+   "rounds": "The competition consists of three exciting rounds, starting with programming fundamentals and progressing towards challenging real-world coding problems. Competition Structure: The competition consists of three levels: Level 1 – CODE IQ MCQ Round | Duration: 20 Minutes Test your programming knowledge and logical thinking! Objective: Evaluate fundamental programming knowledge and shortlist participants for the next round. Level 3 – CODE SURVIVAL Final Coding Round | Duration: 90 Minutes The ultim",
+   "score": 10.1,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "CODE QUEST is a three-level technical coding competition designed to test participants' programming knowledge, code comprehension, logical thinking and problem-solving abilities. The competition consists of three exciting rounds, starting with programming fundamentals and…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "CodeQuest",
+   "topics": [],
+   "url": "https://unstop.com/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2027-01-31T00:00:00+05:30",
@@ -28136,15 +28178,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T13:31:30+00:00",
+ "last_usable": "2026-12-26T14:02:05+00:00",
  "stats": {
-  "active_events": 284,
-  "avg_prize_inr": 316774,
-  "hackathons": 210,
+  "active_events": 285,
+  "avg_prize_inr": 313934,
+  "hackathons": 211,
   "office_visits": 3,
   "organizers": 198,
-  "total_events": 641,
-  "total_prize_inr": 34845224
+  "total_events": 642,
+  "total_prize_inr": 34846724
  },
  "usd_inr": 88,
  "version": 1

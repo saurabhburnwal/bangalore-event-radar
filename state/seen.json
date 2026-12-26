@@ -492,7 +492,7 @@
     "v": 1
    },
    "evt-eC2QnN38JltU3Fk": {
-    "expires": 1798293151,
+    "expires": 1798381380,
     "ppi": false,
     "prize_inr": 0,
     "text": "The Technology Landscape Roundtable: From the Practitioners and Founders\nTechnology is changing fast.\nThe people building it every day are the ones who see it most clearly.\nThis roundtable brings practitioners and founders together for an honest, grounded conversation about where technology is heading, what's working in practice, and what's still hard.\nThe format is a discussion, not a lecture, so you'll hear lived experience instead of hype.\nWhat we'll explore\nThe state of the technology landscape, as seen from the ground\nLessons from building and shipping products\nEmerging opportunities, and the challenges that come with them",
@@ -917,7 +917,7 @@
    "1786992": {
     "rounds": "",
     "screen": false,
-    "u": "2026-12-26T18:55:27+05:30",
+    "u": "2026-12-26T19:08:04+05:30",
     "version": 1
    },
    "1786997": {
@@ -1031,7 +1031,7 @@
    "1823379": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-26T18:49:00+05:30",
+    "u": "2026-12-26T19:16:04+05:30",
     "version": 1
    },
    "1825823": {
@@ -1074,6 +1074,12 @@
     "rounds": "Round 1: Quiz Round (online) → Round 2 — Abstract Submission (Via Unstop) (online) → Round 3 : Offline Round (in person)",
     "screen": true,
     "u": "2026-12-25T00:03:31+05:30",
+    "version": 1
+   },
+   "1833609": {
+    "rounds": "PPT Submission (in person) → Offline Round (in person)",
+    "screen": false,
+    "u": "2026-12-07T01:55:46+05:30",
     "version": 1
    },
    "1833928": {
@@ -2458,7 +2464,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T08:01:46.201081+00:00",
+   "missing_checked": "2026-12-26T14:02:05.697573+00:00",
    "org": "Cognizant",
    "perks": "",
    "ppi": false,
@@ -2781,7 +2787,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T08:01:46.201081+00:00",
+   "missing_checked": "2026-12-26T14:02:05.697573+00:00",
    "org": "VidOpt LLC",
    "perks": "",
    "ppi": false,
@@ -5808,7 +5814,7 @@
    "sold_out": false,
    "source": "luma",
    "start": "2027-01-07T14:00:00+00:00",
-   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: Short talks from…",
+   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: * Short talks from…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -6933,7 +6939,7 @@
     "mode": "offline",
     "venue": "BHIVE Platinum Concorde Whitefield Campus"
    },
-   "missing_checked": "2026-12-26T08:01:46.201081+00:00",
+   "missing_checked": "2026-12-26T14:02:05.697573+00:00",
    "org": "BHIVE STARTUP LABS, Ravindra M.K, Vijetha Shastry",
    "perks": "",
    "ppi": false,
@@ -9428,7 +9434,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (6 spots left)"
+    "filling fast (5 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -14079,7 +14085,7 @@
    "food_drink": "",
    "host": "Malaviya National Institute of Technology (MNIT), Jaipur",
    "kind": "hackathon",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1833609"
    ],
@@ -14088,13 +14094,12 @@
     "mode": "offline",
     "venue": "Malaviya National Institute of Technology (MNIT) Jaipur"
    },
-   "missing_checked": "2026-12-26T10:31:25.446162+00:00",
    "org": "Malaviya National Institute of Technology (MNIT), Jaipur",
    "perks": "₹10,00,000+ Prize Pool – Win exciting cash prizes, exclusive goodies, E-Summit merchandise, technology credits, and other exciting rewards. Gain industry exposure, connect with tech leaders, and showcase your innovative solutions at GENISYS 2027 – The World's Largest Agentic AI Hackathon.",
    "ppi": false,
    "prize_inr": 1000000,
    "queued": false,
-   "reg_deadline": "2026-12-22T23:59:00+05:30",
+   "reg_deadline": "2026-12-28T23:59:00+05:30",
    "rounds": "PPT Submission (in person) → Offline Round (in person)",
    "sold_out": false,
    "source": "unstop",
@@ -14123,7 +14128,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T07:31:23.446388+00:00",
+   "missing_checked": "2026-12-26T14:02:05.697573+00:00",
    "org": "Ghanextech",
    "perks": "",
    "ppi": false,
@@ -16169,7 +16174,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T07:31:23.446388+00:00",
+   "missing_checked": "2026-12-26T14:02:05.697573+00:00",
    "org": "Pragati university",
    "perks": "",
    "ppi": false,
@@ -20342,6 +20347,49 @@
    ],
    "url": "https://unstop.com/hackathons/bengaluru-hacks-2027-dotrepo-corp-1891199"
   },
+  "unstop:1892385": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-01-30T00:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-26",
+   "food_drink": "",
+   "host": "Anil Neerukonda Institute of Technology and Sciences",
+   "kind": "hackathon",
+   "last_seen": "2026-12-26",
+   "listing_ids": [
+    "unstop:1892385"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Anil Neerukonda Institute of Technology and Sciences",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 1500,
+   "queued": true,
+   "reasons": [
+    "hackathon, ₹1,500 prizes",
+    "team 1–2"
+   ],
+   "reg_deadline": "2027-01-30T00:00:00+05:30",
+   "rounds": "The competition consists of three exciting rounds, starting with programming fundamentals and progressing towards challenging real-world coding problems. Competition Structure: The competition consists of three levels: Level 1 – CODE IQ MCQ Round | Duration: 20 Minutes Test your programming knowledge and logical thinking! Objective: Evaluate fundamental programming knowledge and shortlist participants for the next round. Level 3 – CODE SURVIVAL Final Coding Round | Duration: 90 Minutes The ultim",
+   "score": 10.1,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "CODE QUEST is a three-level technical coding competition designed to test participants' programming knowledge, code comprehension, logical thinking and problem-solving abilities. The competition consists of three exciting rounds, starting with programming fundamentals and…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "CodeQuest",
+   "topics": [],
+   "url": "https://unstop.com/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385"
+  },
   "unstop:1892667": {
    "alerted": false,
    "category": "Online events",
@@ -20511,6 +20559,7 @@
   "codeorcope hackathon|2027-01-30": "unstop:1887116",
   "codepulse 48 national hackathon|2026-12-29": "unstop:1827866",
   "codepulse 48 national hackathon|2027-01-06": "unstop:1827866",
+  "codequest|2027-01-30": "unstop:1892385",
   "coderrr hackathon 001 30 000 cash prize pool|2027-01-09": "unstop:1874821",
   "coderrr hackathon 001 30 000 cash prize pool|2027-01-19": "unstop:1874821",
   "codesolstice|2026-12-30": "unstop:1866438",
@@ -20922,10 +20971,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-26T13:31:30+00:00",
-  "last_usable": "2026-12-26T13:31:30+00:00",
+  "last_attempt": "2026-12-26T14:02:05+00:00",
+  "last_usable": "2026-12-26T14:02:05+00:00",
   "polls": [
-   "2026-12-18T14:01:54+00:00",
    "2026-12-18T14:31:30+00:00",
    "2026-12-18T15:01:46+00:00",
    "2026-12-18T15:31:45+00:00",
@@ -21335,87 +21383,88 @@
    "2026-12-26T12:01:38+00:00",
    "2026-12-26T12:31:28+00:00",
    "2026-12-26T13:01:39+00:00",
-   "2026-12-26T13:31:30+00:00"
+   "2026-12-26T13:31:30+00:00",
+   "2026-12-26T14:02:05+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-26T13:31:30+00:00",
+    "last_usable": "2026-12-26T14:02:05+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-26T13:31:30+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-26T13:31:30+00:00",
+    "last_usable": "2026-12-26T14:02:05+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-26T13:31:30+00:00",
+    "last_usable": "2026-12-26T14:02:05+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-26T13:31:30+00:00",
+    "last_usable": "2026-12-26T14:02:05+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-26T13:31:30+00:00",
+    "last_usable": "2026-12-26T14:02:05+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-26T13:31:30+00:00",
+    "last_usable": "2026-12-26T14:02:05+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-26T13:31:30+00:00",
+    "last_usable": "2026-12-26T14:02:05+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-26T13:31:30+00:00",
+    "last_usable": "2026-12-26T14:02:05+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-26T13:31:30+00:00",
+    "last_usable": "2026-12-26T14:02:05+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 62,
-    "last_usable": "2026-12-26T13:31:30+00:00",
+    "last_usable": "2026-12-26T14:02:05+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 19,
-    "last_usable": "2026-12-26T13:31:30+00:00",
+    "events": 20,
+    "last_usable": "2026-12-26T14:02:05+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-26T13:31:30+00:00",
+    "last_usable": "2026-12-26T14:02:05+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-26T13:31:30+00:00",
+    "last_usable": "2026-12-26T14:02:05+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-26T13:31:30+00:00",
+    "last_usable": "2026-12-26T14:02:05+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 274,
-    "last_usable": "2026-12-26T13:31:30+00:00",
+    "events": 276,
+    "last_usable": "2026-12-26T14:02:05+00:00",
     "outcome": "complete"
    }
   },
@@ -31343,7 +31392,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
