@@ -19869,6 +19869,49 @@
   {
    "archived": false,
    "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-27T14:00:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-26",
+   "food_drink": "drinks",
+   "host": "Subham Surana",
+   "id": "luma:evt-i8lNtl7RHcQRAa9",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Subham Surana, DEVs Dungeon, QUAD AI",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-27T11:30:00+00:00",
+   "summary": "Grok Meetup #Bengaluru. What to expect: Discussions on Grok Bot, Grok Build, and AI Meet the Builders, Devs, and Creators on 𝕏 Hi-Tea, Swag, Vibe & Networking Access to Bengaluru's exclusive 𝕏 Community 🎤 Want to speak? Got a cool way you use Grok Bot/Build at work or in life?…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Grok Meetup #Bengaluru",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/fedvfkyn",
+   "venue": "1st Sector",
+   "where": "1st Sector, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": null,
@@ -22741,7 +22784,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (11 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -23237,7 +23280,7 @@
     "meetup"
    ],
    "start": "2027-01-07T14:00:00+00:00",
-   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: Short talks from…",
+   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: * Short talks from…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -28309,14 +28352,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T16:31:27+00:00",
+ "last_usable": "2026-12-26T17:01:50+00:00",
  "stats": {
-  "active_events": 285,
+  "active_events": 286,
   "avg_prize_inr": 313934,
   "hackathons": 212,
   "office_visits": 3,
-  "organizers": 199,
-  "total_events": 645,
+  "organizers": 200,
+  "total_events": 646,
   "total_prize_inr": 34846724
  },
  "usd_inr": 88,

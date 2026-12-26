@@ -38,7 +38,7 @@
    "flat-hack": {
     "city": "Noida",
     "desc": "Build. Launch. Earn. First to $100 wins. ## OFFICIAL REGISTRATION — APPLY HERE **Register only via the official Google Form: https://docs.google.com/forms/d/e/1FAIpQLSew8E_r6dVWRXDivq7UbVaN1POJKsLHOlgnjsDjAD7ZxPS10w/viewform** **Applications close Jan 6, 2027.** --- Most hackathons are a scam. You build for two days, pitch to judges, and go home with a certificate and zero rupees. Flat Hack is the opposite. Jan 9-10, 2027 in Noida. 12 builders. 6 teams of 2. One flat in Noida. 36 hours, livestreamed. No judges. No pitch decks. No demo day theatre. Customers decide. The only metric is real revenue. The first team to make $100 in verified revenue wins a GPU worth Rs 80,000. If nobody reaches $100, nobody wins. There is no fallback prize, no consolation, and no \"best effort\" award. **Who should apply:** Students and professionals are welcome — builders who can build and sell. You must attend in person in Noida for the full event. Existing products are welcome only if they have never made revenue, and only sales made during the event window count. Self payments, circular payments and refunded payments do not count. **How it works:** Apply via the official Google Form above, shortlisted",
-    "expires": 1798304493,
+    "expires": 1798326094,
     "location": "Noida, Uttar Pradesh, India",
     "prize_inr": 80000,
     "rounds": "How it works: Apply via the official Google Form above, shortlisted teams attend a short online interview, and 6 teams are selected.",
@@ -1432,7 +1432,7 @@
    "1870235": {
     "rounds": "Submission through Unstop (online)",
     "screen": true,
-    "u": "2026-12-26T21:51:39+05:30",
+    "u": "2026-12-26T22:22:52+05:30",
     "version": 1
    },
    "1871933": {
@@ -1612,7 +1612,7 @@
    "1891302": {
     "rounds": "Round 1 :- Online - Innovation Pitch (online) → Round 2 :- Offline - MVP Pitch (in person) → Round 3 :- Offline - Grand Finale: Prototype Demonstration (in person)",
     "screen": true,
-    "u": "2026-12-26T21:53:53+05:30",
+    "u": "2026-12-26T22:21:24+05:30",
     "version": 1
    },
    "1892403": {
@@ -1624,7 +1624,7 @@
    "1892665": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-26T18:45:17+05:30",
+    "u": "2026-12-26T22:22:51+05:30",
     "version": 1
    }
   }
@@ -5071,7 +5071,7 @@
     "mode": "offline",
     "venue": "Srirampuram"
    },
-   "missing_checked": "2026-12-26T11:01:46.666257+00:00",
+   "missing_checked": "2026-12-26T17:01:50.004873+00:00",
    "org": "Airwallex, Shivam Desai, Rahul Kumar",
    "perks": "",
    "ppi": false,
@@ -5446,7 +5446,7 @@
     "mode": "offline",
     "venue": "Sector 6"
    },
-   "missing_checked": "2026-12-26T11:01:46.666257+00:00",
+   "missing_checked": "2026-12-26T17:01:50.004873+00:00",
    "org": "Bitcoincierge, Firefish, Bitshala Bitspace, Bitcoincierge",
    "perks": "",
    "ppi": false,
@@ -5722,7 +5722,7 @@
    "sold_out": false,
    "source": "luma",
    "start": "2027-01-07T14:00:00+00:00",
-   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: Short talks from…",
+   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: * Short talks from…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -6900,7 +6900,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (11 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7194,6 +7194,48 @@
    "title": "Build-A-Claw: Bangalore",
    "topics": [],
    "url": "https://luma.com/mysa6bo6"
+  },
+  "luma:evt-i8lNtl7RHcQRAa9": {
+   "alerted": false,
+   "category": "Big-tech & networking",
+   "end": "2026-12-27T14:00:00+00:00",
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-26",
+   "food_drink": "drinks",
+   "host": "Subham Surana",
+   "kind": "",
+   "last_seen": "2026-12-26",
+   "listing_ids": [
+    "luma:evt-i8lNtl7RHcQRAa9"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "1st Sector"
+   },
+   "org": "Subham Surana, DEVs Dungeon, QUAD AI",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "start": "2026-12-27T11:30:00+00:00",
+   "summary": "Grok Meetup #Bengaluru. What to expect: Discussions on Grok Bot, Grok Build, and AI Meet the Builders, Devs, and Creators on 𝕏 Hi-Tea, Swag, Vibe & Networking Access to Bengaluru's exclusive 𝕏 Community 🎤 Want to speak? Got a cool way you use Grok Bot/Build at work or in life?…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Grok Meetup #Bengaluru",
+   "topics": [],
+   "url": "https://luma.com/fedvfkyn"
   },
   "luma:evt-iDUfsWBIsJjZ93J": {
    "alerted": false,
@@ -12235,7 +12277,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T10:31:25.446162+00:00",
+   "missing_checked": "2026-12-26T17:01:50.004873+00:00",
    "org": "Learnix Labs",
    "perks": "National Winner Certificate, featured on Learnix Labs official social media platforms, and priority consideration for future Learnix Labs opportunities. / Excellence Certificate and featured on Learnix Labs official social media platforms. / Merit Certificate and mention on Learnix Labs official social media platforms. / Top Performer Certificate, a free .xyz domain for the first year (worth $15),",
    "ppi": false,
@@ -12334,7 +12376,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T11:01:46.666257+00:00",
+   "missing_checked": "2026-12-26T17:01:50.004873+00:00",
    "org": "BuildX",
    "perks": "Paid Internship opportunities | Incubation Opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -14462,7 +14504,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T11:01:46.666257+00:00",
+   "missing_checked": "2026-12-26T17:01:50.004873+00:00",
    "org": "Pune Institute Of Computer Technology (PICT) Pune",
    "perks": "total prize pool",
    "ppi": false,
@@ -17832,7 +17874,7 @@
     },
     "listing": "unstop:1870235"
    },
-   "end": "2027-02-07T16:15:00+05:30",
+   "end": "2027-02-08T00:00:00+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -17859,7 +17901,7 @@
     "team 2–4",
     "swag"
    ],
-   "reg_deadline": "2027-02-06T00:00:00+05:30",
+   "reg_deadline": "2027-02-08T00:00:00+05:30",
    "rounds": "Submission through Unstop (online)",
    "score": 140,
    "sold_out": false,
@@ -20462,6 +20504,7 @@
   "global open source competition elite coders winter code|2026-11-29": "devpost:32267",
   "global perceive drawing challenge|2026-11-23": "devpost:32218",
   "goa buildathon 27|2027-01-17": "unstop:1789849",
+  "grok meetup|2026-12-27": "luma:evt-i8lNtl7RHcQRAa9",
   "hack day|2027-02-25": "unstop:1855031",
   "hack devengers 3 0|2027-01-23": "unstop:1869532",
   "hack devengers 3 0|2027-01-24": "unstop:1857389",
@@ -20739,10 +20782,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-26T16:31:27+00:00",
-  "last_usable": "2026-12-26T16:31:27+00:00",
+  "last_attempt": "2026-12-26T17:01:50+00:00",
+  "last_usable": "2026-12-26T17:01:50+00:00",
   "polls": [
-   "2026-12-18T16:31:27+00:00",
    "2026-12-18T17:02:12+00:00",
    "2026-12-18T17:31:42+00:00",
    "2026-12-18T17:43:17+00:00",
@@ -21153,87 +21195,88 @@
    "2026-12-26T15:01:35+00:00",
    "2026-12-26T15:31:40+00:00",
    "2026-12-26T16:01:48+00:00",
-   "2026-12-26T16:31:27+00:00"
+   "2026-12-26T16:31:27+00:00",
+   "2026-12-26T17:01:50+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-26T16:31:27+00:00",
+    "last_usable": "2026-12-26T17:01:50+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-26T16:31:27+00:00",
+    "last_usable": "2026-12-26T17:01:50+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-26T16:31:27+00:00",
+    "last_usable": "2026-12-26T17:01:50+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-26T16:31:27+00:00",
+    "last_usable": "2026-12-26T17:01:50+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-26T16:31:27+00:00",
+    "last_usable": "2026-12-26T17:01:50+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
-    "events": 3,
-    "last_usable": "2026-12-26T16:31:27+00:00",
+    "events": 0,
+    "last_usable": "2026-12-26T17:01:50+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-26T16:31:27+00:00",
+    "last_usable": "2026-12-26T17:01:50+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-26T16:31:27+00:00",
+    "last_usable": "2026-12-26T17:01:50+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-26T16:31:27+00:00",
+    "last_usable": "2026-12-26T17:01:50+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-26T16:31:27+00:00",
+    "last_usable": "2026-12-26T17:01:50+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-26T16:31:27+00:00",
+    "last_usable": "2026-12-26T17:01:50+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-26T16:31:27+00:00",
+    "last_usable": "2026-12-26T17:01:50+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-26T16:31:27+00:00",
+    "last_usable": "2026-12-26T17:01:50+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-26T16:31:27+00:00",
+    "last_usable": "2026-12-26T17:01:50+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-26T16:31:27+00:00",
+    "last_usable": "2026-12-26T17:01:50+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 279,
-    "last_usable": "2026-12-26T16:31:27+00:00",
+    "last_usable": "2026-12-26T17:01:50+00:00",
     "outcome": "complete"
    }
   },
