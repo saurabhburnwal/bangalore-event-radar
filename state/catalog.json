@@ -3370,7 +3370,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-26T23:59:00+05:30",
+   "end": "2026-12-30T23:59:00+05:30",
    "fee": "",
    "filling": false,
    "first_seen": "2026-12-05",
@@ -3388,7 +3388,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-26T23:59:00+05:30",
+   "reg_deadline": "2026-12-30T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -18583,6 +18583,49 @@
   {
    "archived": false,
    "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-27T00:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "food_drink": "",
+   "host": "",
+   "id": "meetup:317809375",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "devevents",
+   "sources": [
+    "devevents",
+    "luma",
+    "meetup"
+   ],
+   "start": "2026-12-26T00:00:00+05:30",
+   "summary": "Tech meetup in Bengaluru, India",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "The Builders' Day Out",
+   "topics": [],
+   "url": "https://dev.events/conferences/the-builders-day-out-317809375",
+   "venue": "",
+   "where": "Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Online events",
    "city": "",
    "end": "2026-12-26T00:00:05+05:30",
@@ -18672,52 +18715,6 @@
    "url": "https://unstop.com/hackathons/codeofduty-hackathon-wecodecoders-1845013",
    "venue": "",
    "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Office visits",
-   "city": "Bengaluru",
-   "end": null,
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-13",
-   "food_drink": "",
-   "host": "JSLovers-Bengaluru",
-   "id": "meetup:317809375",
-   "kind": "event",
-   "mode": "offline",
-   "office": true,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "organised by AWS",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 130.0,
-   "sold_out": false,
-   "source": "meetup",
-   "sources": [
-    "devevents",
-    "luma",
-    "meetup"
-   ],
-   "start": "2026-12-26T08:00:00+05:30",
-   "summary": "Let's take a break from our screens and spend a fun morning outdoors! 🌿 As we get ready to welcome 2027, **AWS User Group Bangalore** and **JS Lovers Bangalore** are coming together for a different kind of community meetup - **The Builders' Day Out!** This time, we're swapping…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "HIGH",
-   "title": "The Builders' Day Out 🍃",
-   "topics": [
-    "Cloud & DevOps"
-   ],
-   "url": "https://www.meetup.com/jslovers-bengaluru/events/317809375/",
-   "venue": "Cubbon Park, Nunegundlapalli, Ambedkar Veedhi, Bengaluru, Karnataka 560001, India",
-   "where": "Cubbon Park, Bengaluru"
   },
   {
    "archived": false,
@@ -19386,6 +19383,50 @@
    "url": "https://unstop.com/hackathons/dreamspark-2026-open-innovation-hackathon-infotechiezz-1880853",
    "venue": "",
    "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bangalore",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-26",
+   "food_drink": "",
+   "host": "Dazflo",
+   "id": "meetup:317877619",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-27T07:00:00+05:30",
+   "summary": "Run for Change — Every Weekend, Bangalore What if your weekend run actually meant something? Join us for a relaxed 5km through the green trails of Cubbon Park. Not a race. Not a competition. Just a bunch of good people moving together, breathing fresh air, and running for…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Run For Change",
+   "topics": [
+    "Climate & Health",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/dazflo/events/317877619/",
+   "venue": "Konark Kanteerva, Sree kanteerava outdoor stadium, Next to main gate, Kasturba Rd Nunegundlapalli, Ambedkar Veedhi, Sampangi Rama Nagara, Bengalur",
+   "where": "Konark Kanteerva, Bangalore"
   },
   {
    "archived": false,
@@ -20791,7 +20832,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (24 spots left)"
+    "filling fast (23 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -21320,7 +21361,7 @@
     "team 3–4"
    ],
    "reg_deadline": "2027-01-01T12:12:53+05:30",
-   "rounds": "The competition consists of two intense 24-hour rounds: Prelims: Online CTF qualifying round. Finals: Offline CTF at Rajalakshmi Engineering College, Chennai. The top 50 teams from the online prelims will qualify for the offline finals and battle it out for the championship. CTF Challenge Categories Participants can explore challenges across the following domains: Web Exploitation Reverse Engineering OSINT (Open Source Intelligence) Digital Forensics Steganography Pwn / Binary Exploitation Misce",
+   "rounds": "CHECK OUT THE WEBSITE: https://titaniumfest.com/ https://titaniumfest.com/pre-titanium The competition consists of two intense 24-hour rounds: Prelims: Online CTF qualifying round. Finals: Offline CTF at Rajalakshmi Engineering College, Chennai. The top 50 teams from the online prelims will qualify for the offline finals and battle it out for the championship. CTF Challenge Categories Participants can explore challenges across the following domains: Web Exploitation Reverse Engineering OSINT (Op",
    "score": 125.0,
    "sold_out": false,
    "source": "unstop",
@@ -21429,6 +21470,51 @@
     "Climate & Health"
    ],
    "url": "https://unstop.com/hackathons/beyond-tomorrow-summit-chapter-2-datanovathon-1874525",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-03T17:01:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "food_drink": "",
+   "host": "DevHarbour",
+   "id": "unstop:1859609",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "DevHarbour",
+   "perks": "₹5,000 Cash  [ Internship Opportunitiy ] Note : Price money. -1000 + ArgosX AI & Human Scan worth ₹22,410 + Fueler Pro worth ₹3,499 + 3 .xyz Domains worth ₹4,398 + Languify Unlimited Access for 5 Days + Internship Opportunities + 300 Leaderboard Points + Official DevHarbour Project Showcase + Winner Certificate / Fueler Pro worth ₹3,999 + ₹3,000 Cash + ArgosX Pro Scans worth ₹13,050  + 3 .xyz Doma",
+   "ppi": false,
+   "prize_inr": 13000,
+   "reasons": [
+    "internship/PPO offer",
+    "solo only"
+   ],
+   "reg_deadline": "2027-01-02T00:00:57+05:30",
+   "rounds": "[ Join ] - https://chat.whatsapp.com/KydkCHznUHx1xHuiwPjzGf Key Details Registration: 13 December 2026 – 3 January 2027 Hackathon Date: Sunday, 3 January 2027 Mode: Online- totally free hackathon Participation: Individual only Format: Problem statement-based, 1 rounds Tech Stack: Open to all Pre-built projects: Not allowed Rounds Round 1: Build Your Project Problem statements are released on the day of the event. Round 2: Evaluation & Results Judges evaluate all submissions on innovation, techni",
+   "score": 110.7,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "About the Event Asia Hackathon 2027 is a national-level, problem statement-based online hackathon for students, developers, and tech enthusiasts. Participants will design and build innovative solutions to real-world problems within a fixed timeframe. Beginners and experienced…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "ASIA Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609",
    "venue": "",
    "where": "Online"
   },
@@ -21783,51 +21869,6 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/codathon-1-global-coding-contest-iit-bombay-1811016",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2027-01-03T00:00:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-13",
-   "food_drink": "",
-   "host": "DevHarbour",
-   "id": "unstop:1859609",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "DevHarbour",
-   "perks": "₹5,000 Cash  [ Internship Opportunitiy ] Note : Price money. -1000 + ArgosX AI & Human Scan worth ₹22,410 + Fueler Pro worth ₹3,499 + 3 .xyz Domains worth ₹4,398 + Languify Unlimited Access for 5 Days + Internship Opportunities + 300 Leaderboard Points + Official DevHarbour Project Showcase + Winner Certificate / Fueler Pro worth ₹3,999 + ₹3,000 Cash + ArgosX Pro Scans worth ₹13,050  + 3 .xyz Doma",
-   "ppi": false,
-   "prize_inr": 13000,
-   "reasons": [
-    "internship/PPO offer",
-    "solo only"
-   ],
-   "reg_deadline": "2027-01-03T00:00:00+05:30",
-   "rounds": "[ Join ] - https://chat.whatsapp.com/KydkCHznUHx1xHuiwPjzGf Key Details Registration: 13 December 2026 – 3 January 2027 Hackathon Date: Sunday, 3 January 2027 Mode: Online- totally free hackathon Participation: Individual only Format: Problem statement-based, 1 rounds Tech Stack: Open to all Pre-built projects: Not allowed Rounds Round 1: Build Your Project Problem statements are released on the day of the event. Round 2: Evaluation & Results Judges evaluate all submissions on innovation, techni",
-   "score": 110.7,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "About the Event Asia Hackathon 2027 is a national-level, problem statement-based online hackathon for students, developers, and tech enthusiasts. Participants will design and build innovative solutions to real-world problems within a fixed timeframe. Beginners and experienced…",
-   "team_max": 1,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "ASIA Hackathon",
-   "topics": [
-    "AI & Agents",
-    "Design & Product"
-   ],
-   "url": "https://unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609",
    "venue": "",
    "where": "Online"
   },
@@ -22477,7 +22518,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (17 spots left)"
+    "filling fast (15 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -27826,14 +27867,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T05:31:30+00:00",
+ "last_usable": "2026-12-26T06:01:41+00:00",
  "stats": {
-  "active_events": 279,
+  "active_events": 281,
   "avg_prize_inr": 321936,
   "hackathons": 206,
   "office_visits": 3,
-  "organizers": 193,
-  "total_events": 634,
+  "organizers": 194,
+  "total_events": 635,
   "total_prize_inr": 34447224
  },
  "usd_inr": 88,
