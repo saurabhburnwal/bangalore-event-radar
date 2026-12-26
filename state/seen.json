@@ -296,7 +296,7 @@
     "v": 1
    },
    "evt-42yln4h87dlhoxd": {
-    "expires": 1798269246,
+    "expires": 1798366442,
     "ppi": false,
     "prize_inr": 0,
     "text": "Shots by Taskies 4.0 💻\nCode.\nConnect.\nUnwind.\nNormal tech meetups have talks.\nWe’re doing things a little differently.\nJoin us for the 4th version of our event of live coding, friendly competition, drinks, food, and conversations with developers, builders, and curious minds across Bengaluru.\nThis time, we're bringing more challenges, more creative experiments, and more opportunities to build something cool together — with Taskies, the AI assistant by BhAI that lives on your laptop screen, helping bring ideas to life.\nWhat's in store?\n💻 Live coding challenges and creative problem-solving\n🏆 Friendly competition, unexpected twists, and bragging rights\n🍕 Food and non-alcoholic options",
@@ -310,7 +310,7 @@
     "v": 1
    },
    "evt-7iZUwWMdhIAAfOE": {
-    "expires": 1798269409,
+    "expires": 1798368391,
     "ppi": false,
     "prize_inr": 0,
     "text": "AI Career Lab is a one-day, hands-on lab by TENCYS in Whitefield, Bengaluru.\nEvery great career has a day one.\nThis is a chance to see how an enterprise really works, and to build something real with AI.\nWhat you'll do\nSee how an enterprise runs: a TENCYS consultant walks you through a real business process, end to end\nSpot where AI adds value: find the step where work waits\nBuild it and demo it: build an AI agent with TENCYS AI engineers, then demo it to people who hire\nWho it's for\nLearners at any stage: students, fresh graduates and working professionals.\nBuilders write the code.\nThe business-and-process role needs no coding.\nRegistering is not a seat confirmation: our team reviews every registration, and approved learners get a confirmation email with the exact venue and a setup guide.",
@@ -590,7 +590,7 @@
     "v": 1
    },
    "evt-mWwYkHDGEcsB8oh": {
-    "expires": 1798269837,
+    "expires": 1798368819,
     "ppi": false,
     "prize_inr": 0,
     "text": "The Next Beat: Music in the Age of AI\nAI is changing music.\nBut where is it actually taking the industry?\nFrom streaming and social platforms to generative AI, the music industry has gone through profound shifts over the past 15 years.\nSome changes have transformed the dominant way the industry works.\nOthers have opened up entirely new possibilities.\nIn this interactive session, we’ll step back from the latest AI headlines and look at the larger patterns of change shaping music and audio.\nTogether, we’ll trace major disruptions and inflection points from the past 15 years, unpack the forces that have driven these shifts, and look at the trends and signals emerging today.",
@@ -924,7 +924,7 @@
    "1786992": {
     "rounds": "",
     "screen": false,
-    "u": "2026-12-26T12:30:48+05:30",
+    "u": "2026-12-26T12:51:57+05:30",
     "version": 1
    },
    "1786997": {
@@ -2317,7 +2317,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T01:09:39.277019+00:00",
+   "missing_checked": "2026-12-26T07:31:23.446388+00:00",
    "org": "Teens in AI",
    "perks": "",
    "ppi": false,
@@ -7886,31 +7886,6 @@
    ],
    "url": "https://luma.com/r0fvd5xq"
   },
-  "luma:evt-iJ27u3onStrjwLw": {
-   "alerted": false,
-   "dropped": true,
-   "end": "2026-12-19T07:30:00+00:00",
-   "filling_alerted": false,
-   "first_seen": "2026-11-30",
-   "gone": true,
-   "last_seen": "2026-12-01",
-   "listing_ids": [
-    "luma:evt-iJ27u3onStrjwLw"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "BHIVE Workspace MG Road"
-   },
-   "missing_checked": "2026-12-19T02:31:24.728227+00:00",
-   "missing_count": 2,
-   "queued": false,
-   "reg_deadline": null,
-   "source": "luma",
-   "start": "2026-12-19T05:30:00+00:00",
-   "title": "Beyond the Feature: How Do We Build True Innovation Moats That Competitors Cannot Easily Replicate?",
-   "url": "https://luma.com/39738mc4"
-  },
   "luma:evt-iyMibWHknFmupqw": {
    "alerted": false,
    "category": "Other events",
@@ -9783,63 +9758,6 @@
    ],
    "url": "https://www.meetup.com/flutter-gwalior-meetup-group/events/317646252/"
   },
-  "meetup:317653072": {
-   "alerted": true,
-   "category": "Office visits",
-   "correction_baseline": {
-    "listing": "luma:evt-BIlQFXTg8dXEgvI",
-    "venue": {
-     "listing": "luma:evt-BIlQFXTg8dXEgvI",
-     "value": "Bellandur"
-    }
-   },
-   "end": "2026-12-19T07:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-05",
-   "food_drink": "food",
-   "host": "AICamp",
-   "kind": "",
-   "last_seen": "2026-12-19",
-   "listing_ids": [
-    "luma:evt-BIlQFXTg8dXEgvI",
-    "meetup:317653072"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Bellandur"
-   },
-   "office": {
-    "when_label": "Sat 19 Dec · 10:00 IST",
-    "where": "Bellandur, Bengaluru",
-    "why": "organised by Paytm"
-   },
-   "org": "AICamp, AICamp admin, Paytm Community",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "organised by Paytm"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 125.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-19T04:30:00+00:00",
-   "summary": "Welcome to the Enterprise AI Showcase in Bangalore, in collaboration with Snowflake, Paytm. Join us for deep dive tech talks on AI, GenAI, LLMs and Agents, hands-on experiences on code labs, workshops, and networking with speakers and fellow developers. Agenda: *…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "HIGH",
-   "title": "[Bangalore] Enterprise AI Meetup (December Edition)",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/kjj2efjt"
-  },
   "meetup:317670503": {
    "alerted": false,
    "category": "Online events",
@@ -10213,52 +10131,6 @@
     "Web & Mobile"
    ],
    "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317732418/"
-  },
-  "meetup:317736305": {
-   "alerted": false,
-   "category": "Online events",
-   "end": null,
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-18",
-   "food_drink": "",
-   "host": "Neural Models & Agent Builders community(NMABC)",
-   "kind": "",
-   "last_seen": "2026-12-19",
-   "listing_ids": [
-    "meetup:317736305"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-19T13:00:00+05:30",
-   "summary": "``` Your product already has an API. In 60 minutes, we'll show you how to make it usable by AI agents. We'll take an existing product API and turn it into a working MCP server that any AI agent can use. We'll do it live, from start to finish. No sales pitch, just running code.…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "API to Agent: Turn Your Product's API into an MCP Server",
-   "topics": [
-    "AI & Agents",
-    "Design & Product",
-    "Startups & Founders"
-   ],
-   "url": "https://www.meetup.com/neural-models-agent-builders-community-nmabc/events/317736305/"
   },
   "meetup:317742890": {
    "alerted": false,
@@ -13638,7 +13510,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T01:09:39.277019+00:00",
+   "missing_checked": "2026-12-26T07:31:23.446388+00:00",
    "org": "AccioJob",
    "perks": "Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month. / Proof report; option to apply to roles after results upto 50LPA for full time roles or Internship up-to 1Lakh/Month",
    "ppi": true,
@@ -14108,7 +13980,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T01:09:39.277019+00:00",
+   "missing_checked": "2026-12-26T07:31:23.446388+00:00",
    "org": "Bharat Academix",
    "perks": "",
    "ppi": true,
@@ -14481,6 +14353,7 @@
    "food_drink": "",
    "host": "HackWithPune",
    "kind": "hackathon",
+   "last_call_sent": "2026-12-27T13:00:00+05:30",
    "last_seen": "2026-12-26",
    "listing_ids": [
     "unstop:1830705"
@@ -14991,7 +14864,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T01:09:39.277019+00:00",
+   "missing_checked": "2026-12-26T07:31:23.446388+00:00",
    "org": "Ghanextech",
    "perks": "",
    "ppi": false,
@@ -17080,7 +16953,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T01:09:39.277019+00:00",
+   "missing_checked": "2026-12-26T07:31:23.446388+00:00",
    "org": "Pragati university",
    "perks": "",
    "ppi": false,
@@ -21193,7 +21066,6 @@
   "airwallex ai exchange sf|2027-01-19": "luma:evt-0YeW2NNEHSZl3HB",
   "all agents festive christmas party ai people|2026-12-21": "luma:evt-X75odvjGrNOogdS",
   "apex ctf|2026-12-20": "unstop:1820854",
-  "api to agent turn your product s api into mcp server|2026-12-19": "meetup:317736305",
   "aqx sports analytics data bowl 5 0|2026-12-20": "devpost:32430",
   "arcticathon|2027-01-31": "unstop:1759619",
   "asia hackathon|2027-01-03": "unstop:1859609",
@@ -21206,7 +21078,6 @@
   "baloon national hackathon 2 0|2026-12-28": "unstop:1859127",
   "beyond black box observability age ai|2026-12-19": "luma:evt-cJneiOuiBocLXZ9",
   "beyond compliance by startup zone|2027-01-13": "luma:evt-gx6jnDCC506stlw",
-  "beyond feature how do we build true innovation moats that competitors cannot easily replicate|2026-12-19": "luma:evt-iJ27u3onStrjwLw",
   "beyond launch new rules fintech|2027-01-16": "luma:evt-WvKqz41eXCujIP4",
   "beyond limits 2027|2027-02-01": "unstop:1844080",
   "beyond limits 2027|2027-04-24": "unstop:1844080",
@@ -21376,7 +21247,6 @@
   "enigma ctf|2027-01-05": "unstop:1845849",
   "enigma ctf|2027-01-09": "unstop:1845849",
   "enigma ctf|2027-12-24": "unstop:1845849",
-  "enterprise ai meetup december edition|2026-12-19": "meetup:317653072",
   "enterprise ai roundtable|2027-01-07": "luma:evt-F0vJH9Vsp5qXM9e",
   "face off automation create youtube channel hackathon|2027-01-09": "luma:evt-wLjEssETlCjpjdN",
   "fifth elephant sponsorship prospectus engage data ai practitioners|2026-09-15": "hasgeek:fifthelephant/the-fifth-elephant-sponsorship-deck",
@@ -21701,10 +21571,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-26T07:01:49+00:00",
-  "last_usable": "2026-12-26T07:01:49+00:00",
+  "last_attempt": "2026-12-26T07:31:23+00:00",
+  "last_usable": "2026-12-26T07:31:23+00:00",
   "polls": [
-   "2026-12-18T07:01:59+00:00",
    "2026-12-18T07:31:34+00:00",
    "2026-12-18T08:02:05+00:00",
    "2026-12-18T08:32:03+00:00",
@@ -22115,87 +21984,88 @@
    "2026-12-26T05:31:30+00:00",
    "2026-12-26T06:01:41+00:00",
    "2026-12-26T06:31:45+00:00",
-   "2026-12-26T07:01:49+00:00"
+   "2026-12-26T07:01:49+00:00",
+   "2026-12-26T07:31:23+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-26T07:01:49+00:00",
+    "last_usable": "2026-12-26T07:31:23+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-26T07:01:49+00:00",
+    "last_usable": "2026-12-26T07:31:23+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-26T07:01:49+00:00",
+    "last_usable": "2026-12-26T07:31:23+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-26T07:01:49+00:00",
+    "last_usable": "2026-12-26T07:31:23+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-26T07:01:49+00:00",
+    "last_usable": "2026-12-26T07:31:23+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-26T07:01:49+00:00",
+    "last_usable": "2026-12-26T07:31:23+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-26T07:01:49+00:00",
+    "last_usable": "2026-12-26T07:31:23+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-26T07:01:49+00:00",
+    "last_usable": "2026-12-26T07:31:23+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-26T07:01:49+00:00",
+    "last_usable": "2026-12-26T07:31:23+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-26T07:01:49+00:00",
+    "last_usable": "2026-12-26T07:31:23+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-26T07:01:49+00:00",
+    "last_usable": "2026-12-26T07:31:23+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-26T07:01:49+00:00",
+    "last_usable": "2026-12-26T07:31:23+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-26T07:01:49+00:00",
+    "last_usable": "2026-12-26T07:31:23+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-26T07:01:49+00:00",
+    "last_usable": "2026-12-26T07:31:23+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-26T07:01:49+00:00",
+    "last_usable": "2026-12-26T07:31:23+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 269,
-    "last_usable": "2026-12-26T07:01:49+00:00",
+    "last_usable": "2026-12-26T07:31:23+00:00",
     "outcome": "complete"
    }
   },
@@ -28948,6 +28818,51 @@
    ],
    "url": "https://www.meetup.com/aws-sbg-at-guru-gobind-singh-education-society-technical/events/317644065/"
   },
+  "meetup:317653072": {
+   "category": "Office visits",
+   "end": "2026-12-19T07:30:00+00:00",
+   "fee": "",
+   "first_seen": "2026-12-05",
+   "food_drink": "food",
+   "host": "AICamp",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "luma:evt-BIlQFXTg8dXEgvI",
+    "meetup:317653072"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Bellandur"
+   },
+   "office": {
+    "when_label": "Sat 19 Dec · 10:00 IST",
+    "where": "Bellandur, Bengaluru",
+    "why": "organised by Paytm"
+   },
+   "org": "AICamp, AICamp admin, Paytm Community",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "organised by Paytm"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 125.0,
+   "source": "luma",
+   "start": "2026-12-19T04:30:00+00:00",
+   "summary": "Welcome to the Enterprise AI Showcase in Bangalore, in collaboration with Snowflake, Paytm. Join us for deep dive tech talks on AI, GenAI, LLMs and Agents, hands-on experiences on code labs, workshops, and networking with speakers and fellow developers. Agenda: *…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "[Bangalore] Enterprise AI Meetup (December Edition)",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/kjj2efjt"
+  },
   "meetup:317656656": {
    "end": null,
    "first_seen": "2026-12-02",
@@ -29160,6 +29075,47 @@
     "Startups & Founders"
    ],
    "url": "https://www.meetup.com/bangalore-startup-founder-101/events/317735921/"
+  },
+  "meetup:317736305": {
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "first_seen": "2026-12-18",
+   "food_drink": "",
+   "host": "Neural Models & Agent Builders community(NMABC)",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "meetup:317736305"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-19T13:00:00+05:30",
+   "summary": "``` Your product already has an API. In 60 minutes, we'll show you how to make it usable by AI agents. We'll take an existing product API and turn it into a working MCP server that any AI agent can use. We'll do it live, from start to finish. No sales pitch, just running code.…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "API to Agent: Turn Your Product's API into an MCP Server",
+   "topics": [
+    "AI & Agents",
+    "Design & Product",
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/neural-models-agent-builders-community-nmabc/events/317736305/"
   },
   "meetup:317745169": {
    "category": "Online events",
