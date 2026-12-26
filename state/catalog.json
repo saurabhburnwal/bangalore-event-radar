@@ -19831,7 +19831,7 @@
    "city": "Bengaluru",
    "end": null,
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-20",
    "food_drink": "",
    "host": "PlayHouse - Bengaluru",
@@ -19844,12 +19844,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (1 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "meetup",
    "sources": [
     "meetup"
@@ -19858,7 +19859,7 @@
    "summary": "***______*** **🌸** 100+ international award-winning board games, strangers turning into teammates, and a room full of people cheering together. *** Check IG **@HSRmeetups** for help, updates & upcoming events. *\\- the largest substance\\-free meetup community in Bangalore* *\\…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "International BG : Bellandur",
    "topics": [],
    "url": "https://www.meetup.com/playhouseblr/events/317724752/",
@@ -23236,7 +23237,7 @@
     "meetup"
    ],
    "start": "2027-01-07T14:00:00+00:00",
-   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: * Short talks from…",
+   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: Short talks from…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -28308,7 +28309,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T16:01:48+00:00",
+ "last_usable": "2026-12-26T16:31:27+00:00",
  "stats": {
   "active_events": 285,
   "avg_prize_inr": 313934,

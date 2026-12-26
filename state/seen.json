@@ -646,7 +646,7 @@
     "v": 1
    },
    "evt-qqAHT75JEDkuGAt": {
-    "expires": 1798302344,
+    "expires": 1798392345,
     "ppi": false,
     "prize_inr": 0,
     "text": "Join us for eChai's Startup Open House in Bengaluru.\nAn easy, informal gathering with founders and startup folks from across the city.\nWalk in, meet people building interesting things, and join the conversations.\nWhether you are starting up, scaling, or simply curious about the ecosystem, you will fit right in.\nCome say hello and share what you are working on.\nMore details: https://echai.ventures/events/echai-s-startup-open-house-in-bengaluru-dec-27-2026",
@@ -1432,7 +1432,7 @@
    "1870235": {
     "rounds": "Submission through Unstop (online)",
     "screen": true,
-    "u": "2026-12-17T21:29:27+05:30",
+    "u": "2026-12-26T21:51:39+05:30",
     "version": 1
    },
    "1871933": {
@@ -1612,7 +1612,7 @@
    "1891302": {
     "rounds": "Round 1 :- Online - Innovation Pitch (online) → Round 2 :- Offline - MVP Pitch (in person) → Round 3 :- Offline - Grand Finale: Prototype Demonstration (in person)",
     "screen": true,
-    "u": "2026-12-26T21:08:36+05:30",
+    "u": "2026-12-26T21:53:53+05:30",
     "version": 1
    },
    "1892403": {
@@ -5722,7 +5722,7 @@
    "sold_out": false,
    "source": "luma",
    "start": "2027-01-07T14:00:00+00:00",
-   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: * Short talks from…",
+   "summary": "Meet the creator of MySQL and MariaDB, in Bengaluru. On Thursday 7 January, Monty Widenius, who created MySQL and MariaDB, and Anna Widenius, CEO of the MariaDB Foundation, are spending an evening with Bengaluru's database engineers and developers. What's on: Short talks from…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -9139,7 +9139,7 @@
    },
    "end": null,
    "fee": "",
-   "filling": true,
+   "filling": false,
    "filling_alerted": true,
    "first_seen": "2026-12-20",
    "food_drink": "",
@@ -9160,18 +9160,19 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (1 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "meetup",
    "start": "2026-12-27T17:00:00+05:30",
    "summary": "***______*** **🌸** 100+ international award-winning board games, strangers turning into teammates, and a room full of people cheering together. *** Check IG **@HSRmeetups** for help, updates & upcoming events. *\\- the largest substance\\-free meetup community in Bangalore* *\\…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "International BG : Bellandur",
    "topics": [],
    "url": "https://www.meetup.com/playhouseblr/events/317724752/"
@@ -11531,7 +11532,7 @@
     "mode": "hybrid",
     "venue": "Indira Gandhi Delhi Technical University for Women"
    },
-   "missing_checked": "2026-12-26T10:31:25.446162+00:00",
+   "missing_checked": "2026-12-26T16:31:27.839051+00:00",
    "org": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
    "perks": "Internship Opportunity + Exclusive Domain Credits + Goodies / Exclusive Domain Credits + Goodies",
    "ppi": false,
@@ -11849,7 +11850,7 @@
     "mode": "hybrid",
     "venue": "Dr. D. Y. Patil Institute of Technology"
    },
-   "missing_checked": "2026-12-26T10:31:25.446162+00:00",
+   "missing_checked": "2026-12-26T16:31:27.839051+00:00",
    "org": "Dr. DY Patil Institute of Technology",
    "perks": "Best overall solution, execution, impact and demo / Second-best overall project / Third-best overall project / AI & Agentic Systems track excellence / Cybersecurity & FinTech track excellence / GovTech track excellence / Smart Cities track excellence / Open Innovation, with extra weight on real, important problems",
    "ppi": false,
@@ -11958,7 +11959,7 @@
     "mode": "hybrid",
     "venue": "Indian Institute of Technology, Bhubaneswar"
    },
-   "missing_checked": "2026-12-26T10:31:25.446162+00:00",
+   "missing_checked": "2026-12-26T16:31:27.839051+00:00",
    "org": "Indian Institute of Technology (IIT), Bhubaneswar",
    "perks": "Shortlisted participants will be provided AI token for Round 2 / Swags, credits etc / Valid submissions from Round 1 will get Certificates",
    "ppi": false,
@@ -12557,7 +12558,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T09:53:44.465580+00:00",
+   "missing_checked": "2026-12-26T16:31:27.839051+00:00",
    "org": "Revat Crypto Fund",
    "perks": "",
    "ppi": true,
@@ -16442,7 +16443,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T09:53:44.465580+00:00",
+   "missing_checked": "2026-12-26T16:31:27.839051+00:00",
    "org": "Shree Venkateshwara Hi-Tech Engineering College",
    "perks": "Winner Certificate",
    "ppi": false,
@@ -20738,10 +20739,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-26T16:01:48+00:00",
-  "last_usable": "2026-12-26T16:01:48+00:00",
+  "last_attempt": "2026-12-26T16:31:27+00:00",
+  "last_usable": "2026-12-26T16:31:27+00:00",
   "polls": [
-   "2026-12-18T16:01:52+00:00",
    "2026-12-18T16:31:27+00:00",
    "2026-12-18T17:02:12+00:00",
    "2026-12-18T17:31:42+00:00",
@@ -21152,87 +21152,88 @@
    "2026-12-26T14:31:37+00:00",
    "2026-12-26T15:01:35+00:00",
    "2026-12-26T15:31:40+00:00",
-   "2026-12-26T16:01:48+00:00"
+   "2026-12-26T16:01:48+00:00",
+   "2026-12-26T16:31:27+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-26T16:01:48+00:00",
+    "last_usable": "2026-12-26T16:31:27+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-26T16:01:48+00:00",
+    "last_usable": "2026-12-26T16:31:27+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-26T16:01:48+00:00",
+    "last_usable": "2026-12-26T16:31:27+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-26T16:01:48+00:00",
+    "last_usable": "2026-12-26T16:31:27+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-26T16:01:48+00:00",
+    "last_usable": "2026-12-26T16:31:27+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-26T16:01:48+00:00",
+    "last_usable": "2026-12-26T16:31:27+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-26T16:01:48+00:00",
+    "last_usable": "2026-12-26T16:31:27+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-26T16:01:48+00:00",
+    "last_usable": "2026-12-26T16:31:27+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-26T16:01:48+00:00",
+    "last_usable": "2026-12-26T16:31:27+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-26T16:01:48+00:00",
+    "last_usable": "2026-12-26T16:31:27+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-26T16:01:48+00:00",
+    "last_usable": "2026-12-26T16:31:27+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-26T16:01:48+00:00",
+    "last_usable": "2026-12-26T16:31:27+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-26T16:01:48+00:00",
+    "last_usable": "2026-12-26T16:31:27+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-26T16:01:48+00:00",
+    "last_usable": "2026-12-26T16:31:27+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-26T16:01:48+00:00",
+    "last_usable": "2026-12-26T16:31:27+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 279,
-    "last_usable": "2026-12-26T16:01:48+00:00",
+    "last_usable": "2026-12-26T16:31:27+00:00",
     "outcome": "complete"
    }
   },
