@@ -732,9 +732,9 @@
    "org": "XR Bootcamp",
    "perks": "",
    "ppi": false,
-   "prize_inr": 5720000,
+   "prize_inr": 5808000,
    "reasons": [
-    "₹57,20,000 prize pool",
+    "₹58,08,000 prize pool",
     "team size not listed"
    ],
    "reg_deadline": "2027-02-01T23:59:00+05:30",
@@ -14081,7 +14081,7 @@
    "where": "Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "HSR Layout",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -14125,7 +14125,7 @@
    "where": "Urban Vault 1515 - Coworking Space in HSR Layout, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "HSR Layout",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -18628,54 +18628,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-26T00:00:05+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-11-11",
-   "food_drink": "",
-   "host": "Droidecks",
-   "id": "unstop:1786652",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Droidecks",
-   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
-   "ppi": false,
-   "prize_inr": 200000,
-   "reasons": [
-    "internship/PPO offer",
-    "₹2,00,000 prize pool",
-    "team 2–4"
-   ],
-   "reg_deadline": "2026-12-26T00:00:05+05:30",
-   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
-   "score": 125.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "HIGH",
-   "title": "VYTRON'26 Hackathon",
-   "topics": [
-    "AI & Agents",
-    "Cloud & DevOps",
-    "Web3 & Blockchain",
-    "Cybersecurity"
-   ],
-   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2027-01-06T10:00:45+05:30",
    "fee": "",
    "filling": false,
@@ -19334,6 +19286,54 @@
     "Startups & Founders"
    ],
    "url": "https://unstop.com/hackathons/agentic-ai-hackathon-product-space-1867330",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-27T00:00:05+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-11-11",
+   "food_drink": "",
+   "host": "Droidecks",
+   "id": "unstop:1786652",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Droidecks",
+   "perks": "Internship Offers from UpskiilsBharat / Will be rewarded to 5 teams each 1k",
+   "ppi": false,
+   "prize_inr": 200000,
+   "reasons": [
+    "internship/PPO offer",
+    "₹2,00,000 prize pool",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-27T00:00:05+05:30",
+   "rounds": "Get ready to showcase your technical skills, creativity, problem-solving abilities, and innovation through three exciting rounds. Competition Structure Round 1: Idea Presentation (PPT Submission) Submit a presentation highlighting your problem statement, proposed solution, objectives, innovation, and expected impact. Shortlisted teams will advance to the next round. Round 2: Abstract and Project Submission Submit your project abstract along with the implementation, technical details, project fil",
+   "score": 125.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Registration Link : https://forms.gle/bzBw6GBuWWxgH66H9 (Mandatory to fill) Registration fee : 79 per member Website Link: https://vytron26.droidecks.sbs/ Engineer the Extraordinary. VYTRON 2026 is a national-level online hackathon that brings together passionate students…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "HIGH",
+   "title": "VYTRON'26 Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps",
+    "Web3 & Blockchain",
+    "Cybersecurity"
+   ],
+   "url": "https://unstop.com/hackathons/vytron26-hackathon-droidecks-1786652",
    "venue": "",
    "where": "Online"
   },
@@ -20184,6 +20184,49 @@
    "url": "https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178",
    "venue": "",
    "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "Koramangala",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-28T15:30:00+00:00",
+   "fee": "from ₹799",
+   "filling": true,
+   "first_seen": "2026-12-26",
+   "food_drink": "both",
+   "host": "BLRxZo",
+   "id": "luma:evt-94In7gzsFzyKCZA",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "BLRxZo, Harsha Johny",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (12 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-28T13:30:00+00:00",
+   "summary": "One room. One night you'll talk about for a while. This isn't a networking event. There are no panels. No pitch decks. No name tags. This is a Zo House Founders Dinner. If you've been to one, you already know. If you haven't, here's what happens: you walk into a room full of…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Founders Dinner: The Kora Chapter",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/q4vlj14e",
+   "venue": "Zo House Bangalore (Koramangala)",
+   "where": "Zo House Bangalore (Koramangala), Bengaluru"
   },
   {
    "archived": false,
@@ -24479,6 +24522,48 @@
    "archived": false,
    "area": "",
    "category": "Online events",
+   "city": "Bhilai",
+   "end": "2027-02-06T16:01:00+05:30",
+   "fee": "₹299",
+   "filling": false,
+   "first_seen": "2026-11-30",
+   "food_drink": "",
+   "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
+   "id": "unstop:1735451",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 50000,
+   "reasons": [
+    "hackathon, ₹50,000 prizes",
+    "team 2–4"
+   ],
+   "reg_deadline": "2027-01-10T11:59:15+05:30",
+   "rounds": "Craft N Code – Chhattisgarh State Qualifier This State Round is exclusively for students studying in colleges across Chhattisgarh. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Chhattisgarh State Qualifier , organized by Shri Shankaracharya Technical Campus (SSTC), Bhilai . This qualifier provides an opportunity for Chhattisgarh's talented student innovators to showcase their skills and compete for a chance to advance to the Craft N Code National Hackat",
+   "score": 12.5,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Craft N Code – Chhattisgarh State Qualifier This State Round is exclusively for students studying in colleges across Chhattisgarh. Please register only if your institution is located in Chhattisgarh. Get ready to showcase your innovation, creativity, and coding skills at the…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "DIGEST",
+   "title": "Craft N Code (Chattisgarh)",
+   "topics": [],
+   "url": "https://unstop.com/hackathons/craft-n-code-chattisgarh-international-institute-of-information-technology-iiit-bhubaneswar-1735451",
+   "venue": "SSTC Bhilai",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
    "city": "",
    "end": "2027-01-10T20:00:00+05:30",
    "fee": "",
@@ -24565,48 +24650,6 @@
    ],
    "url": "https://unstop.com/hackathons/data-blitz-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1865172",
    "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "Bhilai",
-   "end": "2027-02-06T16:01:00+05:30",
-   "fee": "₹299",
-   "filling": false,
-   "first_seen": "2026-11-30",
-   "food_drink": "",
-   "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
-   "id": "unstop:1735451",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "International Institute of Information Technology (IIIT), Bhubaneswar",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 50000,
-   "reasons": [
-    "hackathon, ₹50,000 prizes",
-    "team 2–4"
-   ],
-   "reg_deadline": "2027-01-10T23:59:51+05:30",
-   "rounds": "Craft N Code – Chhattisgarh State Qualifier This State Round is exclusively for students studying in colleges across Chhattisgarh. Get ready to showcase your innovation, creativity, and coding skills at the Craft N Code Chhattisgarh State Qualifier , organized by Shri Shankaracharya Technical Campus (SSTC), Bhilai . This qualifier provides an opportunity for Chhattisgarh's talented student innovators to showcase their skills and compete for a chance to advance to the Craft N Code National Hackat",
-   "score": 12.5,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Craft N Code – Chhattisgarh State Qualifier This State Round is exclusively for students studying in colleges across Chhattisgarh. Please register only if your institution is located in Chhattisgarh. Get ready to showcase your innovation, creativity, and coding skills at the…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "DIGEST",
-   "title": "Craft N Code (Chattisgarh)",
-   "topics": [],
-   "url": "https://unstop.com/hackathons/craft-n-code-chattisgarh-international-institute-of-information-technology-iiit-bhubaneswar-1735451",
-   "venue": "SSTC Bhilai",
    "where": "Online"
   },
   {
@@ -25670,6 +25713,53 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/buildwithprompts-hackathon-buildx-1870113",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-02-28T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-26",
+   "food_drink": "",
+   "host": "DotRepo Corp.",
+   "id": "unstop:1891199",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "DotRepo Corp.",
+   "perks": "",
+   "ppi": true,
+   "prize_inr": 60000,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-01-17T23:59:00+05:30",
+   "rounds": "Hackathon Tracks Participants can choose any one of the following tracks: Artificial Intelligence & Machine Learning Generative AI & Agentic AI Web & Mobile App Development Startup & Product Innovation Cybersecurity & Blockchain Open Innovation Event Details Mode: Completely Online Team Size: 1–4 Members Registration Fee: Free Number of Rounds: 3 Number of Tracks: 6 Rules & Regulations Team composition cannot be changed after the registration deadline without approval from the organising committ",
+   "score": 113.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "From Artificial Intelligence and Agentic AI to Vibe Coding, Web Development, and Open Innovation, participants have the freedom to explore ideas, experiment with emerging technologies, and transform their vision into functional products. Bengaluru Hacks 2027 provides a platform…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "Bengaluru Hacks 2027",
+   "topics": [
+    "AI & Agents",
+    "Web3 & Blockchain",
+    "Cybersecurity",
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/bengaluru-hacks-2027-dotrepo-corp-1891199",
    "venue": "",
    "where": "Online"
   },
@@ -27912,15 +28002,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T07:31:23+00:00",
+ "last_usable": "2026-12-26T08:01:46+00:00",
  "stats": {
-  "active_events": 281,
-  "avg_prize_inr": 321936,
-  "hackathons": 206,
+  "active_events": 284,
+  "avg_prize_inr": 319222,
+  "hackathons": 208,
   "office_visits": 3,
-  "organizers": 194,
-  "total_events": 636,
-  "total_prize_inr": 34447224
+  "organizers": 197,
+  "total_events": 638,
+  "total_prize_inr": 34795224
  },
  "usd_inr": 88,
  "version": 1
