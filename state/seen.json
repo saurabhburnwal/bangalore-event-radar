@@ -2,17 +2,6 @@
  "cache": {
   "devevents": {},
   "devfolio": {
-   "coderave-2": {
-    "city": "",
-    "desc": "CODE • COLLABORATE • INNOVATE - The SLIET Annual Hackathon. # CODERAVE 2.0 ## National-Level Hybrid Hackathon **Organized by Internwell SLIET Club** **Venue:** Sant Longowal Institute of Engineering and Technology (SLIET), Longowal, Punjab **Mode:** Hybrid — Online (All India) + Offline (SLIET Campus) ### About the Hackathon Coderave 2.0 is a national-level hybrid hackathon designed to bring together innovative minds, passionate developers, designers, and problem-solvers to transform ideas into impactful technology solutions. Organized by Internwell SLIET Club, this edition offers students an opportunity to demonstrate their creativity, technical expertise, teamwork, and problem-solving abilities through a competitive, time-bound development experience. The hackathon welcomes teams from colleges and universities across India through its online participation track, while SLIET students can participate in the offline campus track. Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. Whether you are interested in web development, app de",
-    "expires": 1798297292,
-    "location": "",
-    "prize_inr": 0,
-    "rounds": "Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. - A maximum of 20 teams(not confirm) will be shortlisted nationally for the online track. - Shortlisted teams will pitch their PPT to the judges through an online meeting platform or offline. - Shortlisted teams will present their PPT in person on campus on 13 February. - Teams will develop and ",
-    "team_max": 6,
-    "team_min": 3,
-    "v": 2
-   },
    "convergence2027": {
     "city": "Kalyani",
     "desc": "More than a hackathon. Titan-level mission. # **Welcome to Convergence 1.0** More than a hackathon. A Titan-level mission. Convergence 1.0 is the flagship 36-hour in-person hackathon organized by the **Coding Club JISCE** at **JIS College of Engineering, Kalyani**. Inspired by the bold, high-energy world of the Teen Titans, Convergence 1.0 brings together builders, designers, hackers, and creators under one roof to collaborate, ideate, and ship production-ready solutions. Assemble your squad, push your limits through the night, and turn wild ideas into real products. 36 hours on the clock. Mentors in your corner. The Tower awaits your arrival. --- ## Mission Intel * Event Dates: February 5th – 6th, 2027 * Duration: 36 Hours of Non-Stop Hacking * Mode: In-Person * Venue: JIS College of Engineering, Kalyani, West Bengal * Cost: Free for all accepted participants (meals, workspace, midnight fuel, and swag included) --- ## What Awaits You * The Arena: 36 continuous hours of building alongside the sharpest minds from campuses across the region. * Veteran Mentorship: Round-the-clock guidance from seasoned engineers, founders, and industry leaders to unblock, review, and elevate your buil",
@@ -43,6 +32,17 @@
     "prize_inr": 0,
     "rounds": "Rounds & Duration: Round 1: Pre-Screening Round (Online): Teams will be shortlisted based on their idea presentation. Round 2: Offline Hackathon Round: Shortlisted teams will participate in the on-site hackathon. During the offline round, teams will be assessed at regular checkpoints to ensure consistent progress. All rounds must be completed within the officially communicated timelines. Attendance: Physical attendance at the venue is mandatory for all qualifying participants. Required submissio",
     "team_max": 5,
+    "team_min": 2,
+    "v": 2
+   },
+   "educathon": {
+    "city": "Kolkata",
+    "desc": "Learn. Build. Innovate. **EDUC-A-THON ’27 | 3rd Edition** Where ideas meet innovation. Following two successful editions, EDUC-A-THON returns with its third edition, bringing together passionate developers, designers, innovators, and aspiring entrepreneurs from across the country for an immersive offline hackathon in Kolkata. EDUC-A-THON ’27 is a platform for curious minds to collaborate, explore emerging technologies, tackle real-world challenges, and transform ambitious ideas into impactful solutions. Whether you're an experienced developer, a first-time hacker, a designer, or someone passionate about solving problems, EDUC-A-THON welcomes you to learn, experiment, and build alongside a vibrant community of innovators. Participants will have the opportunity to work on innovative projects, receive guidance from experienced mentors, connect with industry professionals, showcase their solutions to an expert judging panel, and compete for exciting rewards. Come with an idea. Leave with an impact. **Learn. Build. Innovate.**",
+    "expires": 1798300409,
+    "location": "Offbeat CCU | TopCat CCU, Topsia Road, Panchanna Pally, Topsia, Kolkata, West Bengal, India",
+    "prize_inr": 0,
+    "rounds": "",
+    "team_max": 4,
     "team_min": 2,
     "v": 2
    },
@@ -120,17 +120,6 @@
     "prize_inr": 0,
     "rounds": "Event Details - Mode: Online Preliminary Round + Offline Final Round - Final Venue: Karpagam Academy of Higher Education (KAHE), Coimbatore, Tamil Nadu - Final Duration: 36 Hours - Team Size: 2–5 members - Registration Fee: Free - Application Deadline: 28 December 2026 - Final-Round Dates: To be announced - Website: https://hacksprint.tech/ How It Works Round 1: Online Idea Submission & Screening Submit a PowerPoint presentation (PPT) outlining your project idea before the application deadline. ",
     "team_max": 5,
-    "team_min": 2,
-    "v": 2
-   },
-   "hacktonix-27": {
-    "city": "Kolkata",
-    "desc": "**Hacktonix** is a 24-hour live hackathon organised by Team XplOriCa at **Phoenix**, the annual techno-management fest of Future Institute of Engineering and Management. From brainstorming and coding to intense testing and pitching, Hacktonix is where creativity meets execution, all in a race against time. With mentorship from industry experts, exciting goodies, and a highly collaborative environment, it’s more of an adventure than just a competition. So techies, are you ready to take on the challenge at Hacktonix?",
-    "expires": 1798297291,
-    "location": "Kolkata, West Bengal, India",
-    "prize_inr": 0,
-    "rounds": "",
-    "team_max": 4,
     "team_min": 2,
     "v": 2
    },
@@ -233,6 +222,17 @@
     "team_min": 2,
     "v": 2
    },
+   "susegad-sprint-1": {
+    "city": "",
+    "desc": "India's Elite Hybrid Hackathon — Where Goan Tech Meets Innovation Susegad Sprint 2027 is a hybrid hackathon organized by Diecaste, bringing together developers, students, and builders for a virtual sprint leading into an in-person Goa finale. Focused on Smart Tourism, Nomad OS, and Eco-Innovation, participants collaborate to build impactful tech solutions.",
+    "expires": 1798300411,
+    "location": "",
+    "prize_inr": 88000,
+    "rounds": "India's Elite Hybrid Hackathon — Where Goan Tech Meets Innovation Susegad Sprint 2027 is a hybrid hackathon organized by Diecaste, bringing together developers, students, and builders for a virtual sprint leading into an in-person Goa finale. It brings together developers, students, and builders for an exciting virtual sprint leading into an in-person finale in Goa, focusing on Smart Tourism, Nomad OS, Eco-Innovation, and open innovation. The hackathon begins on Apr 22, 2027 (12:00 AM IST) and f",
+    "team_max": 4,
+    "team_min": 1,
+    "v": 2
+   },
    "techacks05": {
     "city": "Rajpura",
     "desc": "24 hours, in person Hackathon. From Bharat to World 🇮🇳→🌍 ## 🚀 Season 5 is cleared for launch. **TecHacks 5.0** is Season 05 of TecHacks: one **24-hour hackathon, fully in person**, on one stage at Chitkara University, Punjab. Form a crew, pick a track and turn an idea into a working solution in one night, in one room. Learn from mentors, meet like-minded builders and pitch to the judges. TecHacks is a hacker community committed to inclusive tech literacy, open-source engagement and industry preparedness. Since 2019 we've helped thousands of builders learn, ship and grow. It's **free to register**, and first-timers are welcome. 🏳️ **TecHacks 5.0 is an official [Major League Hacking (MLH)](https://mlh.io) Member Event** for the 2027 season. Everyone at TecHacks 5.0 follows the [MLH Code of Conduct](https://github.com/MLH/mlh-policies/blob/main/code-of-conduct.md) alongside our own. ### 🎪 Launch window - 📅 **15–16 January 2027** · 24 hours · fully in person · no online round - 📍 Chitkara University, Chandigarh–Patiala National Highway, Rajpura, Punjab - 👥 Crews of 2–4 (solo? find a crew on our Discord) - ✅ Open to anyone aged 18+, students and working professionals alike - 📝 Registrat",
@@ -303,7 +303,7 @@
     "v": 1
    },
    "evt-4vhYRoaBGllStRT": {
-    "expires": 1798278586,
+    "expires": 1798382486,
     "ppi": false,
     "prize_inr": 0,
     "text": "Hey fellow researchers!\nA few of us working on AI research are catching up in Bangalore on Jan 7 at the Sherlock.sh office in HSR.\nWhether you're training models, implementing papers, experimenting with post-training, RL, world models, or exploring something entirely new, we'd love to have you.\nYou don't need a published paper or a polished demo.\nWork in progress, weird experiments, and failed hypotheses are equally welcome.\nNo company pitches.\nJust good research, interesting people, and honest conversations.\n***LAST FEW DEMO SLOTS LEFT***\nWant to demo your AI research?\nFill out this Google Form to demo.\nFood and drinks are on us.",
@@ -1308,7 +1308,7 @@
    "1857150": {
     "rounds": "Hardware Domain Initial Screening (online)",
     "screen": true,
-    "u": "2026-12-26T15:01:00+05:30",
+    "u": "2026-12-26T15:01:42+05:30",
     "version": 1
    },
    "1857225": {
@@ -1452,7 +1452,7 @@
    "1871933": {
     "rounds": "The Sorting Trials – Open Innovation (Online PPT Selection) (online) → Round 1 – The Dementor's Trial (Offline Round) (in person) → Round 2 – The Wizarding Build (Offline Round) (in person) → Round 3 – The Triwizard Finale (Offline Round) (in person)",
     "screen": true,
-    "u": "2026-12-26T13:31:35+05:30",
+    "u": "2026-12-26T15:15:25+05:30",
     "version": 1
    },
    "1873255": {
@@ -1524,7 +1524,7 @@
    "1882095": {
     "rounds": "UnBound 1.0: 24-Hour Build (in person)",
     "screen": false,
-    "u": "2026-12-24T20:06:52+05:30",
+    "u": "2026-12-26T15:13:50+05:30",
     "version": 1
    },
    "1882169": {
@@ -7366,7 +7366,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (13 spots left)"
+    "filling fast (12 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9883,7 +9883,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13333,7 +13333,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T03:31:26.111723+00:00",
+   "missing_checked": "2026-12-26T09:53:44.465580+00:00",
    "org": "Revat Crypto Fund",
    "perks": "",
    "ppi": true,
@@ -17262,7 +17262,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T03:31:26.111723+00:00",
+   "missing_checked": "2026-12-26T09:53:44.465580+00:00",
    "org": "Shree Venkateshwara Hi-Tech Engineering College",
    "perks": "Winner Certificate",
    "ppi": false,
@@ -21437,11 +21437,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-26T09:31:30+00:00",
-  "last_usable": "2026-12-26T09:31:30+00:00",
+  "last_attempt": "2026-12-26T09:53:44+00:00",
+  "last_usable": "2026-12-26T09:53:44+00:00",
   "polls": [
-   "2026-12-18T09:32:02+00:00",
-   "2026-12-18T09:32:41+00:00",
    "2026-12-18T10:01:46+00:00",
    "2026-12-18T10:31:56+00:00",
    "2026-12-18T11:02:02+00:00",
@@ -21851,87 +21849,88 @@
    "2026-12-26T08:01:46+00:00",
    "2026-12-26T08:31:28+00:00",
    "2026-12-26T09:01:42+00:00",
-   "2026-12-26T09:31:30+00:00"
+   "2026-12-26T09:31:30+00:00",
+   "2026-12-26T09:53:44+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-26T09:31:30+00:00",
+    "last_usable": "2026-12-26T09:53:44+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-26T09:31:30+00:00",
+    "last_usable": "2026-12-26T09:53:44+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-26T09:31:30+00:00",
+    "last_usable": "2026-12-26T09:53:44+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-26T09:31:30+00:00",
+    "last_usable": "2026-12-26T09:53:44+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-26T09:31:30+00:00",
+    "last_usable": "2026-12-26T09:53:44+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-26T09:31:30+00:00",
+    "last_usable": "2026-12-26T09:53:44+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-26T09:31:30+00:00",
+    "last_usable": "2026-12-26T09:53:44+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-26T09:31:30+00:00",
+    "last_usable": "2026-12-26T09:53:44+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-26T09:31:30+00:00",
+    "last_usable": "2026-12-26T09:53:44+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-26T09:31:30+00:00",
+    "last_usable": "2026-12-26T09:53:44+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-26T09:31:30+00:00",
+    "last_usable": "2026-12-26T09:53:44+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-26T09:31:30+00:00",
+    "last_usable": "2026-12-26T09:53:44+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-26T09:31:30+00:00",
+    "last_usable": "2026-12-26T09:53:44+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-26T09:31:30+00:00",
+    "last_usable": "2026-12-26T09:53:44+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-26T09:31:30+00:00",
+    "last_usable": "2026-12-26T09:53:44+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 272,
-    "last_usable": "2026-12-26T09:31:30+00:00",
+    "last_usable": "2026-12-26T09:53:44+00:00",
     "outcome": "complete"
    }
   },
