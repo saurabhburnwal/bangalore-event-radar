@@ -19698,6 +19698,49 @@
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
+   "end": "2026-12-27T12:30:00+00:00",
+   "fee": "",
+   "filling": true,
+   "first_seen": "2026-12-26",
+   "food_drink": "both",
+   "host": "Harshit Goyal",
+   "id": "luma:evt-o7fexLdO6XH6gpa",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Harshit Goyal",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (17 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-27T08:30:00+00:00",
+   "summary": "Early/mid stage founders, let’s meet up, talk, share ideas, networking with delicious snacks and some soft drinks. This is an informal house meet-up where if you are starting something, have an idea in mind, want to get input from others or just wanna do some networking, please…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "Founders Talk",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/yz0vxbmm",
+   "venue": "Opposite Accenture, Kariyammana Agrahara",
+   "where": "Opposite Accenture, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
    "end": null,
    "fee": "",
    "filling": true,
@@ -22650,7 +22693,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (12 spots left)"
+    "filling fast (11 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -28047,14 +28090,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T12:31:28+00:00",
+ "last_usable": "2026-12-26T13:01:39+00:00",
  "stats": {
-  "active_events": 282,
+  "active_events": 283,
   "avg_prize_inr": 316774,
   "hackathons": 209,
   "office_visits": 3,
-  "organizers": 195,
-  "total_events": 639,
+  "organizers": 196,
+  "total_events": 640,
   "total_prize_inr": 34845224
  },
  "usd_inr": 88,
