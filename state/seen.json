@@ -104,7 +104,7 @@
    "hack-mas": {
     "city": "",
     "desc": "# HACKMAS ### Code. Create. Celebrate. **The holiday season is here. It's time to build something extraordinary.** Presented by **jsmyn.labs**, hackmas is a two-day hackathon for students bringing together ambitious developers, designers, innovators, and problem-solvers to turn bold ideas into meaningful solutions. Scheduled for **30-31 December 2026**, hackmas is more than just another hackathon. It is an opportunity to experiment, collaborate, challenge conventional thinking, and push the boundaries of what can be created with technology. With a **prize pool worth ₹1,00,000**, exciting opportunities, and plenty of surprises in store, there's even more reason to bring your best ideas to the table. As the year comes to a close, we're bringing the builder community together for one final opportunity to create, compete, and celebrate innovation. ### WHAT TO EXPECT - **₹1,00,000 Prize Pool:** Compete for exciting rewards and recognition. - **A Community of Builders:** Connect, collaborate, and learn alongside talented innovators. - **Creative Freedom:** Explore ideas, experiment with technologies, and build solutions without limits. - **Recognition & Opportunities:** Showcase your wor",
-    "expires": 1798261290,
+    "expires": 1798284679,
     "location": "",
     "prize_inr": 88000,
     "rounds": "As the year comes to a close, we're bringing the builder community together for one final opportunity to create, compete, and celebrate innovation.",
@@ -625,7 +625,7 @@
     "v": 1
    },
    "evt-otutzks6YYtIqN7": {
-    "expires": 1798262564,
+    "expires": 1798357954,
     "ppi": false,
     "prize_inr": 0,
     "text": "Space Tech Soiree is an evening of networking and conversations, hosted by the India Deep Tech Alliance (IDTA) and AWS, following IDTA Space Tech Frontiers India 2027.\nAs India’s space technology ecosystem enters its next phase of growth, meaningful engagement between founders and capital providers will be critical to building and scaling globally competitive space technology companies.\nDesigned as an industry mixer, the evening brings together newly funded space technology startups, leading venture capital firms and industry stakeholders in an informal setting, creating opportunities to build relationships, exchange perspectives and explore potential collaborations.",
@@ -1164,7 +1164,7 @@
    "1843198": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-25T18:19:13+05:30",
+    "u": "2026-12-26T10:55:33+05:30",
     "version": 1
    },
    "1844726": {
@@ -9932,53 +9932,6 @@
    ],
    "url": "https://luma.com/kjj2efjt"
   },
-  "meetup:317669016": {
-   "alerted": false,
-   "category": "Big-tech & networking",
-   "end": null,
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-05",
-   "food_drink": "both",
-   "host": "Data and AI Forum",
-   "kind": "",
-   "last_seen": "2026-12-19",
-   "listing_ids": [
-    "meetup:317669016"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "43 Workspace, 232, 9th Main Rd, HRBR Layout 1st Block, 1st Block, Kalyan Nagar, Bengaluru, Karnataka 560043, India"
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-19T11:00:00+05:30",
-   "summary": "Join **Durable Execution Systems** for a technical community meetup hosted by **Data + AI Academy by Platformatory**. We’ll follow the refund from the missing confirmation through recovery, explore how Temporal rebuilds a workflow after a worker restarts, and see how a…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Inflight Continuum 1.0",
-   "topics": [
-    "AI & Agents",
-    "Fintech",
-    "Data & Analytics",
-    "Design & Product"
-   ],
-   "url": "https://www.meetup.com/data-ai-forum/events/317669016/"
-  },
   "meetup:317670503": {
    "alerted": false,
    "category": "Online events",
@@ -11981,7 +11934,7 @@
    "ppi": false,
    "prize_inr": 145000,
    "queued": true,
-   "reg_deadline": "2026-12-26T18:28:00+05:30",
+   "reg_deadline": "2026-12-31T17:58:00+05:30",
    "rounds": "Initial Idea Submission (PPT) (online) → Grand Finale (in person)",
    "sold_out": false,
    "source": "unstop",
@@ -15669,58 +15622,6 @@
    ],
    "url": "https://unstop.com/hackathons/operation-blackout-doomsday-protocol-ctf-operation-blackout-doomsday-protocol-ctf-exoquest-1841367"
   },
-  "unstop:1842146": {
-   "alerted": true,
-   "category": "Online events",
-   "correction_baseline": {
-    "deadline": {
-     "listing": "unstop:1842146",
-     "value": "2026-12-16T18:30:00+00:00"
-    },
-    "listing": "unstop:1842146"
-   },
-   "end": "2026-12-19T11:01:00+05:30",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-03",
-   "food_drink": "",
-   "host": "Frontend Arena",
-   "kind": "hackathon",
-   "last_seen": "2026-12-16",
-   "listing_ids": [
-    "unstop:1842146"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "missing_checked": "2026-12-19T03:01:33.721074+00:00",
-   "org": "Frontend Arena",
-   "perks": "",
-   "ppi": true,
-   "prize_inr": 0,
-   "queued": false,
-   "reasons": [
-    "internship/PPO offer",
-    "solo only"
-   ],
-   "reg_deadline": "2026-12-17T00:00:00+05:30",
-   "rounds": "Participants will be allowed a maximum of 3 submission attempts. Only the latest valid submission will be considered for the final evaluation and leaderboard. Participants must follow the submission instructions and deadlines provided by the organizers. The organizers reserve the right to make final decisions regarding eligibility, evaluation, and disqualification.",
-   "score": 110.0,
-   "sold_out": false,
-   "source": "unstop",
-   "start": null,
-   "summary": "6-Hour Frontend Development Challenge | Organized by Frontend Arena This is a 6-hour online individual frontend development challenge where creativity meets technical execution. The Frontier is designed for developers who enjoy building interfaces, experimenting with visual…",
-   "team_max": 1,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "The Frontier",
-   "topics": [
-    "Web & Mobile"
-   ],
-   "url": "https://unstop.com/hackathons/the-frontier-frontend-arena-1842146"
-  },
   "unstop:1842625": {
    "alerted": true,
    "category": "Online events",
@@ -18932,7 +18833,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T23:01:41.443294+00:00",
+   "missing_checked": "2026-12-26T05:31:30.334864+00:00",
    "org": "Dr.Virendra Swarup Institute of Computer Studies",
    "perks": "",
    "ppi": false,
@@ -21506,8 +21407,6 @@
   "founders investors xplore fix by cedat|2027-01-09": "luma:evt-vvBtjDp5msg2or7",
   "founders raising san francisco|2026-12-24": "luma:evt-Mchbb6fBOCnWgZe",
   "frontier 26|2026-12-04": "devpost:32093",
-  "frontier|2026-12-17": "unstop:1842146",
-  "frontier|2026-12-19": "unstop:1842146",
   "full stack developer specialist applied ai engineering|2026-12-23": "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2",
   "full stack developer specialist applied ai engineering|2026-12-25": "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2",
   "future materials|2026-12-10": "devpost:32370",
@@ -21575,7 +21474,6 @@
   "india got spot 1 0|2027-02-15": "unstop:1771992",
   "india got spot 1 0|2027-02-20": "unstop:1771992",
   "india got spot 1 0|2027-02-26": "unstop:1771992",
-  "inflight continuum 1 0|2026-12-19": "meetup:317669016",
   "infriqa design build operate challenge|2026-12-11": "unstop:1829467",
   "infriqa design build operate challenge|2026-12-20": "unstop:1829467",
   "ingenium pragyan 27 hardware hackathon|2027-02-21": "unstop:1847928",
@@ -21799,7 +21697,6 @@
   "winter code social 2026|2027-02-01": "unstop:1841253",
   "winter data analytics hackathon|2027-01-03": "unstop:1881048",
   "winter data science hackathon|2027-01-03": "unstop:1839499",
-  "workflows that survive failure community meetup|2026-12-19": "meetup:317669016",
   "world models overnight hackathon|2027-01-09": "luma:evt-mqTvxhe6rF4iYsT",
   "wth is quantum computing circles quantum edition|2027-01-09": "luma:evt-anw5tqOEcpp8lUp",
   "xyron flagfall 2027|2027-01-27": "unstop:1881178",
@@ -21813,10 +21710,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-26T05:01:37+00:00",
-  "last_usable": "2026-12-26T05:01:37+00:00",
+  "last_attempt": "2026-12-26T05:31:30+00:00",
+  "last_usable": "2026-12-26T05:31:30+00:00",
   "polls": [
-   "2026-12-18T05:01:53+00:00",
    "2026-12-18T05:31:34+00:00",
    "2026-12-18T06:01:58+00:00",
    "2026-12-18T06:31:37+00:00",
@@ -22227,87 +22123,88 @@
    "2026-12-26T03:31:26+00:00",
    "2026-12-26T04:01:46+00:00",
    "2026-12-26T04:31:24+00:00",
-   "2026-12-26T05:01:37+00:00"
+   "2026-12-26T05:01:37+00:00",
+   "2026-12-26T05:31:30+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-26T05:01:37+00:00",
+    "last_usable": "2026-12-26T05:31:30+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-26T05:01:37+00:00",
+    "last_usable": "2026-12-26T05:31:30+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-26T05:01:37+00:00",
+    "last_usable": "2026-12-26T05:31:30+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-26T05:01:37+00:00",
+    "last_usable": "2026-12-26T05:31:30+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-26T05:01:37+00:00",
+    "last_usable": "2026-12-26T05:31:30+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-26T05:01:37+00:00",
+    "last_usable": "2026-12-26T05:31:30+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-26T05:01:37+00:00",
+    "last_usable": "2026-12-26T05:31:30+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-26T05:01:37+00:00",
+    "last_usable": "2026-12-26T05:31:30+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-26T05:01:37+00:00",
+    "last_usable": "2026-12-26T05:31:30+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-26T05:01:37+00:00",
+    "last_usable": "2026-12-26T05:31:30+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-26T05:01:37+00:00",
+    "last_usable": "2026-12-26T05:31:30+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-26T05:01:37+00:00",
+    "last_usable": "2026-12-26T05:31:30+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-26T05:01:37+00:00",
+    "last_usable": "2026-12-26T05:31:30+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-26T05:01:37+00:00",
+    "last_usable": "2026-12-26T05:31:30+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-26T05:01:37+00:00",
+    "last_usable": "2026-12-26T05:31:30+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 270,
-    "last_usable": "2026-12-26T05:01:37+00:00",
+    "last_usable": "2026-12-26T05:31:30+00:00",
     "outcome": "complete"
    }
   },
@@ -28996,6 +28893,48 @@
    "title": "Shipping Your First Cloud Application on AWS",
    "url": "https://www.meetup.com/aws-sbg-at-univ-of-sri-jayewardenepura/events/317656656/"
   },
+  "meetup:317669016": {
+   "category": "Big-tech & networking",
+   "end": null,
+   "fee": "",
+   "first_seen": "2026-12-05",
+   "food_drink": "both",
+   "host": "Data and AI Forum",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "meetup:317669016"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "43 Workspace, 232, 9th Main Rd, HRBR Layout 1st Block, 1st Block, Kalyan Nagar, Bengaluru, Karnataka 560043, India"
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-19T11:00:00+05:30",
+   "summary": "Join **Durable Execution Systems** for a technical community meetup hosted by **Data + AI Academy by Platformatory**. We’ll follow the refund from the missing confirmation through recovery, explore how Temporal rebuilds a workflow after a worker restarts, and see how a…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Inflight Continuum 1.0",
+   "topics": [
+    "AI & Agents",
+    "Fintech",
+    "Data & Analytics",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/data-ai-forum/events/317669016/"
+  },
   "meetup:317698025": {
    "category": "Online events",
    "end": null,
@@ -30807,6 +30746,45 @@
     "Design & Product"
    ],
    "url": "https://unstop.com/hackathons/zero-g-hacks-free-72-hour-online-3d-cad-slicer-hackathon-zero-g-hacks-1837449"
+  },
+  "unstop:1842146": {
+   "category": "Online events",
+   "end": "2026-12-19T11:01:00+05:30",
+   "first_seen": "2026-12-03",
+   "food_drink": "",
+   "host": "Frontend Arena",
+   "kind": "hackathon",
+   "last_seen": "2026-12-16",
+   "listing_ids": [
+    "unstop:1842146"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Frontend Arena",
+   "perks": "",
+   "ppi": true,
+   "prize_inr": 0,
+   "reasons": [
+    "internship/PPO offer",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-17T00:00:00+05:30",
+   "rounds": "Participants will be allowed a maximum of 3 submission attempts. Only the latest valid submission will be considered for the final evaluation and leaderboard. Participants must follow the submission instructions and deadlines provided by the organizers. The organizers reserve the right to make final decisions regarding eligibility, evaluation, and disqualification.",
+   "score": 110.0,
+   "source": "unstop",
+   "start": null,
+   "summary": "6-Hour Frontend Development Challenge | Organized by Frontend Arena This is a 6-hour online individual frontend development challenge where creativity meets technical execution. The Frontier is designed for developers who enjoy building interfaces, experimenting with visual…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "The Frontier",
+   "topics": [
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/the-frontier-frontend-arena-1842146"
   },
   "unstop:1843777": {
    "category": "Online events",

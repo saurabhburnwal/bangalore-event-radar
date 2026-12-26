@@ -12286,7 +12286,7 @@
    "where": "S.T. Bed, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -14214,7 +14214,7 @@
    "where": "Quad AI School of Technology and Business | Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -27826,13 +27826,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T05:01:37+00:00",
+ "last_usable": "2026-12-26T05:31:30+00:00",
  "stats": {
-  "active_events": 280,
+  "active_events": 279,
   "avg_prize_inr": 321936,
   "hackathons": 206,
   "office_visits": 3,
-  "organizers": 194,
+  "organizers": 193,
   "total_events": 634,
   "total_prize_inr": 34447224
  },
