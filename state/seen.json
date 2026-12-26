@@ -393,13 +393,6 @@
     "text": "Join the Collinear team and Bangalore’s AI community to connect with researchers, founders, engineers and security practitioners, including people from Google DeepMind, Salesforce, Hugging Face, Microsoft, Sarvam, SAP, Cisco and Adobe Research.\nWe’ll exchange ideas about evaluating agents beyond benchmarks, the environments they learn in, and making them reliable in the real world.\nSeats are limited - request to join.\nFeatured speaker\nNazneen Rajani is Co-founder and CEO of Collinear AI.\nHer work spans model evaluation, safety, alignment and post-training.\nBefore founding Collinear, she led post-training research at Hugging Face and Salesforce Research.\nDinner and networking",
     "v": 1
    },
-   "evt-PhNwqnPA8UrRrS9": {
-    "expires": 1798332162,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Let's take a break from our screens and spend a fun morning outdoors!\n🌿\nAs we get ready to welcome 2027, AWS User Group Bangalore and JS Lovers Bangalore invite you to a different kind of community meetup – The Builders' Day Out!\nWe'll create vision boards, play games, reflect on our goals, meet new people and enjoy some quality time together.\nNo laptops, no presentations, no formal tech talks – just creativity, conversations and good company!\nAgenda\n8:00 - 8:15 AM: Meet & Greet\n8:15 - 8:35 AM: Fun Icebreaker - Human Bingo\n8:35 - 9:20 AM: Create Your 2027 Vision Board\n9:20 - 9:35 AM: Short Break & Casual Conversations\nFeel free to bring a water bottle and a small snack for yourself or to share with fellow community members.",
-    "v": 1
-   },
    "evt-TWoUw00js0bKEdb": {
     "expires": 1798313492,
     "ppi": false,
@@ -706,6 +699,13 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "NewSpace India (NSI) supported by Spaceport SARABHAI in collaboration with Genex Space is hosting the NewSpace Entrepreneurship Meetup in Bengaluru bringing together aspiring entrepreneurs, startup founders and experts from the Indian space industry.\nJoin us for an evening of expert insights, industry perspectives and networ king to explore emerging business opportunities and understand how to build and grow a venture in the space sector.\nGet an exclusive experience of Genex Space’s Space Experience Centre and explore the fascinating world of space through immersive, hands-on exhibits!\nAgenda:\n6:00 – 7:00 PM: In-formal networking & High Tea",
+    "v": 1
+   },
+   "evt-vvBtjDp5msg2or7": {
+    "expires": 1798363889,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Founders & Investors Xplore (FIX) by CEDAT, In partnership with Bengaluru Bioinnovation Center\nFIX is an exclusive event that brings together founders, investors, mentors, experts, enablers, operators, professionals & freelancers\nFIX also features a live startup pitch session, where selected founders will get the chance to present their startups directly to investors and enablers of the startup ecosystem\nFounders will get live feedback, valuable connections and potential funding opportunities for their startup.\nAlong with that, they can explore the startup ecosystems and communities through CEDAT for their startup journey",
     "v": 1
    },
    "evt-wJPTZ2GOkqb1eez": {
@@ -1512,7 +1512,7 @@
    "1879955": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-24T18:47:39+05:30",
+    "u": "2026-12-26T10:05:00+05:30",
     "version": 1
    },
    "1880095": {
@@ -3444,7 +3444,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T04:31:30.105878+00:00",
+   "missing_checked": "2026-12-26T05:01:37.098501+00:00",
    "missing_count": 2,
    "org": "SECE",
    "perks": "",
@@ -8823,7 +8823,7 @@
    "food_drink": "",
    "host": "Founders & Investors Xplore (FIX)",
    "kind": "",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "listing_ids": [
     "luma:evt-vvBtjDp5msg2or7"
    ],
@@ -10543,13 +10543,13 @@
      "value": "Cubbon Park Gate 1"
     }
    },
-   "end": "2026-12-26T05:00:00+00:00",
+   "end": null,
    "fee": "",
    "filling": false,
    "filling_alerted": false,
    "first_seen": "2026-12-13",
    "food_drink": "",
-   "host": "AWS UG BLR meet-ups",
+   "host": "JSLovers-Bengaluru",
    "kind": "",
    "last_seen": "2026-12-26",
    "listing_ids": [
@@ -10561,14 +10561,14 @@
    "location": {
     "city": "Bengaluru",
     "mode": "offline",
-    "venue": "Cubbon Park Gate 1"
+    "venue": "Cubbon Park, Nunegundlapalli, Ambedkar Veedhi, Bengaluru, Karnataka 560001, India"
    },
    "office": {
     "when_label": "Sat 26 Dec · 08:00 IST",
     "where": "Cubbon Park Gate 1, Bengaluru",
     "why": "organised by AWS"
    },
-   "org": "AWS UG BLR meet-ups, Avinash Shashikant Dalvi, Omshree Butani, Smile Gupta, Jones Zachariah Noel 🥑, Ayyanar Jeyakrishnan, Bhuvaneswari Subramani",
+   "org": "",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -10580,9 +10580,9 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 130.0,
-   "sold_out": true,
-   "source": "luma",
-   "start": "2026-12-26T02:30:00+00:00",
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2026-12-26T08:00:00+05:30",
    "summary": "Let's take a break from our screens and spend a fun morning outdoors! 🌿 As we get ready to welcome 2027, **AWS User Group Bangalore** and **JS Lovers Bangalore** are coming together for a different kind of community meetup - **The Builders' Day Out!** This time, we're swapping…",
    "team_max": null,
    "team_min": null,
@@ -10591,7 +10591,7 @@
    "topics": [
     "Cloud & DevOps"
    ],
-   "url": "https://luma.com/6bm9qxrq"
+   "url": "https://www.meetup.com/jslovers-bengaluru/events/317809375/"
   },
   "meetup:317812525": {
    "alerted": true,
@@ -20293,7 +20293,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T22:31:22.504333+00:00",
+   "missing_checked": "2026-12-26T05:01:37.098501+00:00",
    "org": "Anil Neerukonda Institute of Technology and Sciences",
    "perks": "",
    "ppi": false,
@@ -21813,10 +21813,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-26T04:31:24+00:00",
-  "last_usable": "2026-12-26T04:31:24+00:00",
+  "last_attempt": "2026-12-26T05:01:37+00:00",
+  "last_usable": "2026-12-26T05:01:37+00:00",
   "polls": [
-   "2026-12-18T04:31:53+00:00",
    "2026-12-18T05:01:53+00:00",
    "2026-12-18T05:31:34+00:00",
    "2026-12-18T06:01:58+00:00",
@@ -22227,87 +22226,88 @@
    "2026-12-26T03:01:40+00:00",
    "2026-12-26T03:31:26+00:00",
    "2026-12-26T04:01:46+00:00",
-   "2026-12-26T04:31:24+00:00"
+   "2026-12-26T04:31:24+00:00",
+   "2026-12-26T05:01:37+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-26T04:31:24+00:00",
+    "last_usable": "2026-12-26T05:01:37+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-26T04:31:24+00:00",
+    "last_usable": "2026-12-26T05:01:37+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-26T04:31:24+00:00",
+    "last_usable": "2026-12-26T05:01:37+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-26T04:31:24+00:00",
+    "last_usable": "2026-12-26T05:01:37+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-26T04:31:24+00:00",
+    "last_usable": "2026-12-26T05:01:37+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-26T04:31:24+00:00",
+    "last_usable": "2026-12-26T05:01:37+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-26T04:31:24+00:00",
+    "last_usable": "2026-12-26T05:01:37+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-26T04:31:24+00:00",
+    "last_usable": "2026-12-26T05:01:37+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-26T04:31:24+00:00",
+    "last_usable": "2026-12-26T05:01:37+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-26T04:31:24+00:00",
+    "last_usable": "2026-12-26T05:01:37+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-26T04:31:24+00:00",
+    "last_usable": "2026-12-26T05:01:37+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-26T04:31:24+00:00",
+    "last_usable": "2026-12-26T05:01:37+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-26T04:31:24+00:00",
+    "last_usable": "2026-12-26T05:01:37+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-26T04:31:24+00:00",
+    "last_usable": "2026-12-26T05:01:37+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-26T04:31:24+00:00",
+    "last_usable": "2026-12-26T05:01:37+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 270,
-    "last_usable": "2026-12-26T04:31:24+00:00",
+    "last_usable": "2026-12-26T05:01:37+00:00",
     "outcome": "complete"
    }
   },

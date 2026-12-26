@@ -18678,17 +18678,17 @@
    "area": "",
    "category": "Office visits",
    "city": "Bengaluru",
-   "end": "2026-12-26T05:00:00+00:00",
+   "end": null,
    "fee": "",
    "filling": false,
    "first_seen": "2026-12-13",
    "food_drink": "",
-   "host": "AWS UG BLR meet-ups",
+   "host": "JSLovers-Bengaluru",
    "id": "meetup:317809375",
    "kind": "event",
    "mode": "offline",
    "office": true,
-   "org": "AWS UG BLR meet-ups, Avinash Shashikant Dalvi, Omshree Butani, Smile Gupta, Jones Zachariah Noel 🥑, Ayyanar Jeyakrishnan, Bhuvaneswari Subramani",
+   "org": "",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -18699,14 +18699,14 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 130.0,
-   "sold_out": true,
-   "source": "luma",
+   "sold_out": false,
+   "source": "meetup",
    "sources": [
     "devevents",
     "luma",
     "meetup"
    ],
-   "start": "2026-12-26T02:30:00+00:00",
+   "start": "2026-12-26T08:00:00+05:30",
    "summary": "Let's take a break from our screens and spend a fun morning outdoors! 🌿 As we get ready to welcome 2027, **AWS User Group Bangalore** and **JS Lovers Bangalore** are coming together for a different kind of community meetup - **The Builders' Day Out!** This time, we're swapping…",
    "team_max": null,
    "team_min": null,
@@ -18715,9 +18715,9 @@
    "topics": [
     "Cloud & DevOps"
    ],
-   "url": "https://luma.com/6bm9qxrq",
-   "venue": "Cubbon Park Gate 1",
-   "where": "Cubbon Park Gate 1, Bengaluru"
+   "url": "https://www.meetup.com/jslovers-bengaluru/events/317809375/",
+   "venue": "Cubbon Park, Nunegundlapalli, Ambedkar Veedhi, Bengaluru, Karnataka 560001, India",
+   "where": "Cubbon Park, Bengaluru"
   },
   {
    "archived": false,
@@ -27826,13 +27826,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T04:31:24+00:00",
+ "last_usable": "2026-12-26T05:01:37+00:00",
  "stats": {
-  "active_events": 281,
+  "active_events": 280,
   "avg_prize_inr": 321936,
   "hackathons": 206,
-  "office_visits": 4,
-  "organizers": 195,
+  "office_visits": 3,
+  "organizers": 194,
   "total_events": 634,
   "total_prize_inr": 34447224
  },
