@@ -3231,7 +3231,7 @@
    "where": "BMS Institute of Technology and Management, Yelahanka (hybrid)"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -13645,7 +13645,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -15228,7 +15228,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -15448,7 +15448,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -15493,7 +15493,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -19796,7 +19796,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (1 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -28351,15 +28351,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T18:01:40+00:00",
+ "last_usable": "2026-12-26T18:31:29+00:00",
  "stats": {
-  "active_events": 286,
-  "avg_prize_inr": 313934,
-  "hackathons": 212,
+  "active_events": 275,
+  "avg_prize_inr": 321494,
+  "hackathons": 202,
   "office_visits": 3,
-  "organizers": 200,
+  "organizers": 196,
   "total_events": 646,
-  "total_prize_inr": 34846724
+  "total_prize_inr": 34721444
  },
  "usd_inr": 88,
  "version": 1
