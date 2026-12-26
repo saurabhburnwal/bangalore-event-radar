@@ -9997,7 +9997,7 @@
    "where": "Sector 6, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -13690,13 +13690,13 @@
    "where": "Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-19T12:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-16",
    "food_drink": "",
    "host": "Airtribe",
@@ -13779,7 +13779,7 @@
    "where": "Prestige Ferns Galaxy, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -13804,7 +13804,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -14573,50 +14573,6 @@
   },
   {
    "archived": false,
-   "area": "Doopanahalli",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-19T12:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-17",
-   "food_drink": "both",
-   "host": "Sarvam Guild",
-   "id": "luma:evt-1aaOEwEyCQFtRfg",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Sarvam Guild, Arnav Singla, Ansh Satwani",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T10:30:00+00:00",
-   "summary": "Sarvam Guild is a small, in-person evening we run regularly for people building with AI. This one is for developers, who’ll get the first look at Sarvam Code. The team behind it will walk through how they built it, what it can do and what’s coming next. everyone in the room…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Sarvam Guild : Sarvam Code",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/ouxulji8",
-   "venue": "Doopanahalli",
-   "where": "Doopanahalli, Bengaluru"
-  },
-  {
-   "archived": false,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -14660,7 +14616,51 @@
    "where": "South, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
+   "area": "Doopanahalli",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-19T12:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "both",
+   "host": "Sarvam Guild",
+   "id": "luma:evt-1aaOEwEyCQFtRfg",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Sarvam Guild, Arnav Singla, Ansh Satwani",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T10:30:00+00:00",
+   "summary": "Sarvam Guild is a small, in-person evening we run regularly for people building with AI. This one is for developers, who’ll get the first look at Sarvam Code. The team behind it will walk through how they built it, what it can do and what’s coming next. everyone in the room…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Sarvam Guild : Sarvam Code",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/ouxulji8",
+   "venue": "Doopanahalli",
+   "where": "Doopanahalli, Bengaluru"
+  },
+  {
+   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -14685,7 +14685,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -14704,7 +14704,7 @@
    "where": "Hanto - Tranquil Centre, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -20326,7 +20326,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-01-21T23:59:07+05:30",
+   "end": "2027-01-07T23:59:00+05:30",
    "fee": "₹200",
    "filling": false,
    "first_seen": "2026-12-16",
@@ -28047,13 +28047,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T12:01:38+00:00",
+ "last_usable": "2026-12-26T12:31:28+00:00",
  "stats": {
-  "active_events": 285,
+  "active_events": 282,
   "avg_prize_inr": 316774,
   "hackathons": 209,
   "office_visits": 3,
-  "organizers": 197,
+  "organizers": 195,
   "total_events": 639,
   "total_prize_inr": 34845224
  },
