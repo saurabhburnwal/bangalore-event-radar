@@ -2724,7 +2724,7 @@
   "devpost:32134": {
    "alerted": false,
    "category": "Online events",
-   "end": "2026-12-25T23:59:00+05:30",
+   "end": "2026-12-26T23:59:00+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -2750,7 +2750,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-25T23:59:00+05:30",
+   "reg_deadline": "2026-12-26T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -5570,7 +5570,7 @@
     "mode": "offline",
     "venue": "HAL 2nd Stage"
    },
-   "missing_checked": "2026-12-25T18:31:44.440278+00:00",
+   "missing_checked": "2026-12-26T01:01:38.678826+00:00",
    "org": "Ankit Harjai, Vatsal Srivastava, Elevate Ecosystem, Abilash",
    "perks": "",
    "ppi": false,
@@ -7052,7 +7052,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (25 spots left)"
+    "filling fast (18 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -8235,7 +8235,7 @@
     "mode": "offline",
     "venue": "Vemana Institute of Technology"
    },
-   "missing_checked": "2026-12-25T18:31:44.440278+00:00",
+   "missing_checked": "2026-12-26T01:01:38.678826+00:00",
    "org": "Cysinfo",
    "perks": "",
    "ppi": false,
@@ -8964,7 +8964,7 @@
     "mode": "offline",
     "venue": "43 Workspace"
    },
-   "missing_checked": "2026-12-25T18:31:44.440278+00:00",
+   "missing_checked": "2026-12-26T01:01:38.678826+00:00",
    "org": "Forward Deployed Engineering India, Pavan Viralam",
    "perks": "",
    "ppi": false,
@@ -14032,7 +14032,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T18:31:44.440278+00:00",
+   "missing_checked": "2026-12-26T01:01:38.678826+00:00",
    "org": "Campus Code",
    "perks": "Unstop goodies + .xyz domain (1 year) / .xyz domain (1 year, one per team) / Appreciation certificate / Participation certificate / 250 free one-month n8n Cloud Pro licences for participants / Up to 10 free one-year Scrimba Pro subscriptions for winners",
    "ppi": false,
@@ -16200,7 +16200,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-25T18:31:44.440278+00:00",
+   "missing_checked": "2026-12-26T01:01:38.678826+00:00",
    "org": "Indian Institute of Technology (IIT), Hyderabad",
    "perks": "",
    "ppi": false,
@@ -21975,11 +21975,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-26T00:31:25+00:00",
-  "last_usable": "2026-12-26T00:31:25+00:00",
+  "last_attempt": "2026-12-26T01:01:38+00:00",
+  "last_usable": "2026-12-26T01:01:38+00:00",
   "polls": [
-   "2026-12-18T00:31:50+00:00",
-   "2026-12-18T00:32:12+00:00",
    "2026-12-18T01:01:42+00:00",
    "2026-12-18T01:31:19+00:00",
    "2026-12-18T02:01:51+00:00",
@@ -22389,87 +22387,88 @@
    "2026-12-25T23:01:41+00:00",
    "2026-12-25T23:31:36+00:00",
    "2026-12-26T00:01:46+00:00",
-   "2026-12-26T00:31:25+00:00"
+   "2026-12-26T00:31:25+00:00",
+   "2026-12-26T01:01:38+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-26T00:31:25+00:00",
+    "last_usable": "2026-12-26T01:01:38+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-26T00:31:25+00:00",
+    "last_usable": "2026-12-26T01:01:38+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-26T00:31:25+00:00",
+    "last_usable": "2026-12-26T01:01:38+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 6,
-    "last_usable": "2026-12-26T00:31:25+00:00",
+    "last_usable": "2026-12-26T01:01:38+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-26T00:31:25+00:00",
+    "last_usable": "2026-12-26T01:01:38+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-26T00:31:25+00:00",
+    "last_usable": "2026-12-26T01:01:38+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-26T00:31:25+00:00",
+    "last_usable": "2026-12-26T01:01:38+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-26T00:31:25+00:00",
+    "last_usable": "2026-12-26T01:01:38+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-26T00:31:25+00:00",
+    "last_usable": "2026-12-26T01:01:38+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-26T00:31:25+00:00",
+    "last_usable": "2026-12-26T01:01:38+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-26T00:31:25+00:00",
+    "last_usable": "2026-12-26T01:01:38+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-26T00:31:25+00:00",
+    "last_usable": "2026-12-26T01:01:38+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-26T00:31:25+00:00",
+    "last_usable": "2026-12-26T01:01:38+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-26T00:31:25+00:00",
+    "last_usable": "2026-12-26T01:01:38+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-26T00:31:25+00:00",
+    "last_usable": "2026-12-26T01:01:38+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 270,
-    "last_usable": "2026-12-26T00:31:25+00:00",
+    "last_usable": "2026-12-26T01:01:38+00:00",
     "outcome": "complete"
    }
   },
