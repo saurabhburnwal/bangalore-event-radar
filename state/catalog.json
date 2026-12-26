@@ -13952,6 +13952,49 @@
   },
   {
    "archived": true,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-19T08:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "food_drink": "food",
+   "host": "Harness",
+   "id": "luma:evt-cJneiOuiBocLXZ9",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Harness, Pritesh, Harness, Teja Kummarikuntla",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-19T04:30:00+00:00",
+   "summary": "A Harness × Kong Meetup As AI applications move from experimentation to production, traditional observability approaches are no longer enough. From understanding complex agentic workflows and tracing LLM requests to monitoring API performance, latency, token consumption, and…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Beyond the Black Box: Observability in the Age of AI",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://luma.com/9yqqenri",
+   "venue": "Garden Layout",
+   "where": "Garden Layout, Bengaluru"
+  },
+  {
+   "archived": true,
    "area": "Embassy Tech Village",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -13996,49 +14039,6 @@
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
-   "end": "2026-12-19T08:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-13",
-   "food_drink": "food",
-   "host": "Harness",
-   "id": "luma:evt-cJneiOuiBocLXZ9",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Harness, Pritesh, Harness, Teja Kummarikuntla",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-19T04:30:00+00:00",
-   "summary": "A Harness × Kong Meetup As AI applications move from experimentation to production, traditional observability approaches are no longer enough. From understanding complex agentic workflows and tracing LLM requests to monitoring API performance, latency, token consumption, and…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Beyond the Black Box: Observability in the Age of AI",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://luma.com/9yqqenri",
-   "venue": "Garden Layout",
-   "where": "Garden Layout, Bengaluru"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Other events",
-   "city": "Bengaluru",
    "end": "2026-12-19T09:00:00+00:00",
    "fee": "",
    "filling": false,
@@ -14060,7 +14060,7 @@
    "reg_deadline": null,
    "rounds": "",
    "score": 10.0,
-   "sold_out": true,
+   "sold_out": false,
    "source": "luma",
    "sources": [
     "luma"
@@ -28002,7 +28002,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T08:31:28+00:00",
+ "last_usable": "2026-12-26T09:01:42+00:00",
  "stats": {
   "active_events": 284,
   "avg_prize_inr": 319222,
