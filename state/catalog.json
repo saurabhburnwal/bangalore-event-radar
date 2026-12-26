@@ -13952,47 +13952,6 @@
   },
   {
    "archived": true,
-   "area": "Embassy Tech Village",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": null,
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-11-20",
-   "food_drink": "",
-   "host": "Software Architects Bangalore",
-   "id": "meetup:317478246",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "sources": [
-    "meetup"
-   ],
-   "start": "2026-12-19T10:00:00+05:30",
-   "summary": "Excited to announce upcoming meetup will be held in-person on 19th December 2026. As usual, it will be full day event at Emagine (Formerly Devon office) in Bangalore. Calling out speakers to nominate for the talks, as the slots (4) are limited, please fill up at the earliest…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Software Architects Meetup (in-person) on 19-December-2026",
-   "topics": [],
-   "url": "https://www.meetup.com/softwarearchitectsbangalore/events/317478246/",
-   "venue": "DevOn Software, 2A, Embassy Tech Village Rd, Devarabisanahalli, Bengaluru, Karnataka 560103, India",
-   "where": "DevOn Software, Bengaluru"
-  },
-  {
-   "archived": true,
    "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
@@ -14033,6 +13992,47 @@
    "url": "https://luma.com/voice-mixer",
    "venue": "Bolna : AI Voice Agents | Automated conversational AI",
    "where": "Bolna : AI Voice Agents | Automated conversational AI, Bengaluru"
+  },
+  {
+   "archived": true,
+   "area": "Embassy Tech Village",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-11-20",
+   "food_drink": "",
+   "host": "Software Architects Bangalore",
+   "id": "meetup:317478246",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-19T10:00:00+05:30",
+   "summary": "Excited to announce upcoming meetup will be held in-person on 19th December 2026. As usual, it will be full day event at Emagine (Formerly Devon office) in Bangalore. Calling out speakers to nominate for the talks, as the slots (4) are limited, please fill up at the earliest…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Software Architects Meetup (in-person) on 19-December-2026",
+   "topics": [],
+   "url": "https://www.meetup.com/softwarearchitectsbangalore/events/317478246/",
+   "venue": "DevOn Software, 2A, Embassy Tech Village Rd, Devarabisanahalli, Bengaluru, Karnataka 560103, India",
+   "where": "DevOn Software, Bengaluru"
   },
   {
    "archived": true,
@@ -17956,50 +17956,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2027-01-21T23:59:07+05:30",
-   "fee": "₹200",
-   "filling": false,
-   "first_seen": "2026-12-16",
-   "food_drink": "",
-   "host": "Indian Institute of Technology (IIT), Hyderabad",
-   "id": "unstop:1845918",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Indian Institute of Technology (IIT), Hyderabad",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 20000,
-   "reasons": [
-    "hackathon, ₹20,000 prizes",
-    "team 1–5"
-   ],
-   "reg_deadline": "2026-12-24T18:21:48+05:30",
-   "rounds": "Discord link -- Discord Competitions Structure: Online Round: Each team has to write a report describing their game.",
-   "score": 11.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Game Jam is a competitive event where participants design and develop innovative games from concept to prototype. It tests creativity, programming skills, design thinking, and storytelling. Contestants can work solo or in teams to build engaging, functional games that showcase…",
-   "team_max": 5,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Game Jam",
-   "topics": [
-    "Design & Product"
-   ],
-   "url": "https://unstop.com/hackathons/game-jam-elan-nvision-2027-iit-hyderabad-1845918",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Other events",
    "city": "Bengaluru",
    "end": "2026-12-24T14:30:00+00:00",
@@ -20205,7 +20161,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (12 spots left)"
+    "filling fast (11 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20362,6 +20318,50 @@
     "Data & Analytics"
    ],
    "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-21T23:59:07+05:30",
+   "fee": "₹200",
+   "filling": false,
+   "first_seen": "2026-12-16",
+   "food_drink": "",
+   "host": "Indian Institute of Technology (IIT), Hyderabad",
+   "id": "unstop:1845918",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Indian Institute of Technology (IIT), Hyderabad",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 20000,
+   "reasons": [
+    "hackathon, ₹20,000 prizes",
+    "team 1–5"
+   ],
+   "reg_deadline": "2026-12-29T18:21:48+05:30",
+   "rounds": "Discord link -- Discord Competitions Structure: Online Round: Each team has to write a report describing their game.",
+   "score": 11.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Game Jam is a competitive event where participants design and develop innovative games from concept to prototype. It tests creativity, programming skills, design thinking, and storytelling. Contestants can work solo or in teams to build engaging, functional games that showcase…",
+   "team_max": 5,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Game Jam",
+   "topics": [
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/game-jam-elan-nvision-2027-iit-hyderabad-1845918",
    "venue": "",
    "where": "Online"
   },
@@ -28046,7 +28046,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T10:31:25+00:00",
+ "last_usable": "2026-12-26T11:01:46+00:00",
  "stats": {
   "active_events": 285,
   "avg_prize_inr": 316774,
