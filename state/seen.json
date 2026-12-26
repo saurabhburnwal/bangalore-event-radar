@@ -2,6 +2,17 @@
  "cache": {
   "devevents": {},
   "devfolio": {
+   "coderave-2": {
+    "city": "",
+    "desc": "CODE • COLLABORATE • INNOVATE - The SLIET Annual Hackathon. # CODERAVE 2.0 ## National-Level Hybrid Hackathon **Organized by Internwell SLIET Club** **Venue:** Sant Longowal Institute of Engineering and Technology (SLIET), Longowal, Punjab **Mode:** Hybrid — Online (All India) + Offline (SLIET Campus) ### About the Hackathon Coderave 2.0 is a national-level hybrid hackathon designed to bring together innovative minds, passionate developers, designers, and problem-solvers to transform ideas into impactful technology solutions. Organized by Internwell SLIET Club, this edition offers students an opportunity to demonstrate their creativity, technical expertise, teamwork, and problem-solving abilities through a competitive, time-bound development experience. The hackathon welcomes teams from colleges and universities across India through its online participation track, while SLIET students can participate in the offline campus track. Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. Whether you are interested in web development, app de",
+    "expires": 1798306277,
+    "location": "",
+    "prize_inr": 0,
+    "rounds": "Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. - A maximum of 20 teams(not confirm) will be shortlisted nationally for the online track. - Shortlisted teams will pitch their PPT to the judges through an online meeting platform or offline. - Shortlisted teams will present their PPT in person on campus on 13 February. - Teams will develop and ",
+    "team_max": 6,
+    "team_min": 3,
+    "v": 2
+   },
    "convergence2027": {
     "city": "Kalyani",
     "desc": "More than a hackathon. Titan-level mission. # **Welcome to Convergence 1.0** More than a hackathon. A Titan-level mission. Convergence 1.0 is the flagship 36-hour in-person hackathon organized by the **Coding Club JISCE** at **JIS College of Engineering, Kalyani**. Inspired by the bold, high-energy world of the Teen Titans, Convergence 1.0 brings together builders, designers, hackers, and creators under one roof to collaborate, ideate, and ship production-ready solutions. Assemble your squad, push your limits through the night, and turn wild ideas into real products. 36 hours on the clock. Mentors in your corner. The Tower awaits your arrival. --- ## Mission Intel * Event Dates: February 5th – 6th, 2027 * Duration: 36 Hours of Non-Stop Hacking * Mode: In-Person * Venue: JIS College of Engineering, Kalyani, West Bengal * Cost: Free for all accepted participants (meals, workspace, midnight fuel, and swag included) --- ## What Awaits You * The Arena: 36 continuous hours of building alongside the sharpest minds from campuses across the region. * Veteran Mentorship: Round-the-clock guidance from seasoned engineers, founders, and industry leaders to unblock, review, and elevate your buil",
@@ -32,17 +43,6 @@
     "prize_inr": 0,
     "rounds": "Rounds & Duration: Round 1: Pre-Screening Round (Online): Teams will be shortlisted based on their idea presentation. Round 2: Offline Hackathon Round: Shortlisted teams will participate in the on-site hackathon. During the offline round, teams will be assessed at regular checkpoints to ensure consistent progress. All rounds must be completed within the officially communicated timelines. Attendance: Physical attendance at the venue is mandatory for all qualifying participants. Required submissio",
     "team_max": 5,
-    "team_min": 2,
-    "v": 2
-   },
-   "educathon": {
-    "city": "Kolkata",
-    "desc": "Learn. Build. Innovate. **EDUC-A-THON ’27 | 3rd Edition** Where ideas meet innovation. Following two successful editions, EDUC-A-THON returns with its third edition, bringing together passionate developers, designers, innovators, and aspiring entrepreneurs from across the country for an immersive offline hackathon in Kolkata. EDUC-A-THON ’27 is a platform for curious minds to collaborate, explore emerging technologies, tackle real-world challenges, and transform ambitious ideas into impactful solutions. Whether you're an experienced developer, a first-time hacker, a designer, or someone passionate about solving problems, EDUC-A-THON welcomes you to learn, experiment, and build alongside a vibrant community of innovators. Participants will have the opportunity to work on innovative projects, receive guidance from experienced mentors, connect with industry professionals, showcase their solutions to an expert judging panel, and compete for exciting rewards. Come with an idea. Leave with an impact. **Learn. Build. Innovate.**",
-    "expires": 1798302676,
-    "location": "Offbeat CCU | TopCat CCU, Topsia Road, Panchanna Pally, Topsia, Kolkata, West Bengal, India",
-    "prize_inr": 0,
-    "rounds": "",
-    "team_max": 4,
     "team_min": 2,
     "v": 2
    },
@@ -120,6 +120,17 @@
     "prize_inr": 0,
     "rounds": "Event Details - Mode: Online Preliminary Round + Offline Final Round - Final Venue: Karpagam Academy of Higher Education (KAHE), Coimbatore, Tamil Nadu - Final Duration: 36 Hours - Team Size: 2–5 members - Registration Fee: Free - Application Deadline: 28 December 2026 - Final-Round Dates: To be announced - Website: https://hacksprint.tech/ How It Works Round 1: Online Idea Submission & Screening Submit a PowerPoint presentation (PPT) outlining your project idea before the application deadline. ",
     "team_max": 5,
+    "team_min": 2,
+    "v": 2
+   },
+   "hacktonix-27": {
+    "city": "Kolkata",
+    "desc": "**Hacktonix** is a 24-hour live hackathon organised by Team XplOriCa at **Phoenix**, the annual techno-management fest of Future Institute of Engineering and Management. From brainstorming and coding to intense testing and pitching, Hacktonix is where creativity meets execution, all in a race against time. With mentorship from industry experts, exciting goodies, and a highly collaborative environment, it’s more of an adventure than just a competition. So techies, are you ready to take on the challenge at Hacktonix?",
+    "expires": 1798306276,
+    "location": "Kolkata, West Bengal, India",
+    "prize_inr": 0,
+    "rounds": "",
+    "team_max": 4,
     "team_min": 2,
     "v": 2
    },
@@ -220,17 +231,6 @@
     "rounds": "",
     "team_max": 4,
     "team_min": 2,
-    "v": 2
-   },
-   "susegad-sprint-1": {
-    "city": "",
-    "desc": "India's Elite Hybrid Hackathon — Where Goan Tech Meets Innovation Susegad Sprint 2027 is a hybrid hackathon organized by Diecaste, bringing together developers, students, and builders for a virtual sprint leading into an in-person Goa finale. Focused on Smart Tourism, Nomad OS, and Eco-Innovation, participants collaborate to build impactful tech solutions.",
-    "expires": 1798302677,
-    "location": "",
-    "prize_inr": 88000,
-    "rounds": "India's Elite Hybrid Hackathon — Where Goan Tech Meets Innovation Susegad Sprint 2027 is a hybrid hackathon organized by Diecaste, bringing together developers, students, and builders for a virtual sprint leading into an in-person Goa finale. It brings together developers, students, and builders for an exciting virtual sprint leading into an in-person finale in Goa, focusing on Smart Tourism, Nomad OS, Eco-Innovation, and open innovation. The hackathon begins on Apr 22, 2027 (12:00 AM IST) and f",
-    "team_max": 4,
-    "team_min": 1,
     "v": 2
    },
    "techacks05": {
@@ -625,7 +625,7 @@
     "v": 1
    },
    "evt-onVWx4DzQncQE0s": {
-    "expires": 1798283960,
+    "expires": 1798386546,
     "ppi": false,
     "prize_inr": 0,
     "text": "",
@@ -6886,7 +6886,7 @@
    },
    "end": "2027-01-09T08:00:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "filling_alerted": true,
    "first_seen": "2026-12-23",
    "food_drink": "",
@@ -6907,18 +6907,19 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (2 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "start": "2027-01-09T05:00:00+00:00",
    "summary": "Note: If you cant make it please deregister so someone else can attend 🙏 One person can run ten or more AI agents at the same time. Most of us still run one, and sit there watching it. In this free workshop you will learn to run many AI agents as one team. A manager agent hands…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "AI Agents Workshop: Run 10 AI agents as a team",
    "topics": [
     "AI & Agents"
@@ -7828,48 +7829,6 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/xhjtd8nu"
-  },
-  "luma:evt-kpJ95M8remQw5DE": {
-   "alerted": false,
-   "category": "Other events",
-   "end": "2026-12-19T11:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-13",
-   "food_drink": "",
-   "host": "The AI Collective",
-   "kind": "",
-   "last_seen": "2026-12-18",
-   "listing_ids": [
-    "luma:evt-kpJ95M8remQw5DE"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Indiranagar"
-   },
-   "org": "The AI Collective, The AI Collective, Women in Product Marketing™",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-19T08:30:00+00:00",
-   "summary": "A Very Merry 3D Christmas 🎄 A hands-on 3D printing workshop & Christmas party Bengaluru’s in sweater weather, the rum cake is out, and we’re firing up the 3D printer. Join Paper Crane Lab, AI Collective Bengaluru and Women in Product Marketing for a cosy Christmas get-together…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "A Very Merry 3D Christmas",
-   "topics": [],
-   "url": "https://luma.com/aic-christmas"
   },
   "luma:evt-kqwrLObM9sLaC8q": {
    "alerted": false,
@@ -9242,52 +9201,6 @@
    "title": "SIS : Secret Identity Sunday",
    "topics": [],
    "url": "https://www.meetup.com/playhouseblr/events/317539057/"
-  },
-  "meetup:317545431": {
-   "alerted": false,
-   "category": "Online events",
-   "end": null,
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-19",
-   "food_drink": "",
-   "host": "Software Architecture and System Design or Core Design",
-   "kind": "",
-   "last_seen": "2026-12-19",
-   "listing_ids": [
-    "meetup:317545431"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-19T17:00:00+05:30",
-   "summary": "Join us for an in-depth discussion on how ,AI Architecture Works for a key use case. Please forward this event to your friends, colleagues, WhatsApp groups,facebook-groups,etc,etc. We will discuss how AI Architecture scales to millions of users across the globe, how its core…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "AI Architecture (Artificial Intillgence Architecture)",
-   "topics": [
-    "AI & Agents",
-    "Open Source",
-    "Design & Product"
-   ],
-   "url": "https://www.meetup.com/software-architecture-and-system-design-or-core-design/events/317545431/"
   },
   "meetup:317574640": {
    "alerted": false,
@@ -19728,7 +19641,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T05:01:37.098501+00:00",
+   "missing_checked": "2026-12-26T11:31:26.487888+00:00",
    "org": "Anil Neerukonda Institute of Technology and Sciences",
    "perks": "",
    "ppi": false,
@@ -20818,7 +20731,6 @@
   "ai agent sprint hackathon|2026-12-27": "unstop:1867476",
   "ai agentathon|2026-12-16": "devpost:32407",
   "ai agents workshop run 10 ai agents as team|2027-01-09": "luma:evt-Yxg3UjdTOXaAFwE",
-  "ai architecture artificial intillgence architecture|2026-12-19": "meetup:317545431",
   "ai builder summit|2027-01-08": "luma:evt-iDUfsWBIsJjZ93J",
   "ai builders night join founders|2026-12-19": "luma:evt-Ofj6TotOJYnhk1G",
   "ai career lab by tencys|2026-12-26": "luma:evt-7iZUwWMdhIAAfOE",
@@ -21284,7 +21196,6 @@
   "user agents|2026-12-19": "luma:evt-zYn9WQhWYkqWfLk",
   "versehack 1 0 open innovation hackathon|2027-01-06": "unstop:1845342",
   "versehack 1 0 open innovation hackathon|2027-01-10": "unstop:1845342",
-  "very merry 3d christmas|2026-12-19": "luma:evt-kpJ95M8remQw5DE",
   "virtual event new members discuss where when we can meet|2026-12-20": "meetup:317822752",
   "visas end to end work student startup family indo japan kai dec 2026|2026-12-20": "meetup:316455880",
   "visas end to end work student startup family indo japan kai dec 2026|2026-12-27": "meetup:316455880",
@@ -21338,10 +21249,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-26T11:01:46+00:00",
-  "last_usable": "2026-12-26T11:01:46+00:00",
+  "last_attempt": "2026-12-26T11:31:26+00:00",
+  "last_usable": "2026-12-26T11:31:26+00:00",
   "polls": [
-   "2026-12-18T11:02:02+00:00",
    "2026-12-18T11:31:39+00:00",
    "2026-12-18T12:01:42+00:00",
    "2026-12-18T12:31:35+00:00",
@@ -21752,87 +21662,88 @@
    "2026-12-26T09:53:44+00:00",
    "2026-12-26T10:01:36+00:00",
    "2026-12-26T10:31:25+00:00",
-   "2026-12-26T11:01:46+00:00"
+   "2026-12-26T11:01:46+00:00",
+   "2026-12-26T11:31:26+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 3,
-    "last_usable": "2026-12-26T11:01:46+00:00",
+    "last_usable": "2026-12-26T11:31:26+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-26T11:01:46+00:00",
+    "last_usable": "2026-12-26T11:31:26+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-26T11:01:46+00:00",
+    "last_usable": "2026-12-26T11:31:26+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-26T11:01:46+00:00",
+    "last_usable": "2026-12-26T11:31:26+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-26T11:01:46+00:00",
+    "last_usable": "2026-12-26T11:31:26+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 3,
-    "last_usable": "2026-12-26T11:01:46+00:00",
+    "last_usable": "2026-12-26T11:31:26+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-26T11:01:46+00:00",
+    "last_usable": "2026-12-26T11:31:26+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-26T11:01:46+00:00",
+    "last_usable": "2026-12-26T11:31:26+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-26T11:01:46+00:00",
+    "last_usable": "2026-12-26T11:31:26+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-26T11:01:46+00:00",
+    "last_usable": "2026-12-26T11:31:26+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 63,
-    "last_usable": "2026-12-26T11:01:46+00:00",
+    "last_usable": "2026-12-26T11:31:26+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-26T11:01:46+00:00",
+    "last_usable": "2026-12-26T11:31:26+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-26T11:01:46+00:00",
+    "last_usable": "2026-12-26T11:31:26+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-26T11:01:46+00:00",
+    "last_usable": "2026-12-26T11:31:26+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-26T11:01:46+00:00",
+    "last_usable": "2026-12-26T11:31:26+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 272,
-    "last_usable": "2026-12-26T11:01:46+00:00",
+    "last_usable": "2026-12-26T11:31:26+00:00",
     "outcome": "complete"
    }
   },
@@ -26176,6 +26087,43 @@
    "title": "Design School S8: Taking your design process deeper with AI",
    "url": "https://luma.com/zz3axu90"
   },
+  "luma:evt-kpJ95M8remQw5DE": {
+   "category": "Other events",
+   "end": "2026-12-19T11:30:00+00:00",
+   "fee": "",
+   "first_seen": "2026-12-13",
+   "food_drink": "",
+   "host": "The AI Collective",
+   "kind": "",
+   "last_seen": "2026-12-18",
+   "listing_ids": [
+    "luma:evt-kpJ95M8remQw5DE"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Indiranagar"
+   },
+   "org": "The AI Collective, The AI Collective, Women in Product Marketing™",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "luma",
+   "start": "2026-12-19T08:30:00+00:00",
+   "summary": "A Very Merry 3D Christmas 🎄 A hands-on 3D printing workshop & Christmas party Bengaluru’s in sweater weather, the rum cake is out, and we’re firing up the 3D printer. Join Paper Crane Lab, AI Collective Bengaluru and Women in Product Marketing for a cosy Christmas get-together…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "A Very Merry 3D Christmas",
+   "topics": [],
+   "url": "https://luma.com/aic-christmas"
+  },
   "luma:evt-lnArf4IsnCQ4OhX": {
    "category": "Big-tech & networking",
    "end": "2026-12-19T10:30:00+00:00",
@@ -28439,6 +28387,47 @@
     "Web & Mobile"
    ],
    "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317534757/"
+  },
+  "meetup:317545431": {
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Software Architecture and System Design or Core Design",
+   "kind": "",
+   "last_seen": "2026-12-19",
+   "listing_ids": [
+    "meetup:317545431"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-19T17:00:00+05:30",
+   "summary": "Join us for an in-depth discussion on how ,AI Architecture Works for a key use case. Please forward this event to your friends, colleagues, WhatsApp groups,facebook-groups,etc,etc. We will discuss how AI Architecture scales to millions of users across the globe, how its core…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "AI Architecture (Artificial Intillgence Architecture)",
+   "topics": [
+    "AI & Agents",
+    "Open Source",
+    "Design & Product"
+   ],
+   "url": "https://www.meetup.com/software-architecture-and-system-design-or-core-design/events/317545431/"
   },
   "meetup:317547853": {
    "category": "Online events",

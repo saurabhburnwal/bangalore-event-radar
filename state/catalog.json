@@ -14483,7 +14483,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Indiranagar",
    "category": "Other events",
    "city": "Bengaluru",
@@ -14835,7 +14835,7 @@
    "where": "ITI Layout, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -23954,7 +23954,7 @@
    "city": "Bengaluru",
    "end": "2027-01-09T08:00:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-23",
    "food_drink": "",
    "host": "Sam",
@@ -23967,12 +23967,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (2 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -23981,7 +23982,7 @@
    "summary": "Note: If you cant make it please deregister so someone else can attend 🙏 One person can run ten or more AI agents at the same time. Most of us still run one, and sit there watching it. In this free workshop you will learn to run many AI agents as one team. A manager agent hands…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "AI Agents Workshop: Run 10 AI agents as a team",
    "topics": [
     "AI & Agents"
@@ -28046,7 +28047,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-26T11:01:46+00:00",
+ "last_usable": "2026-12-26T11:31:26+00:00",
  "stats": {
   "active_events": 285,
   "avg_prize_inr": 316774,
