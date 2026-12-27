@@ -11919,7 +11919,7 @@
    "filling_alerted": false,
    "first_seen": "2026-11-21",
    "last_seen": "2026-11-23",
-   "missing_checked": "2026-12-27T15:01:37.776244+00:00",
+   "missing_checked": "2026-12-27T21:31:24.980855+00:00",
    "queued": true,
    "reg_deadline": "2026-11-23T21:00:00+05:30",
    "source": "unstop",
@@ -12102,7 +12102,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-27T15:01:37.776244+00:00",
+   "missing_checked": "2026-12-27T21:31:24.980855+00:00",
    "org": "Campus Code",
    "perks": "Unstop goodies + .xyz domain (1 year) / .xyz domain (1 year, one per team) / Appreciation certificate / Participation certificate / 250 free one-month n8n Cloud Pro licences for participants / Up to 10 free one-year Scrimba Pro subscriptions for winners",
    "ppi": false,
@@ -12247,7 +12247,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-27T15:01:37.776244+00:00",
+   "missing_checked": "2026-12-27T21:31:24.980855+00:00",
    "org": "Bharat Academix",
    "perks": "",
    "ppi": true,
@@ -19753,10 +19753,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-27T21:01:39+00:00",
-  "last_usable": "2026-12-27T21:01:39+00:00",
+  "last_attempt": "2026-12-27T21:31:24+00:00",
+  "last_usable": "2026-12-27T21:31:24+00:00",
   "polls": [
-   "2026-12-19T21:14:54+00:00",
    "2026-12-19T21:31:28+00:00",
    "2026-12-19T22:01:38+00:00",
    "2026-12-19T22:31:26+00:00",
@@ -20167,87 +20166,88 @@
    "2026-12-27T19:44:17+00:00",
    "2026-12-27T20:01:37+00:00",
    "2026-12-27T20:31:21+00:00",
-   "2026-12-27T21:01:39+00:00"
+   "2026-12-27T21:01:39+00:00",
+   "2026-12-27T21:31:24+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-27T21:01:39+00:00",
+    "last_usable": "2026-12-27T21:31:24+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-27T21:01:39+00:00",
+    "last_usable": "2026-12-27T21:31:24+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-27T21:01:39+00:00",
+    "last_usable": "2026-12-27T21:31:24+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 4,
-    "last_usable": "2026-12-27T21:01:39+00:00",
+    "last_usable": "2026-12-27T21:31:24+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-27T21:01:39+00:00",
+    "last_usable": "2026-12-27T21:31:24+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-27T21:01:39+00:00",
+    "last_usable": "2026-12-27T21:31:24+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-27T21:01:39+00:00",
+    "last_usable": "2026-12-27T21:31:24+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-27T21:01:39+00:00",
+    "last_usable": "2026-12-27T21:31:24+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-27T21:01:39+00:00",
+    "last_usable": "2026-12-27T21:31:24+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-27T21:01:39+00:00",
+    "last_usable": "2026-12-27T21:31:24+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 59,
-    "last_usable": "2026-12-27T21:01:39+00:00",
+    "last_usable": "2026-12-27T21:31:24+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-27T21:01:39+00:00",
+    "last_usable": "2026-12-27T21:31:24+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-27T21:01:39+00:00",
+    "last_usable": "2026-12-27T21:31:24+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-27T21:01:39+00:00",
+    "last_usable": "2026-12-27T21:31:24+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-27T21:01:39+00:00",
+    "last_usable": "2026-12-27T21:31:24+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 282,
-    "last_usable": "2026-12-27T21:01:39+00:00",
+    "last_usable": "2026-12-27T21:31:24+00:00",
     "outcome": "complete"
    }
   },
