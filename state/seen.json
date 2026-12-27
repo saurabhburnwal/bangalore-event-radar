@@ -27,7 +27,7 @@
    "doubleslash5": {
     "city": "Bidhannagar",
     "desc": "Code. Commit. Push. IEEE Jadavpur University Student Branch Presents the 5th edition of our flagship hackathon - doubleSlash 5.0. Whether you are just a beginner, or a seasoned developer, // 5.0 provides you with one of the best hackathon environments, in one of the most premier institutes of the country. Register Now!",
-    "expires": 1798331479,
+    "expires": 1798354886,
     "location": "School of Mobile Computing & Communication, LB Block, Sector 3, Bidhannagar, Kolkata, West Bengal, India",
     "prize_inr": 88000,
     "rounds": "",
@@ -359,7 +359,7 @@
     "v": 1
    },
    "evt-Ec7MhFtc7nxjFZd": {
-    "expires": 1798332009,
+    "expires": 1798434623,
     "ppi": false,
     "prize_inr": 0,
     "text": "25 builders.\nOne house.\nThe last night of 2026.\nSay goodbye to 2026 with people who build things.\nWhen people who make apps finish a piece of work, they save it.\nThat save is called a \"commit\".\nSo \"Last Commit\" means the last thing you made this year, and we're throwing a party for it.\nSpend New Year's Eve at Hackyard House in Bengaluru, a house where young founders live and build their startups together.\nBring yourself and the story of what you made this year.\nWhat happens that night\nCome as your favourite error: a 404 T-shirt, a \"works on my machine\" sign, whatever broke you this year\nThe Commit Wall: write what you made in 2026 and add it to the git log of Bengaluru\nFree drinks, snacks and hot Maggi at midnight",
@@ -2735,7 +2735,7 @@
   "devpost:32134": {
    "alerted": false,
    "category": "Online events",
-   "end": "2026-12-26T23:59:00+05:30",
+   "end": "2026-12-27T23:59:00+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -2761,7 +2761,7 @@
     "hackathon",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-26T23:59:00+05:30",
+   "reg_deadline": "2026-12-27T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -12998,7 +12998,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T18:31:29.424273+00:00",
+   "missing_checked": "2026-12-27T01:01:36.706511+00:00",
    "org": "WeCodeCoders",
    "perks": "Paid Internship Opportunity | Incubation Opportunity / Paid Internships Opportunity | Incubation Opportunity / Free Domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -15233,7 +15233,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T18:31:29.424273+00:00",
+   "missing_checked": "2026-12-27T01:01:36.706511+00:00",
    "org": "Cosmicraft Labs",
    "perks": "₹ 25000 prize pool worth + merit certificate + Merch (T-shirt) / ₹ 15000 prize pool worth + merit certificate + Merch (T-shirt) / prize pool worth ₹10000 + merit certificate + Merch (T-shirt) / Assured rewards + participants certificate",
    "ppi": false,
@@ -16152,7 +16152,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T18:31:29.424273+00:00",
+   "missing_checked": "2026-12-27T01:01:36.706511+00:00",
    "org": "Atal Bihari Vajpayee-Indian Institute of Information Technology and Management",
    "perks": "Top Contributor in Each Challenge will get the direct access to the Round 2 for our upcoming flagship Hackathon (Hacksagon) with the waiver in their accomodation fees (T&C Applied) / Elegible Contributors will get an Certificate of Appreciation form Microsoft SA and ABV-IIITM IEEE Student branch for their contribution in the Open source Code Camp",
    "ppi": false,
@@ -16721,7 +16721,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T18:31:29.424273+00:00",
+   "missing_checked": "2026-12-27T01:01:36.706511+00:00",
    "org": "Netaji Subhas University of Technology (NSUT), Delhi",
    "perks": "",
    "ppi": false,
@@ -20498,10 +20498,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-27T00:31:27+00:00",
-  "last_usable": "2026-12-27T00:31:27+00:00",
+  "last_attempt": "2026-12-27T01:01:36+00:00",
+  "last_usable": "2026-12-27T01:01:36+00:00",
   "polls": [
-   "2026-12-19T00:31:30+00:00",
    "2026-12-19T01:01:50+00:00",
    "2026-12-19T01:31:31+00:00",
    "2026-12-19T02:01:45+00:00",
@@ -20913,87 +20912,88 @@
    "2026-12-26T23:01:46+00:00",
    "2026-12-26T23:31:24+00:00",
    "2026-12-27T00:01:48+00:00",
-   "2026-12-27T00:31:27+00:00"
+   "2026-12-27T00:31:27+00:00",
+   "2026-12-27T01:01:36+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-27T00:31:27+00:00",
+    "last_usable": "2026-12-27T01:01:36+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-27T00:01:48+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-27T01:01:36+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-27T00:31:27+00:00",
+    "last_usable": "2026-12-27T01:01:36+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-27T00:31:27+00:00",
+    "last_usable": "2026-12-27T01:01:36+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-27T00:31:27+00:00",
+    "last_usable": "2026-12-27T01:01:36+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-27T00:31:27+00:00",
+    "last_usable": "2026-12-27T01:01:36+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-27T00:31:27+00:00",
+    "last_usable": "2026-12-27T01:01:36+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-27T00:31:27+00:00",
+    "last_usable": "2026-12-27T01:01:36+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-27T00:31:27+00:00",
+    "last_usable": "2026-12-27T01:01:36+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-27T00:31:27+00:00",
+    "last_usable": "2026-12-27T01:01:36+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 62,
-    "last_usable": "2026-12-27T00:31:27+00:00",
+    "last_usable": "2026-12-27T01:01:36+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-27T00:31:27+00:00",
+    "last_usable": "2026-12-27T01:01:36+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-27T00:31:27+00:00",
+    "last_usable": "2026-12-27T01:01:36+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-27T00:31:27+00:00",
+    "last_usable": "2026-12-27T01:01:36+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-27T00:31:27+00:00",
+    "last_usable": "2026-12-27T01:01:36+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 275,
-    "last_usable": "2026-12-27T00:31:27+00:00",
+    "last_usable": "2026-12-27T01:01:36+00:00",
     "outcome": "complete"
    }
   },
@@ -31473,8 +31473,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
