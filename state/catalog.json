@@ -15846,7 +15846,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -19751,7 +19751,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (6 spots left)"
+    "filling fast (5 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -22962,7 +22962,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (20 spots left)"
+    "filling fast (19 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -27489,8 +27489,8 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/f1ru037d",
-   "venue": "Awfis Prestige DotCom",
-   "where": "Awfis Prestige DotCom, Bengaluru"
+   "venue": "Srinivas Nagar",
+   "where": "Srinivas Nagar, Bengaluru"
   },
   {
    "archived": false,
@@ -28576,13 +28576,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-27T07:31:24+00:00",
+ "last_usable": "2026-12-27T08:01:38+00:00",
  "stats": {
-  "active_events": 276,
+  "active_events": 275,
   "avg_prize_inr": 318553,
   "hackathons": 204,
   "office_visits": 3,
-  "organizers": 197,
+  "organizers": 196,
   "total_events": 651,
   "total_prize_inr": 34722324
  },

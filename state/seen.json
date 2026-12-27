@@ -2,17 +2,6 @@
  "cache": {
   "devevents": {},
   "devfolio": {
-   "coderave-2": {
-    "city": "",
-    "desc": "CODE • COLLABORATE • INNOVATE - The SLIET Annual Hackathon. # CODERAVE 2.0 ## National-Level Hybrid Hackathon **Organized by Internwell SLIET Club** **Venue:** Sant Longowal Institute of Engineering and Technology (SLIET), Longowal, Punjab **Mode:** Hybrid — Online (All India) + Offline (SLIET Campus) ### About the Hackathon Coderave 2.0 is a national-level hybrid hackathon designed to bring together innovative minds, passionate developers, designers, and problem-solvers to transform ideas into impactful technology solutions. Organized by Internwell SLIET Club, this edition offers students an opportunity to demonstrate their creativity, technical expertise, teamwork, and problem-solving abilities through a competitive, time-bound development experience. The hackathon welcomes teams from colleges and universities across India through its online participation track, while SLIET students can participate in the offline campus track. Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. Whether you are interested in web development, app de",
-    "expires": 1798358491,
-    "location": "",
-    "prize_inr": 0,
-    "rounds": "Shortlisted teams will present their ideas through PPT pitches, followed by an intensive 24-hour open-source development challenge in which participants will build, test, and demonstrate their solutions. - A maximum of 20 teams(not confirm) will be shortlisted nationally for the online track. - Shortlisted teams will pitch their PPT to the judges through an online meeting platform or offline. - Shortlisted teams will present their PPT in person on campus on 13 February. - Teams will develop and ",
-    "team_max": 6,
-    "team_min": 3,
-    "v": 2
-   },
    "convergence2027": {
     "city": "Kalyani",
     "desc": "More than a hackathon. Titan-level mission. # **Welcome to Convergence 1.0** More than a hackathon. A Titan-level mission. Convergence 1.0 is the flagship 36-hour in-person hackathon organized by the **Coding Club JISCE** at **JIS College of Engineering, Kalyani**. Inspired by the bold, high-energy world of the Teen Titans, Convergence 1.0 brings together builders, designers, hackers, and creators under one roof to collaborate, ideate, and ship production-ready solutions. Assemble your squad, push your limits through the night, and turn wild ideas into real products. 36 hours on the clock. Mentors in your corner. The Tower awaits your arrival. --- ## Mission Intel * Event Dates: February 5th – 6th, 2027 * Duration: 36 Hours of Non-Stop Hacking * Mode: In-Person * Venue: JIS College of Engineering, Kalyani, West Bengal * Cost: Free for all accepted participants (meals, workspace, midnight fuel, and swag included) --- ## What Awaits You * The Arena: 36 continuous hours of building alongside the sharpest minds from campuses across the region. * Veteran Mentorship: Round-the-clock guidance from seasoned engineers, founders, and industry leaders to unblock, review, and elevate your buil",
@@ -43,6 +32,17 @@
     "prize_inr": 0,
     "rounds": "Rounds & Duration: Round 1: Pre-Screening Round (Online): Teams will be shortlisted based on their idea presentation. Round 2: Offline Hackathon Round: Shortlisted teams will participate in the on-site hackathon. During the offline round, teams will be assessed at regular checkpoints to ensure consistent progress. All rounds must be completed within the officially communicated timelines. Attendance: Physical attendance at the venue is mandatory for all qualifying participants. Required submissio",
     "team_max": 5,
+    "team_min": 2,
+    "v": 2
+   },
+   "educathon": {
+    "city": "Kolkata",
+    "desc": "Learn. Build. Innovate. **EDUC-A-THON ’27 | 3rd Edition** Where ideas meet innovation. Following two successful editions, EDUC-A-THON returns with its third edition, bringing together passionate developers, designers, innovators, and aspiring entrepreneurs from across the country for an immersive offline hackathon in Kolkata. EDUC-A-THON ’27 is a platform for curious minds to collaborate, explore emerging technologies, tackle real-world challenges, and transform ambitious ideas into impactful solutions. Whether you're an experienced developer, a first-time hacker, a designer, or someone passionate about solving problems, EDUC-A-THON welcomes you to learn, experiment, and build alongside a vibrant community of innovators. Participants will have the opportunity to work on innovative projects, receive guidance from experienced mentors, connect with industry professionals, showcase their solutions to an expert judging panel, and compete for exciting rewards. Come with an idea. Leave with an impact. **Learn. Build. Innovate.**",
+    "expires": 1798380085,
+    "location": "Offbeat CCU | TopCat CCU, Topsia Road, Panchanna Pally, Topsia, Kolkata, West Bengal, India",
+    "prize_inr": 0,
+    "rounds": "",
+    "team_max": 4,
     "team_min": 2,
     "v": 2
    },
@@ -120,17 +120,6 @@
     "prize_inr": 0,
     "rounds": "Event Details - Mode: Online Preliminary Round + Offline Final Round - Final Venue: Karpagam Academy of Higher Education (KAHE), Coimbatore, Tamil Nadu - Final Duration: 36 Hours - Team Size: 2–5 members - Registration Fee: Free - Application Deadline: 28 December 2026 - Final-Round Dates: To be announced - Website: https://hacksprint.tech/ How It Works Round 1: Online Idea Submission & Screening Submit a PowerPoint presentation (PPT) outlining your project idea before the application deadline. ",
     "team_max": 5,
-    "team_min": 2,
-    "v": 2
-   },
-   "hacktonix-27": {
-    "city": "Kolkata",
-    "desc": "**Hacktonix** is a 24-hour live hackathon organised by Team XplOriCa at **Phoenix**, the annual techno-management fest of Future Institute of Engineering and Management. From brainstorming and coding to intense testing and pitching, Hacktonix is where creativity meets execution, all in a race against time. With mentorship from industry experts, exciting goodies, and a highly collaborative environment, it’s more of an adventure than just a competition. So techies, are you ready to take on the challenge at Hacktonix?",
-    "expires": 1798358490,
-    "location": "Kolkata, West Bengal, India",
-    "prize_inr": 0,
-    "rounds": "",
-    "team_max": 4,
     "team_min": 2,
     "v": 2
    },
@@ -231,6 +220,17 @@
     "rounds": "",
     "team_max": 4,
     "team_min": 2,
+    "v": 2
+   },
+   "susegad-sprint-1": {
+    "city": "",
+    "desc": "India's Elite Hybrid Hackathon — Where Goan Tech Meets Innovation Susegad Sprint 2027 is a hybrid hackathon organized by Diecaste, bringing together developers, students, and builders for a virtual sprint leading into an in-person Goa finale. Focused on Smart Tourism, Nomad OS, and Eco-Innovation, participants collaborate to build impactful tech solutions.",
+    "expires": 1798380086,
+    "location": "",
+    "prize_inr": 88000,
+    "rounds": "India's Elite Hybrid Hackathon — Where Goan Tech Meets Innovation Susegad Sprint 2027 is a hybrid hackathon organized by Diecaste, bringing together developers, students, and builders for a virtual sprint leading into an in-person Goa finale. It brings together developers, students, and builders for an exciting virtual sprint leading into an in-person finale in Goa, focusing on Smart Tourism, Nomad OS, Eco-Innovation, and open innovation. The hackathon begins on Apr 22, 2027 (12:00 AM IST) and f",
+    "team_max": 4,
+    "team_min": 1,
     "v": 2
    },
    "techacks05": {
@@ -632,7 +632,7 @@
     "v": 1
    },
    "evt-otutzks6YYtIqN7": {
-    "expires": 1798357954,
+    "expires": 1798453359,
     "ppi": false,
     "prize_inr": 0,
     "text": "Space Tech Soiree is an evening of networking and conversations, hosted by the India Deep Tech Alliance (IDTA) and AWS, following IDTA Space Tech Frontiers India 2027.\nAs India’s space technology ecosystem enters its next phase of growth, meaningful engagement between founders and capital providers will be critical to building and scaling globally competitive space technology companies.\nDesigned as an industry mixer, the evening brings together newly funded space technology startups, leading venture capital firms and industry stakeholders in an informal setting, creating opportunities to build relationships, exchange perspectives and explore potential collaborations.",
@@ -667,7 +667,7 @@
     "v": 1
    },
    "evt-t5oSc1kHb85nsAX": {
-    "expires": 1798357367,
+    "expires": 1798456375,
     "ppi": false,
     "prize_inr": 0,
     "text": "Join the call: https://meet.google.com/qdg-hffa-itr\nMaking videos, films, games, images, music, apps or robots with AI?\nJoin creators from Bangalore and around the world for a free, live online sync-up.\nThis is an online event.\nIt takes place live in our Discord community.\nJoin here: https://discord.gg/Ybj9HMe4Y\nand join our WhatsApp Group: https://chat.whatsapp.com/HFU61CRJyw8C267yxcf4Ga\nHosted by Ilai Bachrach, AI expert and former Deloitte consultant, with influential guests from the AI world.\nWhat happens (30 minutes): intros, show & tell from creators, the newest AI tools and workflows, ideas and work exchange (collaborations, who's hiring, who's for hire), and an open discussion on the future of AI: abundance, meaning and purpose.",
@@ -1624,7 +1624,7 @@
    "1891302": {
     "rounds": "Round 1 :- Online - Innovation Pitch (online) → Round 2 :- Offline - MVP Pitch (in person) → Round 3 :- Offline - Grand Finale: Prototype Demonstration (in person)",
     "screen": true,
-    "u": "2026-12-26T22:21:24+05:30",
+    "u": "2026-12-27T13:18:04+05:30",
     "version": 1
    },
    "1892403": {
@@ -2385,7 +2385,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-27T01:31:43.423124+00:00",
+   "missing_checked": "2026-12-27T08:01:38.517830+00:00",
    "org": "Binnovative",
    "perks": "",
    "ppi": false,
@@ -6644,7 +6644,7 @@
     "mode": "offline",
     "venue": "CMS Business School"
    },
-   "missing_checked": "2026-12-27T01:31:43.423124+00:00",
+   "missing_checked": "2026-12-27T08:01:38.517830+00:00",
    "queued": true,
    "reg_deadline": null,
    "source": "luma",
@@ -6677,7 +6677,7 @@
     "mode": "offline",
     "venue": "1st Block Koramangala"
    },
-   "missing_checked": "2026-12-27T01:31:43.423124+00:00",
+   "missing_checked": "2026-12-27T08:01:38.517830+00:00",
    "org": "Tech Coach Circle, Tech Coach Circle, Vivek Ganesan, Kiran Kashyap, Kamal Raj Sekar",
    "perks": "",
    "ppi": false,
@@ -6917,7 +6917,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (20 spots left)"
+    "filling fast (19 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7701,7 +7701,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (6 spots left)"
+    "filling fast (5 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7956,7 +7956,7 @@
    "location": {
     "city": "Bengaluru",
     "mode": "offline",
-    "venue": "Awfis Prestige DotCom"
+    "venue": "Srinivas Nagar"
    },
    "org": "16VC, Sridhar Arunagiri, Admin",
    "perks": "",
@@ -8536,53 +8536,6 @@
     "Open Source"
    ],
    "url": "https://www.meetup.com/aumos-bengaluru-ai-builders-open-source/events/317480843/"
-  },
-  "meetup:317524757": {
-   "alerted": false,
-   "category": "Online events",
-   "end": null,
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-20",
-   "food_drink": "",
-   "host": "MENA AI and Data Community",
-   "kind": "",
-   "last_seen": "2026-12-20",
-   "listing_ids": [
-    "meetup:317524757"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": false,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-20T12:00:00+04:00",
-   "summary": "Building an AI agent is easy. Building an AI agent that an enterprise can trust is an entirely different challenge. Join Decoding Data Science for a practical masterclass, part of our CPD UK-certified AI Accelerator Bootcamp, where we explore five critical fixes that help…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Agentic AI Masterclass: Five Fixes for Enterprise AI",
-   "topics": [
-    "AI & Agents",
-    "Cybersecurity",
-    "Data & Analytics",
-    "Startups & Founders"
-   ],
-   "url": "https://www.meetup.com/aicommunity/events/317524757/"
   },
   "meetup:317524758": {
    "alerted": false,
@@ -10840,7 +10793,7 @@
     "mode": "offline",
     "venue": "Vasantdada Patil Pratishthan's College of Engineering and Visual Arts, Sion Mumbai, Maharashtra"
    },
-   "missing_checked": "2026-12-27T01:31:43.423124+00:00",
+   "missing_checked": "2026-12-27T08:01:38.517830+00:00",
    "org": "Vasantdada Patil Pratishthan's College of Engineering and Visual Arts, Mumbai, Maharashtra",
    "perks": "Winner of Problem Statement 1 – Quasar 5.0 / Winner of Problem Statement 2 – Quasar 5.0 / Winner of Problem Statement 3 – Quasar 5.0 / Winner of Problem Statement 4 – Quasar 5.0 / Winner of Problem Statement 5 – Quasar 5.0",
    "ppi": false,
@@ -19818,7 +19771,6 @@
   "adaptics open innovation hackathon|2026-12-22": "unstop:1823604",
   "aethos day zero|2027-02-04": "unstop:1730263",
   "agentic ai hackathon|2026-12-27": "unstop:1867330",
-  "agentic ai masterclass five fixes enterprise ai|2026-12-20": "meetup:317524757",
   "agentic ai masterclasses five fixes enterprise ai|2026-12-27": "meetup:317524758",
   "agentic architect accelerator india|": "hack2skill:agentic-architect-accelerator-in",
   "agentic commerce how best consumer brands put ai to work|2027-01-21": "luma:evt-TWoUw00js0bKEdb",
@@ -20328,10 +20280,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-27T07:31:24+00:00",
-  "last_usable": "2026-12-27T07:31:24+00:00",
+  "last_attempt": "2026-12-27T08:01:38+00:00",
+  "last_usable": "2026-12-27T08:01:38+00:00",
   "polls": [
-   "2026-12-19T07:31:32+00:00",
    "2026-12-19T08:01:45+00:00",
    "2026-12-19T08:31:31+00:00",
    "2026-12-19T09:01:55+00:00",
@@ -20743,87 +20694,88 @@
    "2026-12-27T06:01:45+00:00",
    "2026-12-27T06:31:30+00:00",
    "2026-12-27T07:01:53+00:00",
-   "2026-12-27T07:31:24+00:00"
+   "2026-12-27T07:31:24+00:00",
+   "2026-12-27T08:01:38+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-27T07:31:24+00:00",
+    "last_usable": "2026-12-27T08:01:38+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-27T07:31:24+00:00",
+    "last_usable": "2026-12-27T08:01:38+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-27T07:31:24+00:00",
+    "last_usable": "2026-12-27T08:01:38+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-27T07:31:24+00:00",
+    "last_usable": "2026-12-27T08:01:38+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-27T07:31:24+00:00",
+    "last_usable": "2026-12-27T08:01:38+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-27T07:31:24+00:00",
+    "last_usable": "2026-12-27T08:01:38+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-27T07:31:24+00:00",
+    "last_usable": "2026-12-27T08:01:38+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-27T07:31:24+00:00",
+    "last_usable": "2026-12-27T08:01:38+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-27T07:31:24+00:00",
+    "last_usable": "2026-12-27T08:01:38+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-27T07:31:24+00:00",
+    "last_usable": "2026-12-27T08:01:38+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-27T07:31:24+00:00",
+    "last_usable": "2026-12-27T08:01:38+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 20,
-    "last_usable": "2026-12-27T07:31:24+00:00",
+    "events": 19,
+    "last_usable": "2026-12-27T08:01:38+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-27T07:31:24+00:00",
+    "last_usable": "2026-12-27T08:01:38+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-27T07:31:24+00:00",
+    "last_usable": "2026-12-27T08:01:38+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-27T07:31:24+00:00",
+    "last_usable": "2026-12-27T08:01:38+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 276,
-    "last_usable": "2026-12-27T07:31:24+00:00",
+    "last_usable": "2026-12-27T08:01:38+00:00",
     "outcome": "complete"
    }
   },
@@ -28093,6 +28045,48 @@
     "Startups & Founders"
    ],
    "url": "https://www.meetup.com/aicommunity/events/317524756/"
+  },
+  "meetup:317524757": {
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "MENA AI and Data Community",
+   "kind": "",
+   "last_seen": "2026-12-20",
+   "listing_ids": [
+    "meetup:317524757"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-20T12:00:00+04:00",
+   "summary": "Building an AI agent is easy. Building an AI agent that an enterprise can trust is an entirely different challenge. Join Decoding Data Science for a practical masterclass, part of our CPD UK-certified AI Accelerator Bootcamp, where we explore five critical fixes that help…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Agentic AI Masterclass: Five Fixes for Enterprise AI",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity",
+    "Data & Analytics",
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/aicommunity/events/317524757/"
   },
   "meetup:317526805": {
    "category": "Online events",
