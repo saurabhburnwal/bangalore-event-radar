@@ -15980,13 +15980,13 @@
    "where": "HAL 2nd Stage, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Koramangala",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": null,
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-16",
    "food_drink": "",
    "host": "PlayHouse - Bengaluru",
@@ -28576,7 +28576,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-27T10:31:38+00:00",
+ "last_usable": "2026-12-27T11:01:43+00:00",
  "stats": {
   "active_events": 275,
   "avg_prize_inr": 318553,

@@ -548,7 +548,7 @@
     "v": 1
    },
    "evt-iDUfsWBIsJjZ93J": {
-    "expires": 1798367639,
+    "expires": 1798455853,
     "ppi": false,
     "prize_inr": 0,
     "text": "TGA AI Builder Summit\nUse Code: EARLYBIRD\nMain Stage Pass\nMain stage ideas and conversations, followed by an evening of food and new connections.\nAll main stage events, including keynotes and fireside chats\nSundowner event, high tea, and networking\nAll Access Pass\nAdd hands-on building to your day, with access to every workshop.\nAll main stage events, including keynotes and fireside chats\nAll hands-on workshops\nSundowner event, high tea, and networking\nThe Gen Academy certification as part of the workshops, built with support from OpenAI and other summit partners\nMore information: https://ai-builder-summit.thegenacademy.com/",
@@ -590,7 +590,7 @@
     "v": 1
    },
    "evt-mWwYkHDGEcsB8oh": {
-    "expires": 1798368819,
+    "expires": 1798467835,
     "ppi": false,
     "prize_inr": 0,
     "text": "The Next Beat: Music in the Age of AI\nAI is changing music.\nBut where is it actually taking the industry?\nFrom streaming and social platforms to generative AI, the music industry has gone through profound shifts over the past 15 years.\nSome changes have transformed the dominant way the industry works.\nOthers have opened up entirely new possibilities.\nIn this interactive session, we’ll step back from the latest AI headlines and look at the larger patterns of change shaping music and audio.\nTogether, we’ll trace major disruptions and inflection points from the past 15 years, unpack the forces that have driven these shifts, and look at the trends and signals emerging today.",
@@ -1168,7 +1168,7 @@
    "1844897": {
     "rounds": "ROUND 1 – THE QUALIFIER (online) → Finale - The Coding Gauntlet (in person)",
     "screen": true,
-    "u": "2026-12-27T14:16:31+05:30",
+    "u": "2026-12-27T16:01:35+05:30",
     "version": 1
    },
    "1844967": {
@@ -1654,7 +1654,7 @@
    "1890458": {
     "rounds": "Round 1 – Online Idea Submission & Shortlisting (online) → Grand Finale (in person)",
     "screen": true,
-    "u": "2026-12-27T15:59:36+05:30",
+    "u": "2026-12-27T16:13:17+05:30",
     "version": 1
    },
    "1891302": {
@@ -8675,55 +8675,6 @@
    ],
    "url": "https://www.meetup.com/geekyants-events-meetup-group/events/317574640/"
   },
-  "meetup:317629561": {
-   "alerted": true,
-   "category": "Big-tech & networking",
-   "correction_baseline": {
-    "listing": "meetup:317629561",
-    "venue": {
-     "listing": "meetup:317629561",
-     "value": "Purple Pilates, 5th Floor, #113, 13th Main Rd, behind Arogya Ahaara, HSR, Sector 5, 1st Block Koramangala, Koramangala, Bengaluru, Karnataka 560"
-    }
-   },
-   "end": null,
-   "fee": "",
-   "filling": true,
-   "filling_alerted": true,
-   "first_seen": "2026-12-16",
-   "food_drink": "",
-   "host": "PlayHouse - Bengaluru",
-   "kind": "",
-   "last_seen": "2026-12-20",
-   "listing_ids": [
-    "meetup:317629561"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Purple Pilates, 5th Floor, #113, 13th Main Rd, behind Arogya Ahaara, HSR, Sector 5, 1st Block Koramangala, Koramangala, Bengaluru, Karnataka 560"
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": false,
-   "reasons": [
-    "filling fast (10 spots left)"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-20T16:30:00+05:30",
-   "summary": "***______*** **🌸** 100+ international award-winning board games, strangers turning into teammates, and a room full of people cheering together. *** Check IG **@HSRmeetups** for help, updates & upcoming events. *\\- the largest substance\\-free meetup community in Bangalore* *\\…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "HIGH",
-   "title": "The BoardGame Sunday",
-   "topics": [],
-   "url": "https://www.meetup.com/playhouseblr/events/317629561/"
-  },
   "meetup:317670503": {
    "alerted": false,
    "category": "Online events",
@@ -10923,7 +10874,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-27T04:31:32.731398+00:00",
+   "missing_checked": "2026-12-27T11:01:43.462899+00:00",
    "queued": true,
    "reg_deadline": "2026-12-03T00:00:00+05:30",
    "source": "unstop",
@@ -13815,7 +13766,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-27T04:31:32.731398+00:00",
+   "missing_checked": "2026-12-27T11:01:43.462899+00:00",
    "org": "BuildX",
    "perks": "10,000 Rs Prize Pool | Paid Internship opportunities / 5,000Rs Prize Pool | Paid Internship opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits / 15,000 Rs Prize Pool | Paid Internship opportunities",
    "ppi": true,
@@ -19817,7 +19768,6 @@
   "bithunt 5 0|2027-01-10": "unstop:1888781",
   "black box protocol stage 03 system convergence|2026-12-27": "unstop:1745778",
   "blinkpals ai hackathon|2027-01-15": "unstop:1886554",
-  "boardgame sunday|2026-12-20": "meetup:317629561",
   "brand rebrand 2026|2026-12-31": "unstop:1878816",
   "bruno product hackathon 2027|2027-01-09": "luma:evt-wJPTZ2GOkqb1eez",
   "bug2gold|2026-12-22": "unstop:1850229",
@@ -20279,8 +20229,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-27T10:31:38+00:00",
-  "last_usable": "2026-12-27T10:31:38+00:00",
+  "last_attempt": "2026-12-27T11:01:43+00:00",
+  "last_usable": "2026-12-27T11:01:43+00:00",
   "polls": [
    "2026-12-19T11:01:53+00:00",
    "2026-12-19T11:32:01+00:00",
@@ -20693,87 +20643,88 @@
    "2026-12-27T09:01:37+00:00",
    "2026-12-27T09:31:23+00:00",
    "2026-12-27T10:01:42+00:00",
-   "2026-12-27T10:31:38+00:00"
+   "2026-12-27T10:31:38+00:00",
+   "2026-12-27T11:01:43+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-27T10:31:38+00:00",
+    "last_usable": "2026-12-27T11:01:43+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-27T10:31:38+00:00",
+    "last_usable": "2026-12-27T11:01:43+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-27T10:31:38+00:00",
+    "last_usable": "2026-12-27T11:01:43+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-27T10:31:38+00:00",
+    "last_usable": "2026-12-27T11:01:43+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-27T10:31:38+00:00",
+    "last_usable": "2026-12-27T11:01:43+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-27T10:31:38+00:00",
+    "last_usable": "2026-12-27T11:01:43+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-27T10:31:38+00:00",
+    "last_usable": "2026-12-27T11:01:43+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-27T10:31:38+00:00",
+    "last_usable": "2026-12-27T11:01:43+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-27T10:31:38+00:00",
+    "last_usable": "2026-12-27T11:01:43+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-27T10:31:38+00:00",
+    "last_usable": "2026-12-27T11:01:43+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-27T10:31:38+00:00",
+    "last_usable": "2026-12-27T11:01:43+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-27T10:31:38+00:00",
+    "last_usable": "2026-12-27T11:01:43+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-27T10:31:38+00:00",
+    "last_usable": "2026-12-27T11:01:43+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-27T10:31:38+00:00",
+    "last_usable": "2026-12-27T11:01:43+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-27T10:31:38+00:00",
+    "last_usable": "2026-12-27T11:01:43+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 283,
-    "last_usable": "2026-12-27T10:31:38+00:00",
+    "last_usable": "2026-12-27T11:01:43+00:00",
     "outcome": "complete"
    }
   },
@@ -28510,6 +28461,43 @@
     "Web & Mobile"
    ],
    "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317625551/"
+  },
+  "meetup:317629561": {
+   "category": "Big-tech & networking",
+   "end": null,
+   "fee": "",
+   "first_seen": "2026-12-16",
+   "food_drink": "",
+   "host": "PlayHouse - Bengaluru",
+   "kind": "",
+   "last_seen": "2026-12-20",
+   "listing_ids": [
+    "meetup:317629561"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Purple Pilates, 5th Floor, #113, 13th Main Rd, behind Arogya Ahaara, HSR, Sector 5, 1st Block Koramangala, Koramangala, Bengaluru, Karnataka 560"
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "filling fast (10 spots left)"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 105.0,
+   "source": "meetup",
+   "start": "2026-12-20T16:30:00+05:30",
+   "summary": "***______*** **🌸** 100+ international award-winning board games, strangers turning into teammates, and a room full of people cheering together. *** Check IG **@HSRmeetups** for help, updates & upcoming events. *\\- the largest substance\\-free meetup community in Bangalore* *\\…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "The BoardGame Sunday",
+   "topics": [],
+   "url": "https://www.meetup.com/playhouseblr/events/317629561/"
   },
   "meetup:317639892": {
    "category": "Other events",
