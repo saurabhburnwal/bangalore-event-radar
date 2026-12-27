@@ -13,17 +13,6 @@
     "team_min": 3,
     "v": 2
    },
-   "convergence2027": {
-    "city": "Kalyani",
-    "desc": "More than a hackathon. Titan-level mission. # **Welcome to Convergence 1.0** More than a hackathon. A Titan-level mission. Convergence 1.0 is the flagship 36-hour in-person hackathon organized by the **Coding Club JISCE** at **JIS College of Engineering, Kalyani**. Inspired by the bold, high-energy world of the Teen Titans, Convergence 1.0 brings together builders, designers, hackers, and creators under one roof to collaborate, ideate, and ship production-ready solutions. Assemble your squad, push your limits through the night, and turn wild ideas into real products. 36 hours on the clock. Mentors in your corner. The Tower awaits your arrival. --- ## Mission Intel * Event Dates: February 5th – 6th, 2027 * Duration: 36 Hours of Non-Stop Hacking * Mode: In-Person * Venue: JIS College of Engineering, Kalyani, West Bengal * Cost: Free for all accepted participants (meals, workspace, midnight fuel, and swag included) --- ## What Awaits You * The Arena: 36 continuous hours of building alongside the sharpest minds from campuses across the region. * Veteran Mentorship: Round-the-clock guidance from seasoned engineers, founders, and industry leaders to unblock, review, and elevate your buil",
-    "expires": 1798365710,
-    "location": "JIS College of Engineering, Barrackpore - Kalyani Expressway, Block A5, Block A, Kalyani, West Bengal, India",
-    "prize_inr": 0,
-    "rounds": "Veteran Mentorship: Round-the-clock guidance from seasoned engineers, founders, and industry leaders to unblock, review, and elevate your build.",
-    "team_max": 4,
-    "team_min": 2,
-    "v": 2
-   },
    "doubleslash5": {
     "city": "Bidhannagar",
     "desc": "Code. Commit. Push. IEEE Jadavpur University Student Branch Presents the 5th edition of our flagship hackathon - doubleSlash 5.0. Whether you are just a beginner, or a seasoned developer, // 5.0 provides you with one of the best hackathon environments, in one of the most premier institutes of the country. Register Now!",
@@ -43,6 +32,17 @@
     "prize_inr": 0,
     "rounds": "Rounds & Duration: Round 1: Pre-Screening Round (Online): Teams will be shortlisted based on their idea presentation. Round 2: Offline Hackathon Round: Shortlisted teams will participate in the on-site hackathon. During the offline round, teams will be assessed at regular checkpoints to ensure consistent progress. All rounds must be completed within the officially communicated timelines. Attendance: Physical attendance at the venue is mandatory for all qualifying participants. Required submissio",
     "team_max": 5,
+    "team_min": 2,
+    "v": 2
+   },
+   "electrothon-9": {
+    "city": "Hamirpur",
+    "desc": "Kintsugi of Paragons Beyond the torii gates, the mist lifts over a mountain road lit by lanterns. Somewhere below, a blacksmith's hammer rings out in the dark, and the first sparks of a new Electrothon fly. This is the Kintsugi of Paragons. The ronin are gathering. Coders with nothing but a laptop and a stubborn idea, hardware hackers with soldering irons drawn like katanas, designers who paint in pixels the way old masters painted in ink. Every one of them is walking toward the same gate, and every one will be tested by sleepless nights, broken builds, and bosses that don't go down on the first strike. As spring returns to the hills, the cherry blossoms open and so do the gates of North India's largest hackathon, grander in scale and wilder in spirit than before. Whether you build, break, design, or dream, there is a place for you beneath these petals. Bloom loudly, and leave something behind that others will remember.",
+    "expires": 1798385472,
+    "location": "National Institute of Technology, Hamirpur (NIT - Hamirpur), NIT, Hamirpur, Himachal Pradesh, India",
+    "prize_inr": 0,
+    "rounds": "",
+    "team_max": 4,
     "team_min": 2,
     "v": 2
    },
@@ -583,7 +583,7 @@
     "v": 1
    },
    "evt-mPyqnCI2217ETqu": {
-    "expires": 1798362719,
+    "expires": 1798459898,
     "ppi": false,
     "prize_inr": 0,
     "text": "2026 made it easier than ever to spin up an app with AI.\nGoing into 2027, the real shift isn't just about generating code anymore.\nIt's about how we customize software for ourselves, maintain it, share it, and rethink the interfaces we use every day.\nJoin us at Tapas Reading Cafe on Sunday, Jan 3 (12:30PM to 3:30 PM) for our Software Curator session.\nWe'll talk through where personal and malleable software is heading in 2027, and walk you through how we're building toward that inside our own tools.\nWhat we'll cover:\nBeyond Vibecoding: Why the focus is moving toward customization, distribution, and keeping your data yours\nSince we're hanging out at the cafe over lunch for about 3 hours, we just kindly ask that you order whatever food or coffee you like from the menu.",
@@ -2489,7 +2489,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-27T03:01:38.441600+00:00",
+   "missing_checked": "2026-12-27T09:31:23.304335+00:00",
    "org": "Cognizant",
    "perks": "",
    "ppi": false,
@@ -5207,50 +5207,6 @@
     "Design & Product"
    ],
    "url": "https://luma.com/232qy3xn"
-  },
-  "luma:evt-3mjgy1ikcZRSy7U": {
-   "alerted": false,
-   "category": "Other events",
-   "end": "2026-12-20T09:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-13",
-   "food_drink": "",
-   "host": "Bitshala Bitspace Events and Meetups",
-   "kind": "",
-   "last_seen": "2026-12-20",
-   "listing_ids": [
-    "luma:evt-3mjgy1ikcZRSy7U"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Sector 6"
-   },
-   "org": "Bitshala Bitspace Events and Meetups, paperpsych, madkilla, Basanta Goswami, Bitshala Bitspace",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-20T06:30:00+00:00",
-   "summary": "Small business owners wear every hat — but privacy doesn't have to be one you fumble. This hands-on workshop helps you implement privacy-respecting practices in your operations, without enterprise budgets or a legal team on retainer. What you'll learn GDPR / CCPA / DPDP…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "CyberSwaraj: Privacy for Small Business Owners",
-   "topics": [
-    "Cybersecurity"
-   ],
-   "url": "https://luma.com/kas19tvr"
   },
   "luma:evt-4vhYRoaBGllStRT": {
    "alerted": true,
@@ -8112,7 +8068,7 @@
    "queued": true,
    "reasons": [
     "hackathon",
-    "filling fast (24 spots left)",
+    "filling fast (23 spots left)",
     "team size not listed"
    ],
    "reg_deadline": null,
@@ -13507,7 +13463,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-27T03:01:38.441600+00:00",
+   "missing_checked": "2026-12-27T09:31:23.304335+00:00",
    "org": "Ghanextech",
    "perks": "",
    "ppi": false,
@@ -15509,7 +15465,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-27T03:01:38.441600+00:00",
+   "missing_checked": "2026-12-27T09:31:23.304335+00:00",
    "org": "Pragati university",
    "perks": "",
    "ppi": false,
@@ -19936,7 +19892,6 @@
   "curiosity build lasercube build jam|2026-12-24": "meetup:317873312",
   "cyber cypher 6 0|2027-02-28": "unstop:1860418",
   "cyber security workshop|2026-12-20": "hackbriven:cyber-security-workshop7c7cf445",
-  "cyberswaraj privacy small business owners|2026-12-20": "luma:evt-3mjgy1ikcZRSy7U",
   "cysinfo cyber security meetup|2027-01-16": "luma:evt-mOzUbrqClFWAdJU",
   "data analytics engineering case study business problems to signals|2026-12-19": "meetup:317670503",
   "data analytics engineering case study business problems to signals|2026-12-26": "meetup:317670503",
@@ -20287,10 +20242,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-27T09:01:37+00:00",
-  "last_usable": "2026-12-27T09:01:37+00:00",
+  "last_attempt": "2026-12-27T09:31:23+00:00",
+  "last_usable": "2026-12-27T09:31:23+00:00",
   "polls": [
-   "2026-12-19T09:01:55+00:00",
    "2026-12-19T09:31:47+00:00",
    "2026-12-19T10:01:41+00:00",
    "2026-12-19T10:31:35+00:00",
@@ -20702,87 +20656,88 @@
    "2026-12-27T07:31:24+00:00",
    "2026-12-27T08:01:38+00:00",
    "2026-12-27T08:31:23+00:00",
-   "2026-12-27T09:01:37+00:00"
+   "2026-12-27T09:01:37+00:00",
+   "2026-12-27T09:31:23+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-27T09:01:37+00:00",
+    "last_usable": "2026-12-27T09:31:23+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-27T09:01:37+00:00",
+    "last_usable": "2026-12-27T09:31:23+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-27T09:01:37+00:00",
+    "last_usable": "2026-12-27T09:31:23+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-27T09:01:37+00:00",
+    "last_usable": "2026-12-27T09:31:23+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-27T09:01:37+00:00",
+    "last_usable": "2026-12-27T09:31:23+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-27T09:01:37+00:00",
+    "last_usable": "2026-12-27T09:31:23+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-27T09:01:37+00:00",
+    "last_usable": "2026-12-27T09:31:23+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-27T09:01:37+00:00",
+    "last_usable": "2026-12-27T09:31:23+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-27T09:01:37+00:00",
+    "last_usable": "2026-12-27T09:31:23+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-27T09:01:37+00:00",
+    "last_usable": "2026-12-27T09:31:23+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-27T09:01:37+00:00",
+    "last_usable": "2026-12-27T09:31:23+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-27T09:01:37+00:00",
+    "last_usable": "2026-12-27T09:31:23+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-27T09:01:37+00:00",
+    "last_usable": "2026-12-27T09:31:23+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-27T09:01:37+00:00",
+    "last_usable": "2026-12-27T09:31:23+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-27T09:01:37+00:00",
+    "last_usable": "2026-12-27T09:31:23+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 277,
-    "last_usable": "2026-12-27T09:01:37+00:00",
+    "last_usable": "2026-12-27T09:31:23+00:00",
     "outcome": "complete"
    }
   },
@@ -22286,6 +22241,45 @@
     "AI & Agents"
    ],
    "url": "https://luma.com/4kdbd79k"
+  },
+  "luma:evt-3mjgy1ikcZRSy7U": {
+   "category": "Other events",
+   "end": "2026-12-20T09:30:00+00:00",
+   "fee": "",
+   "first_seen": "2026-12-13",
+   "food_drink": "",
+   "host": "Bitshala Bitspace Events and Meetups",
+   "kind": "",
+   "last_seen": "2026-12-20",
+   "listing_ids": [
+    "luma:evt-3mjgy1ikcZRSy7U"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Sector 6"
+   },
+   "org": "Bitshala Bitspace Events and Meetups, paperpsych, madkilla, Basanta Goswami, Bitshala Bitspace",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "luma",
+   "start": "2026-12-20T06:30:00+00:00",
+   "summary": "Small business owners wear every hat — but privacy doesn't have to be one you fumble. This hands-on workshop helps you implement privacy-respecting practices in your operations, without enterprise budgets or a legal team on retainer. What you'll learn GDPR / CCPA / DPDP…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "CyberSwaraj: Privacy for Small Business Owners",
+   "topics": [
+    "Cybersecurity"
+   ],
+   "url": "https://luma.com/kas19tvr"
   },
   "luma:evt-4ANIlwRxQCzqltG": {
    "category": "Big-tech & networking",

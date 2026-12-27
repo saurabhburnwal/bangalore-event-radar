@@ -15758,49 +15758,6 @@
    "where": "Online"
   },
   {
-   "archived": false,
-   "area": "",
-   "category": "Other events",
-   "city": "Bengaluru",
-   "end": "2026-12-20T09:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-13",
-   "food_drink": "",
-   "host": "Bitshala Bitspace Events and Meetups",
-   "id": "luma:evt-3mjgy1ikcZRSy7U",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Bitshala Bitspace Events and Meetups, paperpsych, madkilla, Basanta Goswami, Bitshala Bitspace",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-20T06:30:00+00:00",
-   "summary": "Small business owners wear every hat — but privacy doesn't have to be one you fumble. This hands-on workshop helps you implement privacy-respecting practices in your operations, without enterprise budgets or a legal team on retainer. What you'll learn GDPR / CCPA / DPDP…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "CyberSwaraj: Privacy for Small Business Owners",
-   "topics": [
-    "Cybersecurity"
-   ],
-   "url": "https://luma.com/kas19tvr",
-   "venue": "Sector 6",
-   "where": "Sector 6, Bengaluru"
-  },
-  {
    "archived": true,
    "area": "",
    "category": "Online events",
@@ -15844,6 +15801,49 @@
    "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317639909/",
    "venue": "",
    "where": "Online"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2026-12-20T09:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-13",
+   "food_drink": "",
+   "host": "Bitshala Bitspace Events and Meetups",
+   "id": "luma:evt-3mjgy1ikcZRSy7U",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Bitshala Bitspace Events and Meetups, paperpsych, madkilla, Basanta Goswami, Bitshala Bitspace",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-20T06:30:00+00:00",
+   "summary": "Small business owners wear every hat — but privacy doesn't have to be one you fumble. This hands-on workshop helps you implement privacy-respecting practices in your operations, without enterprise budgets or a legal team on retainer. What you'll learn GDPR / CCPA / DPDP…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "CyberSwaraj: Privacy for Small Business Owners",
+   "topics": [
+    "Cybersecurity"
+   ],
+   "url": "https://luma.com/kas19tvr",
+   "venue": "Sector 6",
+   "where": "Sector 6, Bengaluru"
   },
   {
    "archived": true,
@@ -24411,7 +24411,7 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
-    "filling fast (24 spots left)",
+    "filling fast (23 spots left)",
     "team size not listed"
    ],
    "reg_deadline": null,
@@ -28576,7 +28576,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-27T09:01:37+00:00",
+ "last_usable": "2026-12-27T09:31:23+00:00",
  "stats": {
   "active_events": 275,
   "avg_prize_inr": 318553,
