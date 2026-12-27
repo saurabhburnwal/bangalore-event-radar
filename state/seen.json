@@ -27,7 +27,7 @@
    "doubleslash5": {
     "city": "Bidhannagar",
     "desc": "Code. Commit. Push. IEEE Jadavpur University Student Branch Presents the 5th edition of our flagship hackathon - doubleSlash 5.0. Whether you are just a beginner, or a seasoned developer, // 5.0 provides you with one of the best hackathon environments, in one of the most premier institutes of the country. Register Now!",
-    "expires": 1798354886,
+    "expires": 1798378276,
     "location": "School of Mobile Computing & Communication, LB Block, Sector 3, Bidhannagar, Kolkata, West Bengal, India",
     "prize_inr": 88000,
     "rounds": "",
@@ -477,6 +477,13 @@
     "text": "This is a community-organised event, not an official OpenAI event.\nOne Last Ship 🚢\nBring a side project.\nShip one small change with Codex.\nFind someone who’ll try it.\nMaybe you built a tool only your friends use.\nMaybe you closed your laptop in July and still think about that one bug.\nBring it to our last Bengaluru Codex meetup of the year 🎄\nYou can also pair up, try a sample project or be the first person to test someone else’s idea.\nSunday, 27 December · Bengaluru\nAll times are in IST.\nPlease have lunch before you arrive.\n1:00 pm · Check-in and networking\n2:00 pm · Demos\nAstra 6.3, Skydive and more!\n5:00 pm · Snacks & networking",
     "v": 1
    },
+   "evt-bhE94LuaYGn3xRJ": {
+    "expires": 1798463636,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Startup Day @ BHIVE: The Founders' Festival 🚀 | National Startup Day 2027\nDate: Saturday, 16 January 2027 · 2 PM – 6:30 PM Location: BHIVE, Bengaluru\nCelebrating the builders.\nBacking the next ones.\nThis National Startup Day, BHIVE is throwing a festival for Bengaluru's startup community: honest conversations with founders and VCs, a hands-on fundraising workshop, rare \"pitch replays\" from founders who've raised, 20+ startup stalls packed with goodies, and plenty of fun along the way.\nOn stage\n🎤 Panel: Building in India in 2027: what founders and VCs really think\n🛠️ Workshop: How to pitch and raise your first round (40 seats, register early)\n🎟️ Startup Passport: collect stamps, win prizes",
+    "v": 1
+   },
    "evt-dtbLWxDsfLmhgCd": {
     "expires": 1798430620,
     "ppi": false,
@@ -645,13 +652,6 @@
     "text": "You can't build an interesting company if you're not an interesting person.\nCreativity comes from new experiences, talking to different people and doing things that have nothing to do with your startup.\nWhen your life is narrow, your thinking is narrow.\nJoin Bengaluru's top founders and builders for a Side Quest.\nPlay some games, have fun and get to know each other beyond what we're building!\nOptional: Want to get matched ahead of time?\nClaim your staaake username on www.staaake.com, add what you’re looking for and offering, and start getting matched before the event.\nFounders and investors, join our lists used at events and major tech conferences worldwide:\nSkip endless coffee meetings and connect with multiple people at once.",
     "v": 1
    },
-   "evt-qqAHT75JEDkuGAt": {
-    "expires": 1798392345,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Join us for eChai's Startup Open House in Bengaluru.\nAn easy, informal gathering with founders and startup folks from across the city.\nWalk in, meet people building interesting things, and join the conversations.\nWhether you are starting up, scaling, or simply curious about the ecosystem, you will fit right in.\nCome say hello and share what you are working on.\nMore details: https://echai.ventures/events/echai-s-startup-open-house-in-bengaluru-dec-27-2026",
-    "v": 1
-   },
    "evt-rG5NU4GNxGQswnd": {
     "expires": 1798438896,
     "ppi": false,
@@ -695,7 +695,7 @@
     "v": 1
    },
    "evt-wJPTZ2GOkqb1eez": {
-    "expires": 1798355345,
+    "expires": 1798454325,
     "ppi": false,
     "prize_inr": 0,
     "text": "Bruno Product Hackathon 2027\nThink.\nBuild.\nInnovate.\nJoin us for a one-day hackathon at Bruno's Bengaluru office, where builders come together to solve product challenges around Bruno and build working prototypes using AI.\nWhat's in it for you?\n🏆 ₹1,35,000 total prize pool\nAccess to AI-powered development tools\nShowcase your solution to a panel of judges\nNetwork with the Bruno team and fellow developers\nParticipation certificates, lunch and refreshments\nHow does it work?\nRound 1: Solve the given problem statement, build a prototype, and submit a demo video.\nRound 2: The top 10 finalists present their solutions, and three winners are selected.\n📍 Bruno Office, Bengaluru",
@@ -5393,50 +5393,6 @@
    ],
    "url": "https://luma.com/08600dng"
   },
-  "luma:evt-7wiSAXAheAv9LAD": {
-   "alerted": false,
-   "category": "Other events",
-   "end": "2026-12-20T07:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-16",
-   "food_drink": "",
-   "host": "eChai Ventures",
-   "kind": "",
-   "last_seen": "2026-12-20",
-   "listing_ids": [
-    "luma:evt-7wiSAXAheAv9LAD"
-   ],
-   "location": {
-    "city": "Bengaluru",
-    "mode": "offline",
-    "venue": "Founder Startup House Bangalore"
-   },
-   "org": "eChai Ventures, eChai Ventures",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "tech event in Bangalore"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "luma",
-   "start": "2026-12-20T05:30:00+00:00",
-   "summary": "Join us for eChai's Startup Open House in Bengaluru. An easy, informal gathering with founders and startup folks from across the city. Walk in, meet people building interesting things, and join the conversations. Whether you are starting up, scaling, or simply curious about the…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "eChai's Startup Open House in Bengaluru",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/c806yv12"
-  },
   "luma:evt-94In7gzsFzyKCZA": {
    "alerted": true,
    "category": "Big-tech & networking",
@@ -5470,7 +5426,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -6756,13 +6712,13 @@
    },
    "end": "2027-01-16T13:00:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "filling_alerted": true,
    "first_seen": "2026-12-20",
    "food_drink": "",
    "host": "BHIVE STARTUP LABS",
    "kind": "",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-27",
    "listing_ids": [
     "luma:evt-bhE94LuaYGn3xRJ"
    ],
@@ -6771,25 +6727,24 @@
     "mode": "offline",
     "venue": "BHIVE Platinum Concorde Whitefield Campus"
    },
-   "missing_checked": "2026-12-27T03:01:38.441600+00:00",
    "org": "BHIVE STARTUP LABS, Ravindra M.K, Vijetha Shastry",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (9 spots left)"
+    "tech event in Bangalore"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
+   "score": 5.0,
    "sold_out": false,
    "source": "luma",
    "start": "2027-01-16T08:30:00+00:00",
    "summary": "Startup Day @ BHIVE: The Founders' Festival 🚀 | National Startup Day 2027 Date: Saturday, 16 January 2027 · 2 PM – 6:30 PM Location: BHIVE, Bengaluru Celebrating the builders. Backing the next ones. This National Startup Day, BHIVE is throwing a festival for Bengaluru's startup…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Startup Day @ BHIVE: The Founders' Festival 🚀",
    "topics": [
     "Startups & Founders"
@@ -7746,7 +7701,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (5 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -8118,12 +8073,19 @@
    "url": "https://luma.com/6wjswjqu"
   },
   "luma:evt-wLjEssETlCjpjdN": {
-   "alerted": false,
+   "alerted": true,
    "category": "Hackathons",
+   "correction_baseline": {
+    "listing": "luma:evt-wLjEssETlCjpjdN",
+    "venue": {
+     "listing": "luma:evt-wLjEssETlCjpjdN",
+     "value": "Hal II"
+    }
+   },
    "end": "2027-01-09T14:30:00+00:00",
    "fee": "",
-   "filling": false,
-   "filling_alerted": false,
+   "filling": true,
+   "filling_alerted": true,
    "first_seen": "2026-12-25",
    "food_drink": "",
    "host": "Vaibhav Maheshwari",
@@ -8144,18 +8106,19 @@
    "queued": true,
    "reasons": [
     "hackathon",
+    "filling fast (25 spots left)",
     "team size not listed"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
+   "score": 115.0,
    "sold_out": false,
    "source": "luma",
    "start": "2027-01-09T05:30:00+00:00",
    "summary": "Some of the biggest youtube channels on the internet have never shown you a face. You don’t know who runs them. You watched anyway. ex. Bright Side (44.5M subscribers), Lofi Girl (15.8M), Mr. Nightmare (7.2M), Casually Explained (4.2M), Escaping Ordinary (1.8M subscribers from…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "Face Off Automation: Create Youtube Channel Hackathon",
    "topics": [],
    "url": "https://luma.com/my1u7via"
@@ -20044,7 +20007,6 @@
   "dv python debugging test|2026-12-30": "unstop:1883172",
   "ebhigna 2k27 bug2gold|2026-12-25": "unstop:1856112",
   "ebhigna 2k27 bug2gold|2027-01-08": "unstop:1856112",
-  "echai s startup open house|2026-12-20": "luma:evt-7wiSAXAheAv9LAD",
   "echai s startup open house|2026-12-27": "luma:evt-qqAHT75JEDkuGAt",
   "echai startup demo day hsr edition|2026-12-26": "luma:evt-dr41vTg1VtF9lRR",
   "echai startup demo day koramangala edition|2026-12-26": "luma:evt-ta8UEIzKno2LCGj",
@@ -20366,8 +20328,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-27T07:01:53+00:00",
-  "last_usable": "2026-12-27T07:01:53+00:00",
+  "last_attempt": "2026-12-27T07:31:24+00:00",
+  "last_usable": "2026-12-27T07:31:24+00:00",
   "polls": [
    "2026-12-19T07:31:32+00:00",
    "2026-12-19T08:01:45+00:00",
@@ -20780,87 +20742,88 @@
    "2026-12-27T05:41:32+00:00",
    "2026-12-27T06:01:45+00:00",
    "2026-12-27T06:31:30+00:00",
-   "2026-12-27T07:01:53+00:00"
+   "2026-12-27T07:01:53+00:00",
+   "2026-12-27T07:31:24+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-27T07:01:53+00:00",
+    "last_usable": "2026-12-27T07:31:24+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-27T06:31:30+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-27T07:31:24+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-27T07:01:53+00:00",
+    "last_usable": "2026-12-27T07:31:24+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-27T07:01:53+00:00",
+    "last_usable": "2026-12-27T07:31:24+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-27T07:01:53+00:00",
+    "last_usable": "2026-12-27T07:31:24+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-27T07:01:53+00:00",
+    "last_usable": "2026-12-27T07:31:24+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-27T07:01:53+00:00",
+    "last_usable": "2026-12-27T07:31:24+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-27T07:01:53+00:00",
+    "last_usable": "2026-12-27T07:31:24+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-27T07:01:53+00:00",
+    "last_usable": "2026-12-27T07:31:24+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-27T07:01:53+00:00",
+    "last_usable": "2026-12-27T07:31:24+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-27T07:01:53+00:00",
+    "last_usable": "2026-12-27T07:31:24+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2026-12-27T07:01:53+00:00",
+    "last_usable": "2026-12-27T07:31:24+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-27T07:01:53+00:00",
+    "last_usable": "2026-12-27T07:31:24+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-27T07:01:53+00:00",
+    "last_usable": "2026-12-27T07:31:24+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-27T07:01:53+00:00",
+    "last_usable": "2026-12-27T07:31:24+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 277,
-    "last_usable": "2026-12-27T07:01:53+00:00",
+    "events": 276,
+    "last_usable": "2026-12-27T07:31:24+00:00",
     "outcome": "complete"
    }
   },
@@ -22682,6 +22645,45 @@
     "Startups & Founders"
    ],
    "url": "https://luma.com/bhive-9a07"
+  },
+  "luma:evt-7wiSAXAheAv9LAD": {
+   "category": "Other events",
+   "end": "2026-12-20T07:30:00+00:00",
+   "fee": "",
+   "first_seen": "2026-12-16",
+   "food_drink": "",
+   "host": "eChai Ventures",
+   "kind": "",
+   "last_seen": "2026-12-20",
+   "listing_ids": [
+    "luma:evt-7wiSAXAheAv9LAD"
+   ],
+   "location": {
+    "city": "Bengaluru",
+    "mode": "offline",
+    "venue": "Founder Startup House Bangalore"
+   },
+   "org": "eChai Ventures, eChai Ventures",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "luma",
+   "start": "2026-12-20T05:30:00+00:00",
+   "summary": "Join us for eChai's Startup Open House in Bengaluru. An easy, informal gathering with founders and startup folks from across the city. Walk in, meet people building interesting things, and join the conversations. Whether you are starting up, scaling, or simply curious about the…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "eChai's Startup Open House in Bengaluru",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/c806yv12"
   },
   "luma:evt-84bNqiQo26X8F3B": {
    "category": "Hackathons",
@@ -31648,8 +31650,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {

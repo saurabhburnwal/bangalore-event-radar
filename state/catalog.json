@@ -15670,7 +15670,7 @@
    "where": "4th Block, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Other events",
    "city": "Bengaluru",
@@ -19751,7 +19751,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (5 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20379,7 +20379,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -24397,7 +24397,7 @@
    "city": "Bengaluru",
    "end": "2027-01-09T14:30:00+00:00",
    "fee": "",
-   "filling": false,
+   "filling": true,
    "first_seen": "2026-12-25",
    "food_drink": "",
    "host": "Vaibhav Maheshwari",
@@ -24411,11 +24411,12 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
+    "filling fast (25 spots left)",
     "team size not listed"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 10.0,
+   "score": 115.0,
    "sold_out": false,
    "source": "luma",
    "sources": [
@@ -24425,7 +24426,7 @@
    "summary": "Some of the biggest youtube channels on the internet have never shown you a face. You don’t know who runs them. You watched anyway. ex. Bright Side (44.5M subscribers), Lofi Girl (15.8M), Mr. Nightmare (7.2M), Casually Explained (4.2M), Escaping Ordinary (1.8M subscribers from…",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "Face Off Automation: Create Youtube Channel Hackathon",
    "topics": [
     "AI & Agents"
@@ -25934,49 +25935,6 @@
   },
   {
    "archived": false,
-   "area": "Whitefield",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2027-01-16T13:00:00+00:00",
-   "fee": "",
-   "filling": true,
-   "first_seen": "2026-12-20",
-   "food_drink": "",
-   "host": "BHIVE STARTUP LABS",
-   "id": "luma:evt-bhE94LuaYGn3xRJ",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "BHIVE STARTUP LABS, Ravindra M.K, Vijetha Shastry",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "filling fast (9 spots left)"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2027-01-16T08:30:00+00:00",
-   "summary": "Startup Day @ BHIVE: The Founders' Festival 🚀 | National Startup Day 2027 Date: Saturday, 16 January 2027 · 2 PM – 6:30 PM Location: BHIVE, Bengaluru Celebrating the builders. Backing the next ones. This National Startup Day, BHIVE is throwing a festival for Bengaluru's startup…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "HIGH",
-   "title": "Startup Day @ BHIVE: The Founders' Festival 🚀",
-   "topics": [
-    "Startups & Founders"
-   ],
-   "url": "https://luma.com/startup-day-2027",
-   "venue": "BHIVE Platinum Concorde Whitefield Campus",
-   "where": "BHIVE Platinum Concorde Whitefield Campus, Bengaluru"
-  },
-  {
-   "archived": false,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -26019,6 +25977,49 @@
    "url": "https://hackbriven.com/events/hack-the-future-2027-cyber-security-workshop",
    "venue": "Online",
    "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "Whitefield",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2027-01-16T13:00:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "BHIVE STARTUP LABS",
+   "id": "luma:evt-bhE94LuaYGn3xRJ",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "BHIVE STARTUP LABS, Ravindra M.K, Vijetha Shastry",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-16T08:30:00+00:00",
+   "summary": "Startup Day @ BHIVE: The Founders' Festival 🚀 | National Startup Day 2027 Date: Saturday, 16 January 2027 · 2 PM – 6:30 PM Location: BHIVE, Bengaluru Celebrating the builders. Backing the next ones. This National Startup Day, BHIVE is throwing a festival for Bengaluru's startup…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Startup Day @ BHIVE: The Founders' Festival 🚀",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/startup-day-2027",
+   "venue": "BHIVE Platinum Concorde Whitefield Campus",
+   "where": "BHIVE Platinum Concorde Whitefield Campus, Bengaluru"
   },
   {
    "archived": false,
@@ -28575,13 +28576,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-27T07:01:53+00:00",
+ "last_usable": "2026-12-27T07:31:24+00:00",
  "stats": {
-  "active_events": 277,
+  "active_events": 276,
   "avg_prize_inr": 318553,
   "hackathons": 204,
   "office_visits": 3,
-  "organizers": 198,
+  "organizers": 197,
   "total_events": 651,
   "total_prize_inr": 34722324
  },
