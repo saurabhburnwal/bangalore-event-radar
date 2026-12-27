@@ -1022,7 +1022,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -4761,7 +4761,7 @@
    "where": "Founder Startup House Bangalore, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -4851,7 +4851,7 @@
    "where": "BMS Institute of Technology and Management (BMSITM), Bangalore Urban"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -7418,7 +7418,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -12731,50 +12731,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-20T23:59:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-19",
-   "food_drink": "",
-   "host": "Ovo Talent",
-   "id": "devpost:32132",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Ovo Talent",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team size not listed"
-   ],
-   "reg_deadline": "2026-12-20T23:59:00+05:30",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "devpost",
-   "sources": [
-    "devpost"
-   ],
-   "start": "2026-12-18T00:00:00+05:30",
-   "summary": "Themes: Beginner Friendly, Machine Learning/AI, Productivity",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "OVO Hack 48",
-   "topics": [
-    "AI & Agents"
-   ],
-   "url": "https://ovo-hack-48.devpost.com/",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-22T09:45:00+05:30",
    "fee": "",
    "filling": false,
@@ -12812,6 +12768,50 @@
     "Data & Analytics"
    ],
    "url": "https://unstop.com/hackathons/hackthedata-neta-ji-shuabsh-university-of-technology-1864183",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-20T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-19",
+   "food_drink": "",
+   "host": "Ovo Talent",
+   "id": "devpost:32132",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Ovo Talent",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2026-12-20T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-18T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Machine Learning/AI, Productivity",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "OVO Hack 48",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://ovo-hack-48.devpost.com/",
    "venue": "",
    "where": "Online"
   },
@@ -16152,7 +16152,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -28666,15 +28666,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-27T18:01:36+00:00",
+ "last_usable": "2026-12-27T18:31:30+00:00",
  "stats": {
-  "active_events": 268,
-  "avg_prize_inr": 311412,
-  "hackathons": 204,
+  "active_events": 254,
+  "avg_prize_inr": 283200,
+  "hackathons": 191,
   "office_visits": 3,
-  "organizers": 188,
+  "organizers": 181,
   "total_events": 653,
-  "total_prize_inr": 33943938
+  "total_prize_inr": 28320026
  },
  "usd_inr": 88,
  "version": 1
