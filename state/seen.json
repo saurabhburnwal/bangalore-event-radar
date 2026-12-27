@@ -1517,7 +1517,7 @@
    "1882169": {
     "rounds": "Online Qualifier - Idea Submission (online) → 24-Hour Agentic AI Hackathon (online)",
     "screen": true,
-    "u": "2026-12-24T14:59:05+05:30",
+    "u": "2026-12-27T08:36:09+05:30",
     "version": 1
    },
    "1882172": {
@@ -2617,7 +2617,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T21:01:55.874322+00:00",
+   "missing_checked": "2026-12-27T03:31:42.529034+00:00",
    "org": "Syntax Hacks Team",
    "perks": "",
    "ppi": false,
@@ -4150,7 +4150,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T03:31:26.111723+00:00",
+   "missing_checked": "2026-12-27T03:31:42.529034+00:00",
    "missing_count": 2,
    "org": "Artificial Intelligence Society",
    "perks": "",
@@ -6904,7 +6904,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (22 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7688,7 +7688,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (12 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9063,7 +9063,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (3 spots left)"
+    "filling fast (2 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -10522,7 +10522,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T21:01:55.874322+00:00",
+   "missing_checked": "2026-12-27T03:31:42.529034+00:00",
    "queued": true,
    "reg_deadline": "2026-12-01T00:01:00+05:30",
    "source": "unstop",
@@ -10744,57 +10744,6 @@
    "team_min": 2,
    "title": "Quasar 5.0: 36-Hour International Hackathon",
    "url": "https://unstop.com/hackathons/quasar-50-36-hour-international-hackathon-vasantdada-patil-pratishthans-college-of-engineering-and-visual-art-1772406"
-  },
-  "unstop:1773120": {
-   "alerted": true,
-   "category": "Online events",
-   "correction_baseline": {
-    "deadline": {
-     "listing": "unstop:1773120",
-     "value": "2026-12-11T18:30:00+00:00"
-    },
-    "listing": "unstop:1773120"
-   },
-   "end": "2026-12-20T09:00:00+05:30",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-11-11",
-   "host": "Decodep Community",
-   "kind": "hackathon",
-   "last_seen": "2026-12-11",
-   "listing_ids": [
-    "unstop:1773120"
-   ],
-   "location": {
-    "city": "Erode",
-    "mode": "online",
-    "venue": "SRI VENKATESHWARA HI-TECH ENGINEERING COLLEGE"
-   },
-   "missing_checked": "2026-12-19T23:31:36.671993+00:00",
-   "org": "Decodep Community",
-   "perks": "Cash Prize (TBA) + 6 month Internship + Certificate / Cash Prize (TBA) + Winner Certificate +  Official Decodep Recognition / Cash Prize (TBA) + Winner Certificate + Official Decodep Recognition / Certificate of EXCELLENCE+ Official Decodep Recognition / Certificate of Achivement +  Official Decodep Recognition / Certificate of Participation for every valid project submission that meets the event ",
-   "ppi": false,
-   "prize_inr": 60000,
-   "queued": true,
-   "reasons": [
-    "internship/PPO offer",
-    "team 1–2"
-   ],
-   "reg_deadline": "2026-12-12T00:00:00+05:30",
-   "rounds": "The first round will be conducted online. Finalists will compete in the offline final round. One global stage.",
-   "score": 113.0,
-   "sold_out": false,
-   "source": "unstop",
-   "start": null,
-   "summary": "MUST FOLLOW THESE PAGES For updates: https://whatsapp.com/channel/0029Vb8dO925kg7EH2Wtsl3R Overview 24 Hours. Global Minds. Limitless Innovation. Get ready to innovate, build, and make an impact! HACKDAY 2.0, organised by DECODEP, is an international online hackathon bringing…",
-   "team_max": 2,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "Hackday 2.0",
-   "topics": [
-    "Web & Mobile"
-   ],
-   "url": "https://unstop.com/hackathons/hackday-20-decodep-community-1773120"
   },
   "unstop:1776729": {
    "alerted": true,
@@ -11981,51 +11930,6 @@
     "Startups & Founders"
    ],
    "url": "https://unstop.com/hackathons/elubuild-edulinkup-1811493"
-  },
-  "unstop:1811526": {
-   "alerted": false,
-   "category": "Hackathons",
-   "end": "2026-12-20T09:00:00+05:30",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-11-20",
-   "host": "BMS Institute of Technology and Management (BMSITM), Bangalore",
-   "kind": "hackathon",
-   "last_seen": "2026-12-05",
-   "listing_ids": [
-    "unstop:1811526"
-   ],
-   "location": {
-    "city": "Bangalore Urban",
-    "mode": "offline",
-    "venue": "BMS Institute of Technology and Management (BMSITM), Bangalore"
-   },
-   "missing_checked": "2026-12-20T02:01:40.293589+00:00",
-   "org": "BMS Institute of Technology and Management (BMSITM), Bangalore",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 40000,
-   "queued": true,
-   "reasons": [
-    "hackathon, ₹40,000 prizes",
-    "team 2–4"
-   ],
-   "reg_deadline": "2026-12-05T23:59:00+05:30",
-   "rounds": "Phase 1 - PPT Submission (online) → The Finale Round (in person)",
-   "score": 12.0,
-   "sold_out": false,
-   "source": "unstop",
-   "start": null,
-   "summary": "About CircuitX’26 CircuitX’26 is a 16-hour overnight Hardware hackathon organized by the IEEE Power and Energy Society (PES) and IEEE Circuits and Systems Society (CASS) Student Branch Chapters at BMS Institute of Technology and Management (BMSITM), Bengaluru, on 19-20 December…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "DIGEST",
-   "title": "CircuitX",
-   "topics": [
-    "Robotics & IoT",
-    "Design & Product"
-   ],
-   "url": "https://unstop.com/hackathons/circuitx-bms-institute-of-technology-and-management-bmsitm-bangalore-1811526"
   },
   "unstop:1814354": {
    "alerted": false,
@@ -14081,7 +13985,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T21:01:55.874322+00:00",
+   "missing_checked": "2026-12-27T03:31:42.529034+00:00",
    "org": "Anna University (AU), Chennai",
    "perks": "",
    "ppi": false,
@@ -14656,7 +14560,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T21:01:55.874322+00:00",
+   "missing_checked": "2026-12-27T03:31:42.529034+00:00",
    "org": "ScaleFox Media Private Limited",
    "perks": "",
    "ppi": false,
@@ -19976,7 +19880,6 @@
   "chaiandcode hackathon|2027-01-19": "unstop:1849847",
   "changing dna software engineering|2027-01-09": "luma:evt-xdKd4ALSJMENSMT",
   "checkpoint lineage unfinished business|2026-12-21": "devpost:32395",
-  "circuitx|2026-12-20": "unstop:1811526",
   "civ advent mini ctf week|2026-12-20": "devpost:32435",
   "claude build challenge 2026|2026-12-25": "unstop:1821912",
   "claude code skills hooks claude md build repeatable workflows live|2026-12-23": "meetup:317699470",
@@ -20151,7 +20054,6 @@
   "hackathon codechallenges|2026-12-23": "unstop:1850693",
   "hackbeyondborders hackathon|2027-01-09": "unstop:1868247",
   "hackbeyondborders hackathon|2027-01-28": "unstop:1868247",
-  "hackday 2 0|2026-12-20": "unstop:1773120",
   "hackfortomorrow hackathon|2027-01-12": "unstop:1869009",
   "hackfortomorrow hackathon|2027-01-23": "unstop:1869009",
   "hacknexus|2026-12-31": "unstop:1746846",
@@ -20406,10 +20308,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-27T03:01:38+00:00",
-  "last_usable": "2026-12-27T03:01:38+00:00",
+  "last_attempt": "2026-12-27T03:31:42+00:00",
+  "last_usable": "2026-12-27T03:31:42+00:00",
   "polls": [
-   "2026-12-19T03:31:28+00:00",
    "2026-12-19T04:01:35+00:00",
    "2026-12-19T04:31:31+00:00",
    "2026-12-19T05:01:47+00:00",
@@ -20820,94 +20721,95 @@
    "2026-12-27T01:31:43+00:00",
    "2026-12-27T02:01:43+00:00",
    "2026-12-27T02:31:21+00:00",
-   "2026-12-27T03:01:38+00:00"
+   "2026-12-27T03:01:38+00:00",
+   "2026-12-27T03:31:42+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-27T03:01:38+00:00",
+    "last_usable": "2026-12-27T03:31:42+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-27T03:01:38+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-27T03:01:38+00:00",
+    "last_usable": "2026-12-27T03:31:42+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-27T03:01:38+00:00",
+    "last_usable": "2026-12-27T03:31:42+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-27T03:01:38+00:00",
+    "last_usable": "2026-12-27T03:31:42+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-27T03:01:38+00:00",
+    "last_usable": "2026-12-27T03:31:42+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-27T03:01:38+00:00",
+    "last_usable": "2026-12-27T03:31:42+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-27T03:01:38+00:00",
+    "last_usable": "2026-12-27T03:31:42+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-27T03:01:38+00:00",
+    "last_usable": "2026-12-27T03:31:42+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-27T03:01:38+00:00",
+    "last_usable": "2026-12-27T03:31:42+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 62,
-    "last_usable": "2026-12-27T03:01:38+00:00",
+    "last_usable": "2026-12-27T03:31:42+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-27T03:01:38+00:00",
+    "last_usable": "2026-12-27T03:31:42+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-27T03:01:38+00:00",
+    "last_usable": "2026-12-27T03:31:42+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-27T03:01:38+00:00",
+    "last_usable": "2026-12-27T03:31:42+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-27T03:01:38+00:00",
+    "last_usable": "2026-12-27T03:31:42+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 277,
-    "last_usable": "2026-12-27T03:01:38+00:00",
+    "events": 276,
+    "last_usable": "2026-12-27T03:31:42+00:00",
     "outcome": "complete"
    }
   },
   "started_at": "2026-11-25T12:52:05+00:00"
  },
  "initialized": true,
- "last_digest_day": "2026-12-26",
+ "last_digest_day": "2026-12-27",
  "past": {
   "devfolio:chain-forge": {
    "category": "Online events",
@@ -29460,6 +29362,44 @@
    "title": "K Hacks 4.0",
    "url": "https://unstop.com/hackathons/k-hacks-40-anna-university-au-chennai-1772496"
   },
+  "unstop:1773120": {
+   "category": "Online events",
+   "end": "2026-12-20T09:00:00+05:30",
+   "first_seen": "2026-11-11",
+   "host": "Decodep Community",
+   "kind": "hackathon",
+   "last_seen": "2026-12-11",
+   "listing_ids": [
+    "unstop:1773120"
+   ],
+   "location": {
+    "city": "Erode",
+    "mode": "online",
+    "venue": "SRI VENKATESHWARA HI-TECH ENGINEERING COLLEGE"
+   },
+   "org": "Decodep Community",
+   "perks": "Cash Prize (TBA) + 6 month Internship + Certificate / Cash Prize (TBA) + Winner Certificate +  Official Decodep Recognition / Cash Prize (TBA) + Winner Certificate + Official Decodep Recognition / Certificate of EXCELLENCE+ Official Decodep Recognition / Certificate of Achivement +  Official Decodep Recognition / Certificate of Participation for every valid project submission that meets the event ",
+   "ppi": false,
+   "prize_inr": 60000,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–2"
+   ],
+   "reg_deadline": "2026-12-12T00:00:00+05:30",
+   "rounds": "The first round will be conducted online. Finalists will compete in the offline final round. One global stage.",
+   "score": 113.0,
+   "source": "unstop",
+   "start": null,
+   "summary": "MUST FOLLOW THESE PAGES For updates: https://whatsapp.com/channel/0029Vb8dO925kg7EH2Wtsl3R Overview 24 Hours. Global Minds. Limitless Innovation. Get ready to innovate, build, and make an impact! HACKDAY 2.0, organised by DECODEP, is an international online hackathon bringing…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "Hackday 2.0",
+   "topics": [
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/hackday-20-decodep-community-1773120"
+  },
   "unstop:1775207": {
    "end": "2026-12-13T22:00:00+05:30",
    "first_seen": "2026-11-30",
@@ -29877,6 +29817,45 @@
     "Startups & Founders"
    ],
    "url": "https://unstop.com/hackathons/codered26-bms-insitute-of-technology-and-management-1810268"
+  },
+  "unstop:1811526": {
+   "category": "Hackathons",
+   "end": "2026-12-20T09:00:00+05:30",
+   "first_seen": "2026-11-20",
+   "host": "BMS Institute of Technology and Management (BMSITM), Bangalore",
+   "kind": "hackathon",
+   "last_seen": "2026-12-05",
+   "listing_ids": [
+    "unstop:1811526"
+   ],
+   "location": {
+    "city": "Bangalore Urban",
+    "mode": "offline",
+    "venue": "BMS Institute of Technology and Management (BMSITM), Bangalore"
+   },
+   "org": "BMS Institute of Technology and Management (BMSITM), Bangalore",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 40000,
+   "reasons": [
+    "hackathon, ₹40,000 prizes",
+    "team 2–4"
+   ],
+   "reg_deadline": "2026-12-05T23:59:00+05:30",
+   "rounds": "Phase 1 - PPT Submission (online) → The Finale Round (in person)",
+   "score": 12.0,
+   "source": "unstop",
+   "start": null,
+   "summary": "About CircuitX’26 CircuitX’26 is a 16-hour overnight Hardware hackathon organized by the IEEE Power and Energy Society (PES) and IEEE Circuits and Systems Society (CASS) Student Branch Chapters at BMS Institute of Technology and Management (BMSITM), Bengaluru, on 19-20 December…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "DIGEST",
+   "title": "CircuitX",
+   "topics": [
+    "Robotics & IoT",
+    "Design & Product"
+   ],
+   "url": "https://unstop.com/hackathons/circuitx-bms-institute-of-technology-and-management-bmsitm-bangalore-1811526"
   },
   "unstop:1812323": {
    "end": "2026-12-15T09:06:16+05:30",
@@ -31461,7 +31440,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {

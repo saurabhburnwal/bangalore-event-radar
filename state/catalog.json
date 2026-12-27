@@ -4806,7 +4806,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Hackathons",
    "city": "Bangalore Urban",
@@ -8163,7 +8163,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "Erode",
@@ -19659,7 +19659,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (12 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -19748,7 +19748,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (3 spots left)"
+    "filling fast (2 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -22783,7 +22783,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (22 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -28351,7 +28351,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-27T03:01:38+00:00",
+ "last_usable": "2026-12-27T03:31:42+00:00",
  "stats": {
   "active_events": 276,
   "avg_prize_inr": 318553,
