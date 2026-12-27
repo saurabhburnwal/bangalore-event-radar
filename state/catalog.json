@@ -15801,7 +15801,7 @@
    "where": "Sector 6, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -19242,6 +19242,52 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-03T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-27",
+   "food_drink": "",
+   "host": "not yet",
+   "id": "devpost:32483",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "not yet",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2027-01-03T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-27T00:00:00+05:30",
+   "summary": "Themes: Blockchain, Cybersecurity, Machine Learning/AI",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "UEC BuildFest",
+   "topics": [
+    "Web3 & Blockchain",
+    "Cybersecurity",
+    "AI & Agents"
+   ],
+   "url": "https://uec-buildfest.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bangalore",
    "end": null,
@@ -19636,6 +19682,52 @@
     "AI & Agents"
    ],
    "url": "https://unstop.com/hackathons/codeatscale-national-hackathon-hackwithpune-1830705",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-27",
+   "food_drink": "",
+   "host": "MENA AI and Data Community",
+   "id": "meetup:317524758",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2026-12-27T12:00:00+04:00",
+   "summary": "Building an AI agent is easy. Building one an enterprise can trust takes careful design. Join Decoding Data Science for a practical masterclass in the Five Fixes for Enterprise AI series. This session focuses on Fix 3: recognizing and defending against prompt injection. We will…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Agentic AI Masterclasses: Five Fixes for Enterprise AI",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics",
+    "Design & Product",
+    "Startups & Founders"
+   ],
+   "url": "https://www.meetup.com/aicommunity/events/317524758/",
    "venue": "",
    "where": "Online"
   },
@@ -21908,6 +22000,51 @@
    "url": "https://luma.com/d48b5i34",
    "venue": "HSR Layout",
    "where": "HSR Layout, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "₹1,000",
+   "filling": false,
+   "first_seen": "2026-12-27",
+   "food_drink": "",
+   "host": "Bangalore Ethical Hacking Meetup",
+   "id": "meetup:317807535",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2027-01-02T12:00:00+05:30",
+   "summary": "If you are interested in ethical hacking and dont know where to start then this course is for you Following modules are covered 1. Intro to Ethical hacking 2. Network hacking 3. Wifi hacking 4. Mobile Hacking 5. Website Hacking 6. System Hacking 7. Data Privacy All the above…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Learn Ethical Hacking",
+   "topics": [
+    "Cybersecurity",
+    "Data & Analytics",
+    "Web & Mobile"
+   ],
+   "url": "https://www.meetup.com/bangalore-ethical-hacking/events/317807535/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -25051,6 +25188,49 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-27",
+   "food_drink": "",
+   "host": "Microsoft Reactor Bengaluru",
+   "id": "meetup:317833222",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2027-01-12T12:30:00+05:30",
+   "summary": "Explore the GitHub Copilot app, session modes, worktrees, and context management. Using the course's Book App, you'll create an isolated session, plan and implement a bug fix, and validate changes with tests, builds, and browser previews. You'll then create a pull request…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "GitHub Copilot App Hands-On: From Sessions to Pull Requests",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://www.meetup.com/microsoft-reactor-bengaluru/events/317833222/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2027-01-12T14:30:00+00:00",
@@ -27585,6 +27765,50 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-02-07T00:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-27",
+   "food_drink": "",
+   "host": "DevHarbour",
+   "id": "unstop:1893905",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "DevHarbour",
+   "perks": "Winner Certificate / First Runner-Up Certificate / Second Runner-Up Certificate / All Participants Certificate",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2027-02-06T00:00:00+05:30",
+   "rounds": "Event Details: • Hackathon : 7 February 2027 • Problem statements : 6 February, 8 PM IST • Mode : Online • Registration fee : ₹0 • Participation : Individual • Eligibility : Students, developers & tech enthusiasts • Tech stack : Open to all The development window, submission deadline and results schedule will be announced on the event listing before the competition begins. Submission Requirements: • Project name & selected problem statement • Brief project description • Project repository link •",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "An independent, community-led hackathon Organised by Onion Air, with community support from DevHarbour, DevSprint India is a online hackathon celebrating innovation, creativity and real-world problem-solving. This is an independent educational and skill-development initiative…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "DevSprint India Hackathon",
+   "topics": [
+    "AI & Agents"
+   ],
+   "url": "https://unstop.com/hackathons/devsprint-india-hackathon-devharbour-1893905",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2027-02-06T14:30:00+00:00",
@@ -28351,14 +28575,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-27T06:01:45+00:00",
+ "last_usable": "2026-12-27T06:31:30+00:00",
  "stats": {
-  "active_events": 273,
+  "active_events": 277,
   "avg_prize_inr": 318553,
-  "hackathons": 202,
+  "hackathons": 204,
   "office_visits": 3,
-  "organizers": 195,
-  "total_events": 646,
+  "organizers": 198,
+  "total_events": 651,
   "total_prize_inr": 34722324
  },
  "usd_inr": 88,
