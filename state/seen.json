@@ -49,7 +49,7 @@
    "flat-hack": {
     "city": "Noida",
     "desc": "Build. Launch. Earn. First to $100 wins. ## OFFICIAL REGISTRATION — APPLY HERE **Register only via the official Google Form: https://docs.google.com/forms/d/e/1FAIpQLSew8E_r6dVWRXDivq7UbVaN1POJKsLHOlgnjsDjAD7ZxPS10w/viewform** **Applications close Jan 6, 2027.** --- Most hackathons are a scam. You build for two days, pitch to judges, and go home with a certificate and zero rupees. Flat Hack is the opposite. Jan 9-10, 2027 in Noida. 12 builders. 6 teams of 2. One flat in Noida. 36 hours, livestreamed. No judges. No pitch decks. No demo day theatre. Customers decide. The only metric is real revenue. The first team to make $100 in verified revenue wins a GPU worth Rs 80,000. If nobody reaches $100, nobody wins. There is no fallback prize, no consolation, and no \"best effort\" award. **Who should apply:** Students and professionals are welcome — builders who can build and sell. You must attend in person in Noida for the full event. Existing products are welcome only if they have never made revenue, and only sales made during the event window count. Self payments, circular payments and refunded payments do not count. **How it works:** Apply via the official Google Form above, shortlisted",
-    "expires": 1798392675,
+    "expires": 1798414280,
     "location": "Noida, Uttar Pradesh, India",
     "prize_inr": 80000,
     "rounds": "How it works: Apply via the official Google Form above, shortlisted teams attend a short online interview, and 6 teams are selected.",
@@ -1155,12 +1155,6 @@
     "rounds": "ROUND 1 – THE QUALIFIER (online) → Finale - The Coding Gauntlet (in person)",
     "screen": true,
     "u": "2026-12-27T16:01:35+05:30",
-    "version": 1
-   },
-   "1844967": {
-    "rounds": "Online Quiz (online) → Offline Round (in person)",
-    "screen": true,
-    "u": "2026-12-13T09:05:47+05:30",
     "version": 1
    },
    "1845920": {
@@ -5364,7 +5358,7 @@
     "mode": "offline",
     "venue": ""
    },
-   "missing_checked": "2026-12-27T11:31:29.111310+00:00",
+   "missing_checked": "2026-12-27T17:31:31.254095+00:00",
    "org": "Qdrant, Qdrant, Geek Room Team",
    "perks": "",
    "ppi": false,
@@ -7009,7 +7003,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -8058,7 +8052,7 @@
    "queued": true,
    "reasons": [
     "hackathon",
-    "filling fast (15 spots left)",
+    "filling fast (14 spots left)",
     "team size not listed"
    ],
    "reg_deadline": null,
@@ -10717,7 +10711,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-27T11:31:29.111310+00:00",
+   "missing_checked": "2026-12-27T17:31:31.254095+00:00",
    "org": "Indian Institute of Technology (IIT), Madras",
    "perks": "",
    "ppi": false,
@@ -10758,7 +10752,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-27T11:31:29.111310+00:00",
+   "missing_checked": "2026-12-27T17:31:31.254095+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T20:00:00+05:30",
    "source": "unstop",
@@ -11079,7 +11073,7 @@
     "mode": "hybrid",
     "venue": "Shiv Nadar University, Chennai"
    },
-   "missing_checked": "2026-12-27T11:31:29.111310+00:00",
+   "missing_checked": "2026-12-27T17:31:31.254095+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T23:59:00+05:30",
    "source": "unstop",
@@ -19981,10 +19975,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-27T17:01:55+00:00",
-  "last_usable": "2026-12-27T17:01:55+00:00",
+  "last_attempt": "2026-12-27T17:31:31+00:00",
+  "last_usable": "2026-12-27T17:31:31+00:00",
   "polls": [
-   "2026-12-19T17:31:26+00:00",
    "2026-12-19T18:01:45+00:00",
    "2026-12-19T18:31:35+00:00",
    "2026-12-19T19:01:41+00:00",
@@ -20394,87 +20387,88 @@
    "2026-12-27T15:31:29+00:00",
    "2026-12-27T16:01:44+00:00",
    "2026-12-27T16:31:47+00:00",
-   "2026-12-27T17:01:55+00:00"
+   "2026-12-27T17:01:55+00:00",
+   "2026-12-27T17:31:31+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-27T17:01:55+00:00",
+    "last_usable": "2026-12-27T17:31:31+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-27T17:01:55+00:00",
+    "last_usable": "2026-12-27T17:31:31+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-27T17:01:55+00:00",
+    "last_usable": "2026-12-27T17:31:31+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-27T17:01:55+00:00",
+    "last_usable": "2026-12-27T17:31:31+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-27T17:01:55+00:00",
+    "last_usable": "2026-12-27T17:31:31+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-27T17:01:55+00:00",
+    "last_usable": "2026-12-27T17:31:31+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-27T17:01:55+00:00",
+    "last_usable": "2026-12-27T17:31:31+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-27T17:01:55+00:00",
+    "last_usable": "2026-12-27T17:31:31+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-27T17:01:55+00:00",
+    "last_usable": "2026-12-27T17:31:31+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-27T17:01:55+00:00",
+    "last_usable": "2026-12-27T17:31:31+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 59,
-    "last_usable": "2026-12-27T17:01:55+00:00",
+    "last_usable": "2026-12-27T17:31:31+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 16,
-    "last_usable": "2026-12-27T17:01:55+00:00",
+    "events": 17,
+    "last_usable": "2026-12-27T17:31:31+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-27T17:01:55+00:00",
+    "last_usable": "2026-12-27T17:31:31+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-27T17:01:55+00:00",
+    "last_usable": "2026-12-27T17:31:31+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-27T17:01:55+00:00",
+    "last_usable": "2026-12-27T17:31:31+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 286,
-    "last_usable": "2026-12-27T17:01:55+00:00",
+    "events": 285,
+    "last_usable": "2026-12-27T17:31:31+00:00",
     "outcome": "complete"
    }
   },
