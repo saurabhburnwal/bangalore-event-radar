@@ -16065,7 +16065,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "Indiranagar",
    "category": "Other events",
    "city": "Bengaluru",
@@ -20423,7 +20423,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (6 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -23006,7 +23006,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (14 spots left)"
+    "filling fast (13 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -24455,7 +24455,7 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
-    "filling fast (20 spots left)",
+    "filling fast (19 spots left)",
     "team size not listed"
    ],
    "reg_deadline": null,
@@ -28666,13 +28666,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-27T13:11:51+00:00",
+ "last_usable": "2026-12-27T13:31:30+00:00",
  "stats": {
-  "active_events": 273,
+  "active_events": 272,
   "avg_prize_inr": 313719,
   "hackathons": 206,
   "office_visits": 3,
-  "organizers": 193,
+  "organizers": 192,
   "total_events": 653,
   "total_prize_inr": 34822898
  },
