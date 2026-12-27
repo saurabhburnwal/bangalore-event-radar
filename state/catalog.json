@@ -15892,50 +15892,6 @@
    "where": "Online"
   },
   {
-   "archived": false,
-   "area": "",
-   "category": "Big-tech & networking",
-   "city": "Bengaluru",
-   "end": "2026-12-20T12:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-17",
-   "food_drink": "both",
-   "host": "Yajas Sardana",
-   "id": "luma:evt-dsXRhP74k7wi4kj",
-   "kind": "event",
-   "mode": "offline",
-   "office": false,
-   "org": "Yajas Sardana, Rohan Mukherjee, Arjun Jayakrishnan, Devansh Swarup, Sarvanna",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "tech event in Bangalore",
-    "full — waitlist only"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": true,
-   "source": "luma",
-   "sources": [
-    "luma"
-   ],
-   "start": "2026-12-20T10:30:00+00:00",
-   "summary": "We're partnering with Proximal to bring together Bangalore's builders and researchers in data and RL under one roof. This industry runs on network effects, yet most of us have been building in silos. We hope this event is a starting point for closing that gap. Who should come…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Data & RL Meetup - Bangalore",
-   "topics": [
-    "Data & Analytics"
-   ],
-   "url": "https://luma.com/uwszaqi8",
-   "venue": "HAL 2nd Stage",
-   "where": "HAL 2nd Stage, Bengaluru"
-  },
-  {
    "archived": true,
    "area": "",
    "category": "Online events",
@@ -15978,6 +15934,50 @@
    "url": "https://hackbriven.com/events/cyber-security-workshop7c7cf445",
    "venue": "Online",
    "where": "Online"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Big-tech & networking",
+   "city": "Bengaluru",
+   "end": "2026-12-20T12:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-17",
+   "food_drink": "both",
+   "host": "Yajas Sardana",
+   "id": "luma:evt-dsXRhP74k7wi4kj",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Yajas Sardana, Rohan Mukherjee, Arjun Jayakrishnan, Devansh Swarup, Sarvanna",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore",
+    "full — waitlist only"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2026-12-20T10:30:00+00:00",
+   "summary": "We're partnering with Proximal to bring together Bangalore's builders and researchers in data and RL under one roof. This industry runs on network effects, yet most of us have been building in silos. We hope this event is a starting point for closing that gap. Who should come…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Data & RL Meetup - Bangalore",
+   "topics": [
+    "Data & Analytics"
+   ],
+   "url": "https://luma.com/uwszaqi8",
+   "venue": "HAL 2nd Stage",
+   "where": "HAL 2nd Stage, Bengaluru"
   },
   {
    "archived": true,
@@ -24455,7 +24455,7 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
-    "filling fast (23 spots left)",
+    "filling fast (22 spots left)",
     "team size not listed"
    ],
    "reg_deadline": null,
@@ -28666,13 +28666,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-27T12:01:38+00:00",
+ "last_usable": "2026-12-27T12:31:27+00:00",
  "stats": {
-  "active_events": 276,
+  "active_events": 273,
   "avg_prize_inr": 313719,
   "hackathons": 206,
   "office_visits": 3,
-  "organizers": 196,
+  "organizers": 193,
   "total_events": 653,
   "total_prize_inr": 34822898
  },
