@@ -49,7 +49,7 @@
    "flat-hack": {
     "city": "Noida",
     "desc": "Build. Launch. Earn. First to $100 wins. ## OFFICIAL REGISTRATION — APPLY HERE **Register only via the official Google Form: https://docs.google.com/forms/d/e/1FAIpQLSew8E_r6dVWRXDivq7UbVaN1POJKsLHOlgnjsDjAD7ZxPS10w/viewform** **Applications close Jan 6, 2027.** --- Most hackathons are a scam. You build for two days, pitch to judges, and go home with a certificate and zero rupees. Flat Hack is the opposite. Jan 9-10, 2027 in Noida. 12 builders. 6 teams of 2. One flat in Noida. 36 hours, livestreamed. No judges. No pitch decks. No demo day theatre. Customers decide. The only metric is real revenue. The first team to make $100 in verified revenue wins a GPU worth Rs 80,000. If nobody reaches $100, nobody wins. There is no fallback prize, no consolation, and no \"best effort\" award. **Who should apply:** Students and professionals are welcome — builders who can build and sell. You must attend in person in Noida for the full event. Existing products are welcome only if they have never made revenue, and only sales made during the event window count. Self payments, circular payments and refunded payments do not count. **How it works:** Apply via the official Google Form above, shortlisted",
-    "expires": 1798349474,
+    "expires": 1798371075,
     "location": "Noida, Uttar Pradesh, India",
     "prize_inr": 80000,
     "rounds": "How it works: Apply via the official Google Form above, shortlisted teams attend a short online interview, and 6 teams are selected.",
@@ -443,7 +443,7 @@
     "v": 1
    },
    "evt-YOrHu85vq5vPxUE": {
-    "expires": 1798348943,
+    "expires": 1798438940,
     "ppi": false,
     "prize_inr": 0,
     "text": "Ship it or sell it before midnight.\nShip Night is a casual all-night build-and-sell night at Hackyard House in Bengaluru, hosted by the founders living in the house.\nBring your laptop and your product, and spend the evening building with us.\nTwo tracks\nShip: get a feature live tonight.\nSell: close a paying user tonight.\nHow it runs\nEvery rupee earned during the night goes up on the Revenue Wall, live.\nAt midnight it's Demo or Die: 90 seconds each to show what you shipped or sold.\nNo prizes and no judges, just the Demo or Die feeling.\nFree drinks and snacks all night.\nWe'll share what you ship and sell with the Hackyard network.",
@@ -471,7 +471,7 @@
     "v": 1
    },
    "evt-bZGBJDvc4APX0m0": {
-    "expires": 1798348287,
+    "expires": 1798450396,
     "ppi": false,
     "prize_inr": 0,
     "text": "This is a community-organised event, not an official OpenAI event.\nOne Last Ship 🚢\nBring a side project.\nShip one small change with Codex.\nFind someone who’ll try it.\nMaybe you built a tool only your friends use.\nMaybe you closed your laptop in July and still think about that one bug.\nBring it to our last Bengaluru Codex meetup of the year 🎄\nYou can also pair up, try a sample project or be the first person to test someone else’s idea.\nSunday, 27 December · Bengaluru\nAll times are in IST.\nPlease have lunch before you arrive.\n1:00 pm · Check-in and networking\n2:00 pm · Demos\nAstra 6.3, Skydive and more!\n5:00 pm · Snacks & networking",
@@ -1469,6 +1469,12 @@
     "rounds": "Round 1: Online Screening (PPT Submission) (online) → 24-Hour Offline Hackathon (in person)",
     "screen": true,
     "u": "2026-12-22T20:21:01+05:30",
+    "version": 1
+   },
+   "1877443": {
+    "rounds": "Round 1: Shortlisting Round (online) → Round 2: Onsite Final (in person)",
+    "screen": true,
+    "u": "2026-12-27T10:51:13+05:30",
     "version": 1
    },
    "1878358": {
@@ -11261,7 +11267,7 @@
     "mode": "hybrid",
     "venue": "Shiv Nadar University, Chennai"
    },
-   "missing_checked": "2026-12-26T22:31:38.319459+00:00",
+   "missing_checked": "2026-12-27T05:31:26.385859+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T23:59:00+05:30",
    "source": "unstop",
@@ -11337,7 +11343,7 @@
     "mode": "hybrid",
     "venue": "Indira Gandhi Delhi Technical University for Women"
    },
-   "missing_checked": "2026-12-26T23:01:46.720011+00:00",
+   "missing_checked": "2026-12-27T05:31:26.385859+00:00",
    "org": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
    "perks": "Internship Opportunity + Exclusive Domain Credits + Goodies / Exclusive Domain Credits + Goodies",
    "ppi": false,
@@ -11655,7 +11661,7 @@
     "mode": "hybrid",
     "venue": "Dr. D. Y. Patil Institute of Technology"
    },
-   "missing_checked": "2026-12-26T23:01:46.720011+00:00",
+   "missing_checked": "2026-12-27T05:31:26.385859+00:00",
    "org": "Dr. DY Patil Institute of Technology",
    "perks": "Best overall solution, execution, impact and demo / Second-best overall project / Third-best overall project / AI & Agentic Systems track excellence / Cybersecurity & FinTech track excellence / GovTech track excellence / Smart Cities track excellence / Open Innovation, with extra weight on real, important problems",
    "ppi": false,
@@ -11764,7 +11770,7 @@
     "mode": "hybrid",
     "venue": "Indian Institute of Technology, Bhubaneswar"
    },
-   "missing_checked": "2026-12-26T23:01:46.720011+00:00",
+   "missing_checked": "2026-12-27T05:31:26.385859+00:00",
    "org": "Indian Institute of Technology (IIT), Bhubaneswar",
    "perks": "Shortlisted participants will be provided AI token for Round 2 / Swags, credits etc / Valid submissions from Round 1 will get Certificates",
    "ppi": false,
@@ -12318,7 +12324,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T23:01:46.720011+00:00",
+   "missing_checked": "2026-12-27T05:31:26.385859+00:00",
    "org": "Revat Crypto Fund",
    "perks": "",
    "ppi": true,
@@ -12345,91 +12351,6 @@
     "Data & Analytics"
    ],
    "url": "https://unstop.com/hackathons/tauras-by-revat-crypto-trading-hackathon-prove-your-edge-then-trade-it-live-revat-crypto-fund-1820715"
-  },
-  "unstop:1820851": {
-   "alerted": false,
-   "end": "2026-12-20T11:00:00+05:30",
-   "filling_alerted": false,
-   "first_seen": "2026-11-25",
-   "host": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
-   "kind": "hackathon",
-   "last_seen": "2026-12-11",
-   "listing_ids": [
-    "unstop:1820851"
-   ],
-   "location": {
-    "city": "Nagpur",
-    "mode": "offline",
-    "venue": "St. Vincent Pallotti College of Engineering and Technology, Gavsi Manapur, Wardha Road, Nagpur"
-   },
-   "missing_checked": "2026-12-20T03:01:45.189531+00:00",
-   "org": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
-   "perks": "Cash Prize along with a chance to interview for a paid internship / Special Category awards and honours",
-   "ppi": false,
-   "prize_inr": 70000,
-   "queued": true,
-   "reg_deadline": "2026-12-11T23:59:00+05:30",
-   "rounds": "PPT Submission along Simulation Video link in the PPT (online) → Release of industry problem statements (in person) → Round 2 - 24-Hour On-Campus Hackathon (in person)",
-   "sold_out": false,
-   "source": "unstop",
-   "start": null,
-   "summary": "Hack the Hardware – National Hardware Innovation Challenge Ideas are only the beginning. The real challenge lies in engineering them into working solutions. HACK THE HARDWARE is a national-level hardware innovation challenge organised as part of TECHNEX 2026 , the 20th edition…",
-   "team_max": 4,
-   "team_min": 1,
-   "title": "Hack The Hardware",
-   "url": "https://unstop.com/hackathons/hack-the-hardware-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820851"
-  },
-  "unstop:1820854": {
-   "alerted": true,
-   "category": "Online events",
-   "correction_baseline": {
-    "deadline": {
-     "listing": "unstop:1820854",
-     "value": "2026-12-09T11:30:00+00:00"
-    },
-    "listing": "unstop:1820854"
-   },
-   "end": "2026-12-20T11:00:04+05:30",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-11-23",
-   "host": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
-   "kind": "hackathon",
-   "last_seen": "2026-12-09",
-   "listing_ids": [
-    "unstop:1820854"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "missing_checked": "2026-12-20T03:01:45.189531+00:00",
-   "org": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
-   "perks": "Total Prize Pool including Cash Prizes , Goodies , Vouchers and Domains",
-   "ppi": false,
-   "prize_inr": 500000,
-   "queued": true,
-   "reasons": [
-    "₹5,00,000 prize pool",
-    "team 2–4",
-    "swag"
-   ],
-   "reg_deadline": "2026-12-09T17:00:00+05:30",
-   "rounds": "Event Overview The competition consists of two rounds: an online qualifier followed by an on-site final round. Round 1 — Online Qualifier REGISTRATION IS COMPLETELY FREE! The top-performing teams will qualify for the next round. Round 2 — The Final Ascent Qualified teams will advance to an on-site final round at SVPCET, Nagpur, during TECHNEX’26. Further details will be shared with qualifying teams. Online Qualifier: Participants compete in the 8-hour CTF on the CTF7 platform. Flag Submission: T",
-   "score": 140.0,
-   "sold_out": false,
-   "source": "unstop",
-   "start": null,
-   "summary": "Overview Every flag takes you higher. Every challenge brings you closer to the apex. APEX CTF — TECHNEX’26 is a multi-domain cybersecurity Capture The Flag competition organized by the ACM Student Chapter at SVPCET, Nagpur. Designed to bring together aspiring ethical hackers…",
-   "team_max": 4,
-   "team_min": 2,
-   "tier": "HIGH",
-   "title": "Apex CTF",
-   "topics": [
-    "Cybersecurity"
-   ],
-   "url": "https://unstop.com/hackathons/apex-ctf-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820854"
   },
   "unstop:1820870": {
    "alerted": false,
@@ -19769,7 +19690,6 @@
   "aidatatech connect global virtual networking event ai data tech pros|2026-12-24": "meetup:316292663",
   "airwallex ai exchange sf|2027-01-19": "luma:evt-0YeW2NNEHSZl3HB",
   "all agents festive christmas party ai people|2026-12-21": "luma:evt-X75odvjGrNOogdS",
-  "apex ctf|2026-12-20": "unstop:1820854",
   "aqx sports analytics data bowl 5 0|2026-12-20": "devpost:32430",
   "arcticathon|2027-01-31": "unstop:1759619",
   "asia hackathon|2027-01-03": "unstop:1859609",
@@ -19988,7 +19908,6 @@
   "hack devengers 3 0|2027-01-23": "unstop:1869532",
   "hack devengers 3 0|2027-01-24": "unstop:1857389",
   "hack future 2027 cyber security workshop|2027-01-16": "hackbriven:hack-the-future-2027-cyber-security-workshop",
-  "hack hardware|2026-12-20": "unstop:1820851",
   "hack mas|2026-12-29": "devfolio:hack-mas",
   "hack mas|2026-12-30": "devfolio:hack-mas",
   "hack new year 2027|2027-01-01": "unstop:1887611",
@@ -20253,11 +20172,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-27T05:01:45+00:00",
-  "last_usable": "2026-12-27T05:01:45+00:00",
+  "last_attempt": "2026-12-27T05:31:26+00:00",
+  "last_usable": "2026-12-27T05:31:26+00:00",
   "polls": [
-   "2026-12-19T05:01:47+00:00",
-   "2026-12-19T05:07:05+00:00",
    "2026-12-19T05:31:52+00:00",
    "2026-12-19T06:01:57+00:00",
    "2026-12-19T06:31:31+00:00",
@@ -20668,87 +20585,88 @@
    "2026-12-27T03:31:42+00:00",
    "2026-12-27T04:01:55+00:00",
    "2026-12-27T04:31:32+00:00",
-   "2026-12-27T05:01:45+00:00"
+   "2026-12-27T05:01:45+00:00",
+   "2026-12-27T05:31:26+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-27T05:01:45+00:00",
+    "last_usable": "2026-12-27T05:31:26+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-27T05:01:45+00:00",
+    "last_usable": "2026-12-27T05:31:26+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-27T05:01:45+00:00",
+    "last_usable": "2026-12-27T05:31:26+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-27T05:01:45+00:00",
+    "last_usable": "2026-12-27T05:31:26+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-27T05:01:45+00:00",
+    "last_usable": "2026-12-27T05:31:26+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-27T05:01:45+00:00",
+    "last_usable": "2026-12-27T05:31:26+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-27T05:01:45+00:00",
+    "last_usable": "2026-12-27T05:31:26+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-27T05:01:45+00:00",
+    "last_usable": "2026-12-27T05:31:26+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-27T05:01:45+00:00",
+    "last_usable": "2026-12-27T05:31:26+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-27T05:01:45+00:00",
+    "last_usable": "2026-12-27T05:31:26+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-27T05:01:45+00:00",
+    "last_usable": "2026-12-27T05:31:26+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-27T05:01:45+00:00",
+    "last_usable": "2026-12-27T05:31:26+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-27T05:01:45+00:00",
+    "last_usable": "2026-12-27T05:31:26+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-27T05:01:45+00:00",
+    "last_usable": "2026-12-27T05:31:26+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-27T05:01:45+00:00",
+    "last_usable": "2026-12-27T05:31:26+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 276,
-    "last_usable": "2026-12-27T05:01:45+00:00",
+    "last_usable": "2026-12-27T05:31:26+00:00",
     "outcome": "complete"
    }
   },
@@ -30112,6 +30030,73 @@
     "Startups & Founders"
    ],
    "url": "https://unstop.com/hackathons/merry-shipmas-bengaluru-christmas-ai-hackathon-nerdconf-1820028"
+  },
+  "unstop:1820851": {
+   "end": "2026-12-20T11:00:00+05:30",
+   "first_seen": "2026-11-25",
+   "host": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
+   "kind": "hackathon",
+   "last_seen": "2026-12-11",
+   "listing_ids": [
+    "unstop:1820851"
+   ],
+   "location": {
+    "city": "Nagpur",
+    "mode": "offline",
+    "venue": "St. Vincent Pallotti College of Engineering and Technology, Gavsi Manapur, Wardha Road, Nagpur"
+   },
+   "org": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
+   "perks": "Cash Prize along with a chance to interview for a paid internship / Special Category awards and honours",
+   "ppi": false,
+   "prize_inr": 70000,
+   "reg_deadline": "2026-12-11T23:59:00+05:30",
+   "rounds": "PPT Submission along Simulation Video link in the PPT (online) → Release of industry problem statements (in person) → Round 2 - 24-Hour On-Campus Hackathon (in person)",
+   "source": "unstop",
+   "start": null,
+   "summary": "Hack the Hardware – National Hardware Innovation Challenge Ideas are only the beginning. The real challenge lies in engineering them into working solutions. HACK THE HARDWARE is a national-level hardware innovation challenge organised as part of TECHNEX 2026 , the 20th edition…",
+   "team_max": 4,
+   "team_min": 1,
+   "title": "Hack The Hardware",
+   "url": "https://unstop.com/hackathons/hack-the-hardware-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820851"
+  },
+  "unstop:1820854": {
+   "category": "Online events",
+   "end": "2026-12-20T11:00:04+05:30",
+   "first_seen": "2026-11-23",
+   "host": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
+   "kind": "hackathon",
+   "last_seen": "2026-12-09",
+   "listing_ids": [
+    "unstop:1820854"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur",
+   "perks": "Total Prize Pool including Cash Prizes , Goodies , Vouchers and Domains",
+   "ppi": false,
+   "prize_inr": 500000,
+   "reasons": [
+    "₹5,00,000 prize pool",
+    "team 2–4",
+    "swag"
+   ],
+   "reg_deadline": "2026-12-09T17:00:00+05:30",
+   "rounds": "Event Overview The competition consists of two rounds: an online qualifier followed by an on-site final round. Round 1 — Online Qualifier REGISTRATION IS COMPLETELY FREE! The top-performing teams will qualify for the next round. Round 2 — The Final Ascent Qualified teams will advance to an on-site final round at SVPCET, Nagpur, during TECHNEX’26. Further details will be shared with qualifying teams. Online Qualifier: Participants compete in the 8-hour CTF on the CTF7 platform. Flag Submission: T",
+   "score": 140.0,
+   "source": "unstop",
+   "start": null,
+   "summary": "Overview Every flag takes you higher. Every challenge brings you closer to the apex. APEX CTF — TECHNEX’26 is a multi-domain cybersecurity Capture The Flag competition organized by the ACM Student Chapter at SVPCET, Nagpur. Designed to bring together aspiring ethical hackers…",
+   "team_max": 4,
+   "team_min": 2,
+   "tier": "HIGH",
+   "title": "Apex CTF",
+   "topics": [
+    "Cybersecurity"
+   ],
+   "url": "https://unstop.com/hackathons/apex-ctf-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1820854"
   },
   "unstop:1821495": {
    "category": "Online events",
