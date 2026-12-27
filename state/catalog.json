@@ -19198,6 +19198,50 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-01-03T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-27",
+   "food_drink": "",
+   "host": "HackTheCure",
+   "id": "devpost:32067",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "HackTheCure",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 120384,
+   "reasons": [
+    "₹1,20,384 prize pool",
+    "team size not listed"
+   ],
+   "reg_deadline": "2027-01-03T23:59:00+05:30",
+   "rounds": "",
+   "score": 116.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-27T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Health, Social Good",
+   "team_max": null,
+   "team_min": null,
+   "tier": "HIGH",
+   "title": "HackTheCure",
+   "topics": [
+    "Climate & Health"
+   ],
+   "url": "https://hackthecure.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2026-12-27T23:59:00+05:30",
    "fee": "",
    "filling": false,
@@ -19236,50 +19280,6 @@
     "Startups & Founders"
    ],
    "url": "https://unstop.com/hackathons/agentic-ai-hackathon-product-space-1867330",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2027-01-03T23:59:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-27",
-   "food_drink": "",
-   "host": "HackTheCure",
-   "id": "devpost:32067",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "HackTheCure",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 97574,
-   "reasons": [
-    "hackathon, ₹97,574 prizes",
-    "team size not listed"
-   ],
-   "reg_deadline": "2027-01-03T23:59:00+05:30",
-   "rounds": "",
-   "score": 14.9,
-   "sold_out": false,
-   "source": "devpost",
-   "sources": [
-    "devpost"
-   ],
-   "start": "2026-12-27T00:00:00+05:30",
-   "summary": "Themes: Beginner Friendly, Health, Social Good",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "HackTheCure",
-   "topics": [
-    "Climate & Health"
-   ],
-   "url": "https://hackthecure.devpost.com/",
    "venue": "",
    "where": "Online"
   },
@@ -21273,7 +21273,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (20 spots left)"
+    "filling fast (18 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -24455,7 +24455,7 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
-    "filling fast (14 spots left)",
+    "filling fast (13 spots left)",
     "team size not listed"
    ],
    "reg_deadline": null,
@@ -28666,15 +28666,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-27T19:01:39+00:00",
+ "last_usable": "2026-12-27T19:31:38+00:00",
  "stats": {
   "active_events": 254,
-  "avg_prize_inr": 283200,
+  "avg_prize_inr": 283428,
   "hackathons": 191,
   "office_visits": 3,
   "organizers": 181,
   "total_events": 653,
-  "total_prize_inr": 28320026
+  "total_prize_inr": 28342836
  },
  "usd_inr": 88,
  "version": 1

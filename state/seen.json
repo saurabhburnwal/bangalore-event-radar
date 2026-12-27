@@ -527,7 +527,7 @@
     "v": 1
    },
    "evt-hR0fST80VNlJLfy": {
-    "expires": 1798398742,
+    "expires": 1798497732,
     "ppi": false,
     "prize_inr": 0,
     "text": "❄️ WINTER: OVERFLOW — THE LAST COMMIT ’26 💻\nOne last challenge before we step into 2027!\nWrap up 2026 with a final showdown of knowledge, logic and technical skills.\nWINTER: OVERFLOW is a year-end HackerRank quiz competition designed for developers, coding enthusiasts and tech learners who want to challenge themselves and finish the year on a high note.\n🏆 PRIZES & REWARDS\nThe top 3 performers will each receive:\nHackerRank Credits worth ₹15,000.\nParticipation certificates for registered participants.\n💻 EVENT FORMAT\nPlatform: HackerRank\nCompetition type: Quiz-based challenge\nParticipation: Individual (no teams)",
@@ -1326,9 +1326,9 @@
     "version": 1
    },
    "1863289": {
-    "rounds": "Offline Round (in person) → Offline Round (in person) → Online Round (online)",
-    "screen": false,
-    "u": "2026-12-25T13:55:16+05:30",
+    "rounds": "Online Round (online) → Offline Round: Overnight Hackathon (in person) → Offline Round: Cable-Car Final (in person)",
+    "screen": true,
+    "u": "2026-12-28T00:45:56+05:30",
     "version": 1
    },
    "1863433": {
@@ -2655,8 +2655,15 @@
    "url": "https://codethecure-winter-hackathon.devpost.com/"
   },
   "devpost:32067": {
-   "alerted": false,
+   "alerted": true,
    "category": "Online events",
+   "correction_baseline": {
+    "deadline": {
+     "listing": "devpost:32067",
+     "value": "2027-01-03T18:29:00+00:00"
+    },
+    "listing": "devpost:32067"
+   },
    "end": "2027-01-03T23:59:00+05:30",
    "fee": "",
    "filling": false,
@@ -2677,22 +2684,22 @@
    "org": "HackTheCure",
    "perks": "",
    "ppi": false,
-   "prize_inr": 97574,
+   "prize_inr": 120384,
    "queued": true,
    "reasons": [
-    "hackathon, ₹97,574 prizes",
+    "₹1,20,384 prize pool",
     "team size not listed"
    ],
    "reg_deadline": "2027-01-03T23:59:00+05:30",
    "rounds": "",
-   "score": 14.9,
+   "score": 116.0,
    "sold_out": false,
    "source": "devpost",
    "start": "2026-12-27T00:00:00+05:30",
    "summary": "Themes: Beginner Friendly, Health, Social Good",
    "team_max": null,
    "team_min": null,
-   "tier": "DIGEST",
+   "tier": "HIGH",
    "title": "HackTheCure",
    "topics": [
     "Climate & Health"
@@ -7924,7 +7931,7 @@
    "queued": true,
    "reasons": [
     "hackathon",
-    "filling fast (14 spots left)",
+    "filling fast (13 spots left)",
     "team size not listed"
    ],
    "reg_deadline": null,
@@ -9361,7 +9368,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (20 spots left)"
+    "filling fast (18 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -12362,7 +12369,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-27T13:11:51.577702+00:00",
+   "missing_checked": "2026-12-27T19:31:38.384013+00:00",
    "org": "WeCodeCoders",
    "perks": "Paid Internship Opportunity | Incubation Opportunity / Paid Internships Opportunity | Incubation Opportunity / Free Domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -15468,7 +15475,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-27T13:11:51.577702+00:00",
+   "missing_checked": "2026-12-27T19:31:38.384013+00:00",
    "org": "Atal Bihari Vajpayee-Indian Institute of Information Technology and Management",
    "perks": "Top Contributor in Each Challenge will get the direct access to the Round 2 for our upcoming flagship Hackathon (Hacksagon) with the waiver in their accomodation fees (T&C Applied) / Elegible Contributors will get an Certificate of Appreciation form Microsoft SA and ABV-IIITM IEEE Student branch for their contribution in the Open source Code Camp",
    "ppi": false,
@@ -15522,7 +15529,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-27T12:31:27.139173+00:00",
+   "missing_checked": "2026-12-27T19:31:38.384013+00:00",
    "org": "Shree Venkateshwara Hi-Tech Engineering College",
    "perks": "Winner Certificate",
    "ppi": false,
@@ -16581,7 +16588,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-27T13:01:45.635299+00:00",
+   "missing_checked": "2026-12-27T19:31:38.384013+00:00",
    "org": "Dr.Virendra Swarup Institute of Computer Studies",
    "perks": "",
    "ppi": false,
@@ -17942,7 +17949,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-27T13:01:45.635299+00:00",
+   "missing_checked": "2026-12-27T19:31:38.384013+00:00",
    "org": "Anil Neerukonda Institute of Technology and Sciences",
    "perks": "",
    "ppi": false,
@@ -19700,11 +19707,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-27T19:01:39+00:00",
-  "last_usable": "2026-12-27T19:01:39+00:00",
+  "last_attempt": "2026-12-27T19:31:38+00:00",
+  "last_usable": "2026-12-27T19:31:38+00:00",
   "polls": [
-   "2026-12-19T19:01:41+00:00",
-   "2026-12-19T19:31:32+00:00",
    "2026-12-19T20:01:36+00:00",
    "2026-12-19T20:31:32+00:00",
    "2026-12-19T21:01:33+00:00",
@@ -20114,87 +20119,88 @@
    "2026-12-27T17:31:31+00:00",
    "2026-12-27T18:01:36+00:00",
    "2026-12-27T18:31:30+00:00",
-   "2026-12-27T19:01:39+00:00"
+   "2026-12-27T19:01:39+00:00",
+   "2026-12-27T19:31:38+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-27T19:01:39+00:00",
+    "last_usable": "2026-12-27T19:31:38+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 24,
+    "events": 0,
     "last_usable": "2026-12-27T19:01:39+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-27T19:01:39+00:00",
+    "last_usable": "2026-12-27T19:31:38+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 4,
-    "last_usable": "2026-12-27T19:01:39+00:00",
+    "last_usable": "2026-12-27T19:31:38+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-27T19:01:39+00:00",
+    "last_usable": "2026-12-27T19:31:38+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-27T19:01:39+00:00",
+    "last_usable": "2026-12-27T19:31:38+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-27T19:01:39+00:00",
+    "last_usable": "2026-12-27T19:31:38+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-27T19:01:39+00:00",
+    "last_usable": "2026-12-27T19:31:38+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-27T19:01:39+00:00",
+    "last_usable": "2026-12-27T19:31:38+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-27T19:01:39+00:00",
+    "last_usable": "2026-12-27T19:31:38+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 59,
-    "last_usable": "2026-12-27T19:01:39+00:00",
+    "last_usable": "2026-12-27T19:31:38+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 16,
-    "last_usable": "2026-12-27T19:01:39+00:00",
+    "events": 17,
+    "last_usable": "2026-12-27T19:31:38+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-27T19:01:39+00:00",
+    "last_usable": "2026-12-27T19:31:38+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-27T19:01:39+00:00",
+    "last_usable": "2026-12-27T19:31:38+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-27T19:01:39+00:00",
+    "last_usable": "2026-12-27T19:31:38+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 282,
-    "last_usable": "2026-12-27T19:01:39+00:00",
+    "last_usable": "2026-12-27T19:31:38+00:00",
     "outcome": "complete"
    }
   },
@@ -31624,7 +31630,8 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 403",
    "warned": false
   },
   "devpost": {
