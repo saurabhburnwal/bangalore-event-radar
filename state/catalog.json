@@ -15408,7 +15408,7 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2026-12-26T23:59:00+05:30",
+   "end": "2026-12-27T23:59:00+05:30",
    "fee": "",
    "filling": false,
    "first_seen": "2026-12-21",
@@ -15426,7 +15426,7 @@
     "hackathon, ₹880 prizes",
     "team size not listed"
    ],
-   "reg_deadline": "2026-12-26T23:59:00+05:30",
+   "reg_deadline": "2026-12-27T23:59:00+05:30",
    "rounds": "",
    "score": 10.0,
    "sold_out": false,
@@ -19796,7 +19796,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -28351,15 +28351,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-27T01:31:43+00:00",
+ "last_usable": "2026-12-27T02:01:43+00:00",
  "stats": {
-  "active_events": 275,
-  "avg_prize_inr": 321494,
-  "hackathons": 203,
+  "active_events": 276,
+  "avg_prize_inr": 318553,
+  "hackathons": 204,
   "office_visits": 3,
-  "organizers": 195,
+  "organizers": 196,
   "total_events": 646,
-  "total_prize_inr": 34721444
+  "total_prize_inr": 34722324
  },
  "usd_inr": 88,
  "version": 1
