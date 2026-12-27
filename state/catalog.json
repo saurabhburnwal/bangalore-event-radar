@@ -23006,7 +23006,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (14 spots left)"
+    "filling fast (13 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -24739,6 +24739,50 @@
    "url": "https://luma.com/z1z7suq0",
    "venue": "Kaarya Shared Workspaces",
    "where": "Kaarya Shared Workspaces, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-28",
+   "food_drink": "",
+   "host": "AWS SBG at Ratan Tata Maharashtra State Skills U. - Nagpur",
+   "id": "meetup:317916931",
+   "kind": "event",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "sources": [
+    "meetup"
+   ],
+   "start": "2027-01-09T18:00:00+05:30",
+   "summary": "🚀 **Build Your GenAI App with Amazon Bedrock** Ready to explore Generative AI and build your own AI-powered application? Join us for a hands-on online workshop organized by **AWS Student Builder Groups**, where we'll explore Amazon Bedrock and learn how to build applications…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Build Your GenAI App with Amazon Bedrock",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps"
+   ],
+   "url": "https://www.meetup.com/aws-sbg-at-ratan-tata-maharashtra-state-skills-uni-nagpur/events/317916931/",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -28666,14 +28710,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-27T20:01:37+00:00",
+ "last_usable": "2026-12-27T20:31:21+00:00",
  "stats": {
-  "active_events": 254,
+  "active_events": 255,
   "avg_prize_inr": 283428,
   "hackathons": 191,
   "office_visits": 3,
-  "organizers": 181,
-  "total_events": 653,
+  "organizers": 182,
+  "total_events": 654,
   "total_prize_inr": 28342836
  },
  "usd_inr": 88,

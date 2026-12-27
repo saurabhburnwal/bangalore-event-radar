@@ -159,7 +159,7 @@
    "horizonfest2027": {
     "city": "Biratnagar",
     "desc": "Out of the Box, Beyond Intelligence Horizon Fest 2027 is a two-day hackathon organised at Biratnagar International College on January 1–2, 2027. Bringing together innovative minds, the event challenges participants to develop creative, practical and technology-driven solutions to transportation challenges in Biratnagar, with a mandatory AI integration surprise challenge to test their adaptability, problem-solving and technical skills.",
-    "expires": 1798401686,
+    "expires": 1798425078,
     "location": "Biratnagar International College, Brikuti Marg, Biratnagar, Koshi Province, Nepal",
     "prize_inr": 0,
     "rounds": "",
@@ -225,7 +225,7 @@
    "startup-sengal-2026": {
     "city": "Chennai",
     "desc": "SRM SEAD Ramapuram's biggest hackathon yet **🚀 Calling All Innovators of SRMIST SEAD, Chennai Ramapuram!** *Have an idea? Turn it into reality! Take your first step into the startup ecosystem! 🌟* **Presenting Startup Sengal 2027; A 24-Hour Idea-Level Startup Hackathon!** *Open exclusively to students of SRM IST SEAD (1st to 5th Year), organised by SRM Chennai Ramapuram e-Cell.* *** **Startup Sengal 2027** is a 24-hour design and innovation hackathon organised by SRM Ramapuram e-Cell, exclusively for students of SRM IST SEAD (School of Environment, Architecture and Design), across all five years (1st–5th year). Focused on architecture, spatial design, and creative problem-solving, the hackathon aims to encourage students to explore innovative ideas and transform design concepts into practical, impactful solutions. The event will begin with a bootcamp and workshop, followed by 24 hours of continuous ideation, designing, development, and prototyping. Participants will work in teams of four to develop and present a Proof of Concept (PoC) or Minimum Viable Product (MVP), with guidance and mentorship from industry experts and faculty. **Participation is completely free of charge.** The w",
-    "expires": 1798403474,
+    "expires": 1798425080,
     "location": "SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India",
     "prize_inr": 32500,
     "rounds": "",
@@ -387,7 +387,7 @@
     "v": 1
    },
    "evt-NA8CtuznrVXqloG": {
-    "expires": 1798401758,
+    "expires": 1798498960,
     "ppi": false,
     "prize_inr": 0,
     "text": "Join the Collinear team and Bangalore’s AI community to connect with researchers, founders, engineers and security practitioners, including people from Google DeepMind, Salesforce, Hugging Face, Microsoft, Sarvam, SAP, Cisco and Adobe Research.\nWe’ll exchange ideas about evaluating agents beyond benchmarks, the environments they learn in, and making them reliable in the real world.\nSeats are limited - request to join.\nFeatured speaker\nNazneen Rajani is Co-founder and CEO of Collinear AI.\nHer work spans model evaluation, safety, alignment and post-training.\nBefore founding Collinear, she led post-training research at Hugging Face and Salesforce Research.\nDinner and networking",
@@ -6742,7 +6742,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (14 spots left)"
+    "filling fast (13 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9615,6 +9615,51 @@
     "Cloud & DevOps"
    ],
    "url": "https://www.meetup.com/aws-sbg-at-university-of-allahabad/events/317905140/"
+  },
+  "meetup:317916931": {
+   "alerted": false,
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2026-12-28",
+   "food_drink": "",
+   "host": "AWS SBG at Ratan Tata Maharashtra State Skills U. - Nagpur",
+   "kind": "",
+   "last_seen": "2026-12-28",
+   "listing_ids": [
+    "meetup:317916931"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "queued": true,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "meetup",
+   "start": "2027-01-09T18:00:00+05:30",
+   "summary": "🚀 **Build Your GenAI App with Amazon Bedrock** Ready to explore Generative AI and build your own AI-powered application? Join us for a hands-on online workshop organized by **AWS Student Builder Groups**, where we'll explore Amazon Bedrock and learn how to build applications…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Build Your GenAI App with Amazon Bedrock",
+   "topics": [
+    "AI & Agents",
+    "Cloud & DevOps"
+   ],
+   "url": "https://www.meetup.com/aws-sbg-at-ratan-tata-maharashtra-state-skills-uni-nagpur/events/317916931/"
   },
   "unstop:1652247": {
    "alerted": false,
@@ -19269,6 +19314,7 @@
   "build voqalize 1 0|2027-01-02": "luma:evt-ynD9bj6rj5T8bpv",
   "build voqalize|2027-01-02": "luma:evt-ynD9bj6rj5T8bpv",
   "build your bharat|2027-03-24": "unstop:1853486",
+  "build your genai app amazon bedrock|2027-01-09": "meetup:317916931",
   "build2hire|2027-02-11": "unstop:1846985",
   "buildandbreak india national hackathon|2027-01-30": "unstop:1881636",
   "builders day out|2026-12-26": "meetup:317809375",
@@ -19707,8 +19753,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-27T20:01:37+00:00",
-  "last_usable": "2026-12-27T20:01:37+00:00",
+  "last_attempt": "2026-12-27T20:31:21+00:00",
+  "last_usable": "2026-12-27T20:31:21+00:00",
   "polls": [
    "2026-12-19T20:31:32+00:00",
    "2026-12-19T21:01:33+00:00",
@@ -20121,87 +20167,88 @@
    "2026-12-27T19:01:39+00:00",
    "2026-12-27T19:31:38+00:00",
    "2026-12-27T19:44:17+00:00",
-   "2026-12-27T20:01:37+00:00"
+   "2026-12-27T20:01:37+00:00",
+   "2026-12-27T20:31:21+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-27T20:01:37+00:00",
+    "last_usable": "2026-12-27T20:31:21+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-27T20:01:37+00:00",
+    "last_usable": "2026-12-27T20:31:21+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-27T20:01:37+00:00",
+    "last_usable": "2026-12-27T20:31:21+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 4,
-    "last_usable": "2026-12-27T20:01:37+00:00",
+    "last_usable": "2026-12-27T20:31:21+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-27T20:01:37+00:00",
+    "last_usable": "2026-12-27T20:31:21+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-27T20:01:37+00:00",
+    "last_usable": "2026-12-27T20:31:21+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-27T20:01:37+00:00",
+    "last_usable": "2026-12-27T20:31:21+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-27T20:01:37+00:00",
+    "last_usable": "2026-12-27T20:31:21+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-27T20:01:37+00:00",
+    "last_usable": "2026-12-27T20:31:21+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-27T20:01:37+00:00",
+    "last_usable": "2026-12-27T20:31:21+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 59,
-    "last_usable": "2026-12-27T20:01:37+00:00",
+    "last_usable": "2026-12-27T20:31:21+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 16,
-    "last_usable": "2026-12-27T20:01:37+00:00",
+    "events": 19,
+    "last_usable": "2026-12-27T20:31:21+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-27T20:01:37+00:00",
+    "last_usable": "2026-12-27T20:31:21+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-27T20:01:37+00:00",
+    "last_usable": "2026-12-27T20:31:21+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-27T20:01:37+00:00",
+    "last_usable": "2026-12-27T20:31:21+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 282,
-    "last_usable": "2026-12-27T20:01:37+00:00",
+    "last_usable": "2026-12-27T20:31:21+00:00",
     "outcome": "complete"
    }
   },
