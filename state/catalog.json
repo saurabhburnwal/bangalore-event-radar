@@ -14747,7 +14747,7 @@
    "where": "Teatings, Bengaluru"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -19198,54 +19198,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-01-14T22:30:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-02",
-   "food_drink": "",
-   "host": "Gyan Setu",
-   "id": "unstop:1837448",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Gyan Setu",
-   "perks": "Certificate of Excellence + LinkedIn & Community Spotlight + Gyan Setu Internship Opportunity + More Prizes to be revealed soon! / Certificate of Merit + LinkedIn & Community Spotlight + Campus Ambassador Opportunity + Exclusive perks to be revealed soon / Certificate of Merit + Finalist Spotlight + Campus Ambassador Opportunity + Exclusive perks to be revealed soon / Live mentorship,Resume review",
-   "ppi": false,
-   "prize_inr": 559800,
-   "reasons": [
-    "internship/PPO offer",
-    "₹5,59,800 prize pool",
-    "team 1–4"
-   ],
-   "reg_deadline": "2026-12-27T00:00:00+05:30",
-   "rounds": "About the Hackathon Welcome to BuildSetu 2026: National Prototype & AI Hackathon, a practical, multi-stage online build challenge organized by Gyan Setu, an active student-led developer community of 500+ builders across India. Designed for college students who want to turn ideas into working software, this hackathon guides teams from structured problem-solving in Round 1 to building and shipping a functional prototype in the Finale. Stay Connected & Join the Gyan Setu Community All official roun",
-   "score": 140,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "About the Hackathon Welcome to BuildSetu 2026: National Prototype & AI Hackathon, a practical, multi-stage online build challenge organized by Gyan Setu, an active student-led developer community of 500+ builders across India. Designed for college students who want to turn…",
-   "team_max": 4,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "Build Setu 2026: National Prototype & AI Hackathon",
-   "topics": [
-    "AI & Agents",
-    "Data & Analytics",
-    "Web & Mobile",
-    "Startups & Founders"
-   ],
-   "url": "https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2026-12-27T23:59:00+05:30",
    "fee": "",
    "filling": false,
@@ -19284,53 +19236,6 @@
     "Startups & Founders"
    ],
    "url": "https://unstop.com/hackathons/agentic-ai-hackathon-product-space-1867330",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2027-01-03T18:00:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-22",
-   "food_drink": "",
-   "host": "InfoTechiezz",
-   "id": "unstop:1880853",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "InfoTechiezz",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "team 1–4"
-   ],
-   "reg_deadline": "2026-12-27T00:01:00+05:30",
-   "rounds": "Competition Structure Round 01 – Idea Submission Participants must submit a project proposal explaining their innovative idea. Required submissions: Project title Problem statement Proposed solution Key features Technology stack Innovation and uniqueness Expected impact Project presentation (PPT/PDF) No working prototype is required for Round 1. Round 02 – Prototype & Final Demonstration Shortlisted participants must develop their proposed ideas into working prototypes. Evaluation Criteria Round",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "DREAMSPARK 2026 is a National Level Open Innovation Hackathon designed to bring together students, developers, engineers, designers and aspiring innovators to transform creative ideas into practical solutions. The hackathon provides an opportunity for participants to identify…",
-   "team_max": 4,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "DREAMSPARK 2026 – Open Innovation Hackathon",
-   "topics": [
-    "AI & Agents",
-    "Cybersecurity",
-    "Fintech",
-    "Climate & Health"
-   ],
-   "url": "https://unstop.com/hackathons/dreamspark-2026-open-innovation-hackathon-infotechiezz-1880853",
    "venue": "",
    "where": "Online"
   },
@@ -19377,6 +19282,53 @@
    "url": "https://www.meetup.com/dazflo/events/317877619/",
    "venue": "Konark Kanteerva, Sree kanteerava outdoor stadium, Next to main gate, Kasturba Rd Nunegundlapalli, Ambedkar Veedhi, Sampangi Rama Nagara, Bengalur",
    "where": "Konark Kanteerva, Bangalore"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-03T18:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-22",
+   "food_drink": "",
+   "host": "InfoTechiezz",
+   "id": "unstop:1880853",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "InfoTechiezz",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-27T09:01:00+05:30",
+   "rounds": "Competition Structure Round 01 – Idea Submission Participants must submit a project proposal explaining their innovative idea. Required submissions: Project title Problem statement Proposed solution Key features Technology stack Innovation and uniqueness Expected impact Project presentation (PPT/PDF) No working prototype is required for Round 1. Round 02 – Prototype & Final Demonstration Shortlisted participants must develop their proposed ideas into working prototypes. Evaluation Criteria Round",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "DREAMSPARK 2026 is a National Level Open Innovation Hackathon designed to bring together students, developers, engineers, designers and aspiring innovators to transform creative ideas into practical solutions. The hackathon provides an opportunity for participants to identify…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "DREAMSPARK 2026 – Open Innovation Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity",
+    "Fintech",
+    "Climate & Health"
+   ],
+   "url": "https://unstop.com/hackathons/dreamspark-2026-open-innovation-hackathon-infotechiezz-1880853",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -19796,7 +19748,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (7 spots left)"
+    "filling fast (5 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20357,6 +20309,54 @@
    "url": "https://luma.com/q4vlj14e",
    "venue": "Zo House Bangalore (Koramangala)",
    "where": "Zo House Bangalore (Koramangala), Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-14T22:30:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-02",
+   "food_drink": "",
+   "host": "Gyan Setu",
+   "id": "unstop:1837448",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Gyan Setu",
+   "perks": "Certificate of Excellence + LinkedIn & Community Spotlight + Gyan Setu Internship Opportunity + More Prizes to be revealed soon! / Certificate of Merit + LinkedIn & Community Spotlight + Campus Ambassador Opportunity + Exclusive perks to be revealed soon / Certificate of Merit + Finalist Spotlight + Campus Ambassador Opportunity + Exclusive perks to be revealed soon / Live mentorship,Resume review",
+   "ppi": false,
+   "prize_inr": 559800,
+   "reasons": [
+    "internship/PPO offer",
+    "₹5,59,800 prize pool",
+    "team 1–4"
+   ],
+   "reg_deadline": "2026-12-28T22:00:00+05:30",
+   "rounds": "About the Hackathon Welcome to BuildSetu 2026: National Prototype & AI Hackathon, a practical, multi-stage online build challenge organized by Gyan Setu, an active student-led developer community of 500+ builders across India. Designed for college students who want to turn ideas into working software, this hackathon guides teams from structured problem-solving in Round 1 to building and shipping a functional prototype in the Finale. Stay Connected & Join the Gyan Setu Community All official roun",
+   "score": 140,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "About the Hackathon Welcome to BuildSetu 2026: National Prototype & AI Hackathon, a practical, multi-stage online build challenge organized by Gyan Setu, an active student-led developer community of 500+ builders across India. Designed for college students who want to turn…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "Build Setu 2026: National Prototype & AI Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Data & Analytics",
+    "Web & Mobile",
+    "Startups & Founders"
+   ],
+   "url": "https://unstop.com/hackathons/build-setu-2026-national-prototype-ai-hackathon-gyan-setu-1837448",
+   "venue": "",
+   "where": "Online"
   },
   {
    "archived": false,
@@ -28351,7 +28351,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-27T02:01:43+00:00",
+ "last_usable": "2026-12-27T02:31:21+00:00",
  "stats": {
   "active_events": 276,
   "avg_prize_inr": 318553,
