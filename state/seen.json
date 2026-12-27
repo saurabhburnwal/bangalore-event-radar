@@ -1165,6 +1165,12 @@
     "u": "2026-12-23T21:33:38+05:30",
     "version": 1
    },
+   "1844897": {
+    "rounds": "ROUND 1 – THE QUALIFIER (online) → Finale - The Coding Gauntlet (in person)",
+    "screen": true,
+    "u": "2026-12-27T14:16:31+05:30",
+    "version": 1
+   },
    "1844967": {
     "rounds": "Online Quiz (online) → Offline Round (in person)",
     "screen": true,
@@ -6917,7 +6923,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (19 spots left)"
+    "filling fast (17 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -9038,7 +9044,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (10 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20281,10 +20287,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-27T08:31:23+00:00",
-  "last_usable": "2026-12-27T08:31:23+00:00",
+  "last_attempt": "2026-12-27T09:01:37+00:00",
+  "last_usable": "2026-12-27T09:01:37+00:00",
   "polls": [
-   "2026-12-19T08:31:31+00:00",
    "2026-12-19T09:01:55+00:00",
    "2026-12-19T09:31:47+00:00",
    "2026-12-19T10:01:41+00:00",
@@ -20696,87 +20701,88 @@
    "2026-12-27T07:01:53+00:00",
    "2026-12-27T07:31:24+00:00",
    "2026-12-27T08:01:38+00:00",
-   "2026-12-27T08:31:23+00:00"
+   "2026-12-27T08:31:23+00:00",
+   "2026-12-27T09:01:37+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-27T08:31:23+00:00",
+    "last_usable": "2026-12-27T09:01:37+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-27T08:31:23+00:00",
+    "last_usable": "2026-12-27T09:01:37+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-27T08:31:23+00:00",
+    "last_usable": "2026-12-27T09:01:37+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-27T08:31:23+00:00",
+    "last_usable": "2026-12-27T09:01:37+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-27T08:31:23+00:00",
+    "last_usable": "2026-12-27T09:01:37+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-27T08:31:23+00:00",
+    "last_usable": "2026-12-27T09:01:37+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-27T08:31:23+00:00",
+    "last_usable": "2026-12-27T09:01:37+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-27T08:31:23+00:00",
+    "last_usable": "2026-12-27T09:01:37+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-27T08:31:23+00:00",
+    "last_usable": "2026-12-27T09:01:37+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-27T08:31:23+00:00",
+    "last_usable": "2026-12-27T09:01:37+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-27T08:31:23+00:00",
+    "last_usable": "2026-12-27T09:01:37+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-27T08:31:23+00:00",
+    "last_usable": "2026-12-27T09:01:37+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-27T08:31:23+00:00",
+    "last_usable": "2026-12-27T09:01:37+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-27T08:31:23+00:00",
+    "last_usable": "2026-12-27T09:01:37+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-27T08:31:23+00:00",
+    "last_usable": "2026-12-27T09:01:37+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 276,
-    "last_usable": "2026-12-27T08:31:23+00:00",
+    "events": 277,
+    "last_usable": "2026-12-27T09:01:37+00:00",
     "outcome": "complete"
    }
   },
