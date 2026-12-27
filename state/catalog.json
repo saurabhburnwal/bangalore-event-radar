@@ -19659,7 +19659,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20287,7 +20287,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (10 spots left)"
+    "filling fast (8 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -20759,6 +20759,48 @@
    "title": "hack-mas",
    "topics": [],
    "url": "https://hack-mas.devfolio.co/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-07T14:30:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-26",
+   "food_drink": "",
+   "host": "Anil Neerukonda Institute of Technology and Sciences",
+   "id": "unstop:1892385",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Anil Neerukonda Institute of Technology and Sciences",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 1500,
+   "reasons": [
+    "hackathon, ₹1,500 prizes",
+    "team 1–2"
+   ],
+   "reg_deadline": "2026-12-30T10:30:51+05:30",
+   "rounds": "The competition consists of three exciting rounds, starting with programming fundamentals and progressing towards challenging real-world coding problems. Competition Structure: The competition consists of three levels: Level 1 – CODE IQ MCQ Round | Duration: 20 Minutes Test your programming knowledge and logical thinking! Objective: Evaluate fundamental programming knowledge and shortlist participants for the next round. Level 3 – CODE SURVIVAL Final Coding Round | Duration: 90 Minutes The ultim",
+   "score": 10.1,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "CODE QUEST is a three-level technical coding competition designed to test participants' programming knowledge, code comprehension, logical thinking and problem-solving abilities. The competition consists of three exciting rounds, starting with programming fundamentals and…",
+   "team_max": 2,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "CodeQuest",
+   "topics": [],
+   "url": "https://unstop.com/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385",
    "venue": "",
    "where": "Online"
   },
@@ -27098,48 +27140,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2027-01-30T00:00:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-26",
-   "food_drink": "",
-   "host": "Anil Neerukonda Institute of Technology and Sciences",
-   "id": "unstop:1892385",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Anil Neerukonda Institute of Technology and Sciences",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 1500,
-   "reasons": [
-    "hackathon, ₹1,500 prizes",
-    "team 1–2"
-   ],
-   "reg_deadline": "2027-01-30T00:00:00+05:30",
-   "rounds": "The competition consists of three exciting rounds, starting with programming fundamentals and progressing towards challenging real-world coding problems. Competition Structure: The competition consists of three levels: Level 1 – CODE IQ MCQ Round | Duration: 20 Minutes Test your programming knowledge and logical thinking! Objective: Evaluate fundamental programming knowledge and shortlist participants for the next round. Level 3 – CODE SURVIVAL Final Coding Round | Duration: 90 Minutes The ultim",
-   "score": 10.1,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "CODE QUEST is a three-level technical coding competition designed to test participants' programming knowledge, code comprehension, logical thinking and problem-solving abilities. The competition consists of three exciting rounds, starting with programming fundamentals and…",
-   "team_max": 2,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "CodeQuest",
-   "topics": [],
-   "url": "https://unstop.com/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2027-01-31T00:00:00+05:30",
@@ -28351,7 +28351,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-27T05:41:32+00:00",
+ "last_usable": "2026-12-27T06:01:45+00:00",
  "stats": {
   "active_events": 273,
   "avg_prize_inr": 318553,

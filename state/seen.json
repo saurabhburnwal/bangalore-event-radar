@@ -1096,7 +1096,7 @@
    "1836653": {
     "rounds": "Day-1 Noc 0 Workshop (in person) → DAY 2 NETWORKVERSE NOC Simulation Hackathon (in person)",
     "screen": false,
-    "u": "2026-12-17T22:13:09+05:30",
+    "u": "2026-12-27T11:30:56+05:30",
     "version": 1
    },
    "1836681": {
@@ -5423,7 +5423,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (10 spots left)"
+    "filling fast (8 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -7699,7 +7699,7 @@
    "prize_inr": 0,
    "queued": false,
    "reasons": [
-    "filling fast (9 spots left)"
+    "filling fast (7 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -19574,7 +19574,7 @@
   "unstop:1892385": {
    "alerted": false,
    "category": "Online events",
-   "end": "2027-01-30T00:00:00+05:30",
+   "end": "2027-01-07T14:30:00+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -19600,7 +19600,7 @@
     "hackathon, ₹1,500 prizes",
     "team 1–2"
    ],
-   "reg_deadline": "2027-01-30T00:00:00+05:30",
+   "reg_deadline": "2026-12-30T10:30:51+05:30",
    "rounds": "The competition consists of three exciting rounds, starting with programming fundamentals and progressing towards challenging real-world coding problems. Competition Structure: The competition consists of three levels: Level 1 – CODE IQ MCQ Round | Duration: 20 Minutes Test your programming knowledge and logical thinking! Objective: Evaluate fundamental programming knowledge and shortlist participants for the next round. Level 3 – CODE SURVIVAL Final Coding Round | Duration: 90 Minutes The ultim",
    "score": 10.1,
    "sold_out": false,
@@ -19776,6 +19776,7 @@
   "codeorcope hackathon|2027-01-30": "unstop:1887116",
   "codepulse 48 national hackathon|2026-12-29": "unstop:1827866",
   "codepulse 48 national hackathon|2027-01-06": "unstop:1827866",
+  "codequest|2027-01-07": "unstop:1892385",
   "codequest|2027-01-30": "unstop:1892385",
   "coderrr hackathon 001 30 000 cash prize pool|2027-01-09": "unstop:1874821",
   "coderrr hackathon 001 30 000 cash prize pool|2027-01-19": "unstop:1874821",
@@ -20178,8 +20179,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-27T05:41:32+00:00",
-  "last_usable": "2026-12-27T05:41:32+00:00",
+  "last_attempt": "2026-12-27T06:01:45+00:00",
+  "last_usable": "2026-12-27T06:01:45+00:00",
   "polls": [
    "2026-12-19T06:01:57+00:00",
    "2026-12-19T06:31:31+00:00",
@@ -20592,87 +20593,88 @@
    "2026-12-27T04:31:32+00:00",
    "2026-12-27T05:01:45+00:00",
    "2026-12-27T05:31:26+00:00",
-   "2026-12-27T05:41:32+00:00"
+   "2026-12-27T05:41:32+00:00",
+   "2026-12-27T06:01:45+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-27T05:41:32+00:00",
+    "last_usable": "2026-12-27T06:01:45+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-27T05:41:32+00:00",
+    "last_usable": "2026-12-27T06:01:45+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-27T05:41:32+00:00",
+    "last_usable": "2026-12-27T06:01:45+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-27T05:41:32+00:00",
+    "last_usable": "2026-12-27T06:01:45+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-27T05:41:32+00:00",
+    "last_usable": "2026-12-27T06:01:45+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-27T05:41:32+00:00",
+    "last_usable": "2026-12-27T06:01:45+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-27T05:41:32+00:00",
+    "last_usable": "2026-12-27T06:01:45+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-27T05:41:32+00:00",
+    "last_usable": "2026-12-27T06:01:45+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-27T05:41:32+00:00",
+    "last_usable": "2026-12-27T06:01:45+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-27T05:41:32+00:00",
+    "last_usable": "2026-12-27T06:01:45+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 61,
-    "last_usable": "2026-12-27T05:41:32+00:00",
+    "last_usable": "2026-12-27T06:01:45+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-27T05:41:32+00:00",
+    "last_usable": "2026-12-27T06:01:45+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-27T05:41:32+00:00",
+    "last_usable": "2026-12-27T06:01:45+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-27T05:41:32+00:00",
+    "last_usable": "2026-12-27T06:01:45+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-27T05:41:32+00:00",
+    "last_usable": "2026-12-27T06:01:45+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 277,
-    "last_usable": "2026-12-27T05:41:32+00:00",
+    "events": 278,
+    "last_usable": "2026-12-27T06:01:45+00:00",
     "outcome": "complete"
    }
   },
