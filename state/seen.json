@@ -156,6 +156,17 @@
     "team_min": 2,
     "v": 2
    },
+   "horizonfest2027": {
+    "city": "Biratnagar",
+    "desc": "Out of the Box, Beyond Intelligence Horizon Fest 2027 is a two-day hackathon organised at Biratnagar International College on January 1–2, 2027. Bringing together innovative minds, the event challenges participants to develop creative, practical and technology-driven solutions to transportation challenges in Biratnagar, with a mandatory AI integration surprise challenge to test their adaptability, problem-solving and technical skills.",
+    "expires": 1798401686,
+    "location": "Biratnagar International College, Brikuti Marg, Biratnagar, Koshi Province, Nepal",
+    "prize_inr": 0,
+    "rounds": "",
+    "team_max": 4,
+    "team_min": 4,
+    "v": 2
+   },
    "incursion-of-coders-hackathon-hour": {
     "city": "Ujjain",
     "desc": "One Arena. Eight relentless hours. Zero slide decks. **CODE_D_CODE Coding Club** (SOET Department, Vikram University, Ujjain) presents \"**INCURSION OF CODERS**\" — an 8-hour offline build hackathon. One arena. Eight relentless hours. Zero slide decks. Bring your sharpest stack, rally your squad, and build a working prototype that outlives the countdown. 📍** Event Details:** • Date: 4 January 2027 (8:00 AM – 4:00 PM) • Venue: SOET Auditorium & Labs, Vikram University, Ujjain • Mode: Offline (On-campus) • Team Size: Solo (1), Duo (2), or Trio (3) • Eligibility: Open to students from all colleges & universities • Refreshments: Lunch and snacks provided for all verified participants **🏆 Prizes & Rewards:** • Cash Prize Pool: ₹5,000 for the Top 3 Teams • AWS Credits: $25 for each winning team • Participation certificates for all verified attendees **⚖️ Judging Criteria:** • Working Prototype: 30% • Innovation: 25% • Technical Depth: 20% • Impact & Feasibility: 15% • Presentation: 10%",
@@ -187,17 +198,6 @@
     "rounds": "Round 1 — Online Screening Teams are screened on their answers to the questions in the application form: - The project title and the track you are building for. Shortlisted teams will advance to the on-campus hackathon. Round 2 — On-Campus Hackathon Shortlisted teams will develop a functional prototype from scratch during the hackathon. Final Submission Each team must provide: - A functional prototype with a live demonstration. Judges’ decisions are final and binding.",
     "team_max": 4,
     "team_min": 2,
-    "v": 2
-   },
-   "off-the-way": {
-    "city": "Mumbai",
-    "desc": "A two hackathon + Workshop event for youth aged 13-20 A two day workshop + Hackathon event for youth aged 13-20.The event is for beginners and newcomers to tech and loves to make stuff. Event is divided into two parts workshop and hackathon. Workshop will be conducted on the first day and the hackathon on the second.",
-    "expires": 1798389096,
-    "location": "Mumbai, Maharashtra, India",
-    "prize_inr": 0,
-    "rounds": "",
-    "team_max": 4,
-    "team_min": 1,
     "v": 2
    },
    "peakhacks-2027": {
@@ -393,6 +393,13 @@
     "text": "Join the Collinear team and Bangalore’s AI community to connect with researchers, founders, engineers and security practitioners, including people from Google DeepMind, Salesforce, Hugging Face, Microsoft, Sarvam, SAP, Cisco and Adobe Research.\nWe’ll exchange ideas about evaluating agents beyond benchmarks, the environments they learn in, and making them reliable in the real world.\nSeats are limited - request to join.\nFeatured speaker\nNazneen Rajani is Co-founder and CEO of Collinear AI.\nHer work spans model evaluation, safety, alignment and post-training.\nBefore founding Collinear, she led post-training research at Hugging Face and Salesforce Research.\nDinner and networking",
     "v": 1
    },
+   "evt-NwXnWSFeNIXAmKn": {
+    "expires": 1798476810,
+    "ppi": false,
+    "prize_inr": 0,
+    "text": "Demo Room is a curated space for AI-native founders to demo their product live, in front of a small room of serious builders.\nThis is not a pitch competition.\nThis is not a networking mixer.\nThis is a room for peer-peer learning.\nMentor in the room: Harshit Agarwal, co-founded Appknox, where he's now working on AI-powered security testing.\nHe's a founder who has shipped, sold to enterprises and adapted as AI changed the game, and knows exactly where to poke at your product.\nWhat Makes Demo Room Different\nDemo Room is a curated showcase that is designed for actionable feedback.\nWe are deliberately structured to help you improve your product, not just showcase it.",
+    "v": 1
+   },
    "evt-TWoUw00js0bKEdb": {
     "expires": 1798421495,
     "ppi": false,
@@ -524,13 +531,6 @@
     "ppi": false,
     "prize_inr": 0,
     "text": "❄️ WINTER: OVERFLOW — THE LAST COMMIT ’26 💻\nOne last challenge before we step into 2027!\nWrap up 2026 with a final showdown of knowledge, logic and technical skills.\nWINTER: OVERFLOW is a year-end HackerRank quiz competition designed for developers, coding enthusiasts and tech learners who want to challenge themselves and finish the year on a high note.\n🏆 PRIZES & REWARDS\nThe top 3 performers will each receive:\nHackerRank Credits worth ₹15,000.\nParticipation certificates for registered participants.\n💻 EVENT FORMAT\nPlatform: HackerRank\nCompetition type: Quiz-based challenge\nParticipation: Individual (no teams)",
-    "v": 1
-   },
-   "evt-i8lNtl7RHcQRAa9": {
-    "expires": 1798400196,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "Grok Meetup #Bengaluru.\nWhat to expect:\nDiscussions on Grok Bot, Grok Build, and AI\nMeet the Builders, Devs, and Creators on 𝕏\nHi-Tea, Swag, Vibe & Networking\nAccess to Bengaluru's exclusive 𝕏 Community\n🎤 Want to speak?\nGot a cool way you use Grok Bot/Build at work or in life?\nWe'd love to have you share with our audience.\nReach out to me on 𝕏\nhttps://x.com/TheSuranaverse\n📅 Sunday, 27th December 2026 | ⏰ 5:00 PM to 7:30 PM IST\n📍 Bengaluru (shared upon approval)\nSpots are limited and registrations are approval-based, so apply early.\nNOTE: This is an informal, more of a 1:1 connect-with-the-community meetup.",
     "v": 1
    },
    "evt-iDUfsWBIsJjZ93J": {
@@ -6922,7 +6922,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (13 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -8111,7 +8111,7 @@
    "queued": true,
    "reasons": [
     "hackathon",
-    "filling fast (19 spots left)",
+    "filling fast (17 spots left)",
     "team size not listed"
    ],
    "reg_deadline": null,
@@ -14673,12 +14673,12 @@
     "team 1–6"
    ],
    "reg_deadline": "2027-01-08T13:00:48+05:30",
-   "rounds": "Join the official group for information and updates: https://chat.whatsapp.com/HPZw6uT7W37780bWPJ5HNB Benefits and Opportunities: Top 3 teams: Paid internship opportunities Top 3 teams : 30,000 prize pool Every elligible participant: domain name Every participant: Verifiable digital certificate Every participant: $100 in Inkloom AI credits, $500 in Adaption platform credits, 100$ ASI Credits Rewards and benefits: 100+ recipients across the hackathon Format: Hackathon Date: 9 January 2027 — 19 Ja",
+   "rounds": "Benefits and Opportunities: Top 3 teams: Paid internship opportunities Top 3 teams : 30,000 prize pool Every elligible participant: domain name Every participant: Verifiable digital certificate Every participant: $100 in Inkloom AI credits, $500 in Adaption platform credits, 100$ ASI Credits Rewards and benefits: 100+ recipients across the hackathon Format: Hackathon Date: 9 January 2027 — 19 January 2027 No.of Rounds: 3 Mode: Completely online Team size: 1–6 members Track: Agentic AI, Full Stac",
    "score": 110.0,
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "Join the official group for information and updates: https://chat.whatsapp.com/HPZw6uT7W37780bWPJ5HNB Benefits and Opportunities: Top 3 teams: Paid internship opportunities Top 3 teams : 30,000 prize pool Every elligible participant: domain name Every participant: Verifiable…",
+   "summary": "Benefits and Opportunities: Top 3 teams: Paid internship opportunities Top 3 teams : 30,000 prize pool Every elligible participant: domain name Every participant: Verifiable digital certificate Every participant: $100 in Inkloom AI credits, $500 in Adaption platform credits…",
    "team_max": 6,
    "team_min": 1,
    "tier": "HIGH",
@@ -15642,11 +15642,11 @@
    "correction_baseline": {
     "deadline": {
      "listing": "unstop:1859609",
-     "value": "2027-01-01T18:30:57+00:00"
+     "value": "2027-01-02T18:30:19+00:00"
     },
     "listing": "unstop:1859609"
    },
-   "end": "2027-01-03T17:01:00+05:30",
+   "end": "2027-01-03T19:22:03+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -15654,7 +15654,7 @@
    "food_drink": "",
    "host": "DevHarbour",
    "kind": "hackathon",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "listing_ids": [
     "unstop:1859609"
    ],
@@ -15664,7 +15664,7 @@
     "venue": ""
    },
    "org": "DevHarbour",
-   "perks": "₹5,000 Cash  [ Internship Opportunitiy ] Note : Price money. -1000 + ArgosX AI & Human Scan worth ₹22,410 + Fueler Pro worth ₹3,499 + 3 .xyz Domains worth ₹4,398 + Languify Unlimited Access for 5 Days + Internship Opportunities + 300 Leaderboard Points + Official DevHarbour Project Showcase + Winner Certificate / Fueler Pro worth ₹3,999 + ₹3,000 Cash + ArgosX Pro Scans worth ₹13,050  + 3 .xyz Doma",
+   "perks": "₹6,000 Cash  [ Internship Opportunitiy ] ArgosX AI & Human Scan worth ₹22,410 + Fueler Pro worth ₹3,499 + 3 .xyz Domains worth ₹4,398 + Languify Unlimited Access for 5 Days + 300 Leaderboard Points + Official Project Showcase + Winner Certificate / ₹4,000 Cash + ArgosX Pro Scans worth ₹13,050 +Fueler Pro worth ₹3,499 + 3 .xyz Domains worth ₹4,398 + Languify Unlimited Access for 5 Days + Internship",
    "ppi": false,
    "prize_inr": 13000,
    "queued": true,
@@ -15672,13 +15672,13 @@
     "internship/PPO offer",
     "solo only"
    ],
-   "reg_deadline": "2027-01-02T00:00:57+05:30",
-   "rounds": "[ Join ] - https://chat.whatsapp.com/KydkCHznUHx1xHuiwPjzGf Key Details Registration: 13 December 2026 – 3 January 2027 Hackathon Date: Sunday, 3 January 2027 Mode: Online- totally free hackathon Participation: Individual only Format: Problem statement-based, 1 rounds Tech Stack: Open to all Pre-built projects: Not allowed Rounds Round 1: Build Your Project Problem statements are released on the day of the event. Round 2: Evaluation & Results Judges evaluate all submissions on innovation, techni",
+   "reg_deadline": "2027-01-03T00:00:19+05:30",
+   "rounds": "Event Details Registration: 13 December 2026 – 2 January 2027 Hackathon Date: 3 January 2027 Mode: Online Registration Fee: Free Participation: Individual only Format: One submission round followed by evaluation Tech Stack: Open to all Pre-built Projects: Not permitted Event Timeline Problem Statement Release & Submission Problem statements will be shared on Unstop and the WhatsApp Community on the event day. Special Recognition Awards Best AI Innovation Best UI/UX Design Best Technical Implemen",
    "score": 110.7,
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "About the Event Asia Hackathon 2027 is a national-level, problem statement-based online hackathon for students, developers, and tech enthusiasts. Participants will design and build innovative solutions to real-world problems within a fixed timeframe. Beginners and experienced…",
+   "summary": "Asia Hackathon 2027 About the Event Asia Hackathon 2027 is a free, online, problem statement-based hackathon organised by DevHarbour , an independent, student-led technology community. Participants will design and develop original solutions to real-world problems within a…",
    "team_max": 1,
    "team_min": 1,
    "tier": "HIGH",
@@ -16795,12 +16795,12 @@
     "team 1–4"
    ],
    "reg_deadline": "2027-01-17T00:00:28+05:30",
-   "rounds": "Join the group to receive information: https://chat.whatsapp.com/B6ImddJLA7L3PARlBLCbEV About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Mode: Completely online Team siz",
+   "rounds": "About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Mode: Completely online Team size: 1–4 members Tracks: Agentic AI A participant must complete the hackathon and make a v",
    "score": 110.0,
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "Join the group to receive information: https://chat.whatsapp.com/B6ImddJLA7L3PARlBLCbEV About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital…",
+   "summary": "About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary domain Every participant: $100 in…",
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
@@ -17182,7 +17182,7 @@
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "Join group to receive all information : https://chat.whatsapp.com/EzhUdLVpu9p0jj6mXDqURN Benefits and Opportunities: Top three teams: Paid internship opportunities Top three teams : Incubation Opportunity Top three teams Prize Pool: 30,000 Rs Every participant: One…",
+   "summary": "Benefits and Opportunities: Top three teams: Paid internship opportunities Top three teams : Incubation Opportunity Top three teams Prize Pool: 30,000 Rs Every participant: One complimentary omain Every eligible participant: Verifiable digital certificate Every participant…",
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
@@ -17771,12 +17771,12 @@
     "team 1–4"
    ],
    "reg_deadline": "2027-01-21T12:01:08+05:30",
-   "rounds": "Join group to get more info: https://chat.whatsapp.com/Cb34Vi0DssCJXPfI0lJFsF Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary Domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Mode: Completely online Team size: 1–4 members Tr",
+   "rounds": "About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary Domain Every participant: $100 in Inkloom AI credits, 500$ Adaption AI credits Rewards: 100+ recipients across the hackathon No.Of Rounds: 3 Mode: Completely online Team size: 1–4 members Tracks: Agentic AI",
    "score": 110.0,
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "Join group to get more info: https://chat.whatsapp.com/Cb34Vi0DssCJXPfI0lJFsF Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every…",
+   "summary": "About: Top three teams: Paid internship opportunities Top three teams Prize Pool: 30,000 Rs Top three teams: Incubation and product-development support Every participant: Verifiable digital certificate Every participant: One complimentary Domain Every participant: $100 in…",
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
@@ -17824,12 +17824,12 @@
     "team 1–6"
    ],
    "reg_deadline": "2027-01-20T13:00:48+05:30",
-   "rounds": "Join group for more info : https://chat.whatsapp.com/HIeZQDZ2Xl83KBpt3CZVH6 Benefits and Opportunities: Top 3 teams: Paid internship opportunities Top 3 teams : 30,000 prize pool Every elligible participant: domain name Every participant: Verifiable digital certificate Rewards and benefits: 100+ recipients across the hackathon Format: No.of Rounds: 3 Mode: Completely online Team size: 1–6 members Track: Agentic AI, Full Stack Development Rules: Participants must submit original work within the d",
+   "rounds": "Benefits and Opportunities: Top 3 teams: Paid internship opportunities Top 3 teams : 30,000 prize pool Every elligible participant: domain name Every participant: Verifiable digital certificate Rewards and benefits: 100+ recipients across the hackathon Format: No.of Rounds: 3 Mode: Completely online Team size: 1–6 members Track: Agentic AI, Full Stack Development Rules: Participants must submit original work within the deadline and follow all event guidelines. Process: Register for the event, jo",
    "score": 110.0,
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "Join group for more info : https://chat.whatsapp.com/HIeZQDZ2Xl83KBpt3CZVH6 Benefits and Opportunities: Top 3 teams: Paid internship opportunities Top 3 teams : 30,000 prize pool Every elligible participant: domain name Every participant: Verifiable digital certificate Rewards…",
+   "summary": "Benefits and Opportunities: Top 3 teams: Paid internship opportunities Top 3 teams : 30,000 prize pool Every elligible participant: domain name Every participant: Verifiable digital certificate Rewards and benefits: 100+ recipients across the hackathon Format: No.of Rounds: 3…",
    "team_max": 6,
    "team_min": 1,
    "tier": "HIGH",
@@ -18645,7 +18645,7 @@
    "sold_out": false,
    "source": "unstop",
    "start": null,
-   "summary": "Join group to receive all information : https://chat.whatsapp.com/FSlAylZDzfS12PDQNEPzAN Benefits and Opportunities: Top three teams: Paid internship opportunities Top three teams : Incubation Opportunity Top three teams Prize Pool: 30,000 Rs Every participant: One…",
+   "summary": "Benefits and Opportunities: Top three teams: Paid internship opportunities Top three teams : Incubation Opportunity Top three teams Prize Pool: 30,000 Rs Every participant: One complimentary omain Every eligible participant: Verifiable digital certificate Every participant…",
    "team_max": 4,
    "team_min": 1,
    "tier": "HIGH",
@@ -20145,10 +20145,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-27T13:31:30+00:00",
-  "last_usable": "2026-12-27T13:31:30+00:00",
+  "last_attempt": "2026-12-27T14:01:37+00:00",
+  "last_usable": "2026-12-27T14:01:37+00:00",
   "polls": [
-   "2026-12-19T13:31:34+00:00",
    "2026-12-19T14:01:43+00:00",
    "2026-12-19T14:31:27+00:00",
    "2026-12-19T15:02:10+00:00",
@@ -20560,87 +20559,88 @@
    "2026-12-27T12:31:27+00:00",
    "2026-12-27T13:01:45+00:00",
    "2026-12-27T13:11:51+00:00",
-   "2026-12-27T13:31:30+00:00"
+   "2026-12-27T13:31:30+00:00",
+   "2026-12-27T14:01:37+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-27T13:31:30+00:00",
+    "last_usable": "2026-12-27T14:01:37+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-27T13:31:30+00:00",
+    "last_usable": "2026-12-27T14:01:37+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-27T13:31:30+00:00",
+    "last_usable": "2026-12-27T14:01:37+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-27T13:31:30+00:00",
+    "last_usable": "2026-12-27T14:01:37+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-27T13:31:30+00:00",
+    "last_usable": "2026-12-27T14:01:37+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-27T13:31:30+00:00",
+    "last_usable": "2026-12-27T14:01:37+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-27T13:31:30+00:00",
+    "last_usable": "2026-12-27T14:01:37+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-27T13:31:30+00:00",
+    "last_usable": "2026-12-27T14:01:37+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-27T13:31:30+00:00",
+    "last_usable": "2026-12-27T14:01:37+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-27T13:31:30+00:00",
+    "last_usable": "2026-12-27T14:01:37+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 59,
-    "last_usable": "2026-12-27T13:31:30+00:00",
+    "last_usable": "2026-12-27T14:01:37+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 17,
-    "last_usable": "2026-12-27T13:31:30+00:00",
+    "last_usable": "2026-12-27T14:01:37+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-27T13:31:30+00:00",
+    "last_usable": "2026-12-27T14:01:37+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-27T13:31:30+00:00",
+    "last_usable": "2026-12-27T14:01:37+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-27T13:31:30+00:00",
+    "last_usable": "2026-12-27T14:01:37+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 285,
-    "last_usable": "2026-12-27T13:31:30+00:00",
+    "events": 286,
+    "last_usable": "2026-12-27T14:01:37+00:00",
     "outcome": "complete"
    }
   },
