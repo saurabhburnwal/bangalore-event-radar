@@ -24,6 +24,17 @@
     "team_min": 1,
     "v": 2
    },
+   "duhacks6": {
+    "city": "",
+    "desc": "Overtake the Ordinary **Great ideas deserve more than just a starting line.🏁** DUHacks 6.0 is a 36-hour national-level hybrid hackathon organized by Google Developer Groups on Campus, Dharmsinh Desai University (DDU), bringing together passionate developers, innovators, and problem-solvers from across the country. With a legacy of five successful editions, DUHacks continues to foster innovation, empower emerging talent, and create opportunities for meaningful collaboration. Whether you're a first-time hacker or an experienced developer, DUHacks is your platform to experiment, learn, and transform ideas into impactful solutions. Inspired by the spirit of Formula 1, this edition brings together speed, precision, creativity, and teamwork. Get ready to challenge conventions, explore emerging technologies, connect with like-minded individuals, and learn from industry experts. **Fuel your passion. Accelerate innovation. Overtake the Ordinary🏎️**",
+    "expires": 1798416083,
+    "location": "",
+    "prize_inr": 0,
+    "rounds": "",
+    "team_max": 4,
+    "team_min": 1,
+    "v": 2
+   },
    "eclipse": {
     "city": "Patiala",
     "desc": "> # **All that you need to know about Eclipse 7.0** **ECLIPSE 7.0** is the flagship event of the ACM Student Chapter, TIET, and a premier **24-hour hackathon** that draws participation from across the nation. As the chapter’s most distinguished and celebrated initiative, it serves as a dynamic platform for developers, designers, and innovators to collaborate and compete. With expert-led workshops, dedicated mentorship, and an intense build environment, **ECLIPSE 7.0** is designed to cultivate innovation, enhance technical excellence, and transform ambitious ideas into impactful, real-world solutions. > **Eligibility:** • The hackathon is open to students from all Colleges and Universities. • Students from all academic years are eligible to participate. Teams may include members from different colleges. • Participants from diverse specializations are welcome to form teams together. > **Team Format:** **Teams must consist of 2–5 members.** Participants are advised to form teams with complementary expertise, including design, frontend development, backend development, and database management. > **Problem Statements:** Each team must choose only ONE problem statement. The detailed prob",
@@ -187,17 +198,6 @@
     "rounds": "Round 1 — Online Screening Teams are screened on their answers to the questions in the application form: - The project title and the track you are building for. Shortlisted teams will advance to the on-campus hackathon. Round 2 — On-Campus Hackathon Shortlisted teams will develop a functional prototype from scratch during the hackathon. Final Submission Each team must provide: - A functional prototype with a live demonstration. Judges’ decisions are final and binding.",
     "team_max": 4,
     "team_min": 2,
-    "v": 2
-   },
-   "off-the-way": {
-    "city": "Mumbai",
-    "desc": "A two hackathon + Workshop event for youth aged 13-20 A two day workshop + Hackathon event for youth aged 13-20.The event is for beginners and newcomers to tech and loves to make stuff. Event is divided into two parts workshop and hackathon. Workshop will be conducted on the first day and the hackathon on the second.",
-    "expires": 1798405286,
-    "location": "Mumbai, Maharashtra, India",
-    "prize_inr": 0,
-    "rounds": "",
-    "team_max": 4,
-    "team_min": 1,
     "v": 2
    },
    "peakhacks-2027": {
@@ -667,10 +667,10 @@
     "v": 1
    },
    "evt-vvBtjDp5msg2or7": {
-    "expires": 1798394481,
+    "expires": 1798497087,
     "ppi": false,
     "prize_inr": 0,
-    "text": "Founders & Investors Xplore (FIX) by CEDAT, In partnership with Bengaluru Bioinnovation Center\nFIX is an exclusive event that brings together founders, investors, mentors, experts, enablers, operators, professionals & freelancers\nFIX also features a live startup pitch session, where selected founders will get the chance to present their startups directly to investors and enablers of the startup ecosystem\nFounders will get live feedback, valuable connections and potential funding opportunities for their startup.\nAlong with that, they can explore the startup ecosystems and communities through CEDAT for their startup journey",
+    "text": "Founders & Investors Xplore (FIX) by CEDAT, In partnership with Startup Foundry India\nFIX is an exclusive event that brings together founders, investors, mentors, experts, enablers, operators, professionals & freelancers\nFIX also features a live startup pitch session, where selected founders will get the chance to present their startups directly to investors and enablers of the startup communities & ecosystem\nFounders will get live feedback, valuable connections and potential funding opportunities for their startup.\nAlong with that, they can explore the startup ecosystems and communities through CEDAT for their startup journey",
     "v": 1
    },
    "evt-wJPTZ2GOkqb1eez": {
@@ -1526,7 +1526,7 @@
    "1881640": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-27T21:45:08+05:30",
+    "u": "2026-12-27T23:18:54+05:30",
     "version": 1
    },
    "1881869": {
@@ -7963,7 +7963,7 @@
    "sold_out": false,
    "source": "luma",
    "start": "2027-01-09T09:30:00+00:00",
-   "summary": "Founders & Investors Xplore (FIX) by CEDAT, In partnership with Bengaluru Bioinnovation Center FIX is an exclusive event that brings together founders, investors, mentors, experts, enablers, operators, professionals & freelancers FIX also features a live startup pitch session…",
+   "summary": "Founders & Investors Xplore (FIX) by CEDAT, In partnership with Startup Foundry India FIX is an exclusive event that brings together founders, investors, mentors, experts, enablers, operators, professionals & freelancers FIX also features a live startup pitch session, where…",
    "team_max": null,
    "team_min": null,
    "tier": "DIGEST",
@@ -19975,8 +19975,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-27T17:31:31+00:00",
-  "last_usable": "2026-12-27T17:31:31+00:00",
+  "last_attempt": "2026-12-27T18:01:36+00:00",
+  "last_usable": "2026-12-27T18:01:36+00:00",
   "polls": [
    "2026-12-19T18:01:45+00:00",
    "2026-12-19T18:31:35+00:00",
@@ -20388,87 +20388,88 @@
    "2026-12-27T16:01:44+00:00",
    "2026-12-27T16:31:47+00:00",
    "2026-12-27T17:01:55+00:00",
-   "2026-12-27T17:31:31+00:00"
+   "2026-12-27T17:31:31+00:00",
+   "2026-12-27T18:01:36+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-27T17:31:31+00:00",
+    "last_usable": "2026-12-27T18:01:36+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-27T17:31:31+00:00",
+    "last_usable": "2026-12-27T18:01:36+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-27T17:31:31+00:00",
+    "last_usable": "2026-12-27T18:01:36+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-27T17:31:31+00:00",
+    "last_usable": "2026-12-27T18:01:36+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-27T17:31:31+00:00",
+    "last_usable": "2026-12-27T18:01:36+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-27T17:31:31+00:00",
+    "last_usable": "2026-12-27T18:01:36+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-27T17:31:31+00:00",
+    "last_usable": "2026-12-27T18:01:36+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-27T17:31:31+00:00",
+    "last_usable": "2026-12-27T18:01:36+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-27T17:31:31+00:00",
+    "last_usable": "2026-12-27T18:01:36+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-27T17:31:31+00:00",
+    "last_usable": "2026-12-27T18:01:36+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 59,
-    "last_usable": "2026-12-27T17:31:31+00:00",
+    "last_usable": "2026-12-27T18:01:36+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 17,
-    "last_usable": "2026-12-27T17:31:31+00:00",
+    "events": 16,
+    "last_usable": "2026-12-27T18:01:36+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-27T17:31:31+00:00",
+    "last_usable": "2026-12-27T18:01:36+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-27T17:31:31+00:00",
+    "last_usable": "2026-12-27T18:01:36+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-27T17:31:31+00:00",
+    "last_usable": "2026-12-27T18:01:36+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 285,
-    "last_usable": "2026-12-27T17:31:31+00:00",
+    "last_usable": "2026-12-27T18:01:36+00:00",
     "outcome": "complete"
    }
   },
