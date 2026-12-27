@@ -15579,7 +15579,7 @@
    "where": "Konark Kanteerva, Bangalore"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -19659,7 +19659,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (10 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -19748,7 +19748,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (1 spots left)"
+    "filling fast (10 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -28351,11 +28351,11 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-27T04:01:55+00:00",
+ "last_usable": "2026-12-27T04:31:32+00:00",
  "stats": {
-  "active_events": 276,
+  "active_events": 274,
   "avg_prize_inr": 318553,
-  "hackathons": 204,
+  "hackathons": 202,
   "office_visits": 3,
   "organizers": 196,
   "total_events": 646,
