@@ -2472,7 +2472,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T20:31:30.761962+00:00",
+   "missing_checked": "2026-12-27T03:01:38.441600+00:00",
    "org": "Cognizant",
    "perks": "",
    "ppi": false,
@@ -6713,7 +6713,7 @@
     "mode": "offline",
     "venue": "BHIVE Platinum Concorde Whitefield Campus"
    },
-   "missing_checked": "2026-12-26T20:31:30.761962+00:00",
+   "missing_checked": "2026-12-27T03:01:38.441600+00:00",
    "org": "BHIVE STARTUP LABS, Ravindra M.K, Vijetha Shastry",
    "perks": "",
    "ppi": false,
@@ -9063,7 +9063,7 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (5 spots left)"
+    "filling fast (3 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -13617,7 +13617,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T20:31:30.761962+00:00",
+   "missing_checked": "2026-12-27T03:01:38.441600+00:00",
    "org": "Ghanextech",
    "perks": "",
    "ppi": false,
@@ -15618,7 +15618,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-26T20:31:30.761962+00:00",
+   "missing_checked": "2026-12-27T03:01:38.441600+00:00",
    "org": "Pragati university",
    "perks": "",
    "ppi": false,
@@ -18733,7 +18733,7 @@
     "hackathon",
     "team 1–4"
    ],
-   "reg_deadline": "2026-12-27T09:01:00+05:30",
+   "reg_deadline": "2026-12-27T08:34:00+05:30",
    "rounds": "Competition Structure Round 01 – Idea Submission Participants must submit a project proposal explaining their innovative idea. Required submissions: Project title Problem statement Proposed solution Key features Technology stack Innovation and uniqueness Expected impact Project presentation (PPT/PDF) No working prototype is required for Round 1. Round 02 – Prototype & Final Demonstration Shortlisted participants must develop their proposed ideas into working prototypes. Evaluation Criteria Round",
    "score": 10.0,
    "sold_out": false,
@@ -19250,11 +19250,11 @@
    "correction_baseline": {
     "deadline": {
      "listing": "unstop:1886805",
-     "value": "2027-01-30T18:30:00+00:00"
+     "value": "2027-01-24T18:30:00+00:00"
     },
     "listing": "unstop:1886805"
    },
-   "end": "2027-01-31T00:00:00+05:30",
+   "end": "2027-01-25T00:00:00+05:30",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -19281,7 +19281,7 @@
     "team 1–4",
     "swag"
    ],
-   "reg_deadline": "2027-01-31T00:00:00+05:30",
+   "reg_deadline": "2027-01-25T00:00:00+05:30",
    "rounds": "Competition Structure – 3 Rounds Round 1: Idea & PPT Submission Participants must register for the hackathon and submit a PPT describing their proposed project idea, problem statement, proposed solution, technology stack, and implementation approach. Round 2: Evaluation & Shortlisting All submitted PPTs will be evaluated by the organising team based on innovation, feasibility, problem-solving approach, technical implementation, and potential impact. Shortlisted teams will qualify for the final h",
    "score": 115.2,
    "sold_out": false,
@@ -20049,6 +20049,7 @@
   "ctf capture flag|2027-01-06": "unstop:1782683",
   "ctf capture flag|2027-01-10": "unstop:1888814",
   "curator software 1|2027-01-03": "luma:evt-mPyqnCI2217ETqu",
+  "curex 2k27 36 hour national level online hackathon 2027|2027-01-25": "unstop:1886805",
   "curex 2k27 36 hour national level online hackathon 2027|2027-01-31": "unstop:1886805",
   "curex 2k27 36 hour national level online hackathon 2027|2027-02-25": "unstop:1886805",
   "curiosity build lasercube build jam|2026-12-24": "meetup:317873312",
@@ -20405,11 +20406,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-27T02:31:21+00:00",
-  "last_usable": "2026-12-27T02:31:21+00:00",
+  "last_attempt": "2026-12-27T03:01:38+00:00",
+  "last_usable": "2026-12-27T03:01:38+00:00",
   "polls": [
-   "2026-12-19T02:31:24+00:00",
-   "2026-12-19T03:01:33+00:00",
    "2026-12-19T03:31:28+00:00",
    "2026-12-19T04:01:35+00:00",
    "2026-12-19T04:31:31+00:00",
@@ -20820,87 +20819,88 @@
    "2026-12-27T01:01:36+00:00",
    "2026-12-27T01:31:43+00:00",
    "2026-12-27T02:01:43+00:00",
-   "2026-12-27T02:31:21+00:00"
+   "2026-12-27T02:31:21+00:00",
+   "2026-12-27T03:01:38+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-27T02:31:21+00:00",
+    "last_usable": "2026-12-27T03:01:38+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-27T02:31:21+00:00",
+    "last_usable": "2026-12-27T03:01:38+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-27T02:31:21+00:00",
+    "last_usable": "2026-12-27T03:01:38+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 5,
-    "last_usable": "2026-12-27T02:31:21+00:00",
+    "last_usable": "2026-12-27T03:01:38+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-27T02:31:21+00:00",
+    "last_usable": "2026-12-27T03:01:38+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2026-12-27T02:31:21+00:00",
+    "last_usable": "2026-12-27T03:01:38+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-27T02:31:21+00:00",
+    "last_usable": "2026-12-27T03:01:38+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-27T02:31:21+00:00",
+    "last_usable": "2026-12-27T03:01:38+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-27T02:31:21+00:00",
+    "last_usable": "2026-12-27T03:01:38+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-27T02:31:21+00:00",
+    "last_usable": "2026-12-27T03:01:38+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 62,
-    "last_usable": "2026-12-27T02:31:21+00:00",
+    "last_usable": "2026-12-27T03:01:38+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-27T02:31:21+00:00",
+    "last_usable": "2026-12-27T03:01:38+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-27T02:31:21+00:00",
+    "last_usable": "2026-12-27T03:01:38+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-27T02:31:21+00:00",
+    "last_usable": "2026-12-27T03:01:38+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-27T02:31:21+00:00",
+    "last_usable": "2026-12-27T03:01:38+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 277,
-    "last_usable": "2026-12-27T02:31:21+00:00",
+    "last_usable": "2026-12-27T03:01:38+00:00",
     "outcome": "complete"
    }
   },

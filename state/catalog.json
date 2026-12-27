@@ -19306,7 +19306,7 @@
     "hackathon",
     "team 1–4"
    ],
-   "reg_deadline": "2026-12-27T09:01:00+05:30",
+   "reg_deadline": "2026-12-27T08:34:00+05:30",
    "rounds": "Competition Structure Round 01 – Idea Submission Participants must submit a project proposal explaining their innovative idea. Required submissions: Project title Problem statement Proposed solution Key features Technology stack Innovation and uniqueness Expected impact Project presentation (PPT/PDF) No working prototype is required for Round 1. Round 02 – Prototype & Final Demonstration Shortlisted participants must develop their proposed ideas into working prototypes. Evaluation Criteria Round",
    "score": 10.0,
    "sold_out": false,
@@ -19748,7 +19748,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (5 spots left)"
+    "filling fast (3 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -26871,6 +26871,54 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-01-25T00:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-24",
+   "food_drink": "",
+   "host": "MatruCare AI",
+   "id": "unstop:1886805",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "MatruCare AI",
+   "perks": "Paid Internship / Goodies and Swags",
+   "ppi": false,
+   "prize_inr": 5000,
+   "reasons": [
+    "internship/PPO offer",
+    "team 1–4",
+    "swag"
+   ],
+   "reg_deadline": "2027-01-25T00:00:00+05:30",
+   "rounds": "Competition Structure – 3 Rounds Round 1: Idea & PPT Submission Participants must register for the hackathon and submit a PPT describing their proposed project idea, problem statement, proposed solution, technology stack, and implementation approach. Round 2: Evaluation & Shortlisting All submitted PPTs will be evaluated by the organising team based on innovation, feasibility, problem-solving approach, technical implementation, and potential impact. Shortlisted teams will qualify for the final h",
+   "score": 115.2,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "MatruCare AI invites developers, innovators, programmers, and technology enthusiasts to participate in an exciting 36-Hour National-Level Online Hackathon 2027. This hackathon aims to bring together creative minds to transform innovative ideas into practical, technology-driven…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "CUREX 2k27: 36-Hour National-Level Online Hackathon 2027",
+   "topics": [
+    "AI & Agents",
+    "Robotics & IoT",
+    "Web & Mobile",
+    "Open Source"
+   ],
+   "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-01-27T02:00:00+05:30",
    "fee": "",
    "filling": false,
@@ -27305,54 +27353,6 @@
     "Web & Mobile"
    ],
    "url": "https://unstop.com/hackathons/nullorigin-beyond-the-earth-ctf-cyberhx-international-space-cybersecurity-challenge-2027-cyber-hx-1832268",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2027-01-31T00:00:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-24",
-   "food_drink": "",
-   "host": "MatruCare AI",
-   "id": "unstop:1886805",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "MatruCare AI",
-   "perks": "Paid Internship / Goodies and Swags",
-   "ppi": false,
-   "prize_inr": 5000,
-   "reasons": [
-    "internship/PPO offer",
-    "team 1–4",
-    "swag"
-   ],
-   "reg_deadline": "2027-01-31T00:00:00+05:30",
-   "rounds": "Competition Structure – 3 Rounds Round 1: Idea & PPT Submission Participants must register for the hackathon and submit a PPT describing their proposed project idea, problem statement, proposed solution, technology stack, and implementation approach. Round 2: Evaluation & Shortlisting All submitted PPTs will be evaluated by the organising team based on innovation, feasibility, problem-solving approach, technical implementation, and potential impact. Shortlisted teams will qualify for the final h",
-   "score": 115.2,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "MatruCare AI invites developers, innovators, programmers, and technology enthusiasts to participate in an exciting 36-Hour National-Level Online Hackathon 2027. This hackathon aims to bring together creative minds to transform innovative ideas into practical, technology-driven…",
-   "team_max": 4,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "CUREX 2k27: 36-Hour National-Level Online Hackathon 2027",
-   "topics": [
-    "AI & Agents",
-    "Robotics & IoT",
-    "Web & Mobile",
-    "Open Source"
-   ],
-   "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805",
    "venue": "",
    "where": "Online"
   },
@@ -28351,7 +28351,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-27T02:31:21+00:00",
+ "last_usable": "2026-12-27T03:01:38+00:00",
  "stats": {
   "active_events": 276,
   "avg_prize_inr": 318553,
