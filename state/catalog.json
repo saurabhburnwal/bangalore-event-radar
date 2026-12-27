@@ -15894,50 +15894,6 @@
   {
    "archived": false,
    "area": "",
-   "category": "Online events",
-   "city": "",
-   "end": "2026-12-20T11:30:00+00:00",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-09",
-   "food_drink": "",
-   "host": "HackBriven",
-   "id": "hackbriven:cyber-security-workshop7c7cf445",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "HackBriven",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "reasons": [
-    "hackathon",
-    "solo only"
-   ],
-   "reg_deadline": "2026-12-19T18:29:00+00:00",
-   "rounds": "",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "hackbriven",
-   "sources": [
-    "hackbriven"
-   ],
-   "start": "2026-12-20T10:30:00+00:00",
-   "summary": "Join HackBriven x CertifyX for a Cyber Security Workshop on 20 December 2026. Explore cybersecurity fundamentals, ethical hacking, threat analysis, network security, and digital forensics through expert-led sessions, real-world case studies, and practical learning. Join Group…",
-   "team_max": 1,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "Cyber Security Workshop",
-   "topics": [
-    "Cybersecurity"
-   ],
-   "url": "https://hackbriven.com/events/cyber-security-workshop7c7cf445",
-   "venue": "Online",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
    "category": "Big-tech & networking",
    "city": "Bengaluru",
    "end": "2026-12-20T12:30:00+00:00",
@@ -15978,6 +15934,50 @@
    "url": "https://luma.com/uwszaqi8",
    "venue": "HAL 2nd Stage",
    "where": "HAL 2nd Stage, Bengaluru"
+  },
+  {
+   "archived": true,
+   "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2026-12-20T11:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-09",
+   "food_drink": "",
+   "host": "HackBriven",
+   "id": "hackbriven:cyber-security-workshop7c7cf445",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "HackBriven",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-19T18:29:00+00:00",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "hackbriven",
+   "sources": [
+    "hackbriven"
+   ],
+   "start": "2026-12-20T10:30:00+00:00",
+   "summary": "Join HackBriven x CertifyX for a Cyber Security Workshop on 20 December 2026. Explore cybersecurity fundamentals, ethical hacking, threat analysis, network security, and digital forensics through expert-led sessions, real-world case studies, and practical learning. Join Group…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Cyber Security Workshop",
+   "topics": [
+    "Cybersecurity"
+   ],
+   "url": "https://hackbriven.com/events/cyber-security-workshop7c7cf445",
+   "venue": "Online",
+   "where": "Online"
   },
   {
    "archived": true,
@@ -19830,7 +19830,7 @@
    "kind": "event",
    "mode": "offline",
    "office": false,
-   "org": "Subham Surana, DEVs Dungeon, QUAD AI",
+   "org": "Subham Surana, DEVs Dungeon, QUAD AI, Rohit Kumar Bhagat",
    "perks": "",
    "ppi": false,
    "prize_inr": 0,
@@ -28443,6 +28443,52 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-03-27T15:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-27",
+   "food_drink": "",
+   "host": "",
+   "id": "devfolio:curex-2k27",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 3000,
+   "reasons": [
+    "internship/PPO offer",
+    "team 2–3",
+    "swag"
+   ],
+   "reg_deadline": "2027-01-25T04:30:00+00:00",
+   "rounds": "",
+   "score": 115.2,
+   "sold_out": false,
+   "source": "devfolio",
+   "sources": [
+    "devfolio"
+   ],
+   "start": "2027-03-25T04:30:00+00:00",
+   "summary": "**CUREX 2K27 – Innovate Today. Cure Tomorrow.** CUREX 2K27 is a national-level online hackathon organized by MatruCare AI, **in collaboration with Hi-Tech Institute of Engineering and Technology (HIET), Ghaziabad**, bringing together innovative minds, passionate developers…",
+   "team_max": 3,
+   "team_min": 2,
+   "tier": "HIGH",
+   "title": "CUREX 2K27 National-Level Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Climate & Health"
+   ],
+   "url": "https://curex-2k27.devfolio.co/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-05-14T18:29:00+00:00",
    "fee": "",
    "filling": false,
@@ -28576,15 +28622,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-27T11:01:43+00:00",
+ "last_usable": "2026-12-27T11:31:29+00:00",
  "stats": {
   "active_events": 275,
-  "avg_prize_inr": 318553,
-  "hackathons": 204,
+  "avg_prize_inr": 315684,
+  "hackathons": 205,
   "office_visits": 3,
-  "organizers": 196,
-  "total_events": 651,
-  "total_prize_inr": 34722324
+  "organizers": 195,
+  "total_events": 652,
+  "total_prize_inr": 34725324
  },
  "usd_inr": 88,
  "version": 1
