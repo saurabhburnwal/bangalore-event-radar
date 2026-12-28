@@ -16375,7 +16375,7 @@
    "where": "Online"
   },
   {
-   "archived": false,
+   "archived": true,
    "area": "",
    "category": "Online events",
    "city": "",
@@ -23050,7 +23050,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (11 spots left)"
+    "filling fast (9 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -28755,7 +28755,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-28T03:01:40+00:00",
+ "last_usable": "2026-12-28T03:31:23+00:00",
  "stats": {
   "active_events": 256,
   "avg_prize_inr": 283428,
