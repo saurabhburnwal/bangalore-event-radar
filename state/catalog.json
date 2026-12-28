@@ -19332,6 +19332,50 @@
   {
    "archived": false,
    "area": "",
+   "category": "Online events",
+   "city": "",
+   "end": "2027-01-03T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-28",
+   "food_drink": "",
+   "host": "GlobalInnovationLeague",
+   "id": "devpost:32470",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "GlobalInnovationLeague",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "team size not listed"
+   ],
+   "reg_deadline": "2027-01-03T23:59:00+05:30",
+   "rounds": "",
+   "score": 10.0,
+   "sold_out": false,
+   "source": "devpost",
+   "sources": [
+    "devpost"
+   ],
+   "start": "2026-12-27T00:00:00+05:30",
+   "summary": "Themes: Beginner Friendly, Low/No Code, Social Good",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "VentureForge: Winter Break Startup Challenge",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://ventureforge.devpost.com/",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
    "category": "Other events",
    "city": "Bangalore",
    "end": null,
@@ -28710,14 +28754,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-28T00:31:23+00:00",
+ "last_usable": "2026-12-28T01:01:38+00:00",
  "stats": {
-  "active_events": 255,
+  "active_events": 256,
   "avg_prize_inr": 283428,
-  "hackathons": 191,
+  "hackathons": 192,
   "office_visits": 3,
   "organizers": 182,
-  "total_events": 654,
+  "total_events": 655,
   "total_prize_inr": 28342836
  },
  "usd_inr": 88,
