@@ -24571,7 +24571,7 @@
    "city": "Bengaluru",
    "end": "2027-01-09T14:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-25",
    "food_drink": "",
    "host": "Vaibhav Maheshwari",
@@ -24585,13 +24585,13 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
-    "filling fast (2 spots left)",
-    "team size not listed"
+    "team size not listed",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 115.0,
-   "sold_out": false,
+   "score": 15.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -24600,7 +24600,7 @@
    "summary": "Some of the biggest youtube channels on the internet have never shown you a face. You don’t know who runs them. You watched anyway. ex. Bright Side (44.5M subscribers), Lofi Girl (15.8M), Mr. Nightmare (7.2M), Casually Explained (4.2M), Escaping Ordinary (1.8M subscribers from…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Face Off Automation: Create Youtube Channel Hackathon",
    "topics": [
     "AI & Agents"
@@ -29158,13 +29158,13 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-28T12:01:48+00:00",
+ "last_usable": "2026-12-28T12:31:31+00:00",
  "stats": {
-  "active_events": 264,
+  "active_events": 263,
   "avg_prize_inr": 290993,
   "hackathons": 198,
   "office_visits": 3,
-  "organizers": 185,
+  "organizers": 184,
   "total_events": 664,
   "total_prize_inr": 30845336
  },

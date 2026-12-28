@@ -583,7 +583,7 @@
     "v": 1
    },
    "evt-mPyqnCI2217ETqu": {
-    "expires": 1798459898,
+    "expires": 1798557105,
     "ppi": false,
     "prize_inr": 0,
     "text": "2026 made it easier than ever to spin up an app with AI.\nGoing into 2027, the real shift isn't just about generating code anymore.\nIt's about how we customize software for ourselves, maintain it, share it, and rethink the interfaces we use every day.\nJoin us at Tapas Reading Cafe on Sunday, Jan 3 (12:30PM to 3:30 PM) for our Software Curator session.\nWe'll talk through where personal and malleable software is heading in 2027, and walk you through how we're building toward that inside our own tools.\nWhat we'll cover:\nBeyond Vibecoding: Why the focus is moving toward customization, distribution, and keeping your data yours\nSince we're hanging out at the cafe over lunch for about 3 hours, we just kindly ask that you order whatever food or coffee you like from the menu.",
@@ -7958,7 +7958,7 @@
    },
    "end": "2027-01-09T14:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "filling_alerted": true,
    "first_seen": "2026-12-25",
    "food_drink": "",
@@ -7980,19 +7980,19 @@
    "queued": true,
    "reasons": [
     "hackathon",
-    "filling fast (2 spots left)",
-    "team size not listed"
+    "team size not listed",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 115.0,
-   "sold_out": false,
+   "score": 15.0,
+   "sold_out": true,
    "source": "luma",
    "start": "2027-01-09T05:30:00+00:00",
    "summary": "Some of the biggest youtube channels on the internet have never shown you a face. You don’t know who runs them. You watched anyway. ex. Bright Side (44.5M subscribers), Lofi Girl (15.8M), Mr. Nightmare (7.2M), Casually Explained (4.2M), Escaping Ordinary (1.8M subscribers from…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Face Off Automation: Create Youtube Channel Hackathon",
    "topics": [],
    "url": "https://luma.com/my1u7via"
@@ -20120,10 +20120,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-28T12:01:48+00:00",
-  "last_usable": "2026-12-28T12:01:48+00:00",
+  "last_attempt": "2026-12-28T12:31:31+00:00",
+  "last_usable": "2026-12-28T12:31:31+00:00",
   "polls": [
-   "2026-12-20T12:09:51+00:00",
    "2026-12-20T12:31:37+00:00",
    "2026-12-20T13:01:43+00:00",
    "2026-12-20T13:31:48+00:00",
@@ -20533,87 +20532,88 @@
    "2026-12-28T11:01:52+00:00",
    "2026-12-28T11:24:17+00:00",
    "2026-12-28T11:31:30+00:00",
-   "2026-12-28T12:01:48+00:00"
+   "2026-12-28T12:01:48+00:00",
+   "2026-12-28T12:31:31+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-28T12:01:48+00:00",
+    "last_usable": "2026-12-28T12:31:31+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-28T12:01:48+00:00",
+    "last_usable": "2026-12-28T12:31:31+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-28T12:01:48+00:00",
+    "last_usable": "2026-12-28T12:31:31+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 4,
-    "last_usable": "2026-12-28T12:01:48+00:00",
+    "last_usable": "2026-12-28T12:31:31+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-28T12:01:48+00:00",
+    "last_usable": "2026-12-28T12:31:31+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-28T12:01:48+00:00",
+    "last_usable": "2026-12-28T12:31:31+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-28T12:01:48+00:00",
+    "last_usable": "2026-12-28T12:31:31+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-28T12:01:48+00:00",
+    "last_usable": "2026-12-28T12:31:31+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-28T12:01:48+00:00",
+    "last_usable": "2026-12-28T12:31:31+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-28T12:01:48+00:00",
+    "last_usable": "2026-12-28T12:31:31+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 60,
-    "last_usable": "2026-12-28T12:01:48+00:00",
+    "last_usable": "2026-12-28T12:31:31+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 18,
-    "last_usable": "2026-12-28T12:01:48+00:00",
+    "events": 17,
+    "last_usable": "2026-12-28T12:31:31+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-28T12:01:48+00:00",
+    "last_usable": "2026-12-28T12:31:31+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-28T12:01:48+00:00",
+    "last_usable": "2026-12-28T12:31:31+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-28T12:01:48+00:00",
+    "last_usable": "2026-12-28T12:31:31+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 288,
-    "last_usable": "2026-12-28T12:01:48+00:00",
+    "events": 287,
+    "last_usable": "2026-12-28T12:31:31+00:00",
     "outcome": "complete"
    }
   },
