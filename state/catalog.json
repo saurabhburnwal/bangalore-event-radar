@@ -23050,7 +23050,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (8 spots left)"
+    "filling fast (5 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -25675,6 +25675,53 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-02-17T23:59:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-24",
+   "food_drink": "",
+   "host": "Zetheta Algorithms Pvt. Ltd",
+   "id": "unstop:1877958",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Zetheta Algorithms Pvt. Ltd",
+   "perks": "",
+   "ppi": true,
+   "prize_inr": 500000,
+   "reasons": [
+    "internship/PPO offer",
+    "₹5,00,000 prize pool",
+    "team 1–3"
+   ],
+   "reg_deadline": "2027-01-14T00:01:00+05:30",
+   "rounds": "Five exciting competition rounds. Stages and Rounds: Round 1: Common Assessment Games Participants will begin their ZECKATHON journey by playing two common assessment games: Prompt War Game. Round 2: Track Selection & Track-Specific Game Each team will select one of the six competition tracks and complete its corresponding track-specific game: HR-Thon: Zone In Invest-Thon: Two Truths & AI Bank-a-Thon: Spot a Phish HealthTech: Spot the Bug Fin-IdeaThon: Portfolio Tetris Marketing Strategy IdeaTho",
+   "score": 140.0,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Zetheta Algorithms Pvt. Ltd. presents ZECKATHON 2027, a national-level hackathon and ideathon bringing together aspiring developers, innovators, finance enthusiasts, business strategists and creative thinkers. Whether you belong to a technical or non-technical background…",
+   "team_max": 3,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
+   "topics": [
+    "AI & Agents",
+    "Fintech",
+    "Climate & Health"
+   ],
+   "url": "https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-01-15T08:57:00+05:30",
    "fee": "",
    "filling": false,
@@ -28125,53 +28172,6 @@
    "area": "",
    "category": "Online events",
    "city": "",
-   "end": "2027-02-17T23:59:00+05:30",
-   "fee": "",
-   "filling": false,
-   "first_seen": "2026-12-24",
-   "food_drink": "",
-   "host": "Zetheta Algorithms Pvt. Ltd",
-   "id": "unstop:1877958",
-   "kind": "hackathon",
-   "mode": "online",
-   "office": false,
-   "org": "Zetheta Algorithms Pvt. Ltd",
-   "perks": "",
-   "ppi": true,
-   "prize_inr": 500000,
-   "reasons": [
-    "internship/PPO offer",
-    "₹5,00,000 prize pool",
-    "team 1–3"
-   ],
-   "reg_deadline": "2027-02-14T00:01:00+05:30",
-   "rounds": "Five exciting competition rounds. Stages and Rounds: Round 1: Common Assessment Games Participants will begin their ZECKATHON journey by playing two common assessment games: Prompt War Game. Round 2: Track Selection & Track-Specific Game Each team will select one of the six competition tracks and complete its corresponding track-specific game: HR-Thon: Zone In Invest-Thon: Two Truths & AI Bank-a-Thon: Spot a Phish HealthTech: Spot the Bug Fin-IdeaThon: Portfolio Tetris Marketing Strategy IdeaTho",
-   "score": 140.0,
-   "sold_out": false,
-   "source": "unstop",
-   "sources": [
-    "unstop"
-   ],
-   "start": null,
-   "summary": "Zetheta Algorithms Pvt. Ltd. presents ZECKATHON 2027, a national-level hackathon and ideathon bringing together aspiring developers, innovators, finance enthusiasts, business strategists and creative thinkers. Whether you belong to a technical or non-technical background…",
-   "team_max": 3,
-   "team_min": 1,
-   "tier": "HIGH",
-   "title": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
-   "topics": [
-    "AI & Agents",
-    "Fintech",
-    "Climate & Health"
-   ],
-   "url": "https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958",
-   "venue": "",
-   "where": "Online"
-  },
-  {
-   "archived": false,
-   "area": "",
-   "category": "Online events",
-   "city": "",
    "end": "2027-03-24T21:00:00+05:30",
    "fee": "",
    "filling": false,
@@ -28755,7 +28755,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-28T05:01:51+00:00",
+ "last_usable": "2026-12-28T05:31:29+00:00",
  "stats": {
   "active_events": 256,
   "avg_prize_inr": 283428,
