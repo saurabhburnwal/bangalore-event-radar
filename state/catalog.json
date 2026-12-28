@@ -23050,7 +23050,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (5 spots left)"
+    "filling fast (4 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -23072,6 +23072,49 @@
    "url": "https://luma.com/bhive-lrft",
    "venue": "BHIVE Platinum Concorde Whitefield Campus",
    "where": "BHIVE Platinum Concorde Whitefield Campus, Bengaluru"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Other events",
+   "city": "Bengaluru",
+   "end": "2027-01-05T14:30:00+00:00",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-28",
+   "food_drink": "",
+   "host": "Startup Pitches - Bengaluru",
+   "id": "luma:evt-YEGewe6WvHWuFtk",
+   "kind": "event",
+   "mode": "offline",
+   "office": false,
+   "org": "Startup Pitches - Bengaluru, Akash Akku, CEDAT",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "tech event in Bangalore"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "sold_out": false,
+   "source": "luma",
+   "sources": [
+    "luma"
+   ],
+   "start": "2027-01-05T12:30:00+00:00",
+   "summary": "Startup Pitches by CEDAT is where founders come together to pitch their startup, share what they are building and discover new possibilities through meaningful interactions It's not just about pitching a startup. It's about opening up your ideas, asking questions, understanding…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Startup Pitches by CEDAT",
+   "topics": [
+    "Startups & Founders"
+   ],
+   "url": "https://luma.com/6t9mz0gh",
+   "venue": "IKP EDEN",
+   "where": "IKP EDEN, Bengaluru"
   },
   {
    "archived": false,
@@ -28755,14 +28798,14 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-28T05:31:29+00:00",
+ "last_usable": "2026-12-28T06:01:46+00:00",
  "stats": {
-  "active_events": 256,
+  "active_events": 257,
   "avg_prize_inr": 283428,
   "hackathons": 192,
   "office_visits": 3,
-  "organizers": 182,
-  "total_events": 655,
+  "organizers": 183,
+  "total_events": 656,
   "total_prize_inr": 28342836
  },
  "usd_inr": 88,
