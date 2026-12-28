@@ -21317,7 +21317,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (18 spots left)"
+    "filling fast (17 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -25727,7 +25727,7 @@
    "first_seen": "2026-12-28",
    "food_drink": "",
    "host": "Zetheta Algorithms Pvt. Ltd",
-   "id": "unstop:1897033",
+   "id": "unstop:1897001",
    "kind": "hackathon",
    "mode": "online",
    "office": false,
@@ -25741,7 +25741,7 @@
     "team 1–3"
    ],
    "reg_deadline": "2027-01-14T00:00:00+05:30",
-   "rounds": "No coding requirement for solution submission. Competition Format Round 1 – Common Assessment Games: Play Prompt War Game and Virtual Risk Analyser. Round 2 – Track Selection & Track Game: Select Fin-IdeaThon and complete Portfolio Tetris. Round 3 – Problem Statement & Solution Submission: Select a finance-related problem statement, conduct relevant research and develop an innovative, financially viable solution. Round 4 – AI-Powered Interview: Participate in an AI-assessed interview covering yo",
+   "rounds": "Competition Format Round 1 – Common Assessment Games: Play Prompt War Game and Virtual Risk Analyser. Round 2 – Track Selection & Track Game: Select Bank-a-Thon and complete Spot a Phish. Round 3 – Problem Statement & Solution Submission: Select a banking technology problem statement and develop an innovative solution. Round 4 – AI-Powered Interview: Participate in an AI-assessed interview based on your submitted solution. Round 5 – Grand Finale: The top six teams will present their solutions li",
    "score": 140.0,
    "sold_out": false,
    "source": "unstop",
@@ -25749,15 +25749,18 @@
     "unstop"
    ],
    "start": null,
-   "summary": "FIN-IDEATHON 2027 | ZECKATHON – WIN TO GET HIRED Think Beyond Numbers. Transform Ideas Into Financial Innovation. Zetheta Algorithms Pvt. Ltd. presents Fin-IdeaThon, a finance-focused ideathon under ZECKATHON 2027, designed for aspiring financial professionals, entrepreneurs…",
+   "summary": "BANK-A-THON 2027 | ZECKATHON – WIN TO GET HIRED Innovate. Secure. Transform the Future of Banking. Zetheta Algorithms Pvt. Ltd. presents Bank-a-Thon, a technical hackathon under ZECKATHON 2027, designed to challenge aspiring innovators to develop intelligent, secure and…",
    "team_max": 3,
    "team_min": 1,
    "tier": "HIGH",
-   "title": "Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+   "title": "Bank-a-Thon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
    "topics": [
-    "AI & Agents"
+    "AI & Agents",
+    "Cybersecurity",
+    "Fintech",
+    "Data & Analytics"
    ],
-   "url": "https://unstop.com/hackathons/fin-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897033",
+   "url": "https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001",
    "venue": "",
    "where": "Online"
   },
@@ -25820,7 +25823,7 @@
    "first_seen": "2026-12-28",
    "food_drink": "",
    "host": "Zetheta Algorithms Pvt. Ltd",
-   "id": "unstop:1897001",
+   "id": "unstop:1897033",
    "kind": "hackathon",
    "mode": "online",
    "office": false,
@@ -25834,7 +25837,7 @@
     "team 1–3"
    ],
    "reg_deadline": "2027-01-14T00:00:00+05:30",
-   "rounds": "Competition Format Round 1 – Common Assessment Games: Play Prompt War Game and Virtual Risk Analyser. Round 2 – Track Selection & Track Game: Select Bank-a-Thon and complete Spot a Phish. Round 3 – Problem Statement & Solution Submission: Select a banking technology problem statement and develop an innovative solution. Round 4 – AI-Powered Interview: Participate in an AI-assessed interview based on your submitted solution. Round 5 – Grand Finale: The top six teams will present their solutions li",
+   "rounds": "No coding requirement for solution submission. Competition Format Round 1 – Common Assessment Games: Play Prompt War Game and Virtual Risk Analyser. Round 2 – Track Selection & Track Game: Select Fin-IdeaThon and complete Portfolio Tetris. Round 3 – Problem Statement & Solution Submission: Select a finance-related problem statement, conduct relevant research and develop an innovative, financially viable solution. Round 4 – AI-Powered Interview: Participate in an AI-assessed interview covering yo",
    "score": 140.0,
    "sold_out": false,
    "source": "unstop",
@@ -25842,18 +25845,15 @@
     "unstop"
    ],
    "start": null,
-   "summary": "BANK-A-THON 2027 | ZECKATHON – WIN TO GET HIRED Innovate. Secure. Transform the Future of Banking. Zetheta Algorithms Pvt. Ltd. presents Bank-a-Thon, a technical hackathon under ZECKATHON 2027, designed to challenge aspiring innovators to develop intelligent, secure and…",
+   "summary": "FIN-IDEATHON 2027 | ZECKATHON – WIN TO GET HIRED Think Beyond Numbers. Transform Ideas Into Financial Innovation. Zetheta Algorithms Pvt. Ltd. presents Fin-IdeaThon, a finance-focused ideathon under ZECKATHON 2027, designed for aspiring financial professionals, entrepreneurs…",
    "team_max": 3,
    "team_min": 1,
    "tier": "HIGH",
-   "title": "Bank-a-Thon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+   "title": "Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
    "topics": [
-    "AI & Agents",
-    "Cybersecurity",
-    "Fintech",
-    "Data & Analytics"
+    "AI & Agents"
    ],
-   "url": "https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001",
+   "url": "https://unstop.com/hackathons/fin-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897033",
    "venue": "",
    "where": "Online"
   },
@@ -28986,7 +28986,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-28T07:31:31+00:00",
+ "last_usable": "2026-12-28T08:01:44+00:00",
  "stats": {
   "active_events": 261,
   "avg_prize_inr": 291758,
