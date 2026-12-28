@@ -681,7 +681,7 @@
     "v": 1
    },
    "evt-wJPTZ2GOkqb1eez": {
-    "expires": 1798454325,
+    "expires": 1798553346,
     "ppi": false,
     "prize_inr": 0,
     "text": "Bruno Product Hackathon 2027\nThink.\nBuild.\nInnovate.\nJoin us for a one-day hackathon at Bruno's Bengaluru office, where builders come together to solve product challenges around Bruno and build working prototypes using AI.\nWhat's in it for you?\n🏆 ₹1,35,000 total prize pool\nAccess to AI-powered development tools\nShowcase your solution to a panel of judges\nNetwork with the Bruno team and fellow developers\nParticipation certificates, lunch and refreshments\nHow does it work?\nRound 1: Solve the given problem statement, build a prototype, and submit a demo video.\nRound 2: The top 10 finalists present their solutions, and three winners are selected.\n📍 Bruno Office, Bengaluru",
@@ -1215,7 +1215,7 @@
    "1852523": {
     "rounds": "Online Project Submission (online) → Offline Round (in person)",
     "screen": true,
-    "u": "2026-12-24T18:53:17+05:30",
+    "u": "2026-12-28T16:15:59+05:30",
     "version": 1
    },
    "1853844": {
@@ -1611,7 +1611,7 @@
    "1887398": {
     "rounds": "Idea Submission – PPT Round (online) → PPT Evaluation & Shortlisting Round (in person) → Project Development – Building Phase (in person) → Offline Final Demo & Judging (in person)",
     "screen": true,
-    "u": "2026-12-25T00:22:18+05:30",
+    "u": "2026-12-28T16:14:16+05:30",
     "version": 1
    },
    "1888478": {
@@ -7979,7 +7979,7 @@
    "queued": true,
    "reasons": [
     "hackathon",
-    "filling fast (4 spots left)",
+    "filling fast (3 spots left)",
     "team size not listed"
    ],
    "reg_deadline": null,
@@ -20123,10 +20123,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-28T10:31:35+00:00",
-  "last_usable": "2026-12-28T10:31:35+00:00",
+  "last_attempt": "2026-12-28T11:01:52+00:00",
+  "last_usable": "2026-12-28T11:01:52+00:00",
   "polls": [
-   "2026-12-20T11:01:42+00:00",
    "2026-12-20T11:31:30+00:00",
    "2026-12-20T12:01:42+00:00",
    "2026-12-20T12:09:51+00:00",
@@ -20535,87 +20534,88 @@
    "2026-12-28T09:01:59+00:00",
    "2026-12-28T09:31:33+00:00",
    "2026-12-28T10:01:47+00:00",
-   "2026-12-28T10:31:35+00:00"
+   "2026-12-28T10:31:35+00:00",
+   "2026-12-28T11:01:52+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-28T10:31:35+00:00",
+    "last_usable": "2026-12-28T11:01:52+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-28T10:31:35+00:00",
+    "last_usable": "2026-12-28T11:01:52+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-28T10:31:35+00:00",
+    "last_usable": "2026-12-28T11:01:52+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 4,
-    "last_usable": "2026-12-28T10:31:35+00:00",
+    "last_usable": "2026-12-28T11:01:52+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-28T10:31:35+00:00",
+    "last_usable": "2026-12-28T11:01:52+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-28T10:31:35+00:00",
+    "last_usable": "2026-12-28T11:01:52+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-28T10:31:35+00:00",
+    "last_usable": "2026-12-28T11:01:52+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-28T10:31:35+00:00",
+    "last_usable": "2026-12-28T11:01:52+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-28T10:31:35+00:00",
+    "last_usable": "2026-12-28T11:01:52+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-28T10:31:35+00:00",
+    "last_usable": "2026-12-28T11:01:52+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 60,
-    "last_usable": "2026-12-28T10:31:35+00:00",
+    "last_usable": "2026-12-28T11:01:52+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-28T10:31:35+00:00",
+    "last_usable": "2026-12-28T11:01:52+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-28T10:31:35+00:00",
+    "last_usable": "2026-12-28T11:01:52+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-28T10:31:35+00:00",
+    "last_usable": "2026-12-28T11:01:52+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-28T10:31:35+00:00",
+    "last_usable": "2026-12-28T11:01:52+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 287,
-    "last_usable": "2026-12-28T10:31:35+00:00",
+    "last_usable": "2026-12-28T11:01:52+00:00",
     "outcome": "complete"
    }
   },
