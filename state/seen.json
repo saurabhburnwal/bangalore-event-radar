@@ -1320,6 +1320,18 @@
     "u": "2026-12-24T09:18:42+05:30",
     "version": 3
    },
+   "1850452": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-08T23:49:20+05:30",
+    "version": 3
+   },
+   "1850966": {
+    "rounds": "Round 1 · Submit Your Idea (online) → Round 2 · Build Your Product (online)",
+    "screen": true,
+    "u": "2026-12-18T15:38:10+05:30",
+    "version": 3
+   },
    "1851287": {
     "fee": "₹1,000",
     "rounds": "Submission through Unstop (online) → Evaluation (in person) → Offline Round (in person)",
@@ -1358,6 +1370,12 @@
     "u": "2026-12-28T23:11:23+05:30",
     "version": 3
    },
+   "1853268": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-10T09:43:09+05:30",
+    "version": 3
+   },
    "1853486": {
     "rounds": "Idea Submission (online) → Hackathon Day (in person)",
     "screen": true,
@@ -1368,6 +1386,18 @@
     "rounds": "Offline Round (in person)",
     "screen": false,
     "u": "2026-12-14T12:46:34+05:30",
+    "version": 3
+   },
+   "1853976": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-13T17:06:10+05:30",
+    "version": 3
+   },
+   "1854313": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-27T20:13:55+05:30",
     "version": 3
    },
    "1854332": {
@@ -2584,8 +2614,8 @@
   "devfolio:innerve-11": {
    "alerted": false,
    "end": "2027-01-30T04:30:00+00:00",
-   "entrants": 2674,
-   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
+   "entrants": 2675,
+   "entrants_at": "2026-12-28T22:31:35.411117+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -2864,8 +2894,8 @@
     "listing": "devpost:31571"
    },
    "end": "2027-01-12T23:59:00+05:30",
-   "entrants": 6638,
-   "entrants_at": "2026-12-28T22:25:12.511734+00:00",
+   "entrants": 6639,
+   "entrants_at": "2026-12-28T22:31:35.411117+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3566,8 +3596,8 @@
     "listing": "devpost:32197"
    },
    "end": "2027-03-11T23:59:00+05:30",
-   "entrants": 2956,
-   "entrants_at": "2026-12-28T22:25:12.511734+00:00",
+   "entrants": 2957,
+   "entrants_at": "2026-12-28T22:31:35.411117+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3661,8 +3691,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2026-12-29T23:59:00+05:30",
-   "entrants": 1000,
-   "entrants_at": "2026-12-28T22:25:12.511734+00:00",
+   "entrants": 1001,
+   "entrants_at": "2026-12-28T22:31:35.411117+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -12749,8 +12779,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-03-31T23:59:00+05:30",
-   "entrants": 7747,
-   "entrants_at": "2026-12-28T22:25:12.511734+00:00",
+   "entrants": 7748,
+   "entrants_at": "2026-12-28T22:31:35.411117+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -16628,8 +16658,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-02-28T11:00:00+05:30",
-   "entrants": 232,
-   "entrants_at": "2026-12-28T18:32:01.074484+00:00",
+   "entrants": 233,
+   "entrants_at": "2026-12-28T22:31:35.411117+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20496,8 +20526,8 @@
     "listing": "unstop:1891199"
    },
    "end": "2027-02-28T23:59:00+05:30",
-   "entrants": 257,
-   "entrants_at": "2026-12-28T22:02:03.915722+00:00",
+   "entrants": 258,
+   "entrants_at": "2026-12-28T22:31:35.411117+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21684,10 +21714,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-28T22:25:12+00:00",
-  "last_usable": "2026-12-28T22:25:12+00:00",
+  "last_attempt": "2026-12-28T22:31:35+00:00",
+  "last_usable": "2026-12-28T22:31:35+00:00",
   "polls": [
-   "2026-12-20T22:31:26+00:00",
    "2026-12-20T22:37:40+00:00",
    "2026-12-20T23:01:42+00:00",
    "2026-12-20T23:31:28+00:00",
@@ -22096,87 +22125,88 @@
    "2026-12-28T21:01:48+00:00",
    "2026-12-28T21:31:45+00:00",
    "2026-12-28T22:02:03+00:00",
-   "2026-12-28T22:25:12+00:00"
+   "2026-12-28T22:25:12+00:00",
+   "2026-12-28T22:31:35+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-28T22:25:12+00:00",
+    "last_usable": "2026-12-28T22:31:35+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-28T22:25:12+00:00",
+    "last_usable": "2026-12-28T22:31:35+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-28T22:25:12+00:00",
+    "last_usable": "2026-12-28T22:31:35+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 4,
-    "last_usable": "2026-12-28T22:25:12+00:00",
+    "last_usable": "2026-12-28T22:31:35+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-28T22:25:12+00:00",
+    "last_usable": "2026-12-28T22:31:35+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-28T22:25:12+00:00",
+    "last_usable": "2026-12-28T22:31:35+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-28T22:25:12+00:00",
+    "last_usable": "2026-12-28T22:31:35+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 5,
-    "last_usable": "2026-12-28T22:25:12+00:00",
+    "last_usable": "2026-12-28T22:31:35+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-28T22:25:12+00:00",
+    "last_usable": "2026-12-28T22:31:35+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-28T22:25:12+00:00",
+    "last_usable": "2026-12-28T22:31:35+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 60,
-    "last_usable": "2026-12-28T22:25:12+00:00",
+    "last_usable": "2026-12-28T22:31:35+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-28T22:25:12+00:00",
+    "last_usable": "2026-12-28T22:31:35+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-28T22:25:12+00:00",
+    "last_usable": "2026-12-28T22:31:35+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-28T22:25:12+00:00",
+    "last_usable": "2026-12-28T22:31:35+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-28T22:25:12+00:00",
+    "last_usable": "2026-12-28T22:31:35+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 282,
-    "last_usable": "2026-12-28T22:25:12+00:00",
+    "last_usable": "2026-12-28T22:31:35+00:00",
     "outcome": "complete"
    }
   },
