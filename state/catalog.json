@@ -20450,7 +20450,7 @@
    "city": "Bengaluru",
    "end": "2026-12-28T15:30:00+00:00",
    "fee": "from ₹799",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-26",
    "food_drink": "both",
    "host": "BLRxZo",
@@ -20463,12 +20463,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (1 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -20477,7 +20478,7 @@
    "summary": "One room. One night you'll talk about for a while. This isn't a networking event. There are no panels. No pitch decks. No name tags. This is a Zo House Founders Dinner. If you've been to one, you already know. If you haven't, here's what happens: you walk into a room full of…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Founders Dinner: The Kora Chapter",
    "topics": [
     "Startups & Founders"
@@ -25454,6 +25455,48 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-01-12T00:00:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-28",
+   "food_drink": "",
+   "host": "Skill Learners",
+   "id": "unstop:1896177",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Skill Learners",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 2500,
+   "reasons": [
+    "hackathon, ₹2,500 prizes",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-01-12T00:00:00+05:30",
+   "rounds": "Registration Platform: Unstop Submission Platform: Skill Learners Stages and Timelines Project / Idea Submission Start Date: 15 January 2027, 12:01 AM IST End Date: 20 January 2027, 12:02 AM IST Project / Idea Submission via Skill Learners All participating teams are required to submit their final entries directly through the official Skill Learners portal. Submission Steps Visit the Skill Learners portal and log in using your registered team email ID. Navigate to the respective Hackathon/Ideath",
+   "score": 10.1,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Ideathon brings the energy of a hackathon to an idea-driven challenge. Join Skill Learners for Ideathon, an online hackathon in the form of an online coding challenge. Designed for individual participation, it gives you a chance to take on the challenge independently. Bring…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "Ideathon",
+   "topics": [],
+   "url": "https://unstop.com/hackathons/ideathon-skill-learners-1896177",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": null,
    "fee": "",
    "filling": false,
@@ -29115,15 +29158,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-28T11:31:30+00:00",
+ "last_usable": "2026-12-28T12:01:48+00:00",
  "stats": {
-  "active_events": 263,
-  "avg_prize_inr": 293741,
-  "hackathons": 197,
+  "active_events": 264,
+  "avg_prize_inr": 290993,
+  "hackathons": 198,
   "office_visits": 3,
-  "organizers": 184,
-  "total_events": 663,
-  "total_prize_inr": 30842836
+  "organizers": 185,
+  "total_events": 664,
+  "total_prize_inr": 30845336
  },
  "usd_inr": 88,
  "version": 1
