@@ -49,7 +49,7 @@
    "electrothon-9": {
     "city": "Hamirpur",
     "desc": "Kintsugi of Paragons Beyond the torii gates, the mist lifts over a mountain road lit by lanterns. Somewhere below, a blacksmith's hammer rings out in the dark, and the first sparks of a new Electrothon fly. This is the Kintsugi of Paragons. The ronin are gathering. Coders with nothing but a laptop and a stubborn idea, hardware hackers with soldering irons drawn like katanas, designers who paint in pixels the way old masters painted in ink. Every one of them is walking toward the same gate, and every one will be tested by sleepless nights, broken builds, and bosses that don't go down on the first strike. As spring returns to the hills, the cherry blossoms open and so do the gates of North India's largest hackathon, grander in scale and wilder in spirit than before. Whether you build, break, design, or dream, there is a place for you beneath these petals. Bloom loudly, and leave something behind that others will remember.",
-    "expires": 1798448495,
+    "expires": 1798471882,
     "location": "National Institute of Technology, Hamirpur (NIT - Hamirpur), NIT, Hamirpur, Himachal Pradesh, India",
     "prize_inr": 0,
     "rounds": "",
@@ -137,7 +137,7 @@
    "horizonfest2027": {
     "city": "Biratnagar",
     "desc": "Out of the Box, Beyond Intelligence Horizon Fest 2027 is a two-day hackathon organised at Biratnagar International College on January 1–2, 2027. Bringing together innovative minds, the event challenges participants to develop creative, practical and technology-driven solutions to transportation challenges in Biratnagar, with a mandatory AI integration surprise challenge to test their adaptability, problem-solving and technical skills.",
-    "expires": 1798448492,
+    "expires": 1798471880,
     "location": "Biratnagar International College, Brikuti Marg, Biratnagar, Koshi Province, Nepal",
     "prize_inr": 0,
     "rounds": "",
@@ -214,7 +214,7 @@
    "startup-sengal-2026": {
     "city": "Chennai",
     "desc": "SRM SEAD Ramapuram's biggest hackathon yet **🚀 Calling All Innovators of SRMIST SEAD, Chennai Ramapuram!** *Have an idea? Turn it into reality! Take your first step into the startup ecosystem! 🌟* **Presenting Startup Sengal 2027; A 24-Hour Idea-Level Startup Hackathon!** *Open exclusively to students of SRM IST SEAD (1st to 5th Year), organised by SRM Chennai Ramapuram e-Cell.* *** **Startup Sengal 2027** is a 24-hour design and innovation hackathon organised by SRM Ramapuram e-Cell, exclusively for students of SRM IST SEAD (School of Environment, Architecture and Design), across all five years (1st–5th year). Focused on architecture, spatial design, and creative problem-solving, the hackathon aims to encourage students to explore innovative ideas and transform design concepts into practical, impactful solutions. The event will begin with a bootcamp and workshop, followed by 24 hours of continuous ideation, designing, development, and prototyping. Participants will work in teams of four to develop and present a Proof of Concept (PoC) or Minimum Viable Product (MVP), with guidance and mentorship from industry experts and faculty. **Participation is completely free of charge.** The w",
-    "expires": 1798448494,
+    "expires": 1798471881,
     "location": "SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India",
     "prize_inr": 32500,
     "rounds": "",
@@ -1155,7 +1155,7 @@
    "1845922": {
     "rounds": "Online Round-1 (online) → Grand Finale (in person)",
     "screen": true,
-    "u": "2026-12-28T14:27:15+05:30",
+    "u": "2026-12-28T14:59:04+05:30",
     "version": 1
    },
    "1847292": {
@@ -1642,6 +1642,12 @@
     "rounds": "Round 1 :- Online - Innovation Pitch (online) → Round 2 :- Offline - MVP Pitch (in person) → Round 3 :- Offline - Grand Finale: Prototype Demonstration (in person)",
     "screen": true,
     "u": "2026-12-27T20:38:41+05:30",
+    "version": 1
+   },
+   "1891373": {
+    "rounds": "PPT Submission (Screening Round) (online)",
+    "screen": true,
+    "u": "2026-12-28T14:51:13+05:30",
     "version": 1
    },
    "1892403": {
@@ -19970,10 +19976,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-28T09:01:59+00:00",
-  "last_usable": "2026-12-28T09:01:59+00:00",
+  "last_attempt": "2026-12-28T09:31:33+00:00",
+  "last_usable": "2026-12-28T09:31:33+00:00",
   "polls": [
-   "2026-12-20T09:31:32+00:00",
    "2026-12-20T10:01:43+00:00",
    "2026-12-20T10:31:28+00:00",
    "2026-12-20T11:01:42+00:00",
@@ -20382,87 +20387,88 @@
    "2026-12-28T07:31:31+00:00",
    "2026-12-28T08:01:44+00:00",
    "2026-12-28T08:31:30+00:00",
-   "2026-12-28T09:01:59+00:00"
+   "2026-12-28T09:01:59+00:00",
+   "2026-12-28T09:31:33+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-28T09:01:59+00:00",
+    "last_usable": "2026-12-28T09:31:33+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-28T08:31:30+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-28T09:31:33+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-28T09:01:59+00:00",
+    "last_usable": "2026-12-28T09:31:33+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 4,
-    "last_usable": "2026-12-28T09:01:59+00:00",
+    "last_usable": "2026-12-28T09:31:33+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-28T09:01:59+00:00",
+    "last_usable": "2026-12-28T09:31:33+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-28T09:01:59+00:00",
+    "last_usable": "2026-12-28T09:31:33+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-28T09:01:59+00:00",
+    "last_usable": "2026-12-28T09:31:33+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-28T09:01:59+00:00",
+    "last_usable": "2026-12-28T09:31:33+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-28T09:01:59+00:00",
+    "last_usable": "2026-12-28T09:31:33+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-28T09:01:59+00:00",
+    "last_usable": "2026-12-28T09:31:33+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 60,
-    "last_usable": "2026-12-28T09:01:59+00:00",
+    "last_usable": "2026-12-28T09:31:33+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-28T09:01:59+00:00",
+    "last_usable": "2026-12-28T09:31:33+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-28T09:01:59+00:00",
+    "last_usable": "2026-12-28T09:31:33+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-28T09:01:59+00:00",
+    "last_usable": "2026-12-28T09:31:33+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-28T09:01:59+00:00",
+    "last_usable": "2026-12-28T09:31:33+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 283,
-    "last_usable": "2026-12-28T09:01:59+00:00",
+    "events": 284,
+    "last_usable": "2026-12-28T09:31:33+00:00",
     "outcome": "complete"
    }
   },
@@ -31970,8 +31976,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
