@@ -20419,7 +20419,7 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (6 spots left)"
+    "filling fast (5 spots left)"
    ],
    "reg_deadline": null,
    "rounds": "",
@@ -23037,7 +23037,7 @@
    "city": "Bengaluru",
    "end": "2027-01-05T12:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-24",
    "food_drink": "",
    "host": "BHIVE STARTUP LABS",
@@ -23050,12 +23050,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (1 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -23064,7 +23065,7 @@
    "summary": "The Technology Landscape Roundtable: From the Practitioners and Founders Technology is changing fast. The people building it every day are the ones who see it most clearly. This roundtable brings practitioners and founders together for an honest, grounded conversation about…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "The Technology Landscape Roundtable: From the Practitioners and Founders",
    "topics": [
     "Startups & Founders"
@@ -24543,7 +24544,7 @@
    "prize_inr": 0,
    "reasons": [
     "hackathon",
-    "filling fast (5 spots left)",
+    "filling fast (4 spots left)",
     "team size not listed"
    ],
    "reg_deadline": null,
@@ -28986,7 +28987,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-28T08:31:30+00:00",
+ "last_usable": "2026-12-28T09:01:59+00:00",
  "stats": {
   "active_events": 261,
   "avg_prize_inr": 291758,
