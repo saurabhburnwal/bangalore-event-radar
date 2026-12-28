@@ -28080,6 +28080,51 @@
    "area": "",
    "category": "Online events",
    "city": "",
+   "end": "2027-02-01T20:30:00+05:30",
+   "fee": "",
+   "filling": false,
+   "first_seen": "2026-12-28",
+   "food_drink": "",
+   "host": "Hackathon Raptors",
+   "id": "unstop:1842258",
+   "kind": "hackathon",
+   "mode": "online",
+   "office": false,
+   "org": "Hackathon Raptors",
+   "perks": "Most laps at the chequered flag / Second most laps at the chequered flag / Third most laps at the chequered flag / Shortest time for one full lap / Longest time in P1 during the race / Most places gained in the last 24 hours / Fastest car with all four tracks in the ten underdog languages / Best score on the Ingest track at the flag / Best score on the Index track at the flag / Best score on the J",
+   "ppi": false,
+   "prize_inr": 176000,
+   "reasons": [
+    "₹1,76,000 prize pool",
+    "team 1–4"
+   ],
+   "reg_deadline": "2027-01-30T20:30:00+05:30",
+   "rounds": "Each team links one GitHub repository to speeddemon.dev, and every push is considered a submission. Competition Format Practice and Qualifying: Opening film on 29 January 2027 at 15:00 UTC (8:30 PM IST), followed by 16 hours of practice and qualifying from 16:00 UTC (9:30 PM IST).",
+   "score": 118.8,
+   "sold_out": false,
+   "source": "unstop",
+   "sources": [
+    "unstop"
+   ],
+   "start": null,
+   "summary": "Think. Optimise. Race. How fast can you make a language that was never built for speed? Watch the 60-second film: speeddemon.dev/2027 Speed Demon II is a free online optimisation hackathon organised by Hackathon Raptors, running from 29 January to 1 February 2027 Teams will…",
+   "team_max": 4,
+   "team_min": 1,
+   "tier": "HIGH",
+   "title": "Speed Demon II: Golden Gate Grand Prix",
+   "topics": [
+    "AI & Agents",
+    "Web & Mobile"
+   ],
+   "url": "https://unstop.com/hackathons/speed-demon-ii-golden-gate-grand-prix-hackathon-raptors-1842258",
+   "venue": "",
+   "where": "Online"
+  },
+  {
+   "archived": false,
+   "area": "",
+   "category": "Online events",
+   "city": "",
    "end": "2027-02-27T22:00:00+05:30",
    "fee": "",
    "filling": false,
@@ -29158,15 +29203,15 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-28T12:31:31+00:00",
+ "last_usable": "2026-12-28T13:01:48+00:00",
  "stats": {
-  "active_events": 263,
-  "avg_prize_inr": 290993,
-  "hackathons": 198,
+  "active_events": 264,
+  "avg_prize_inr": 289919,
+  "hackathons": 199,
   "office_visits": 3,
-  "organizers": 184,
-  "total_events": 664,
-  "total_prize_inr": 30845336
+  "organizers": 185,
+  "total_events": 665,
+  "total_prize_inr": 31021336
  },
  "usd_inr": 88,
  "version": 1
