@@ -485,7 +485,7 @@
     "v": 1
    },
    "evt-bhE94LuaYGn3xRJ": {
-    "expires": 1798463636,
+    "expires": 1798571642,
     "ppi": false,
     "prize_inr": 0,
     "text": "Startup Day @ BHIVE: The Founders' Festival 🚀 | National Startup Day 2027\nDate: Saturday, 16 January 2027 · 2 PM – 6:30 PM Location: BHIVE, Bengaluru\nCelebrating the builders.\nBacking the next ones.\nThis National Startup Day, BHIVE is throwing a festival for Bengaluru's startup community: honest conversations with founders and VCs, a hands-on fundraising workshop, rare \"pitch replays\" from founders who've raised, 20+ startup stalls packed with goodies, and plenty of fun along the way.\nOn stage\n🎤 Panel: Building in India in 2027: what founders and VCs really think\n🛠️ Workshop: How to pitch and raise your first round (40 seats, register early)\n🎟️ Startup Passport: collect stamps, win prizes",
@@ -1065,7 +1065,7 @@
    "1832285": {
     "rounds": "Round 1: Quiz Round (online) → Round 2 — Abstract Submission (Via Unstop) (online) → Round 3 : Offline Round (in person)",
     "screen": true,
-    "u": "2026-12-28T13:36:19+05:30",
+    "u": "2026-12-28T18:32:18+05:30",
     "version": 1
    },
    "1833609": {
@@ -1449,7 +1449,7 @@
    "1876816": {
     "rounds": "Round 1: Online Screening (PPT Submission) (online) → 24-Hour Offline Hackathon (in person)",
     "screen": true,
-    "u": "2026-12-22T20:21:01+05:30",
+    "u": "2026-12-28T18:54:21+05:30",
     "version": 1
    },
    "1877443": {
@@ -1635,7 +1635,7 @@
    "1889657": {
     "rounds": "",
     "screen": false,
-    "u": "2026-12-25T19:24:40+05:30",
+    "u": "2026-12-28T18:32:50+05:30",
     "version": 1
    },
    "1890458": {
@@ -1689,7 +1689,7 @@
    "1896163": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-28T12:45:43+05:30",
+    "u": "2026-12-28T18:52:03+05:30",
     "version": 1
    },
    "1897608": {
@@ -5150,7 +5150,7 @@
     "mode": "offline",
     "venue": "Srirampuram"
    },
-   "missing_checked": "2026-12-28T07:01:54.808475+00:00",
+   "missing_checked": "2026-12-28T13:31:37.568321+00:00",
    "org": "Airwallex, Shivam Desai, Rahul Kumar",
    "perks": "",
    "ppi": false,
@@ -6181,7 +6181,7 @@
   "luma:evt-UlYaEI0cuZqZGrA": {
    "alerted": false,
    "category": "Other events",
-   "end": "2027-01-08T12:00:00+00:00",
+   "end": "2027-01-08T15:00:00+00:00",
    "fee": "",
    "filling": false,
    "filling_alerted": false,
@@ -8371,51 +8371,6 @@
     "Startups & Founders"
    ],
    "url": "https://www.meetup.com/unite-build-xplore-u-b-x/events/317352878/"
-  },
-  "meetup:317480843": {
-   "alerted": false,
-   "category": "Online events",
-   "end": null,
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-12-20",
-   "food_drink": "",
-   "host": "AI for Everyone Bengaluru | Beginner to Expert · AumOS",
-   "kind": "",
-   "last_seen": "2026-12-21",
-   "listing_ids": [
-    "meetup:317480843"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "online tech event"
-   ],
-   "reg_deadline": null,
-   "rounds": "",
-   "score": 5.0,
-   "sold_out": false,
-   "source": "meetup",
-   "start": "2026-12-21T19:00:00+05:30",
-   "summary": "A live, interactive AumOS session, open to everyone. Level: engineering / open source & research. **What you will do:** Turn a technical question into a small, attributable and reproducible contribution proposal. **Prerequisites:** Bring a public issue, documentation problem or…",
-   "team_max": null,
-   "team_min": null,
-   "tier": "DIGEST",
-   "title": "Open-source AI contribution clinic: reproduce, review and improve",
-   "topics": [
-    "AI & Agents",
-    "Open Source"
-   ],
-   "url": "https://www.meetup.com/aumos-bengaluru-ai-builders-open-source/events/317480843/"
   },
   "meetup:317524758": {
    "alerted": false,
@@ -11082,7 +11037,7 @@
     "mode": "hybrid",
     "venue": "Indira Gandhi Delhi Technical University for Women"
    },
-   "missing_checked": "2026-12-28T07:01:54.808475+00:00",
+   "missing_checked": "2026-12-28T13:31:37.568321+00:00",
    "org": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
    "perks": "Internship Opportunity + Exclusive Domain Credits + Goodies / Exclusive Domain Credits + Goodies",
    "ppi": false,
@@ -11354,7 +11309,7 @@
     "mode": "hybrid",
     "venue": "Dr. D. Y. Patil Institute of Technology"
    },
-   "missing_checked": "2026-12-28T07:01:54.808475+00:00",
+   "missing_checked": "2026-12-28T13:31:37.568321+00:00",
    "org": "Dr. DY Patil Institute of Technology",
    "perks": "Best overall solution, execution, impact and demo / Second-best overall project / Third-best overall project / AI & Agentic Systems track excellence / Cybersecurity & FinTech track excellence / GovTech track excellence / Smart Cities track excellence / Open Innovation, with extra weight on real, important problems",
    "ppi": false,
@@ -13805,7 +13760,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-28T07:01:54.808475+00:00",
+   "missing_checked": "2026-12-28T13:31:37.568321+00:00",
    "org": "WeCodeCoders",
    "perks": "2000$ Prize Pool | Paid Internship Opportunity | Incubation Opportunity / 2000$ Prize Pool | Paid Internships Opportunity | Incubation Opportunity / 2000$ Prize Pool |Paid Internships Opportunity | Incubation Opportunity / .xyz Domain | Verified Certificate | 700$ credits",
    "ppi": true,
@@ -14233,7 +14188,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-28T07:01:54.808475+00:00",
+   "missing_checked": "2026-12-28T13:31:37.568321+00:00",
    "org": "BuildX",
    "perks": "10,000 Rs Prize Pool | Paid Internship opportunities / 5,000Rs Prize Pool | Paid Internship opportunities / .xyz and .cv domain | Verified Certificate | 700$ credits / 15,000 Rs Prize Pool | Paid Internship opportunities",
    "ppi": true,
@@ -20028,8 +19983,6 @@
   "ofed agent engineering hackathon 2027 data evals optimisation build measure ai agents|2027-01-27": "unstop:1840412",
   "ofed agent engineering hackathon 2027 find real problem build ai agent prove it works|2027-01-27": "unstop:1840412",
   "open agentic web challenge|2026-11-11": "devpost:32026",
-  "open source ai contribution clinic reproduce review improve|2026-12-20": "meetup:317480843",
-  "open source ai contribution clinic reproduce review improve|2026-12-21": "meetup:317480843",
   "open source code camp 2 0 open source coding competition|2027-01-11": "unstop:1860594",
   "open terminal pre hackathon workshop quad ai eleccio|2027-01-16": "luma:evt-aI3qcDFCCxlN4XK",
   "opencode 2026|2026-12-13": "unstop:1811349",
@@ -20180,8 +20133,8 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-28T13:01:48+00:00",
-  "last_usable": "2026-12-28T13:01:48+00:00",
+  "last_attempt": "2026-12-28T13:31:37+00:00",
+  "last_usable": "2026-12-28T13:31:37+00:00",
   "polls": [
    "2026-12-20T13:31:48+00:00",
    "2026-12-20T14:07:46+00:00",
@@ -20592,87 +20545,88 @@
    "2026-12-28T11:31:30+00:00",
    "2026-12-28T12:01:48+00:00",
    "2026-12-28T12:31:31+00:00",
-   "2026-12-28T13:01:48+00:00"
+   "2026-12-28T13:01:48+00:00",
+   "2026-12-28T13:31:37+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-28T13:01:48+00:00",
+    "last_usable": "2026-12-28T13:31:37+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-28T13:01:48+00:00",
+    "last_usable": "2026-12-28T13:31:37+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-28T13:01:48+00:00",
+    "last_usable": "2026-12-28T13:31:37+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 4,
-    "last_usable": "2026-12-28T13:01:48+00:00",
+    "last_usable": "2026-12-28T13:31:37+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-28T13:01:48+00:00",
+    "last_usable": "2026-12-28T13:31:37+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-28T13:01:48+00:00",
+    "last_usable": "2026-12-28T13:31:37+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-28T13:01:48+00:00",
+    "last_usable": "2026-12-28T13:31:37+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-28T13:01:48+00:00",
+    "last_usable": "2026-12-28T13:31:37+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-28T13:01:48+00:00",
+    "last_usable": "2026-12-28T13:31:37+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-28T13:01:48+00:00",
+    "last_usable": "2026-12-28T13:31:37+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 60,
-    "last_usable": "2026-12-28T13:01:48+00:00",
+    "last_usable": "2026-12-28T13:31:37+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 17,
-    "last_usable": "2026-12-28T13:01:48+00:00",
+    "last_usable": "2026-12-28T13:31:37+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-28T13:01:48+00:00",
+    "last_usable": "2026-12-28T13:31:37+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-28T13:01:48+00:00",
+    "last_usable": "2026-12-28T13:31:37+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-28T13:01:48+00:00",
+    "last_usable": "2026-12-28T13:31:37+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 288,
-    "last_usable": "2026-12-28T13:01:48+00:00",
+    "last_usable": "2026-12-28T13:31:37+00:00",
     "outcome": "complete"
    }
   },
@@ -28085,6 +28039,46 @@
     "Cybersecurity"
    ],
    "url": "https://www.meetup.com/aumos-bengaluru-ai-builders-open-source/events/317480824/"
+  },
+  "meetup:317480843": {
+   "category": "Online events",
+   "end": null,
+   "fee": "",
+   "first_seen": "2026-12-20",
+   "food_drink": "",
+   "host": "AI for Everyone Bengaluru | Beginner to Expert · AumOS",
+   "kind": "",
+   "last_seen": "2026-12-21",
+   "listing_ids": [
+    "meetup:317480843"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "online tech event"
+   ],
+   "reg_deadline": null,
+   "rounds": "",
+   "score": 5.0,
+   "source": "meetup",
+   "start": "2026-12-21T19:00:00+05:30",
+   "summary": "A live, interactive AumOS session, open to everyone. Level: engineering / open source & research. **What you will do:** Turn a technical question into a small, attributable and reproducible contribution proposal. **Prerequisites:** Bring a public issue, documentation problem or…",
+   "team_max": null,
+   "team_min": null,
+   "tier": "DIGEST",
+   "title": "Open-source AI contribution clinic: reproduce, review and improve",
+   "topics": [
+    "AI & Agents",
+    "Open Source"
+   ],
+   "url": "https://www.meetup.com/aumos-bengaluru-ai-builders-open-source/events/317480843/"
   },
   "meetup:317510480": {
    "category": "Big-tech & networking",
