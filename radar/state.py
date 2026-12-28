@@ -11,6 +11,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
+from .fees import text_fee
 from .food import food_drink
 from .models import Event
 from .util import IST, to_iso
@@ -23,6 +24,7 @@ def empty() -> dict:
         "version": 1,
         "initialized": False,
         "events": {},     # id -> record
+        "jobs": {},       # listings, refresh progress and absence tracking
         "gigs": {},       # Google Alerts listing hash -> paid gig lead
         "past": {},       # id -> archived record for recently ended events
         "fps": {},        # fingerprint -> id, to spot the same event listed on two sites
@@ -120,9 +122,11 @@ def absorb(primary: Event, dup: Event) -> None:
     """Fill gaps in the event we keep with details only the duplicate listing has."""
     primary.prize_inr = max(primary.prize_inr, dup.prize_inr)
     primary.ppi = primary.ppi or dup.ppi
+    primary.entrants = max(primary.entrants or 0, dup.entrants or 0) or None
+    primary.consider_fee(dup.fee, dup.fee_note)
     if dup.perks and dup.perks not in primary.perks:
         primary.perks = " / ".join(x for x in [primary.perks, dup.perks] if x)
-    for f in ("reg_deadline", "spots_left", "venue", "city", "org", "description", "detail_text", "rounds", "fee"):
+    for f in ("reg_deadline", "spots_left", "venue", "city", "org", "description", "detail_text", "rounds"):
         if not getattr(primary, f) and getattr(dup, f):
             setattr(primary, f, getattr(dup, f))
     if primary.team_min is None and dup.team_min is not None:
@@ -144,14 +148,21 @@ def _clip_summary(text: str, limit: int = 280) -> str:
     return clean[:limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:-–") + "…"
 
 
-def new_record(ev: Event, today: str, verdict=None) -> dict:
+def new_record(ev: Event, today: str, verdict=None, *, seen_at: datetime | None = None) -> dict:
     rec = {"first_seen": today, "alerted": False, "filling_alerted": False, "queued": False}
-    refresh(rec, ev, today, verdict)
+    refresh(rec, ev, today, verdict, seen_at=seen_at)
     return rec
 
 
-def refresh(rec: dict, ev: Event, today: str, verdict=None) -> None:
+def refresh(rec: dict, ev: Event, today: str, verdict=None, *, seen_at: datetime | None = None) -> None:
+    note = ev.fee_note
+    if ev.fee and not note:
+        amount, evidence = text_fee(ev.description, ev.detail_text, ev.rounds, ev.perks)
+        if amount == ev.fee:
+            note = evidence
     rec["listing_ids"] = sorted({*rec.get("listing_ids", []), ev.id, *ev.extra.get("listing_ids", [])})
+    if rec.get("entrants") != ev.entrants or not rec.get("entrants_at"):
+        rec["entrants_at"] = to_iso(seen_at)
     rec.update({
         "title": ev.title,
         "url": ev.url,
@@ -167,6 +178,8 @@ def refresh(rec: dict, ev: Event, today: str, verdict=None) -> None:
         "ppi": ev.ppi,
         "perks": ev.perks,
         "fee": ev.fee,
+        "fee_note": note,
+        "entrants": ev.entrants,
         "team_min": ev.team_min,
         "team_max": ev.team_max,
         "rounds": ev.rounds,

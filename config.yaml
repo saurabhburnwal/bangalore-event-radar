@@ -269,6 +269,7 @@ sources:
   unstop:
     enabled: true
     max_pages: 10      # 30 open hackathons per page
+    online_details_per_run: 5  # part of the shared limit of 40 detail reads
   devfolio:
     enabled: true
   devpost:
@@ -295,6 +296,12 @@ sources:
     enabled: true
   hack2skill:
     enabled: true
+
+jobs:
+  boards:
+    greenhouse: [rubrik, groww, razorpaysoftwareprivatelimited, inmobi, druva, hackerrank, sumologic]
+    lever: [cred, meesho, paytm, zeta, mindtickle, hevodata, nium]
+    ashby: [sarvam, atlan, composio, signoz, lyzr, scaler]
 
 alerts:
   mode: quiet              # quiet sends only new office visits, last calls and source health updates

@@ -156,6 +156,7 @@ def _prune(state: dict, now: datetime, past_days: int = 90) -> None:
                         "title", "url", "source", "listing_ids", "start", "end", "reg_deadline",
                         "location", "host", "org", "kind", "category", "tier", "score",
                         "reasons", "topics", "prize_inr", "ppi", "perks", "fee", "team_min", "team_max",
+                        "entrants", "entrants_at", "fee_note",
                         "rounds", "summary", "food_drink", "office", "first_seen", "last_seen",
                     ) if k in rec
                 }
@@ -176,7 +177,7 @@ def _send_last_calls(events: dict, scorer: Scorer, notifier, report: PollReport,
     due = []
     cutoff = now + timedelta(hours=24)
     for rec in events.values():
-        if not (rec.get("office") or rec.get("ppi")):
+        if rec.get("fee") or not (rec.get("office") or rec.get("ppi")):
             continue
         # An extended deadline earns a new last call once the announced one has passed.
         if (announced := parse_dt(rec.get("last_call_sent"))) and announced > now:
@@ -277,7 +278,7 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
         if not scorer.location_allowed(ev):
             report.scored.append((ev, v))
             if rec is not None and rid not in eligible_records:
-                st.refresh(rec, ev, today)
+                st.refresh(rec, ev, today, seen_at=now)
                 rec.pop("office", None)
                 rec.pop("pending_correction", None)
                 if pending.pop(rid, None):
@@ -310,7 +311,7 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
         if v.tier == IGNORE:
             withdrawn = pending.pop(rid, None)
             if rec is not None:
-                st.refresh(rec, ev, today)
+                st.refresh(rec, ev, today, seen_at=now)
                 if withdrawn:
                     rec["queued"] = False
                 if excluded:
@@ -318,10 +319,10 @@ def poll(results: dict, state: dict, cfg: dict, notifier, now: datetime, checkpo
                     rec.pop("office", None)
             continue
         if rec is None:
-            rec = state["events"][rid] = st.new_record(ev, today, v)
+            rec = state["events"][rid] = st.new_record(ev, today, v, seen_at=now)
             state["fps"][fp] = rid
         else:
-            st.refresh(rec, ev, today, v)
+            st.refresh(rec, ev, today, v, seen_at=now)
             state["fps"].setdefault(fp, rid)
             rec.pop("dropped", None)
         state.get("past", {}).pop(rid, None)

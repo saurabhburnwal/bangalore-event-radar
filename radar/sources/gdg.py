@@ -2,9 +2,10 @@
 from __future__ import annotations
 
 from ..corrections import confirmed_cancellation
+from ..fees import text_fee
 from ..models import Event
 from .batch import ListingBatch, listing_rows
-from ..util import html_to_text, https_url, next_data, parse_dt
+from ..util import https_url, next_data, parse_dt, plain_lines
 from .details import cached_detail
 
 BASE = "https://gdg.community.dev"
@@ -35,10 +36,13 @@ def parse_detail(page: str) -> dict:
                 walk(v)
 
     walk(data)
+    full = plain_lines(found.get("description"), 20000)
+    fee, note = text_fee(full)
     return {
         "venue": ", ".join(dict.fromkeys(x for x in [found.get("venue_name"), found.get("venue_address")] if x)),
         "city": found.get("venue_city", ""),
-        "desc": html_to_text(found.get("description"), 1200),
+        "desc": full[:1200],
+        "fee": fee, "fee_note": note,
     }
 
 
@@ -63,7 +67,8 @@ def build(chapter: dict, e: dict, detail: dict) -> Event:
         venue=detail.get("venue", ""),
         mode=mode,
         host=chapter.get("title") or "GDG",
-        description=detail.get("desc") or html_to_text(e.get("description_short")),
+        description=detail.get("desc") or plain_lines(e.get("description_short"), 1500),
+        fee=detail.get("fee", ""), fee_note=detail.get("fee_note", ""),
         tech_source=True,
     )
 

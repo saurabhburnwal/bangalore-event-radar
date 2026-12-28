@@ -14,7 +14,7 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import config, health, messages, runner, sources, web
+from . import config, health, jobs, messages, runner, sources, web
 from . import state as st
 from .models import Event
 from .notify import Console, Telegram
@@ -67,7 +67,8 @@ def cmd_run(args) -> int:
 
     errors = []
     usable = not health.poll_due(telemetry, now)
-    if trigger != "digest" or not usable:
+    poll_due = trigger != "digest" or not usable
+    if poll_due:
         results = sources.collect(cfg, state["cache"])
         now = datetime.now(timezone.utc)
         report = runner.poll(results, state, cfg, notifier, now, checkpoint, dry_run=args.dry_run)
@@ -99,7 +100,16 @@ def cmd_run(args) -> int:
     if not args.dry_run and trigger:
         st.save(args.state.with_name("status.json"), telemetry)
     if not args.dry_run:
-        web.write_catalog(args.state.with_name("catalog.json"), state, cfg)
+        catalog_path = args.state.with_name("catalog.json")
+        web.write_catalog(catalog_path, state, cfg)
+        # Events and delivery checkpoints are already published if the jobs budget runs out.
+        if poll_due and cfg.get("jobs"):
+            try:
+                if jobs.refresh(state, cfg, datetime.now(timezone.utc)):
+                    checkpoint()
+                    web.write_catalog(catalog_path, state, cfg)
+            except Exception as exc:
+                print(f"jobs refresh failed: {type(exc).__name__}", file=sys.stderr)
     for error in errors:
         print("error:", error, file=sys.stderr)
     return int(bool(errors))

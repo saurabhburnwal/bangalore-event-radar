@@ -112,3 +112,21 @@ def test_only_live_cycles_check_and_save_missing_events(cycle, monkeypatch):
     now[0] += timedelta(hours=6)
     assert run("poll") == 0
     assert st.load(path)["events"][event.id]["gone"]
+
+
+def test_job_failure_cannot_interrupt_event_delivery_or_publication(cycle, monkeypatch):
+    import json
+
+    run, path, now, outcomes, _ = cycle
+    outcomes["gdg"] = [Event("gdg", "new", "Cloud workshop", "", mode="online", tech_source=True)]
+    monkeypatch.setattr(cli.config, "load", lambda _: {"jobs": {"boards": {}}})
+    called = []
+
+    def broken(*args):
+        called.append(json.loads(path.with_name("catalog.json").read_text())["events"][0]["title"])
+        raise RuntimeError("job outage")
+
+    monkeypatch.setattr(cli.jobs, "refresh", broken)
+    assert run("poll") == 0
+    assert called == ["Cloud workshop"]
+    assert set(st.load(path)["health"]["sources"]) == {"gdg"}

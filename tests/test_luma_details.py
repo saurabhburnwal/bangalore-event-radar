@@ -18,6 +18,7 @@ def detail(message):
 def test_detail_blocks_and_inline_text():
     assert luma.parse_detail(PAGE, 80) == {
         "text": "Robot relay\nTrain a policy with PPO.\nTickets cost ₹499.\nVenue: Example Labs campus\nWe provide lunch and chai.",
+        "fee": "₹499", "fee_note": "Tickets cost ₹499.",
         "prize_inr": 0,
         "ppi": False,
     }

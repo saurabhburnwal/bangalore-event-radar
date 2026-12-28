@@ -98,16 +98,16 @@ def test_unstop_fetches_round_lists_for_in_person_events_once_until_they_change(
     for i in in_person:
         pages[unstop.DETAIL.format(id=i)] = detail
     http, cache = FakeHttp(pages), {}
-    evs = unstop.fetch(http, {"details_per_run": 100}, cache)
+    evs = unstop.fetch(http, {"details_per_run": 100, "online_details_per_run": 0}, cache)
     assert len(http.calls) == 1 + len(in_person) and set(cache) == set(in_person)
     assert all(e.screening is True for e in evs if e.native_id in in_person)
     assert all(e.screening is None for e in evs if e.native_id not in in_person)
     http.calls.clear()
-    unstop.fetch(http, {}, cache)
+    unstop.fetch(http, {"online_details_per_run": 0}, cache)
     assert http.calls == [unstop.API.format(page=1)]  # cached: only the listing again
     listing["data"]["data"][0]["updated_at"] = "2099-01-01T00:00:00+05:30"
     http.calls.clear()
-    unstop.fetch(http, {}, cache)
+    unstop.fetch(http, {"online_details_per_run": 0}, cache)
     changed = str(listing["data"]["data"][0]["id"])
     assert http.calls == [unstop.API.format(page=1)] + ([unstop.DETAIL.format(id=changed)] if changed in in_person else [])
 
@@ -365,7 +365,8 @@ def test_unstop_caps_open_listings_at_ten_pages(cfg):
     }
     http = FakeHttp(pages)
     batch = unstop.fetch(http, cfg["sources"]["unstop"], {})
-    assert len(batch) == 10 and http.calls == list(pages)[:10]
+    assert len(batch) == 10 and http.calls[:10] == list(pages)[:10]
+    assert http.calls[10:] == [unstop.DETAIL.format(id=i) for i in range(1, 6)]
     assert not batch.failures
 
 

@@ -5,9 +5,10 @@ import re
 
 from ..eligibility import Round, has_screening, summary
 from ..corrections import confirmed_cancellation
+from ..fees import text_fee
 from ..models import Event
 from .batch import ListingBatch, listing_rows
-from ..util import html_to_text, parse_dt, parse_int
+from ..util import parse_dt, parse_int, plain_lines
 
 API = "https://hackbriven.com/api/events?status=Approved&limit=50&phase={phase}&page={page}"
 MODES = {"online": "online", "virtual": "online", "hybrid": "hybrid", "in-person": "offline", "offline": "offline"}
@@ -56,6 +57,10 @@ def parse(data: dict) -> list[Event]:
         mode = MODES.get((e.get("locationType") or "").lower(), "offline")
         team_min, team_max = _team(e.get("teamSize"))
         rounds = _rounds(e.get("stages"))
+        full = plain_lines(e.get("description"), 20000)
+        stage_text = (plain_lines(stage.get(key), 20000) for stage in e.get("stages") or []
+                      if isinstance(stage, dict) for key in ("name", "description", "details"))
+        fee, note = text_fee(full, *stage_text)
         out.append(Event(
             cancelled=confirmed_cancellation(e),
             source="hackbriven",
@@ -68,7 +73,8 @@ def parse(data: dict) -> list[Event]:
             mode=mode,
             host=e.get("organizationName") or "",
             org=e.get("organizationName") or "",
-            description=html_to_text(e.get("description")),
+            description=full[:1500],
+            fee=fee, fee_note=note,
             kind="hackathon" if (e.get("eventType") or "").lower() == "hackathon" else "",
             tech_source=True,
             prize_inr=_prize(e.get("prizeBreakdown")),

@@ -3,8 +3,9 @@ from __future__ import annotations
 
 from ..eligibility import round_sentences
 from ..corrections import confirmed_cancellation
+from ..fees import text_fee
 from ..models import Event
-from ..util import html_to_text, next_data, parse_dt
+from ..util import next_data, parse_dt, plain_lines
 from .details import cached_detail
 
 LISTING = "https://devfolio.co/hackathons"
@@ -25,7 +26,7 @@ def parse_listing(page: str) -> list[dict]:
     return list(found.values())
 
 
-CACHE_VERSION = 2
+CACHE_VERSION = 3
 
 
 def parse_detail(page: str, usd_inr: float = 88) -> dict:
@@ -34,10 +35,12 @@ def parse_detail(page: str, usd_inr: float = 88) -> dict:
     value = pp.get("aggregatePrizeValue") or 0
     if str(pp.get("aggregatePrizeCurrency") or "").upper() == "USD":
         value *= usd_inr
-    full = html_to_text(((h.get("tagline") or "") + " " + (h.get("desc") or "")).strip(), 20000)
-    faqs = " ".join(html_to_text(f"{f.get('question', '')}. {f.get('answer', '')}", 2000)
-                    for f in h.get("faqs") or [] if isinstance(f, dict))
+    full = plain_lines((h.get("tagline") or "") + "\n" + (h.get("desc") or ""), 20000)
+    faqs = "\n".join(plain_lines(f"{f.get('question', '')}. {f.get('answer', '')}", 2000)
+                     for f in h.get("faqs") or [] if isinstance(f, dict))
+    fee, note = text_fee(full, faqs)
     return {
+        "fee": fee, "fee_note": note,
         "v": CACHE_VERSION,
         "city": h.get("city") or "",
         "location": h.get("location") or "",
@@ -71,6 +74,7 @@ def build(h: dict, detail: dict) -> Event:
         team_min=detail.get("team_min"),
         team_max=detail.get("team_max"),
         rounds=detail.get("rounds", ""),
+        fee=detail.get("fee", ""), fee_note=detail.get("fee_note", ""),
         extra={"participants": h.get("participants_count"), "themes": themes},
     )
 

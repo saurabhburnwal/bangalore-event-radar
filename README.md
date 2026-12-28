@@ -51,7 +51,8 @@ push, and the next run uses it. The `tests` workflow checks your edit didn't bre
 Set `mode: quiet` under `alerts` in `config.yaml` to mute routine Telegram alerts and the 09:00 digest.
 Desk and source health updates continue as usual. A new office visit at a tech giant still alerts at once,
 also when its venue is revealed later. After the silent first poll, each poll sends at most one last call for
-office visits and internship or job offers (`ppi`) closing within 24 hours.
+office visits and internship or job offers (`ppi`) closing within 24 hours. Last calls skip events
+with a known fee, including charges for later rounds. Immediate office visit alerts still apply.
 It lists up to five deadlines in IST, earliest first, and counts the rest. Each event counts once.
 Switch back to `mode: normal` (the default) to resume routine alerts.
 
@@ -124,20 +125,67 @@ python -m radar digest --dry-run   # preview tomorrow's digest
 python -m radar web --serve        # build and preview the discovery & database web UI locally
 python -m radar test-notify        # send a sample alert to your phone
 python -m pytest -q
+node --test tests/*.mjs
 ```
 
 ## How it works
 
 - `radar/sources/` — one reader per site. Luma, Unstop, Hackbriven and Hack2skill have JSON APIs; Meetup, Devfolio,
   GDG and MLH embed their data in the page; Hasgeek, dev.events and Reskilll are read from their HTML or JSON-LD. Devfolio's city and team size, GDG's venue
-  and the round list of each in-person Unstop hackathon come from the event's own page. Devfolio and GDG
-  refresh their cached details every six hours. Unstop refreshes details when an event is edited, up to 40
-  per poll. Failed detail reads are eligible for retry.
+  and Unstop's round details come from each event's own page. Devfolio and GDG refresh their cached details
+  every six hours. Unstop reads new or edited hackathons, up to 40 details per poll including up to five
+  online events. Failed detail reads are eligible for retry.
 - `radar/eligibility.py` — team sizes read from text, and whether an online round decides who goes on to the
   in-person part.
 - `radar/score.py` — keyword rules from `config.yaml` decide instant / digest / ignore, with a reason for each.
 - `radar/runner.py` — de-duplicates events listed on several sites, remembers what was already sent in
   `state/seen.json` (committed back by the workflow), and warns you after a site fails six polls in a row by default.
+
+## Public catalog
+
+In `state/catalog.json`, each event includes the following fields. Readers of older catalogs can
+default missing counts and timestamps to `null`, missing text to `""`, and missing arrays to `[]`.
+
+| Field | Meaning |
+|---|---|
+| `entrants` | Largest positive count reported for this event in the latest poll that saw it. Includes registrations, participants, Luma guests and Meetup RSVPs. Zero or missing counts become `null` because registration may happen elsewhere. |
+| `entrants_at` | ISO timestamp of the first observation of the current count. A change, including a change to or from `null`, starts a new timestamp. Unchanged counts and missed polls leave it intact. Counts never trigger alerts. |
+| `fee` | Required payment at any round, formatted like `₹499`, `from ₹500`, or `paid` when the amount is unknown. Empty means free or unconfirmed. Structured amounts take precedence over descriptions, rounds and perks. |
+| `fee_note` | Supporting sentence from the listing, up to 160 characters, or empty when there is no text evidence. |
+
+### Software jobs and internships
+
+The top-level `jobs` array contains up to 200 remote or Bengaluru openings in software, web, apps,
+data, AI, cloud, DevOps, automation and QA. The radar reads Unstop internships and jobs plus the
+Greenhouse, Lever and Ashby boards in `jobs.boards`. Company boards contribute only internships
+and entry-level roles in India. Location matching uses `location.aliases`.
+
+The catalog shows internships first, then jobs, newest first within each group. Feeds take turns
+when openings share a first-seen date. Cross-site copies are matched by application link or by
+employer and title. The 200-opening limit applies only to the catalog. The radar keeps the original
+first-seen dates and cached details of all live openings.
+
+| Fields | Meaning |
+|---|---|
+| `id`, `title`, `company` | Source-qualified listing ID, role and employer. Board IDs include the board slug. |
+| `url`, `apply_url` | Listing and application links. An unknown application link is empty. |
+| `kind`, `mode`, `place` | `internship` or `job`, work mode (`remote`, `office`, `hybrid` or empty), and listed cities. |
+| `paid`, `pay_min`, `pay_max` | Paid status (`true`, `false` or `null`) and disclosed monthly bounds in INR. Annual amounts are divided by 12. Hidden or unknown amounts are `null`. |
+| `exp_min`, `audience`, `batch` | Minimum years of experience or `null`, audience labels in the source's words, and explicitly named graduation years. |
+| `fee`, `fee_note` | Required candidate payments such as registration, training or a security deposit, using the event fee format. |
+| `closes`, `entrants`, `first_seen` | ISO deadline or `null`, positive applicant count or `null`, and the first observation date in IST. |
+| `summary`, `requirements` | Plain text excerpts of up to 400 and 1,200 characters respectively. |
+
+After saving events, `radar/jobs.py` spends up to 60 seconds on job requests. It resumes pending
+pages and details from the separate `jobs` key in `state/seen.json` on the next poll and starts a
+new refresh at most once an hour. It reads Unstop listing pages, then their details, then company
+boards. Unstop and Greenhouse openings appear only after a successful detail read. Unstop listings
+marked for external applications need a valid application link by then.
+
+Closed jobs disappear immediately. Removing a board from configuration drops its openings at the
+next sweep. Otherwise a job must be absent from complete listings of its own feed at least a day
+apart before removal. Incomplete reads never establish absence. Jobs and job source failures
+produce no Telegram messages.
 
 ## Limits
 

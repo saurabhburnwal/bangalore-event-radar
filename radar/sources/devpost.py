@@ -9,8 +9,9 @@ from urllib.parse import urlencode
 from bs4 import BeautifulSoup
 
 from ..corrections import confirmed_cancellation
+from ..fees import text_fee
 from ..models import Event
-from ..util import IST, html_to_text, https_url, parse_dt, parse_int
+from ..util import IST, html_to_text, https_url, parse_dt, parse_int, plain_lines
 from .batch import ListingBatch, listing_rows
 from .details import cached_detail
 
@@ -104,14 +105,16 @@ def parse_detail(page: str) -> dict:
             venue = ", ".join(dict.fromkeys(x for x in (place, street) if x))
             detail["city"] = city
             detail["venue"] = venue
-            detail["desc"] = html_to_text(item.get("description"), 1200)
+            detail["desc"] = plain_lines(item.get("description"), 20000)
             detail["start"] = item.get("startDate") or ""
             detail["end"] = item.get("endDate") or ""
             break
     if not detail["desc"]:
         desc_el = soup.select_one("#challenge-description")
         if desc_el:
-            detail["desc"] = html_to_text(str(desc_el), 1200)
+            detail["desc"] = plain_lines(str(desc_el), 20000)
+    detail["fee"], detail["fee_note"] = text_fee(detail["desc"])
+    detail["desc"] = detail["desc"][:1200]
     return detail
 
 
@@ -147,6 +150,7 @@ def build(h: dict, detail: dict | None = None, usd_inr: float = 88) -> Event:
         host=org,
         org=org,
         description=description,
+        fee=detail.get("fee", ""), fee_note=detail.get("fee_note", ""),
         kind="hackathon",
         tech_source=True,
         prize_inr=parse_prize(h.get("prize_amount"), usd_inr),

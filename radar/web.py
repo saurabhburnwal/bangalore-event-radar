@@ -13,7 +13,7 @@ from email.utils import format_datetime
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
-from . import config, messages
+from . import config, jobs, messages
 from . import state as st
 from .food import food_drink
 from .models import Event
@@ -166,6 +166,9 @@ def _normalize_record(
         "ppi": bool(rec.get("ppi")),
         "perks": rec.get("perks") or "",
         "fee": rec.get("fee") or "",
+        "fee_note": rec.get("fee_note") or "",
+        "entrants": rec.get("entrants") or None,
+        "entrants_at": rec.get("entrants_at"),
         # "food", "drinks", "both" or "". Records saved before this existed fall back to the short summary and perks.
         "food_drink": rec["food_drink"] if "food_drink" in rec else food_drink(summary, perks=rec.get("perks") or ""),
         "team_min": rec.get("team_min") if rec.get("team_min") is not None else cached.get("team_min"),
@@ -221,6 +224,7 @@ def build_catalog(state: dict, cfg: dict, now: datetime | None = None) -> dict:
             "organizers": len(orgs),
         },
         "events": items,
+        "jobs": jobs.catalog(state.get("jobs") or {}, now),
         "gigs": [
             {key: gig[key] for key in ("title", "url", "pay", "first_seen")}
             for gig in sorted(gigs.values(), key=lambda g: g["first_seen"], reverse=True)

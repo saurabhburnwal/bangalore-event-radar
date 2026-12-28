@@ -1,17 +1,19 @@
-"""Unstop: public opportunity search API, open hackathons only, plus each in-person event's round list (cached)."""
+"""Unstop hackathons with cached round and fee details."""
 from __future__ import annotations
 
 import re
 
 from ..eligibility import Round, has_screening, round_sentences, summary
 from ..corrections import confirmed_cancellation
+from ..fees import text_fee
 from ..models import Event
 from .batch import ListingBatch, listing_rows
-from ..util import format_fee, html_to_text, parse_dt, parse_int
+from ..util import format_fee, html_to_text, parse_dt, parse_int, plain_lines
 
-API = "https://unstop.com/api/public/opportunity/search-result?opportunity=hackathons&oppstatus=open&per_page=30&page={page}"
+SEARCH = "https://unstop.com/api/public/opportunity/search-result?opportunity={kind}&oppstatus=open&per_page=30&page={page}"
+API = SEARCH.format(kind="hackathons", page="{page}")
 DETAIL = "https://unstop.com/api/public/competition/{id}"
-DETAIL_CACHE_VERSION = 1
+DETAIL_CACHE_VERSION = 3
 _PHYSICAL = r"(?:offline|in[- ]person|on[- ](?:campus|site|ground))"
 _REQUIRED_ATTENDANCE = re.compile(
     rf"\b(?:must|are required to)\s+(?:attend|participate in)\s+(?:the |an? )?{_PHYSICAL}\s+(?:round|final|hackathon)\b"
@@ -34,7 +36,7 @@ def _prize(prizes: list, usd_inr: float) -> tuple[int, bool, str]:
             ppi = True
         if p.get("others"):
             perks.append(str(p["others"]).strip())
-    return total, ppi, " / ".join(dict.fromkeys(perks))[:400]
+    return total, ppi, " / ".join(dict.fromkeys(perks))
 
 
 def _fee(item: dict) -> str:
@@ -45,7 +47,7 @@ def _fee(item: dict) -> str:
         return ""
     amounts = set()
     for service in services:
-        if isinstance(service, dict) and service.get("required"):
+        if isinstance(service, dict) and service.get("required") in (1, "1", "true"):
             amount = parse_int(service.get("amount"))
             if amount and amount > 0:
                 amounts.add(amount)
@@ -85,7 +87,7 @@ def parse(data: dict, usd_inr: float = 88) -> tuple[list[Event], int]:
             prize_inr=prize,
             ppi=ppi,
             prize_data=True,
-            perks=perks,
+            perks=perks[:400],
             fee=_fee(o),
             reg_deadline=parse_dt(regn.get("end_regn_dt")),
             team_min=parse_int(regn.get("min_team_size")),
@@ -94,6 +96,7 @@ def parse(data: dict, usd_inr: float = 88) -> tuple[list[Event], int]:
                           if isinstance(f, dict) and f.get("type") == "eligible" and f.get("name")),
             extra={"registered": o.get("registerCount"), "updated": o.get("updated_at")},
         ))
+        out[-1].consider_fee(*text_fee(plain_lines(o.get("details")), plain_lines(perks)))
     return out, int(d.get("last_page") or 1)
 
 
@@ -102,6 +105,8 @@ def _round(r: dict) -> Round | None:
         return None  # Unstop's "Application Screening": the organiser reviews profiles, no work is submitted
     d = r.get("details")
     d = (d[0] if d else {}) if isinstance(d, list) else (d or {})
+    if not isinstance(d, dict):
+        return None
     kind = r.get("entity_type") or ""
     seo = ((d.get("seo_data") or {}).get("description") or "").lower()
     if "OfflineRound" in kind or seo.startswith("offline"):
@@ -113,15 +118,31 @@ def _round(r: dict) -> Round | None:
     return Round(title=d.get("title") or "", online=online, eliminator=bool(r.get("eliminator_round")))
 
 
+def _round_texts(raw: list):
+    for row in raw:
+        details = row.get("details") or []
+        for part in [row, *(details if isinstance(details, list) else [details])]:
+            if isinstance(part, dict):
+                for key in ("title", "description", "details", "instructions", "brief", "round_description"):
+                    if isinstance(part.get(key), str):
+                        yield plain_lines(part[key])
+
+
 def parse_detail(data: dict) -> dict:
-    """{'screen': bool | None, 'rounds': summary}. 'screen' is None when the event lists no rounds."""
+    """Keep only the round summary and payment evidence from the full text."""
     c = data["data"]["competition"]
     raw = sorted(c.get("rounds") or [], key=lambda r: r.get("round_order") or 0)
     rounds = [x for x in map(_round, raw) if x and x.title]
-    if not raw:
-        return {"screen": None, "rounds": ""}
     hybrid = (c.get("region") or "").lower() == "hybrid"
-    return {"screen": has_screening(rounds, hybrid), "rounds": summary(rounds)}
+    detail = {"screen": has_screening(rounds, hybrid) if raw else None, "rounds": summary(rounds)}
+    fee = _fee(c)
+    amount, note = text_fee(plain_lines(c.get("details")), *_round_texts(raw),
+                            plain_lines(_prize(c.get("prizes"), 1)[2]))
+    if fee and fee != "paid":
+        detail.update(fee=fee)
+    elif amount or fee:
+        detail.update(fee=amount or fee, fee_note=note)
+    return detail
 
 
 def fetch(http, cfg: dict, cache: dict) -> list[Event]:
@@ -144,21 +165,29 @@ def fetch(http, cfg: dict, cache: dict) -> list[Event]:
         for k in cache.keys() - live:
             del cache[k]
     budget = cfg.get("details_per_run", 40)
+    online_budget = cfg.get("online_details_per_run", 5)
     for e in events:
-        if e.mode not in ("offline", "hybrid"):
+        online = e.mode == "online"
+        if not online and e.mode not in ("offline", "hybrid"):
             continue
         updated = e.extra.get("updated")
         hit = cache.get(e.native_id)
         if not hit or hit.get("version") != DETAIL_CACHE_VERSION or hit.get("u") != updated:
-            if budget <= 0:
+            if budget > 0 and (not online or online_budget > 0):
+                budget -= 1
+                if online:
+                    online_budget -= 1
+                try:
+                    detail = parse_detail(http.json(DETAIL.format(id=e.native_id)))
+                except Exception:
+                    pass  # Retry later. Don't lose an earlier fee when a detail read fails.
+                else:
+                    hit = {"version": DETAIL_CACHE_VERSION, "u": updated, **detail}
+                    cache[e.native_id] = hit
+            if not hit or hit.get("version") not in (1, 2, DETAIL_CACHE_VERSION):
                 continue
-            budget -= 1
-            try:
-                detail = parse_detail(http.json(DETAIL.format(id=e.native_id)))
-            except Exception:
-                continue  # Use the listing description this run and retry the detail on a later poll.
-            hit = {"version": DETAIL_CACHE_VERSION, "u": updated, **detail}
-            cache[e.native_id] = hit
-        e.screening = hit["screen"]
-        e.rounds = hit["rounds"] or e.rounds
+        e.consider_fee(hit.get("fee", ""), hit.get("fee_note", ""))
+        if not online:
+            e.screening = hit["screen"]
+            e.rounds = hit["rounds"] or e.rounds
     return events

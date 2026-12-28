@@ -17,6 +17,9 @@ _DOMAINS = {
     "reliefweb": {"reliefweb.int"},
     "luma": {"api.lu.ma", "lu.ma", "luma.com", "www.luma.com"},
     "unstop": {"unstop.com", "www.unstop.com"},
+    "greenhouse": {"boards-api.greenhouse.io"},
+    "lever": {"api.lever.co"},
+    "ashby": {"api.ashbyhq.com"},
     "devfolio": {"devfolio.co", "www.devfolio.co"},
     "devpost": {"devpost.com", "www.devpost.com"},
     "hackerearth": {"hackerearth.com", "www.hackerearth.com"},
@@ -73,6 +76,14 @@ def html_to_text(s: str | None, limit: int = 1500) -> str:
     return s[:limit]
 
 
+def plain_lines(value: object, limit: int = 40000) -> str:
+    """Keep paragraphs and list items separate, including entity-encoded board HTML."""
+    if not isinstance(value, str):
+        return ""
+    raw = re.sub(r"<(?:br\b[^>]*|/(?:li|p|div|h[1-6]|ul|ol))>", "\n", html.unescape(value[:limit * 2]), flags=re.I)
+    return "\n".join(filter(None, (html_to_text(line, limit) for line in raw.splitlines())))[:limit]
+
+
 def parse_dt(s: str | None) -> datetime | None:
     """Parse an ISO-8601 timestamp; naive values are taken as IST."""
     if not isinstance(s, str) or not s:
@@ -92,6 +103,11 @@ def parse_int(value: object) -> int | None:
     except (ValueError, OverflowError):
         return None
     return number if -(2**63) <= number < 2**63 else None
+
+
+def entrant_count(value: object) -> int | None:
+    count = parse_int(value)
+    return count if count and count > 0 else None
 
 
 def fmt_dt(dt: datetime | None, with_time: bool = True, *, show_midnight: bool = False) -> str:

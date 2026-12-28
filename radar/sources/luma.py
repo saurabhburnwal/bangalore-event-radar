@@ -7,6 +7,7 @@ from urllib.parse import quote, urlencode
 from zlib import crc32
 
 from ..corrections import confirmed_cancellation
+from ..fees import text_fee
 from ..http import SourceError
 from ..models import Event
 from ..util import format_fee, next_data, parse_dt, parse_int
@@ -83,7 +84,9 @@ def parse_detail(page: str, usd_inr: float) -> dict:
     data = next_data(page)["props"]["pageProps"]["initialData"]["data"]
     full = _plain(data.get("description_mirror") or {})
     lines = [s.strip() for s in _SENTENCES.split(full) if s.strip()]
+    fee, note = text_fee(full)
     return {
+        **({"fee": fee, "fee_note": note} if fee else {}),
         "text": _excerpt(lines),
         "prize_inr": _prize(lines, usd_inr),
         "ppi": any(_OFFER.search(s) and not _NEGATED.search(s) for s in lines),
@@ -206,6 +209,7 @@ def _details(http, cfg: dict, cache: dict, batch: ListingBatch) -> None:
             detail = cache.get(key, {})
         if detail:
             ev.detail_text = detail.get("text", "")
+            ev.consider_fee(detail.get("fee", ""), detail.get("fee_note", ""))
             ev.prize_inr = detail.get("prize_inr", 0)
             ev.ppi = detail.get("ppi", False)
 
