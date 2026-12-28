@@ -1534,6 +1534,12 @@
     "u": "2026-12-18T18:35:21+05:30",
     "version": 3
    },
+   "1868247": {
+    "rounds": "Round 1: PDF Submission (online) → Round 2: Functional Product Development (online) → Round 3: Final Product Improvement (in person)",
+    "screen": true,
+    "u": "2026-12-27T19:22:11+05:30",
+    "version": 3
+   },
    "1868404": {
     "rounds": "Idea Submission & Innovation Evaluation (online) → Prototype Development & Technical Evaluation (online) → Final Presentation & Jury Evaluation (in person)",
     "screen": true,
@@ -1571,6 +1577,30 @@
     "rounds": "Submission through Unstop (online)",
     "screen": true,
     "u": "2026-12-26T22:22:52+05:30",
+    "version": 3
+   },
+   "1870719": {
+    "rounds": "Idea Submission Pdf format (online)",
+    "screen": false,
+    "u": "2026-12-17T20:37:58+05:30",
+    "version": 3
+   },
+   "1870723": {
+    "rounds": "Build an AI Tool Worth Using Twice (online)",
+    "screen": false,
+    "u": "2026-12-17T21:40:03+05:30",
+    "version": 3
+   },
+   "1870928": {
+    "rounds": "Submission through Unstop (online)",
+    "screen": false,
+    "u": "2026-12-27T18:14:14+05:30",
+    "version": 3
+   },
+   "1871073": {
+    "rounds": "Project Submission (online)",
+    "screen": false,
+    "u": "2026-12-19T21:33:36+05:30",
     "version": 3
    },
    "1871933": {
@@ -2421,8 +2451,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2026-12-31T15:30:00+00:00",
-   "entrants": 572,
-   "entrants_at": "2026-12-28T20:01:53.873778+00:00",
+   "entrants": 573,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -2466,8 +2496,8 @@
   "devfolio:innerve-11": {
    "alerted": false,
    "end": "2027-01-30T04:30:00+00:00",
-   "entrants": 2673,
-   "entrants_at": "2026-12-28T20:01:53.873778+00:00",
+   "entrants": 2674,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -2746,8 +2776,8 @@
     "listing": "devpost:31571"
    },
    "end": "2027-01-12T23:59:00+05:30",
-   "entrants": 6624,
-   "entrants_at": "2026-12-28T20:32:01.161529+00:00",
+   "entrants": 6633,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -2905,8 +2935,8 @@
     "listing": "devpost:31893"
    },
    "end": "2027-01-25T23:59:00+05:30",
-   "entrants": 9191,
-   "entrants_at": "2026-12-28T20:32:01.161529+00:00",
+   "entrants": 9200,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3098,8 +3128,8 @@
     "listing": "devpost:32026"
    },
    "end": "2027-01-11T23:59:00+05:30",
-   "entrants": 10261,
-   "entrants_at": "2026-12-28T20:32:01.161529+00:00",
+   "entrants": 10265,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3303,8 +3333,8 @@
     "listing": "devpost:32103"
    },
    "end": "2027-01-17T23:59:00+05:30",
-   "entrants": 1268,
-   "entrants_at": "2026-12-28T20:32:01.161529+00:00",
+   "entrants": 1269,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3448,8 +3478,8 @@
     "listing": "devpost:32197"
    },
    "end": "2027-03-11T23:59:00+05:30",
-   "entrants": 2948,
-   "entrants_at": "2026-12-28T20:32:01.161529+00:00",
+   "entrants": 2949,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3653,8 +3683,8 @@
     "listing": "devpost:32231"
    },
    "end": "2026-12-31T23:59:00+05:30",
-   "entrants": 1635,
-   "entrants_at": "2026-12-28T20:32:01.161529+00:00",
+   "entrants": 1636,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -4320,8 +4350,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2026-12-31T23:59:00+05:30",
-   "entrants": 102,
-   "entrants_at": "2026-12-28T15:02:28.297049+00:00",
+   "entrants": 103,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -4748,8 +4778,8 @@
     "listing": "devpost:32423"
    },
    "end": "2027-01-25T23:59:00+05:30",
-   "entrants": 631,
-   "entrants_at": "2026-12-28T20:01:53.873778+00:00",
+   "entrants": 634,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -7247,8 +7277,8 @@
     }
    },
    "end": "2027-01-16T07:30:00+00:00",
-   "entrants": 321,
-   "entrants_at": "2026-12-28T19:31:38.844713+00:00",
+   "entrants": 322,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -9246,8 +9276,8 @@
    "alerted": false,
    "category": "Big-tech & networking",
    "end": null,
-   "entrants": 275,
-   "entrants_at": "2026-12-28T15:02:28.297049+00:00",
+   "entrants": 276,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -11310,8 +11340,8 @@
     }
    },
    "end": "2027-02-20T18:00:00+05:30",
-   "entrants": 1878,
-   "entrants_at": "2026-12-28T19:31:38.844713+00:00",
+   "entrants": 1879,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -11669,8 +11699,8 @@
     }
    },
    "end": "2027-01-27T20:39:00+05:30",
-   "entrants": 1053,
-   "entrants_at": "2026-12-28T17:31:42.985638+00:00",
+   "entrants": 1054,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -11706,8 +11736,8 @@
   "unstop:1789849": {
    "alerted": false,
    "end": "2027-01-17T16:25:00+05:30",
-   "entrants": 14412,
-   "entrants_at": "2026-12-28T20:32:01.161529+00:00",
+   "entrants": 14419,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -12530,8 +12560,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-16T23:00:00+05:30",
-   "entrants": 3163,
-   "entrants_at": "2026-12-28T19:31:38.844713+00:00",
+   "entrants": 3164,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -12628,8 +12658,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-03-31T23:59:00+05:30",
-   "entrants": 7721,
-   "entrants_at": "2026-12-28T20:32:01.161529+00:00",
+   "entrants": 7727,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -12735,8 +12765,8 @@
     }
    },
    "end": "2027-01-17T19:00:00+05:30",
-   "entrants": 2744,
-   "entrants_at": "2026-12-28T20:32:01.161529+00:00",
+   "entrants": 2746,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -13300,8 +13330,8 @@
     "listing": "unstop:1826401"
    },
    "end": "2027-01-31T00:01:00+05:30",
-   "entrants": 1911,
-   "entrants_at": "2026-12-28T19:31:38.844713+00:00",
+   "entrants": 1912,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -13528,8 +13558,8 @@
     "listing": "unstop:1829531"
    },
    "end": "2027-01-24T20:00:00+05:30",
-   "entrants": 2278,
-   "entrants_at": "2026-12-28T20:01:53.873778+00:00",
+   "entrants": 2280,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -14334,8 +14364,8 @@
     "listing": "unstop:1839499"
    },
    "end": "2027-01-03T23:59:00+05:30",
-   "entrants": 3366,
-   "entrants_at": "2026-12-28T20:01:53.873778+00:00",
+   "entrants": 3367,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -14801,8 +14831,8 @@
     "listing": "unstop:1844080"
    },
    "end": "2027-04-24T15:03:00+05:30",
-   "entrants": 2682,
-   "entrants_at": "2026-12-28T20:01:53.873778+00:00",
+   "entrants": 2684,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -15462,8 +15492,8 @@
     "listing": "unstop:1849847"
    },
    "end": "2027-01-19T10:00:41+05:30",
-   "entrants": 2038,
-   "entrants_at": "2026-12-28T19:31:38.844713+00:00",
+   "entrants": 2039,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -15610,8 +15640,8 @@
     "listing": "unstop:1850966"
    },
    "end": "2027-01-13T12:01:00+05:30",
-   "entrants": 1297,
-   "entrants_at": "2026-12-28T19:01:55.580395+00:00",
+   "entrants": 1298,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -16104,8 +16134,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-02-25T23:59:00+05:30",
-   "entrants": 661,
-   "entrants_at": "2026-12-28T17:31:42.985638+00:00",
+   "entrants": 662,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -16197,8 +16227,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2026-12-29T23:59:00+05:30",
-   "entrants": 648,
-   "entrants_at": "2026-12-28T19:31:38.844713+00:00",
+   "entrants": 649,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -18061,8 +18091,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-02-15T20:15:00+05:30",
-   "entrants": 527,
-   "entrants_at": "2026-12-28T20:01:53.873778+00:00",
+   "entrants": 528,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -18308,8 +18338,8 @@
     "listing": "unstop:1872189"
    },
    "end": "2027-01-20T12:00:50+05:30",
-   "entrants": 537,
-   "entrants_at": "2026-12-28T19:01:55.580395+00:00",
+   "entrants": 538,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -18578,8 +18608,8 @@
     "listing": "unstop:1874736"
    },
    "end": "2027-02-01T10:02:13+05:30",
-   "entrants": 633,
-   "entrants_at": "2026-12-28T20:32:01.161529+00:00",
+   "entrants": 634,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -18634,8 +18664,8 @@
     "listing": "unstop:1874819"
    },
    "end": "2027-01-22T16:14:07+05:30",
-   "entrants": 630,
-   "entrants_at": "2026-12-28T20:01:53.873778+00:00",
+   "entrants": 631,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -19130,8 +19160,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2026-12-31T22:30:00+05:30",
-   "entrants": 359,
-   "entrants_at": "2026-12-28T20:32:01.161529+00:00",
+   "entrants": 360,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -19695,8 +19725,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-24T23:59:00+05:30",
-   "entrants": 1288,
-   "entrants_at": "2026-12-28T20:01:53.873778+00:00",
+   "entrants": 1289,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -19795,8 +19825,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-15T00:00:00+05:30",
-   "entrants": 199,
-   "entrants_at": "2026-12-28T18:01:49.452481+00:00",
+   "entrants": 200,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -19850,8 +19880,8 @@
     "listing": "unstop:1886805"
    },
    "end": "2027-01-25T00:00:00+05:30",
-   "entrants": 122,
-   "entrants_at": "2026-12-28T19:31:38.844713+00:00",
+   "entrants": 123,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "₹149",
    "fee_note": "If your team qualifies for the Final Round, a fee of ₹149 per team is required to secure your seat.",
    "filling": false,
@@ -19957,8 +19987,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-01T13:00:00+05:30",
-   "entrants": 198,
-   "entrants_at": "2026-12-28T20:32:01.161529+00:00",
+   "entrants": 199,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20320,8 +20350,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-02-06T16:00:05+05:30",
-   "entrants": 17,
-   "entrants_at": "2026-12-28T17:02:03.024936+00:00",
+   "entrants": 18,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "₹299",
    "fee_note": "",
    "filling": false,
@@ -20375,8 +20405,8 @@
     "listing": "unstop:1891199"
    },
    "end": "2027-02-28T23:59:00+05:30",
-   "entrants": 252,
-   "entrants_at": "2026-12-28T19:31:38.844713+00:00",
+   "entrants": 253,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20737,8 +20767,8 @@
     "listing": "unstop:1897019"
    },
    "end": "2027-01-14T00:00:00+05:30",
-   "entrants": 37,
-   "entrants_at": "2026-12-28T20:32:01.161529+00:00",
+   "entrants": 38,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20795,8 +20825,8 @@
     "listing": "unstop:1897033"
    },
    "end": "2027-01-14T00:00:00+05:30",
-   "entrants": 44,
-   "entrants_at": "2026-12-28T20:01:53.873778+00:00",
+   "entrants": 45,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20851,8 +20881,8 @@
     "listing": "unstop:1897053"
    },
    "end": "2027-01-14T00:00:00+05:30",
-   "entrants": 37,
-   "entrants_at": "2026-12-28T20:32:01.161529+00:00",
+   "entrants": 38,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20946,8 +20976,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-02-07T23:59:00+05:30",
-   "entrants": 56,
-   "entrants_at": "2026-12-28T20:01:53.873778+00:00",
+   "entrants": 57,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20996,8 +21026,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-20T23:50:00+05:30",
-   "entrants": 15,
-   "entrants_at": "2026-12-28T20:01:53.873778+00:00",
+   "entrants": 16,
+   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21563,10 +21593,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-28T20:32:01+00:00",
-  "last_usable": "2026-12-28T20:32:01+00:00",
+  "last_attempt": "2026-12-28T21:01:48+00:00",
+  "last_usable": "2026-12-28T21:01:48+00:00",
   "polls": [
-   "2026-12-20T21:01:36+00:00",
    "2026-12-20T21:31:26+00:00",
    "2026-12-20T21:34:43+00:00",
    "2026-12-20T22:31:26+00:00",
@@ -21974,87 +22003,88 @@
    "2026-12-28T19:01:55+00:00",
    "2026-12-28T19:31:38+00:00",
    "2026-12-28T20:01:53+00:00",
-   "2026-12-28T20:32:01+00:00"
+   "2026-12-28T20:32:01+00:00",
+   "2026-12-28T21:01:48+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-28T20:32:01+00:00",
+    "last_usable": "2026-12-28T21:01:48+00:00",
     "outcome": "complete"
    },
    "devfolio": {
-    "events": 0,
-    "last_usable": "2026-12-28T20:01:53+00:00",
-    "outcome": "failed"
+    "events": 24,
+    "last_usable": "2026-12-28T21:01:48+00:00",
+    "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-28T20:32:01+00:00",
+    "last_usable": "2026-12-28T21:01:48+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 4,
-    "last_usable": "2026-12-28T20:32:01+00:00",
+    "last_usable": "2026-12-28T21:01:48+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-28T20:32:01+00:00",
+    "last_usable": "2026-12-28T21:01:48+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-28T20:32:01+00:00",
+    "last_usable": "2026-12-28T21:01:48+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-28T20:32:01+00:00",
+    "last_usable": "2026-12-28T21:01:48+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 5,
-    "last_usable": "2026-12-28T20:32:01+00:00",
+    "last_usable": "2026-12-28T21:01:48+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-28T20:32:01+00:00",
+    "last_usable": "2026-12-28T21:01:48+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-28T20:32:01+00:00",
+    "last_usable": "2026-12-28T21:01:48+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 60,
-    "last_usable": "2026-12-28T20:32:01+00:00",
+    "last_usable": "2026-12-28T21:01:48+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2026-12-28T20:32:01+00:00",
+    "last_usable": "2026-12-28T21:01:48+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-28T20:32:01+00:00",
+    "last_usable": "2026-12-28T21:01:48+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-28T20:32:01+00:00",
+    "last_usable": "2026-12-28T21:01:48+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-28T20:32:01+00:00",
+    "last_usable": "2026-12-28T21:01:48+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 282,
-    "last_usable": "2026-12-28T20:32:01+00:00",
+    "last_usable": "2026-12-28T21:01:48+00:00",
     "outcome": "complete"
    }
   },
@@ -22062,7 +22092,7 @@
  },
  "initialized": true,
  "jobs": {
-  "completed": "2026-12-28T19:31:43.877783+00:00",
+  "completed": "2026-12-28T21:01:49.106258+00:00",
   "items": {
    "greenhouse:rubrik:8166537": {
     "apply_url": "https://www.rubrik.com/company/careers/departments/job.8166537?gh_jid=8166537",
@@ -26059,6 +26089,7 @@
    }
   },
   "missing": {
+   "unstop:1869897": "2026-12-28T21:01:49.106258+00:00",
    "unstop:1870914": "2026-12-28T17:31:47.304752+00:00",
    "unstop:1870932": "2026-12-28T17:31:47.304752+00:00",
    "unstop:1876773": "2026-12-28T17:31:47.304752+00:00",
@@ -26069,368 +26100,7 @@
    "unstop:1886270": "2026-12-28T17:31:47.304752+00:00",
    "unstop:1886689": "2026-12-28T17:31:47.304752+00:00"
   },
-  "pending": [
-   {
-    "feed": "unstop:jobs",
-    "page": 32
-   },
-   {
-    "feed": "unstop:internships",
-    "id": "unstop:1896052",
-    "terms": {
-     "apply_url": "",
-     "closes": "2027-01-10T00:00:00+05:30",
-     "exp_min": null,
-     "fee": "",
-     "fee_note": ""
-    },
-    "version": "2026-12-29T01:48:15+05:30"
-   },
-   {
-    "feed": "unstop:internships",
-    "id": "unstop:1899468",
-    "terms": {
-     "apply_url": "",
-     "closes": "2027-01-11T00:00:00+05:30",
-     "exp_min": null,
-     "fee": "",
-     "fee_note": ""
-    },
-    "version": "2026-12-29T01:10:17+05:30"
-   },
-   {
-    "feed": "unstop:internships",
-    "id": "unstop:1899278",
-    "terms": {
-     "apply_url": "",
-     "closes": "2027-01-08T23:59:00+05:30",
-     "exp_min": null,
-     "fee": "",
-     "fee_note": ""
-    },
-    "version": "2026-12-29T01:30:20+05:30"
-   },
-   {
-    "feed": "unstop:internships",
-    "id": "unstop:1895670",
-    "terms": {
-     "apply_url": "",
-     "closes": "2027-01-10T00:00:00+05:30",
-     "exp_min": null,
-     "fee": "",
-     "fee_note": ""
-    },
-    "version": "2026-12-29T00:36:59+05:30"
-   },
-   {
-    "elsewhere": true,
-    "feed": "unstop:jobs",
-    "id": "unstop:1884997",
-    "terms": {
-     "apply_url": "",
-     "closes": "2027-01-09T19:42:59+05:30",
-     "exp_min": null,
-     "fee": "",
-     "fee_note": ""
-    },
-    "version": "2026-12-29T00:43:17+05:30"
-   },
-   {
-    "elsewhere": true,
-    "feed": "unstop:jobs",
-    "id": "unstop:1894699",
-    "terms": {
-     "apply_url": "",
-     "closes": "2027-01-10T00:00:00+05:30",
-     "exp_min": 1.0,
-     "fee": "",
-     "fee_note": ""
-    },
-    "version": "2026-12-29T01:45:02+05:30"
-   },
-   {
-    "elsewhere": true,
-    "feed": "unstop:jobs",
-    "id": "unstop:1894692",
-    "terms": {
-     "apply_url": "",
-     "closes": "2027-01-10T00:00:00+05:30",
-     "exp_min": 2.0,
-     "fee": "",
-     "fee_note": ""
-    },
-    "version": "2026-12-29T01:30:22+05:30"
-   },
-   {
-    "elsewhere": true,
-    "feed": "unstop:jobs",
-    "id": "unstop:1894005",
-    "terms": {
-     "apply_url": "",
-     "closes": "2027-01-10T00:00:00+05:30",
-     "exp_min": null,
-     "fee": "",
-     "fee_note": ""
-    },
-    "version": "2026-12-29T01:32:31+05:30"
-   },
-   {
-    "elsewhere": true,
-    "feed": "unstop:jobs",
-    "id": "unstop:1878990",
-    "terms": {
-     "apply_url": "",
-     "closes": "2027-01-04T00:00:00+05:30",
-     "exp_min": 3.0,
-     "fee": "",
-     "fee_note": ""
-    },
-    "version": "2026-12-29T01:05:00+05:30"
-   },
-   {
-    "elsewhere": true,
-    "feed": "unstop:jobs",
-    "id": "unstop:1873302",
-    "terms": {
-     "apply_url": "",
-     "closes": "2027-01-01T00:00:00+05:30",
-     "exp_min": 1.0,
-     "fee": "",
-     "fee_note": ""
-    },
-    "version": "2026-12-29T01:50:27+05:30"
-   },
-   {
-    "elsewhere": true,
-    "feed": "unstop:jobs",
-    "id": "unstop:1874053",
-    "terms": {
-     "apply_url": "",
-     "closes": "2027-01-02T00:00:00+05:30",
-     "exp_min": null,
-     "fee": "",
-     "fee_note": ""
-    },
-    "version": "2026-12-29T01:30:06+05:30"
-   },
-   {
-    "elsewhere": true,
-    "feed": "unstop:jobs",
-    "id": "unstop:1875512",
-    "terms": {
-     "apply_url": "",
-     "closes": "2027-01-03T00:00:00+05:30",
-     "exp_min": 1.0,
-     "fee": "",
-     "fee_note": ""
-    },
-    "version": "2026-12-29T01:36:46+05:30"
-   },
-   {
-    "elsewhere": true,
-    "feed": "unstop:jobs",
-    "id": "unstop:1869827",
-    "terms": {
-     "apply_url": "",
-     "closes": "2026-12-31T00:00:00+05:30",
-     "exp_min": 0.0,
-     "fee": "",
-     "fee_note": ""
-    },
-    "version": "2026-12-29T01:10:28+05:30"
-   },
-   {
-    "elsewhere": true,
-    "feed": "unstop:jobs",
-    "id": "unstop:1875532",
-    "terms": {
-     "apply_url": "",
-     "closes": "2027-01-03T00:00:00+05:30",
-     "exp_min": 0.0,
-     "fee": "",
-     "fee_note": ""
-    },
-    "version": "2026-12-29T01:29:46+05:30"
-   },
-   {
-    "elsewhere": true,
-    "feed": "unstop:jobs",
-    "id": "unstop:1876772",
-    "terms": {
-     "apply_url": "",
-     "closes": "2027-01-03T00:00:00+05:30",
-     "exp_min": null,
-     "fee": "",
-     "fee_note": ""
-    },
-    "version": "2026-12-29T01:29:12+05:30"
-   },
-   {
-    "elsewhere": true,
-    "feed": "unstop:jobs",
-    "id": "unstop:1876789",
-    "terms": {
-     "apply_url": "",
-     "closes": "2027-01-03T00:00:00+05:30",
-     "exp_min": null,
-     "fee": "",
-     "fee_note": ""
-    },
-    "version": "2026-12-29T00:44:42+05:30"
-   },
-   {
-    "feed": "greenhouse:rubrik",
-    "page": 1
-   },
-   {
-    "feed": "greenhouse:groww",
-    "page": 1
-   },
-   {
-    "feed": "greenhouse:razorpaysoftwareprivatelimited",
-    "page": 1
-   },
-   {
-    "feed": "greenhouse:inmobi",
-    "page": 1
-   },
-   {
-    "feed": "greenhouse:druva",
-    "page": 1
-   },
-   {
-    "feed": "greenhouse:hackerrank",
-    "page": 1
-   },
-   {
-    "feed": "greenhouse:sumologic",
-    "page": 1
-   },
-   {
-    "feed": "ashby:sarvam",
-    "page": 1
-   },
-   {
-    "feed": "ashby:atlan",
-    "page": 1
-   },
-   {
-    "feed": "ashby:composio",
-    "page": 1
-   },
-   {
-    "feed": "ashby:signoz",
-    "page": 1
-   },
-   {
-    "feed": "ashby:lyzr",
-    "page": 1
-   },
-   {
-    "feed": "ashby:scaler",
-    "page": 1
-   },
-   {
-    "feed": "lever:cred",
-    "page": 1
-   },
-   {
-    "feed": "lever:meesho",
-    "page": 1
-   },
-   {
-    "feed": "lever:paytm",
-    "page": 1
-   },
-   {
-    "feed": "lever:zeta",
-    "page": 1
-   },
-   {
-    "feed": "lever:mindtickle",
-    "page": 1
-   },
-   {
-    "feed": "lever:hevodata",
-    "page": 1
-   },
-   {
-    "feed": "lever:nium",
-    "page": 1
-   }
-  ],
-  "seen": {
-   "unstop:internships": [
-    "unstop:1896017",
-    "unstop:1896052",
-    "unstop:1898787",
-    "unstop:1899468",
-    "unstop:1898090",
-    "unstop:1899278",
-    "unstop:1897975",
-    "unstop:1899210",
-    "unstop:1892548",
-    "unstop:1895670",
-    "unstop:1892694",
-    "unstop:1895153",
-    "unstop:1892272"
-   ],
-   "unstop:jobs": [
-    "unstop:1898203",
-    "unstop:1892692",
-    "unstop:1884901",
-    "unstop:1884884",
-    "unstop:1886060",
-    "unstop:1881627",
-    "unstop:1869791",
-    "unstop:1884186",
-    "unstop:1867452",
-    "unstop:1874474",
-    "unstop:1870989",
-    "unstop:1875538",
-    "unstop:1874470",
-    "unstop:1884997",
-    "unstop:1887174",
-    "unstop:1895908",
-    "unstop:1894697",
-    "unstop:1894696",
-    "unstop:1894698",
-    "unstop:1894699",
-    "unstop:1894694",
-    "unstop:1894692",
-    "unstop:1894005",
-    "unstop:1882493",
-    "unstop:1879891",
-    "unstop:1879901",
-    "unstop:1871895",
-    "unstop:1878975",
-    "unstop:1878976",
-    "unstop:1878982",
-    "unstop:1878983",
-    "unstop:1878990",
-    "unstop:1878989",
-    "unstop:1878991",
-    "unstop:1878987",
-    "unstop:1873302",
-    "unstop:1871761",
-    "unstop:1874053",
-    "unstop:1874032",
-    "unstop:1874307",
-    "unstop:1874309",
-    "unstop:1874910",
-    "unstop:1875512",
-    "unstop:1869827",
-    "unstop:1875532",
-    "unstop:1876079",
-    "unstop:1876139",
-    "unstop:1877794",
-    "unstop:1876771",
-    "unstop:1876772",
-    "unstop:1876798",
-    "unstop:1876795",
-    "unstop:1876789"
-   ]
-  },
+  "pending": [],
   "versions": {
    "greenhouse:rubrik:8166537": "2026-12-18T11:52:42-05:00",
    "unstop:1833646": "2026-12-28T20:15:09+05:30",
@@ -26460,7 +26130,7 @@
    "unstop:1869000": "2026-12-17T14:41:05+05:30",
    "unstop:1869791": "2026-12-26T22:49:23+05:30",
    "unstop:1869823": "2026-12-28T21:43:04+05:30",
-   "unstop:1869827": "2026-12-28T23:24:45+05:30",
+   "unstop:1869827": "2026-12-29T01:10:28+05:30",
    "unstop:1869897": "2026-12-28T12:45:06+05:30",
    "unstop:1870406": "2026-12-28T22:31:59+05:30",
    "unstop:1870820": "2026-12-28T18:11:22+05:30",
@@ -26474,10 +26144,10 @@
    "unstop:1872635": "2026-12-19T14:38:26+05:30",
    "unstop:1872851": "2026-12-28T21:20:51+05:30",
    "unstop:1873034": "2026-12-18T21:21:31+05:30",
-   "unstop:1873302": "2026-12-29T00:29:16+05:30",
+   "unstop:1873302": "2026-12-29T01:50:27+05:30",
    "unstop:1874032": "2026-12-28T23:57:19+05:30",
    "unstop:1874045": "2026-12-28T13:05:05+05:30",
-   "unstop:1874053": "2026-12-28T22:57:58+05:30",
+   "unstop:1874053": "2026-12-29T01:30:06+05:30",
    "unstop:1874259": "2026-12-19T19:47:32+05:30",
    "unstop:1874307": "2026-12-28T21:42:38+05:30",
    "unstop:1874309": "2026-12-28T18:41:01+05:30",
@@ -26486,18 +26156,18 @@
    "unstop:1874596": "2026-12-19T22:11:20+05:30",
    "unstop:1874910": "2026-12-28T21:16:17+05:30",
    "unstop:1875038": "2026-12-28T20:49:42+05:30",
-   "unstop:1875512": "2026-12-29T00:25:40+05:30",
-   "unstop:1875532": "2026-12-28T22:58:14+05:30",
+   "unstop:1875512": "2026-12-29T01:36:46+05:30",
+   "unstop:1875532": "2026-12-29T01:29:46+05:30",
    "unstop:1875538": "2026-12-21T00:05:50+05:30",
    "unstop:1875902": "2026-12-28T12:05:05+05:30",
    "unstop:1876079": "2026-12-28T15:18:45+05:30",
    "unstop:1876139": "2026-12-28T20:45:47+05:30",
    "unstop:1876771": "2026-12-28T23:53:24+05:30",
-   "unstop:1876772": "2026-12-28T23:31:01+05:30",
+   "unstop:1876772": "2026-12-29T01:29:12+05:30",
    "unstop:1876773": "2026-12-21T00:24:19+05:30",
    "unstop:1876781": "2026-12-21T00:28:17+05:30",
-   "unstop:1876787": "2026-12-28T23:32:53+05:30",
-   "unstop:1876789": "2026-12-28T20:53:00+05:30",
+   "unstop:1876787": "2026-12-29T02:04:27+05:30",
+   "unstop:1876789": "2026-12-29T00:44:42+05:30",
    "unstop:1876794": "2026-12-21T13:53:21+05:30",
    "unstop:1876795": "2026-12-29T00:26:59+05:30",
    "unstop:1876798": "2026-12-28T23:23:13+05:30",
@@ -26505,13 +26175,13 @@
    "unstop:1876802": "2026-12-21T13:51:01+05:30",
    "unstop:1876808": "2026-12-28T23:32:31+05:30",
    "unstop:1876811": "2026-12-21T13:48:43+05:30",
-   "unstop:1876889": "2026-12-28T22:34:53+05:30",
-   "unstop:1876906": "2026-12-28T23:55:41+05:30",
+   "unstop:1876889": "2026-12-29T00:32:44+05:30",
+   "unstop:1876906": "2026-12-29T02:14:04+05:30",
    "unstop:1876937": "2026-12-28T22:46:34+05:30",
    "unstop:1877221": "2026-12-28T11:04:31+05:30",
    "unstop:1877260": "2026-12-28T01:39:58+05:30",
    "unstop:1877330": "2026-12-28T21:18:41+05:30",
-   "unstop:1877619": "2026-12-29T00:09:51+05:30",
+   "unstop:1877619": "2026-12-29T01:30:51+05:30",
    "unstop:1877794": "2026-12-28T23:50:52+05:30",
    "unstop:1878610": "2026-12-28T23:00:57+05:30",
    "unstop:1878975": "2026-12-28T22:39:48+05:30",
@@ -26520,7 +26190,7 @@
    "unstop:1878983": "2026-12-22T11:40:02+05:30",
    "unstop:1878987": "2026-12-22T13:40:38+05:30",
    "unstop:1878989": "2026-12-28T10:27:41+05:30",
-   "unstop:1878990": "2026-12-28T23:45:00+05:30",
+   "unstop:1878990": "2026-12-29T01:05:00+05:30",
    "unstop:1878991": "2026-12-28T19:37:22+05:30",
    "unstop:1879891": "2026-12-28T23:51:14+05:30",
    "unstop:1879901": "2026-12-28T19:43:46+05:30",
@@ -26536,7 +26206,7 @@
    "unstop:1884884": "2026-12-23T19:34:35+05:30",
    "unstop:1884888": "2026-12-24T10:06:27+05:30",
    "unstop:1884901": "2026-12-23T20:31:39+05:30",
-   "unstop:1884997": "2026-12-28T23:34:41+05:30",
+   "unstop:1884997": "2026-12-29T00:43:17+05:30",
    "unstop:1885156": "2026-12-24T19:59:27+05:30",
    "unstop:1885926": "2026-12-24T13:11:18+05:30",
    "unstop:1886060": "2026-12-25T11:02:24+05:30",
@@ -26558,26 +26228,26 @@
    "unstop:1893798": "2026-12-27T12:57:44+05:30",
    "unstop:1893801": "2026-12-27T12:46:49+05:30",
    "unstop:1893804": "2026-12-26T23:41:19+05:30",
-   "unstop:1894005": "2026-12-29T00:18:55+05:30",
+   "unstop:1894005": "2026-12-29T01:32:31+05:30",
    "unstop:1894314": "2026-12-27T12:43:56+05:30",
-   "unstop:1894692": "2026-12-28T21:23:27+05:30",
+   "unstop:1894692": "2026-12-29T01:30:22+05:30",
    "unstop:1894694": "2026-12-28T21:21:04+05:30",
    "unstop:1894696": "2026-12-28T21:07:49+05:30",
    "unstop:1894697": "2026-12-28T21:35:21+05:30",
    "unstop:1894698": "2026-12-29T00:05:57+05:30",
-   "unstop:1894699": "2026-12-28T15:46:16+05:30",
+   "unstop:1894699": "2026-12-29T01:45:02+05:30",
    "unstop:1895153": "2026-12-28T15:16:39+05:30",
-   "unstop:1895670": "2026-12-28T23:52:28+05:30",
+   "unstop:1895670": "2026-12-29T00:36:59+05:30",
    "unstop:1895908": "2026-12-28T22:08:09+05:30",
    "unstop:1896017": "2026-12-29T00:12:14+05:30",
-   "unstop:1896052": "2026-12-29T00:21:22+05:30",
+   "unstop:1896052": "2026-12-29T01:48:15+05:30",
    "unstop:1897975": "2026-12-28T19:36:55+05:30",
    "unstop:1898090": "2026-12-28T20:04:26+05:30",
    "unstop:1898203": "2026-12-28T21:42:22+05:30",
    "unstop:1898787": "2026-12-28T18:12:26+05:30",
    "unstop:1899210": "2026-12-28T21:52:31+05:30",
-   "unstop:1899278": "2026-12-29T00:10:45+05:30",
-   "unstop:1899468": "2026-12-29T00:03:44+05:30"
+   "unstop:1899278": "2026-12-29T01:30:20+05:30",
+   "unstop:1899468": "2026-12-29T01:10:17+05:30"
   }
  },
  "last_digest_day": "2026-12-28",
@@ -38281,8 +37951,7 @@
    "warned": false
   },
   "devfolio": {
-   "fails": 1,
-   "last_error": "HTTP 403",
+   "fails": 0,
    "warned": false
   },
   "devpost": {
