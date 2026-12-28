@@ -23259,7 +23259,7 @@
    "city": "Bengaluru",
    "end": "2027-01-06T15:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "first_seen": "2026-12-19",
    "food_drink": "both",
    "host": "Modal",
@@ -23272,12 +23272,13 @@
    "ppi": false,
    "prize_inr": 0,
    "reasons": [
-    "filling fast (1 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "sources": [
     "luma"
@@ -23286,7 +23287,7 @@
    "summary": "Modal is coming to Bangalore 🇮🇳 Samarth Singal, our Member of Technical Staff is in town, so we're hosting our first-ever engineering meetup in India! Join AI engineers, researchers and founders from across Bangalore for an evening of short technical talks. Come hang out and…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Modal Bangalore AI Engineering Night",
    "topics": [
     "AI & Agents"
@@ -28754,7 +28755,7 @@
   }
  ],
  "gigs": [],
- "last_usable": "2026-12-28T02:01:39+00:00",
+ "last_usable": "2026-12-28T02:31:24+00:00",
  "stats": {
   "active_events": 256,
   "avg_prize_inr": 283428,

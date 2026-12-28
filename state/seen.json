@@ -331,7 +331,7 @@
     "v": 1
    },
    "evt-A0hZTyGrgrVNZfy": {
-    "expires": 1798424476,
+    "expires": 1798523457,
     "ppi": false,
     "prize_inr": 0,
     "text": "Bangalore's marketers, all in one room for one evening.\nWhether you run performance campaigns, shape brand stories, build communities, or lead a growth team, this mixer is for you.\nMeet peers from startups, agencies, and established brands across the city, and swap ideas, wins, and lessons learned.\nThere are no long keynotes or sales pitches.\nIt's just a relaxed evening of real conversations with people who understand your work.\nWhat to expect:\nCasual networking with marketing professionals from across Bangalore\nA short, informal round of \"one thing that worked this year\" stories from attendees",
@@ -7506,7 +7506,7 @@
    },
    "end": "2027-01-06T15:30:00+00:00",
    "fee": "",
-   "filling": true,
+   "filling": false,
    "filling_alerted": true,
    "first_seen": "2026-12-19",
    "food_drink": "both",
@@ -7527,18 +7527,19 @@
    "prize_inr": 0,
    "queued": true,
    "reasons": [
-    "filling fast (1 spots left)"
+    "tech event in Bangalore",
+    "full — waitlist only"
    ],
    "reg_deadline": null,
    "rounds": "",
-   "score": 105.0,
-   "sold_out": false,
+   "score": 10.0,
+   "sold_out": true,
    "source": "luma",
    "start": "2027-01-06T12:30:00+00:00",
    "summary": "Modal is coming to Bangalore 🇮🇳 Samarth Singal, our Member of Technical Staff is in town, so we're hosting our first-ever engineering meetup in India! Join AI engineers, researchers and founders from across Bangalore for an evening of short technical talks. Come hang out and…",
    "team_max": null,
    "team_min": null,
-   "tier": "HIGH",
+   "tier": "DIGEST",
    "title": "Modal Bangalore AI Engineering Night",
    "topics": [
     "AI & Agents"
@@ -16050,7 +16051,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-27T19:44:17.069945+00:00",
+   "missing_checked": "2026-12-28T02:31:24.021086+00:00",
    "org": "Netaji Subhas University of Technology (NSUT), Delhi",
    "perks": "",
    "ppi": false,
@@ -19806,11 +19807,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-28T02:01:39+00:00",
-  "last_usable": "2026-12-28T02:01:39+00:00",
+  "last_attempt": "2026-12-28T02:31:24+00:00",
+  "last_usable": "2026-12-28T02:31:24+00:00",
   "polls": [
-   "2026-12-20T02:01:40+00:00",
-   "2026-12-20T02:31:21+00:00",
    "2026-12-20T03:01:45+00:00",
    "2026-12-20T03:31:35+00:00",
    "2026-12-20T04:01:46+00:00",
@@ -20220,87 +20219,88 @@
    "2026-12-28T01:01:38+00:00",
    "2026-12-28T01:03:24+00:00",
    "2026-12-28T01:31:25+00:00",
-   "2026-12-28T02:01:39+00:00"
+   "2026-12-28T02:01:39+00:00",
+   "2026-12-28T02:31:24+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-28T02:01:39+00:00",
+    "last_usable": "2026-12-28T02:31:24+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-28T02:01:39+00:00",
+    "last_usable": "2026-12-28T02:31:24+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-28T02:01:39+00:00",
+    "last_usable": "2026-12-28T02:31:24+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 4,
-    "last_usable": "2026-12-28T02:01:39+00:00",
+    "last_usable": "2026-12-28T02:31:24+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-28T02:01:39+00:00",
+    "last_usable": "2026-12-28T02:31:24+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-28T02:01:39+00:00",
+    "last_usable": "2026-12-28T02:31:24+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-28T02:01:39+00:00",
+    "last_usable": "2026-12-28T02:31:24+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2026-12-28T02:01:39+00:00",
+    "last_usable": "2026-12-28T02:31:24+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-28T02:01:39+00:00",
+    "last_usable": "2026-12-28T02:31:24+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-28T02:01:39+00:00",
+    "last_usable": "2026-12-28T02:31:24+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 60,
-    "last_usable": "2026-12-28T02:01:39+00:00",
+    "last_usable": "2026-12-28T02:31:24+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 19,
-    "last_usable": "2026-12-28T02:01:39+00:00",
+    "last_usable": "2026-12-28T02:31:24+00:00",
     "outcome": "complete"
    },
    "mlh": {
-    "events": 4,
+    "events": 0,
     "last_usable": "2026-12-28T02:01:39+00:00",
-    "outcome": "complete"
+    "outcome": "failed"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-28T02:01:39+00:00",
+    "last_usable": "2026-12-28T02:31:24+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-28T02:01:39+00:00",
+    "last_usable": "2026-12-28T02:31:24+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 282,
-    "last_usable": "2026-12-28T02:01:39+00:00",
+    "last_usable": "2026-12-28T02:31:24+00:00",
     "outcome": "complete"
    }
   },
@@ -31774,7 +31774,8 @@
    "warned": false
   },
   "mlh": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTP 404",
    "warned": false
   },
   "reliefweb": {
