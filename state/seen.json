@@ -15,19 +15,6 @@
     "team_min": 3,
     "v": 3
    },
-   "convergence2027": {
-    "city": "Kalyani",
-    "desc": "More than a hackathon. Titan-level mission.\n# **Welcome to Convergence 1.0**\nMore than a hackathon. A Titan-level mission.\nConvergence 1.0 is the flagship 36-hour in-person hackathon organized by the **Coding Club JISCE** at **JIS College of Engineering, Kalyani**.\nInspired by the bold, high-energy world of the Teen Titans, Convergence 1.0 brings together builders, designers, hackers, and creators under one roof to collaborate, ideate, and ship production-ready solutions.\nAssemble your squad, push your limits through the night, and turn wild ideas into real products. 36 hours on the clock. Mentors in your corner. The Tower awaits your arrival.\n---\n## Mission Intel\n* Event Dates: February 5th – 6th, 2027\n* Duration: 36 Hours of Non-Stop Hacking\n* Mode: In-Person\n* Venue: JIS College of Engineering, Kalyani, West Bengal\n* Cost: Free for all accepted participants (meals, workspace, midnight fuel, and swag included)\n---\n## What Awaits You\n* The Arena: 36 continuous hours of building alongside the sharpest minds from campuses across the region.\n* Veteran Mentorship: Round-the-clock guidance from seasoned engineers, founders, and industry leaders to unblock, review, and elevate your buil",
-    "expires": 1798515102,
-    "fee": "",
-    "fee_note": "",
-    "location": "JIS College of Engineering, Barrackpore - Kalyani Expressway, Block A5, Block A, Kalyani, West Bengal, India",
-    "prize_inr": 0,
-    "rounds": "Veteran Mentorship: Round-the-clock guidance from seasoned engineers, founders, and industry leaders to unblock, review, and elevate your build.",
-    "team_max": 4,
-    "team_min": 2,
-    "v": 3
-   },
    "devnexus-3": {
     "city": "Vidisha",
     "desc": "Connecting developers and innovation\n# DEVNEXUS\n**Connecting developers and innovation**\nDEVNEXUS is a 6-hour hackathon organized by SATI Coding Club, primarily aimed at university students who are passionate about technology, creativity, and innovation.\nThe event is designed to empower students by providing them with a platform to enhance their technical skills, develop problem-solving abilities, explore emerging technologies, and transform innovative ideas into practical solutions.\nThrough teamwork, collaboration, and hands-on development, participants will get an opportunity to think beyond traditional classroom learning, gain practical experience, and connect with like-minded innovators from different academic backgrounds.\nDEVNEXUS encourages students to experiment, learn, build, and challenge their creative limits while fostering a culture of innovation, entrepreneurship, and technological advancement.\nJoin us for 6 hours of learning, building, networking, and creating something meaningful.\n**Connect. Collaborate. Create. Build What's Next.**",
@@ -39,6 +26,19 @@
     "rounds": "",
     "team_max": 4,
     "team_min": 1,
+    "v": 3
+   },
+   "doubleslash5": {
+    "city": "Bidhannagar",
+    "desc": "Code. Commit. Push.\nIEEE Jadavpur University Student Branch Presents the 5th edition of our flagship hackathon - doubleSlash 5.0.\nWhether you are just a beginner, or a seasoned developer, // 5.0 provides you with one of the best hackathon environments, in one of the most premier institutes of the country. Register Now!",
+    "expires": 1798528495,
+    "fee": "",
+    "fee_note": "",
+    "location": "School of Mobile Computing & Communication, LB Block, Sector 3, Bidhannagar, Kolkata, West Bengal, India",
+    "prize_inr": 88000,
+    "rounds": "",
+    "team_max": 4,
+    "team_min": 3,
     "v": 3
    },
    "duhacks6": {
@@ -610,7 +610,7 @@
     "v": 1
    },
    "evt-kfYcWGIaJlpK8LH": {
-    "expires": 1798506671,
+    "expires": 1798602893,
     "ppi": false,
     "prize_inr": 0,
     "text": "Bengaluru, join us for a free, invite-only meetup of  Startup founders, technical builders, and investors shaping the next wave of innovation across AI, SaaS, D2C, and FinTech.\nThis is more than a panel or pitch night - it’s a curated, hands-on format designed to spark real conversations, candid feedback, and meaningful connections.\nWhat to Expect?\nInvestor Insights: Practical lessons from 4 seasoned investors actively backing startups.\nFounder Pitches: 5 selected founders will pitch their ideas live and get real-time feedback.\nCandid Conversations: Open discussions on startup/investment challenges, scaling, and fundraising.\nVenue Partner: BHIVE Workspace",
@@ -828,6 +828,12 @@
     "rounds": "Online Submission (online) → Offline Pitching & Evaluation (in person)",
     "screen": true,
     "u": "2026-12-25T18:50:58+05:30",
+    "version": 3
+   },
+   "1761846": {
+    "rounds": "Round 1 — Product Introduction Video (online) → Round 2 — Project Showcase & Working Explainer (online) → Round 3 — Final Pitch & Presentation (in person)",
+    "screen": true,
+    "u": "2026-12-26T17:43:41+05:30",
     "version": 3
    },
    "1763620": {
@@ -1078,6 +1084,12 @@
     "u": "2026-11-12T01:21:28+05:30",
     "version": 3
    },
+   "1802090": {
+    "rounds": "Assessment (online)",
+    "screen": false,
+    "u": "2026-11-12T22:07:56+05:30",
+    "version": 3
+   },
    "1809486": {
     "rounds": "Demo Day (Date and time: To be announced) (online)",
     "screen": true,
@@ -1088,6 +1100,18 @@
     "rounds": "Round 1: Build with AI (Online) (online) → Round 2: AI Code Comprehension Challenge (In-person) (in person) → Round 3: Agentic Engineering Challenge (In-person) (in person)",
     "screen": true,
     "u": "2026-12-22T18:28:43+05:30",
+    "version": 3
+   },
+   "1811016": {
+    "rounds": "Assessment (online) → Technical Interview (online)",
+    "screen": true,
+    "u": "2026-12-03T07:32:46+05:30",
+    "version": 3
+   },
+   "1811349": {
+    "rounds": "",
+    "screen": null,
+    "u": "2026-12-28T13:08:16+05:30",
     "version": 3
    },
    "1814354": {
@@ -1119,6 +1143,12 @@
     "rounds": "Screening Call & Join Community for Free Ai Credits (online) → Validate your skill (online) → Offline Round At Kanpur (in person)",
     "screen": true,
     "u": "2026-12-18T15:01:14+05:30",
+    "version": 3
+   },
+   "1817757": {
+    "rounds": "Join and fill (online) → Round 1 – Two-Page Idea Proposal Submission (online)",
+    "screen": true,
+    "u": "2026-12-26T12:41:12+05:30",
     "version": 3
    },
    "1823379": {
@@ -2739,8 +2769,8 @@
   "devfolio:innerve-11": {
    "alerted": false,
    "end": "2027-01-30T04:30:00+00:00",
-   "entrants": 2677,
-   "entrants_at": "2026-12-28T23:01:53.967761+00:00",
+   "entrants": 2678,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -3019,8 +3049,8 @@
     "listing": "devpost:31571"
    },
    "end": "2027-01-12T23:59:00+05:30",
-   "entrants": 6645,
-   "entrants_at": "2026-12-29T00:31:33.780206+00:00",
+   "entrants": 6647,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3122,8 +3152,8 @@
     "listing": "devpost:31886"
    },
    "end": "2027-02-01T23:59:00+05:30",
-   "entrants": 2284,
-   "entrants_at": "2026-12-29T00:31:33.780206+00:00",
+   "entrants": 2290,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3178,8 +3208,8 @@
     "listing": "devpost:31893"
    },
    "end": "2027-01-25T23:59:00+05:30",
-   "entrants": 9234,
-   "entrants_at": "2026-12-29T00:31:33.780206+00:00",
+   "entrants": 9242,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3226,8 +3256,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-02-15T23:59:00+05:30",
-   "entrants": 706,
-   "entrants_at": "2026-12-29T00:02:03.176239+00:00",
+   "entrants": 707,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3371,8 +3401,8 @@
     "listing": "devpost:32026"
    },
    "end": "2027-01-11T23:59:00+05:30",
-   "entrants": 10287,
-   "entrants_at": "2026-12-29T00:31:33.780206+00:00",
+   "entrants": 10292,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3576,8 +3606,8 @@
     "listing": "devpost:32103"
    },
    "end": "2027-01-17T23:59:00+05:30",
-   "entrants": 1274,
-   "entrants_at": "2026-12-29T00:02:03.176239+00:00",
+   "entrants": 1275,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3721,8 +3751,8 @@
     "listing": "devpost:32197"
    },
    "end": "2027-03-11T23:59:00+05:30",
-   "entrants": 2970,
-   "entrants_at": "2026-12-29T00:31:33.780206+00:00",
+   "entrants": 2973,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3816,8 +3846,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2026-12-29T23:59:00+05:30",
-   "entrants": 1012,
-   "entrants_at": "2026-12-29T00:31:33.780206+00:00",
+   "entrants": 1016,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3926,8 +3956,8 @@
     "listing": "devpost:32231"
    },
    "end": "2026-12-31T23:59:00+05:30",
-   "entrants": 1641,
-   "entrants_at": "2026-12-29T00:31:33.780206+00:00",
+   "entrants": 1642,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -7520,8 +7550,8 @@
     }
    },
    "end": "2027-01-16T07:30:00+00:00",
-   "entrants": 322,
-   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
+   "entrants": 323,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -12222,8 +12252,8 @@
     }
    },
    "end": "2027-02-21T09:10:00+05:30",
-   "entrants": 5337,
-   "entrants_at": "2026-12-28T21:31:45.046349+00:00",
+   "entrants": 5338,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -12300,8 +12330,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-03-13T20:01:00+05:30",
-   "entrants": 3029,
-   "entrants_at": "2026-12-28T20:01:53.873778+00:00",
+   "entrants": 3030,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -12505,8 +12535,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-13T16:01:06+05:30",
-   "entrants": 6,
-   "entrants_at": "2026-12-28T20:01:53.873778+00:00",
+   "entrants": 7,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -12904,8 +12934,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-03-31T23:59:00+05:30",
-   "entrants": 7759,
-   "entrants_at": "2026-12-29T00:31:33.780206+00:00",
+   "entrants": 7764,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -13011,8 +13041,8 @@
     }
    },
    "end": "2027-01-17T19:00:00+05:30",
-   "entrants": 2747,
-   "entrants_at": "2026-12-28T21:31:45.046349+00:00",
+   "entrants": 2749,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -13879,7 +13909,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-28T18:32:01.074484+00:00",
+   "missing_checked": "2026-12-29T01:15:11.019751+00:00",
    "org": "HackWithPune",
    "perks": "2000$ Prize Pool | Paid internship and Incubation opportunities / .xyz domain | Verified Certificate | 600$ credits",
    "ppi": true,
@@ -15738,8 +15768,8 @@
     "listing": "unstop:1849847"
    },
    "end": "2027-01-19T10:00:41+05:30",
-   "entrants": 2043,
-   "entrants_at": "2026-12-29T00:31:33.780206+00:00",
+   "entrants": 2044,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -16473,8 +16503,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2026-12-29T23:59:00+05:30",
-   "entrants": 651,
-   "entrants_at": "2026-12-29T00:02:03.176239+00:00",
+   "entrants": 653,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -16734,8 +16764,8 @@
     "listing": "unstop:1859609"
    },
    "end": "2027-01-03T19:22:03+05:30",
-   "entrants": 4460,
-   "entrants_at": "2026-12-28T21:31:45.046349+00:00",
+   "entrants": 4462,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -16888,8 +16918,8 @@
     "listing": "unstop:1860418"
    },
    "end": "2027-02-28T12:00:00+05:30",
-   "entrants": 125,
-   "entrants_at": "2026-12-28T19:31:38.844713+00:00",
+   "entrants": 126,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "₹300",
    "fee_note": "",
    "filling": false,
@@ -17112,7 +17142,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-28T18:32:01.074484+00:00",
+   "missing_checked": "2026-12-29T01:15:11.019751+00:00",
    "org": "Bharat Academix",
    "perks": "",
    "ppi": true,
@@ -18639,8 +18669,8 @@
     "listing": "unstop:1874207"
    },
    "end": "2027-01-04T01:00:00+05:30",
-   "entrants": 315,
-   "entrants_at": "2026-12-28T21:31:45.046349+00:00",
+   "entrants": 316,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -18696,8 +18726,8 @@
     "listing": "unstop:1874279"
    },
    "end": "2027-01-28T23:59:00+05:30",
-   "entrants": 341,
-   "entrants_at": "2026-12-28T21:31:45.046349+00:00",
+   "entrants": 342,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -19375,7 +19405,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-28T18:32:01.074484+00:00",
+   "missing_checked": "2026-12-29T01:15:11.019751+00:00",
    "org": "Product Space",
    "perks": "",
    "ppi": false,
@@ -19566,7 +19596,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-28T18:32:01.074484+00:00",
+   "missing_checked": "2026-12-29T01:15:11.019751+00:00",
    "org": "InfoTechiezz",
    "perks": "",
    "ppi": false,
@@ -19622,7 +19652,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2026-12-28T18:32:01.074484+00:00",
+   "missing_checked": "2026-12-29T01:15:11.019751+00:00",
    "org": "Product Space",
    "perks": "",
    "ppi": false,
@@ -19766,8 +19796,8 @@
     "listing": "unstop:1881636"
    },
    "end": "2027-01-30T10:01:24+05:30",
-   "entrants": 567,
-   "entrants_at": "2026-12-28T23:31:30.236556+00:00",
+   "entrants": 568,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -19971,8 +20001,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-24T23:59:00+05:30",
-   "entrants": 1294,
-   "entrants_at": "2026-12-29T00:31:33.780206+00:00",
+   "entrants": 1295,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20022,8 +20052,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-21T00:00:00+05:30",
-   "entrants": 177,
-   "entrants_at": "2026-12-28T20:32:01.161529+00:00",
+   "entrants": 178,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20433,8 +20463,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-10T00:00:00+05:30",
-   "entrants": 56,
-   "entrants_at": "2026-12-28T16:32:13.960327+00:00",
+   "entrants": 57,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "₹200",
    "fee_note": "Registration Fee: ₹200 per team",
    "filling": false,
@@ -20489,8 +20519,8 @@
     "listing": "unstop:1889873"
    },
    "end": "2027-02-28T23:59:00+05:30",
-   "entrants": 200,
-   "entrants_at": "2026-12-28T19:31:38.844713+00:00",
+   "entrants": 201,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20546,8 +20576,8 @@
     "listing": "unstop:1889876"
    },
    "end": "2027-01-17T23:59:00+05:30",
-   "entrants": 440,
-   "entrants_at": "2026-12-28T19:01:55.580395+00:00",
+   "entrants": 441,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20651,8 +20681,8 @@
     "listing": "unstop:1891199"
    },
    "end": "2027-02-28T23:59:00+05:30",
-   "entrants": 259,
-   "entrants_at": "2026-12-28T23:31:30.236556+00:00",
+   "entrants": 264,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20795,8 +20825,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-02-07T00:00:00+05:30",
-   "entrants": 113,
-   "entrants_at": "2026-12-28T20:32:01.161529+00:00",
+   "entrants": 114,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20843,8 +20873,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-12T00:00:00+05:30",
-   "entrants": 14,
-   "entrants_at": "2026-12-28T22:02:03.915722+00:00",
+   "entrants": 15,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21127,8 +21157,8 @@
     "listing": "unstop:1897053"
    },
    "end": "2027-01-14T00:00:00+05:30",
-   "entrants": 38,
-   "entrants_at": "2026-12-28T21:01:48.571276+00:00",
+   "entrants": 39,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21176,8 +21206,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-04-10T23:59:00+05:30",
-   "entrants": 73,
-   "entrants_at": "2026-12-29T00:02:03.176239+00:00",
+   "entrants": 74,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21222,8 +21252,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-02-07T23:59:00+05:30",
-   "entrants": 59,
-   "entrants_at": "2026-12-28T23:31:30.236556+00:00",
+   "entrants": 60,
+   "entrants_at": "2026-12-29T01:15:11.019751+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21839,11 +21869,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2026-12-29T00:31:33+00:00",
-  "last_usable": "2026-12-29T00:31:33+00:00",
+  "last_attempt": "2026-12-29T01:15:11+00:00",
+  "last_usable": "2026-12-29T01:15:11+00:00",
   "polls": [
-   "2026-12-21T00:31:40+00:00",
-   "2026-12-21T01:01:42+00:00",
    "2026-12-21T01:31:26+00:00",
    "2026-12-21T02:01:38+00:00",
    "2026-12-21T02:31:31+00:00",
@@ -22251,87 +22279,88 @@
    "2026-12-28T23:01:53+00:00",
    "2026-12-28T23:31:30+00:00",
    "2026-12-29T00:02:03+00:00",
-   "2026-12-29T00:31:33+00:00"
+   "2026-12-29T00:31:33+00:00",
+   "2026-12-29T01:15:11+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2026-12-29T00:31:33+00:00",
+    "last_usable": "2026-12-29T01:15:11+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2026-12-29T00:31:33+00:00",
+    "last_usable": "2026-12-29T01:15:11+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2026-12-29T00:31:33+00:00",
+    "last_usable": "2026-12-29T01:15:11+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 4,
-    "last_usable": "2026-12-29T00:31:33+00:00",
+    "last_usable": "2026-12-29T01:15:11+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2026-12-29T00:31:33+00:00",
+    "last_usable": "2026-12-29T01:15:11+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2026-12-29T00:31:33+00:00",
+    "last_usable": "2026-12-29T01:15:11+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 4,
-    "last_usable": "2026-12-29T00:31:33+00:00",
+    "last_usable": "2026-12-29T01:15:11+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 5,
-    "last_usable": "2026-12-29T00:31:33+00:00",
+    "last_usable": "2026-12-29T01:15:11+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 4,
-    "last_usable": "2026-12-29T00:31:33+00:00",
+    "last_usable": "2026-12-29T01:15:11+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 9,
-    "last_usable": "2026-12-29T00:31:33+00:00",
+    "last_usable": "2026-12-29T01:15:11+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 60,
-    "last_usable": "2026-12-29T00:31:33+00:00",
+    "last_usable": "2026-12-29T01:15:11+00:00",
     "outcome": "complete"
    },
    "meetup": {
-    "events": 18,
-    "last_usable": "2026-12-29T00:31:33+00:00",
+    "events": 16,
+    "last_usable": "2026-12-29T01:15:11+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2026-12-29T00:31:33+00:00",
+    "last_usable": "2026-12-29T01:15:11+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2026-12-29T00:31:33+00:00",
+    "last_usable": "2026-12-29T01:15:11+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2026-12-29T00:31:33+00:00",
+    "last_usable": "2026-12-29T01:15:11+00:00",
     "outcome": "complete"
    },
    "unstop": {
     "events": 282,
-    "last_usable": "2026-12-29T00:31:33+00:00",
+    "last_usable": "2026-12-29T01:15:11+00:00",
     "outcome": "complete"
    }
   },
