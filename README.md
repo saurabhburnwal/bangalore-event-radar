@@ -157,8 +157,11 @@ default missing counts and timestamps to `null`, missing text to `""`, and missi
 
 The top-level `jobs` array contains up to 200 remote or Bengaluru openings in software, web, apps,
 data, AI, cloud, DevOps, automation and QA. The radar reads Unstop internships and jobs plus the
-Greenhouse, Lever and Ashby boards in `jobs.boards`. Company boards contribute only internships
-and entry-level roles in India. Location matching uses `location.aliases`.
+Greenhouse, Lever, Ashby and SmartRecruiters boards in `jobs.boards`. Use a list of public account
+IDs for Greenhouse and SmartRecruiters. Lever and Ashby accept a mapping from the exact board
+identifier to the employer name. Preserve case in board IDs. Company boards contribute internships
+and entry-level roles in India. Skip explicit minimums of three or more years on company boards.
+Location matching uses `location.aliases`.
 
 The catalog shows internships first, then jobs, newest first within each group. Feeds take turns
 when openings share a first-seen date. Cross-site copies are matched by application link or by
@@ -176,11 +179,14 @@ first-seen dates and cached details of all live openings.
 | `closes`, `entrants`, `first_seen` | ISO deadline or `null`, positive applicant count or `null`, and the first observation date in IST. |
 | `summary`, `requirements` | Plain text excerpts of up to 400 and 1,200 characters respectively. |
 
-After saving events, `radar/jobs.py` spends up to 60 seconds on job requests. It resumes pending
-pages and details from the separate `jobs` key in `state/seen.json` on the next poll and starts a
-new refresh at most once an hour. It reads Unstop listing pages, then their details, then company
-boards. Unstop and Greenhouse openings appear only after a successful detail read. Unstop listings
-marked for external applications need a valid application link by then.
+After saving events, `radar/jobs.py` checks the providers independently, using one sequential
+client per service. Each provider has a 60-second deadline. Company board providers also have an
+80-request limit per poll, including detail pages. Larger configurations run providers in parallel.
+The next poll resumes unfinished pages and details in `state/seen.json`. Each provider begins a
+new sweep at most once per hour. A provider deadline or rate limit defers a request once, then leaves it for
+the next sweep. Unstop and Greenhouse need a successful detail read. External Unstop applications
+also need a valid link. SmartRecruiters uses public India listings from the past 120 days and
+requires a matching, active public detail with a description or qualifications before publication.
 
 Closed jobs disappear immediately. Removing a board from configuration drops its openings at the
 next sweep. Otherwise a job must be absent from complete listings of its own feed at least a day
