@@ -488,7 +488,7 @@ def test_unrelated_and_non_entry_titles_are_filtered_before_details(feed, title)
 @pytest.mark.parametrize("title", [
     "Cybersecurity Intern", "Python Intern", "Node.js Intern", "Software Engineer Intern - Sales Tools",
     "Android HMI Development Internship", "Associate SDE", "Software Developer I", "Data Scientist I",
-    "Fresher Software Engineer", "Entry-level Security Analyst", "Data Analyst I",
+    "Fresher Software Engineer", "Entry-level Security Analyst", "Data Analyst I", "Fresh grad Software Engineer", "DataOps Engineer I",
 ])
 def test_software_entry_titles_on_unstop_and_boards(feed, title):
     pages, _, refresh, settings, _ = feed

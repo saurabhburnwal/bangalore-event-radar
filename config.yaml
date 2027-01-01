@@ -298,10 +298,320 @@ sources:
     enabled: true
 
 jobs:
+  # Greenhouse and SmartRecruiters supply company names. For the others,
+  # map the exact public board ID to the employer shown to applicants.
   boards:
-    greenhouse: [rubrik, groww, razorpaysoftwareprivatelimited, inmobi, druva, hackerrank, sumologic]
-    lever: [cred, meesho, paytm, zeta, mindtickle, hevodata, nium]
-    ashby: [sarvam, atlan, composio, signoz, lyzr, scaler]
+    greenhouse:
+      - 6sense
+      - addepar1
+      - adyen
+      - agoda
+      - aidashinc
+      - airbnb
+      - alphasenseindia
+      - anthropic
+      - appian
+      - appsflyer
+      - arcesiumllc
+      - binance
+      - bitgo
+      - blenheimchalcotindia
+      - bloomreach
+      - britive
+      - capco
+      - celonis
+      - chainguard
+      - chargepoint
+      - cision
+      - clearviewhealthcarepartners
+      - cloudsek
+      - cognite
+      - coinbase
+      - commerceiq
+      - commvault
+      - conga
+      - connectwise
+      - conviva
+      - couchbaseinc
+      - databricks
+      - datadog
+      - deepintent
+      - deliveroo
+      - doordashindia
+      - druva
+      - duolingo
+      - earnin
+      - ebanx
+      - elastic
+      - emergentlabsinc
+      - enterpret
+      - falconx
+      - feverup
+      - figma
+      - fivetran
+      - galaxydigitalservices
+      - gitlab
+      - glance
+      - gleanwork
+      - globalizationpartners
+      - gravitonresearchcapital
+      - groww
+      - hackerrank
+      - harnessinc
+      - highradius
+      - imc
+      - inmobi
+      - instawork
+      - jazzx-ai
+      - jfrog
+      - jumio
+      - jumptrading
+      - karya
+      - komodohealth
+      - konovo
+      - legion
+      - machinify-india
+      - merqube
+      - mixpanel
+      - mongodb
+      - neo4j
+      - netskope
+      - newrelic
+      - okta
+      - oportun
+      - payoneer
+      - pingidentity
+      - point72
+      - precisionaq
+      - pubmatic
+      - purestorage
+      - quantboxresearchpte
+      - quince
+      - razorpaysoftwareprivatelimited
+      - rubrik
+      - samsara
+      - saucelabs
+      - sezzle
+      - sigmoid
+      - singlestore
+      - skildai-careers
+      - smartlyio
+      - smartsheet
+      - sonicwall
+      - starburst
+      - stripe
+      - sumologic
+      - superapp
+      - taboola
+      - tide
+      - toast
+      - togetherai
+      - towerresearchcapital
+      - truveta
+      - turing
+      - twilio
+      - veeamsoftware
+      - verifone
+      - verve
+      - vonage
+      - wppmedia
+      - wrike
+      - xometry
+      - yext
+      - yipitdata
+      - yugabyte
+      - zenoti
+      - zetaglobal
+      - zinier
+      - zinnov
+      - zocdoc
+      - zoominfo
+      - zscaler
+      - zuora
+    lever:
+      100ms: "100ms"
+      acceldata: "Acceldata"
+      achievers: "Achievers"
+      aeratechnology: "Aera Technology"
+      aeva: "Aeva"
+      alifsemi: "Alif Semiconductor"
+      Allata: "Allata"
+      asapp-2: "ASAPP"
+      auxia: "Auxia"
+      brightedge: "BrightEdge"
+      brillio-2: "Brillio"
+      clovirtualfashion: "CLO Virtual Fashion"
+      coupa: "Coupa"
+      cred: "CRED"
+      dnb: "Dun & Bradstreet"
+      doxel: "Doxel"
+      dozee: "Dozee"
+      drivetrain: "Drivetrain"
+      elfbeauty: "e.l.f. Beauty"
+      endpointclinical: "Endpoint Clinical"
+      entrata: "Entrata"
+      extremenetworks: "Extreme Networks"
+      fampay: "Fam"
+      fireworkhq: "Firework"
+      gohighlevel: "HighLevel"
+      gushwork: "Gushwork"
+      hevodata: "Hevo Data"
+      insiderone: "Insider One"
+      ion: "ION"
+      jumpcloud: "JumpCloud"
+      kenko: "Kenko"
+      lingarogroup: "Lingaro Group"
+      mactores: "Mactores"
+      meesho: "Meesho"
+      megaport: "Megaport"
+      merklescience: "Merkle Science"
+      mindtickle: "Mindtickle"
+      moonpay: "MoonPay"
+      netomi: "Netomi"
+      neuron7: "Neuron7"
+      nium: "Nium"
+      omnidesigntech: "Omni Design Technologies"
+      Onehouse: "Onehouse"
+      onit: "Onit"
+      paytm: "Paytm"
+      pditechnologies: "PDI Technologies"
+      perforce: "Perforce"
+      portagepointpartners: "Portage Point Partners"
+      propelsoftware: "Propel Software"
+      reply: "Reply"
+      resilinc: "Resilinc"
+      rosaiclabs: "RosaicLabs"
+      saviynt: "Saviynt"
+      shyftlabs: "ShyftLabs"
+      spreetail: "Spreetail"
+      Sprinto: "Sprinto"
+      tandems: "Tandems"
+      tryjeeves: "Jeeves"
+      ttecdigital: "TTEC Digital"
+      turvo: "Turvo"
+      uei: "Universal Electronics"
+      upscale-ai: "Upscale AI"
+      valgenesis: "ValGenesis"
+      velaura: "Velaura"
+      vendavo: "Vendavo"
+      Wayground: "Wayground"
+      z1tech: "Z1 Tech"
+      zeta: "Zeta"
+      zimperium: "Zimperium"
+    ashby:
+      abundant: "Abundant"
+      AiPrise: "AiPrise"
+      airbound: "Airbound"
+      almabase: "Almabase"
+      altimate: "Altimate AI"
+      anuvaya: "Anuvaya"
+      atlan: "Atlan"
+      atlys: "Atlys"
+      avoca: "Avoca"
+      axelera: "Axelera AI"
+      bolna: "Bolna"
+      bureau: "Bureau"
+      cardboard: "Cardboard"
+      certa: "Certa"
+      certifyos: "CertifyOS"
+      clickhouse: "ClickHouse"
+      coderabbit: "CodeRabbit"
+      collinear-ai: "Collinear AI"
+      commure: "Commure"
+      composio: "Composio"
+      cube: "CUBE"
+      Cyberhaven: "Cyberhaven"
+      cynlr: "CynLr"
+      deepgram: "Deepgram"
+      dehazelabs: "Dehaze Labs"
+      diagrid: "Diagrid"
+      dualentry: "DualEntry"
+      elevenlabs: "ElevenLabs"
+      ema: "Ema"
+      firstwork: "Firstwork"
+      freehand: "Freehand"
+      gen-digital: "Gen Digital"
+      glomo: "Glomo"
+      granica: "Granica"
+      handshake: "Handshake"
+      headout: "Headout"
+      humanarchive: "Human Archive"
+      hyde: "Hyde"
+      interview-kickstart: "Interview Kickstart"
+      kandou-ai: "Kandou"
+      kantiv: "Kantiv"
+      kong: "Kong"
+      korza: "Korza"
+      level-ai: "Level AI"
+      lgads: "LG Ad Solutions"
+      lyric: "Lyric"
+      lyzr: "Lyzr"
+      Meraki-Labs: "Meraki Labs"
+      metaforms: "Metaforms"
+      neara: "Neara"
+      netgear: "NETGEAR"
+      nightfall-ai: "Nightfall AI"
+      nivoda: "Nivoda"
+      notion: "Notion"
+      oneapp: "OnePay"
+      opengov: "OpenGov"
+      oscilar: "Oscilar"
+      outmarket: "Outmarket"
+      plane: "Plane"
+      playpowerlabs: "Playpower Labs"
+      plotlineso: "Plotline"
+      pravah: "Pravah"
+      qlub: "qlub"
+      realfast: "realfast"
+      rezolv: "Rezolv"
+      riveron: "Riveron"
+      sardine: "Sardine"
+      sarvam: "Sarvam AI"
+      scaler: "Scaler"
+      secfix: "Secfix"
+      signoz: "SigNoz"
+      smallest: "Smallest.ai"
+      snowflake: "Snowflake"
+      span: "SPAN"
+      spector-ai: "Spector AI"
+      supa: "Supa Health"
+      surveymonkey: "SurveyMonkey"
+      sycamore: "Sycamore"
+      tilthq: "Tilt"
+      trailhq: "Trail"
+      uipath: "UiPath"
+      vinci: "Vinci"
+      vyn: "Vyn"
+      zapier: "Zapier"
+    smartrecruiters:
+      - AristaNetworks
+      - AveryDennison
+      - betsol
+      - BlueOptima
+      - BoschGroup
+      - CheckPointSoftwareTechnologies2
+      - Coface
+      - Continental
+      - Endava
+      - Eurofins
+      - Experian
+      - Freshworks
+      - InformaGroupPlc
+      - Jitterbit
+      - Nagarro1
+      - NielsenIQ
+      - OteemoInc
+      - PhonePeLimited
+      - QADInc
+      - RenesasElectronics
+      - SGS
+      - Shippeo
+      - SopraSteria1
+      - SyngentaGroup
+      - Tieto2
+      - Ubisoft2
+      - WesternDigital
+      - Xplor
 
 alerts:
   mode: quiet              # quiet sends only new office visits, last calls and source health updates

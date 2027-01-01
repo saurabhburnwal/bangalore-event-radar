@@ -2,12 +2,13 @@
 from __future__ import annotations
 
 import re
-from contextlib import ExitStack
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
 from itertools import groupby, zip_longest
 from time import monotonic
 from urllib.parse import parse_qsl, urlsplit
 
+from . import smartrecruiters
 from .fees import text_fee
 from .http import Http, SourceError
 from .score import Scorer
@@ -17,8 +18,9 @@ from .util import IST, entrant_count, https_url, parse_dt, parse_int, plain_line
 
 LIMIT = 200
 BUDGET = 60
-BOARD_BUDGET = 20  # seconds per run for one kind of company board
+BOARD_REQUESTS = 80  # per provider and poll, including pagination and details
 BOARDS = {
+    "smartrecruiters": smartrecruiters.BASE,
     "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{board}/jobs",
     "lever": "https://api.lever.co/v0/postings/{board}?mode=json",
     "ashby": "https://api.ashbyhq.com/posting-api/job-board/{board}?includeCompensation=true",
@@ -27,7 +29,7 @@ _SOFTWARE = re.compile(
     r"\b(?:software|sde|swe|sdet|developers?|programmers?|web apps?|"
     r"front[- ]?end|back[- ]?end|full[- ]?stack|mern|mean stack|ios|android|flutter|react|"
     r"(?:mobile|app|application|web) (?:engineering|engineer|development|intern\w*)|"
-    r"data (?:scien\w+|engineer\w*|analy\w*|architecture|platform|intern\w*)|database|"
+    r"dataops|data (?:scien\w+|engineer\w*|analy\w*|architecture|platform|intern\w*)|database|"
     r"ai|ml|ai/ml|gen[- ]?ai|machine learning|artificial intelligence|deep learning|"
     r"(?:cyber[- ]?)?security|python|java|node(?:\.?js)?|golang|systems|blockchain|"
     r"computer vision|nlp|llms?|mlops|cloud|devops|devsecops|sre|site reliability|prompt engineer\w*|"
@@ -39,7 +41,7 @@ _UNRELATED = re.compile(
     r"data entry|recruit\w*|writer|content creator|designer|product manager|customer support|"
     r"mechanical|civil|electrical|industrial automation|hardware)\b", re.I)
 _INTERN = re.compile(r"\bintern(?:s|ship)?\b", re.I)
-_ENTRY = re.compile(r"\b(?:graduates?|new[- ]grad|trainee|apprentice(?:ship)?|associate|junior|jr|"
+_ENTRY = re.compile(r"\b(?:graduates?|(?:new|fresh)[- ]grad|trainee|apprentice(?:ship)?|associate|junior|jr|"
                     r"freshers?|entry[- ]level|(?:engineer|engr|developer|scientist|analyst|sde|swe|sdet)"
                     r"\s*[-–]?\s*(?:i|1))\b", re.I)
 _SENIOR = re.compile(r"\b(?:senior|sr|lead|principal|staff|manager|director|ii|iii|iv)\b", re.I)
@@ -238,7 +240,7 @@ def _board(row: dict, source: str, board: str, local, today: str) -> dict | None
     categories = row.get("categories") or {}
     employment = row.get("employmentType") or categories.get("commitment") or ""
     internship = _INTERN.search(title) or _INTERN.search(employment)
-    if not (internship or _ENTRY.search(title)):
+    if not (internship or _ENTRY.search(title) or (source == "smartrecruiters" and row.get("entry_level"))):
         return None
     location = row.get("location") or categories.get("location") or ""
     if isinstance(location, dict):
@@ -328,10 +330,12 @@ def _application(url: str) -> tuple:
 
 
 def catalog(bucket: dict, now: datetime) -> list[dict]:
-    # The full text names the fee, the batch and the experience. Without it a listing is not a fact yet.
+    # The full text names the fee, batch and experience. Some boards label
+    # senior work "entry level" despite an explicit multi-year minimum.
     read = bucket.get("versions", {})
     rows = [j for j in bucket.get("items", {}).values()
-            if not _expired(j, now) and (j["id"] in read or j["id"].startswith(("lever:", "ashby:")))]
+            if not _expired(j, now) and (j["id"] in read or j["id"].startswith(("lever:", "ashby:")))
+            and (j["id"].startswith("unstop:") or (j.get("exp_min") or 0) < 3)]
     result, links, roles = [], {}, {}
     for job in _ranked(rows):
         source = job["id"].split(":")[0]
@@ -350,7 +354,9 @@ def catalog(bucket: dict, now: datetime) -> list[dict]:
     return result
 
 
-def _read_page(http, source: str, board: str, page: int) -> tuple[list, bool]:
+def _read_page(http, source: str, board: str, page: int, now: datetime) -> tuple[list, bool]:
+    if source == "smartrecruiters":
+        return smartrecruiters.listings(http, board, page, now)
     if source == "unstop":
         data = http.json(unstop.SEARCH.format(kind=board, page=page))["data"]
         rows = listing_rows(data, "data")
@@ -393,7 +399,7 @@ def _listing(bucket: dict, task: dict, http, local, now: datetime) -> None:
     source, board = feed.split(":")
     if page > 1 and feed not in bucket["seen"]:
         raise SourceError("missing prior job page")
-    rows, more = _read_page(http, source, board, page)
+    rows, more = _read_page(http, source, board, page, now)
     items, seen = bucket["items"], bucket["seen"].setdefault(feed, [])
     today = now.astimezone(IST).date().isoformat()
     for row in rows:
@@ -425,9 +431,15 @@ def _listing(bucket: dict, task: dict, http, local, now: datetime) -> None:
         old = items.get(key)
         if old:
             job["first_seen"] = old["first_seen"]
-        if source in ("unstop", "greenhouse") and not row.get("content"):
+        if source in ("unstop", "greenhouse", "smartrecruiters") and not row.get("content"):
             version = row.get("updated_at")
             cached = old and version and bucket["versions"].get(key) == version
+            if source == "smartrecruiters" and (not cached or old["title"] != job["title"]
+                                                   or old["company"] != job["company"]):
+                # Never pair a changed posting with an old employer URL or detail.
+                bucket["versions"].pop(key, None)
+                cached = False
+                old = None
             elsewhere = source == "unstop" and row.get("regn_open") in (0, "0")
             if cached and elsewhere and not (job["apply_url"] or old["apply_url"]):
                 del items[key]
@@ -448,6 +460,8 @@ def _listing(bucket: dict, task: dict, http, local, now: datetime) -> None:
                         continue
                     if cached or job[field] in ("", [], None):
                         job[field] = old[field]
+                if source == "smartrecruiters" and key in bucket["versions"]:
+                    job["url"] = old["url"]
                 if source == "greenhouse":
                     for field in ("paid", "pay_min", "pay_max"):
                         job[field] = old[field]
@@ -466,6 +480,17 @@ def _detail(bucket: dict, task: dict, http, now: datetime) -> None:
     source, board = task["feed"].split(":")
     native = key.rsplit(":", 1)[1]
     job = {**bucket["items"][key], **task.get("terms", {})}
+    if source == "smartrecruiters":
+        result = smartrecruiters.detail(http, board, native, job["title"])
+        if result is None:
+            del bucket["items"][key]
+            return
+        url, text = result
+        job.update(url=url, apply_url=url)
+        _describe(job, text)
+        bucket["items"][key] = job
+        bucket["versions"][key] = task["version"]
+        return
     if source == "unstop":
         row = http.json(unstop.DETAIL.format(id=native))["data"]["competition"]
         _unstop_detail(job, row)
@@ -482,63 +507,96 @@ def _detail(bucket: dict, task: dict, http, now: datetime) -> None:
         bucket["versions"][key] = (task.get("version") or "") if row.get("details") or row.get("content") else ""
 
 
-def _turn(task: dict) -> int:
-    """Unstop holds most openings and answers quickly. Boards that send every description at once go last."""
-    source = task["feed"].split(":")[0]
-    if source == "unstop":
-        return 0 if "page" in task else 1
-    return {"greenhouse": 2, "ashby": 3}.get(source, 4)
+def _sweep(source: str, bucket: dict, local, now: datetime) -> None:
+    """One sequential client per provider. Save unfinished work for the next poll."""
+    deadline = monotonic() + BUDGET
+    pending = bucket["pending"]
+    attempts = 0
+    with Http(source, timeout=6, retries=0, budget=BUDGET) as http:
+        while pending and monotonic() < deadline:
+            if source != "unstop" and attempts >= BOARD_REQUESTS:
+                break
+            # Avoid leaving all new roles unpublished for an entire poll on
+            # large boards. Reserve one in four turns for outstanding details.
+            index = 0
+            if source == "unstop":
+                index = next((i for i, t in enumerate(pending) if "page" in t), 0)
+            elif attempts % 4 == 3:
+                index = next((i for i, t in enumerate(pending) if "id" in t and not t.get("deferred")), 0)
+            task = pending.pop(index)
+            attempts += 1
+            try:
+                if "page" in task:
+                    _listing(bucket, task, http, local, now)
+                else:
+                    _detail(bucket, task, http, now)
+            except Exception as exc:
+                if monotonic() >= deadline or (isinstance(exc, SourceError) and exc.status_code == 429):
+                    # Keep the interrupted task without retrying this poll. Rotate
+                    # it behind other boards so one throttled board cannot starve them.
+                    if not task.get("deferred"):
+                        pending.append({**task, "deferred": True})
+                    break
+                # An incomplete listing never establishes absence.
+                print(f"jobs {task['feed']}: {type(exc).__name__}")
+    if not pending:
+        bucket["completed"] = now.isoformat()
 
 
 def refresh(state: dict, cfg: dict, now: datetime) -> bool:
-    """Resume an interrupted sweep, or start one if an hour has passed. Persist no raw responses."""
-    deadline = monotonic() + BUDGET
+    """Resume providers independently, starting each new sweep at most hourly."""
     bucket = state.setdefault("jobs", {})
-    items = bucket.setdefault("items", {})
-    for key in list(items):
-        if _expired(items[key], now):
-            del items[key]
-    if not bucket.get("pending"):
-        last = parse_dt(bucket.get("completed"))
-        if last and now - last < timedelta(hours=1):
-            return False
-        boards = cfg["jobs"].get("boards") or {}
-        feeds = ["unstop:internships", "unstop:jobs"]
-        feeds.extend(f"{source}:{board}" for source in BOARDS for board in boards.get(source, [])
-                     if re.fullmatch(r"[\w-]+", board))
-        for key in list(items):
-            if _owner(items[key]) not in feeds:
-                del items[key]
-        bucket.update(pending=[{"feed": feed, "page": 1} for feed in feeds], seen={})
-    bucket.setdefault("missing", {})
-    bucket.setdefault("versions", {})
+    boards = cfg["jobs"].get("boards") or {}
+    providers = {"unstop": ["internships", "jobs"], **{
+        source: list(dict.fromkeys(board for board in boards.get(source, []) if re.fullmatch(r"[\w-]+", board)))
+        for source in BOARDS if boards.get(source)
+    }}
+    completed = bucket.get("provider_completed", {})
     local = Scorer(cfg).blr
-    pending = bucket["pending"]
-    clients = {}
-    with ExitStack() as stack:
-        while pending and (remaining := deadline - monotonic()) > 0:
-            pending.sort(key=_turn)
-            task = pending.pop(0)
-            source = task["feed"].split(":")[0]
-            try:
-                if source not in clients:
-                    budget = remaining if source == "unstop" else min(remaining, BOARD_BUDGET)
-                    clients[source] = stack.enter_context(Http(source, timeout=6, retries=0, budget=budget))
-                if "page" in task:
-                    _listing(bucket, task, clients[source], local, now)
-                else:
-                    _detail(bucket, task, clients[source], now)
-            except Exception as exc:
-                if monotonic() >= deadline:
-                    pending.insert(0, task)
-                    break
-                # No absence decisions on interrupted pagination. Retry on the next sweep.
-                print(f"jobs {task['feed']}: {type(exc).__name__}")
-                if isinstance(exc, SourceError) and exc.status_code == 429:
-                    pending[:] = [t for t in pending if not t["feed"].startswith(source + ":")]
-    if not pending:
+    parts, work = {}, {}
+    for source, names in providers.items():
+        feeds = {f"{source}:{name}" for name in names}
+        pending = [t for t in bucket.get("pending", []) if t["feed"] in feeds]
+        last = completed.get(source) if "provider_completed" in bucket else bucket.get("completed")
+        due = pending or not last or now - parse_dt(last) >= timedelta(hours=1)
+        items = {key: job for key, job in bucket.get("items", {}).items()
+                 if _owner(job) in feeds and not _expired(job, now)}
+        part = parts[source] = {
+            "items": items, "completed": last, "pending": pending,
+            "seen": {key: value for key, value in bucket.get("seen", {}).items() if key in feeds and pending},
+            **{field: {k: v for k, v in bucket.get(field, {}).items() if k in items}
+               for field in ("versions", "missing")},
+        }
+        if due:
+            if not pending:
+                pending.extend({"feed": f"{source}:{name}", "page": 1} for name in names)
+            work[source] = part
+
+    if not work:
+        return False
+    # Small configurations keep the original serial behavior. Larger deployments
+    # overlap different services, never multiple requests to the same service.
+    if sum(map(len, providers.values())) <= 8:
+        for source, part in work.items():
+            _sweep(source, part, local, now)
+    else:
+        with ThreadPoolExecutor(max_workers=len(work)) as pool:
+            runs = [pool.submit(_sweep, source, part, local, now) for source, part in work.items()]
+            for run in runs:
+                run.result()
+
+    for source, part in parts.items():
+        names = boards.get(source)
+        if isinstance(names, dict):
+            for job in part["items"].values():
+                board = job["id"].split(":")[1]
+                job["company"] = names[board]
+    for field in ("items", "versions", "missing", "seen"):
+        bucket[field] = {k: v for part in parts.values() for k, v in part[field].items()
+                         if field in ("items", "seen") or k in part["items"]}
+    bucket["pending"] = [task for part in parts.values() for task in part["pending"]]
+    bucket["provider_completed"] = {k: part["completed"] for k, part in parts.items() if part["completed"]}
+    if not bucket["pending"]:
         bucket["completed"] = now.isoformat()
         bucket.pop("seen")
-    for field in ("missing", "versions"):
-        bucket[field] = {key: value for key, value in bucket[field].items() if key in items}
     return True

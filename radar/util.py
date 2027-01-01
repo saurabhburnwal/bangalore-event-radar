@@ -20,6 +20,7 @@ _DOMAINS = {
     "greenhouse": {"boards-api.greenhouse.io"},
     "lever": {"api.lever.co"},
     "ashby": {"api.ashbyhq.com"},
+    "smartrecruiters": {"api.smartrecruiters.com"},
     "devfolio": {"devfolio.co", "www.devfolio.co"},
     "devpost": {"devpost.com", "www.devpost.com"},
     "hackerearth": {"hackerearth.com", "www.hackerearth.com"},
