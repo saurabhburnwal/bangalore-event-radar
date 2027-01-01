@@ -1,8 +1,7 @@
 {
- "last_attempt": "2027-01-01T02:01:43+00:00",
- "last_usable": "2027-01-01T02:01:43+00:00",
+ "last_attempt": "2027-01-01T02:31:27+00:00",
+ "last_usable": "2027-01-01T02:31:27+00:00",
  "polls": [
-  "2026-12-24T02:31:26+00:00",
   "2026-12-24T03:01:38+00:00",
   "2026-12-24T03:31:33+00:00",
   "2026-12-24T04:02:08+00:00",
@@ -409,87 +408,88 @@
   "2027-01-01T00:31:21+00:00",
   "2027-01-01T01:01:39+00:00",
   "2027-01-01T01:31:17+00:00",
-  "2027-01-01T02:01:43+00:00"
+  "2027-01-01T02:01:43+00:00",
+  "2027-01-01T02:31:27+00:00"
  ],
  "sources": {
   "devevents": {
    "events": 2,
-   "last_usable": "2027-01-01T02:01:43+00:00",
+   "last_usable": "2027-01-01T02:31:27+00:00",
    "outcome": "complete"
   },
   "devfolio": {
-   "events": 0,
-   "last_usable": "2027-01-01T01:31:17+00:00",
-   "outcome": "failed"
+   "events": 24,
+   "last_usable": "2027-01-01T02:31:27+00:00",
+   "outcome": "complete"
   },
   "devpost": {
    "events": 28,
-   "last_usable": "2027-01-01T02:01:43+00:00",
+   "last_usable": "2027-01-01T02:31:27+00:00",
    "outcome": "complete"
   },
   "fossunited": {
    "events": 4,
-   "last_usable": "2027-01-01T02:01:43+00:00",
+   "last_usable": "2027-01-01T02:31:27+00:00",
    "outcome": "complete"
   },
   "gdg": {
    "events": 0,
-   "last_usable": "2027-01-01T02:01:43+00:00",
+   "last_usable": "2027-01-01T02:31:27+00:00",
    "outcome": "complete"
   },
   "googlealerts": {
    "events": 0,
-   "last_usable": "2027-01-01T02:01:43+00:00",
+   "last_usable": "2027-01-01T02:31:27+00:00",
    "outcome": "complete"
   },
   "hack2skill": {
    "events": 3,
-   "last_usable": "2027-01-01T02:01:43+00:00",
+   "last_usable": "2027-01-01T02:31:27+00:00",
    "outcome": "complete"
   },
   "hackbriven": {
    "events": 5,
-   "last_usable": "2027-01-01T02:01:43+00:00",
+   "last_usable": "2027-01-01T02:31:27+00:00",
    "outcome": "complete"
   },
   "hackerearth": {
    "events": 4,
-   "last_usable": "2027-01-01T02:01:43+00:00",
+   "last_usable": "2027-01-01T02:31:27+00:00",
    "outcome": "complete"
   },
   "hasgeek": {
    "events": 8,
-   "last_usable": "2027-01-01T02:01:43+00:00",
+   "last_usable": "2027-01-01T02:31:27+00:00",
    "outcome": "complete"
   },
   "luma": {
-   "events": 67,
-   "last_usable": "2027-01-01T02:01:43+00:00",
+   "events": 69,
+   "last_usable": "2027-01-01T02:31:27+00:00",
    "outcome": "complete"
   },
   "meetup": {
    "events": 18,
-   "last_usable": "2027-01-01T02:01:43+00:00",
+   "last_usable": "2027-01-01T02:31:27+00:00",
    "outcome": "complete"
   },
   "mlh": {
    "events": 4,
-   "last_usable": "2027-01-01T02:01:43+00:00",
+   "last_usable": "2027-01-01T02:31:27+00:00",
    "outcome": "complete"
   },
   "reliefweb": {
    "events": 0,
-   "last_usable": "2027-01-01T02:01:43+00:00",
+   "last_usable": "2027-01-01T02:31:27+00:00",
    "outcome": "complete"
   },
   "reskilll": {
    "events": 2,
-   "last_usable": "2027-01-01T02:01:43+00:00",
+   "last_usable": "2027-01-01T02:31:27+00:00",
    "outcome": "complete"
   },
   "unstop": {
    "events": 260,
-   "last_usable": "2027-01-01T02:01:43+00:00",
+   "last_usable": "2027-01-01T02:31:27+00:00",
    "outcome": "complete"
   }
  },
