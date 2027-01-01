@@ -70,7 +70,7 @@
    "doubleslash5": {
     "city": "Bidhannagar",
     "desc": "Code. Commit. Push.\nIEEE Jadavpur University Student Branch Presents the 5th edition of our flagship hackathon - doubleSlash 5.0.\nWhether you are just a beginner, or a seasoned developer, // 5.0 provides you with one of the best hackathon environments, in one of the most premier institutes of the country. Register Now!",
-    "expires": 1798828269,
+    "expires": 1798849875,
     "fee": "",
     "fee_note": "",
     "location": "School of Mobile Computing & Communication, LB Block, Sector 3, Bidhannagar, Kolkata, West Bengal, India",
@@ -90,6 +90,19 @@
     "prize_inr": 0,
     "rounds": "Rounds & Duration: Round 1: Pre-Screening Round (Online): Teams will be shortlisted based on their idea presentation. Round 2: Offline Hackathon Round: Shortlisted teams will participate in the on-site hackathon. During the offline round, teams will be assessed at regular checkpoints to ensure consistent progress. All rounds must be completed within the officially communicated timelines. Physical attendance at the venue is mandatory for all qualifying participants. Required submissions for the o",
     "team_max": 5,
+    "team_min": 2,
+    "v": 3
+   },
+   "educathon": {
+    "city": "Kolkata",
+    "desc": "Learn. Build. Innovate.\n**EDUC-A-THON ’27 | 3rd Edition**\nWhere ideas meet innovation.\nFollowing two successful editions, EDUC-A-THON returns with its third edition, bringing together passionate developers, designers, innovators, and aspiring entrepreneurs from across the country for an immersive offline hackathon in Kolkata.\nEDUC-A-THON ’27 is a platform for curious minds to collaborate, explore emerging technologies, tackle real-world challenges, and transform ambitious ideas into impactful solutions.\nWhether you're an experienced developer, a first-time hacker, a designer, or someone passionate about solving problems, EDUC-A-THON welcomes you to learn, experiment, and build alongside a vibrant community of innovators.\nParticipants will have the opportunity to work on innovative projects, receive guidance from experienced mentors, connect with industry professionals, showcase their solutions to an expert judging panel, and compete for exciting rewards.\nCome with an idea. Leave with an impact.\n**Learn. Build. Innovate.**",
+    "expires": 1798849879,
+    "fee": "",
+    "fee_note": "",
+    "location": "Offbeat CCU | TopCat CCU, Topsia Road, Panchanna Pally, Topsia, Kolkata, West Bengal, India",
+    "prize_inr": 0,
+    "rounds": "",
+    "team_max": 4,
     "team_min": 2,
     "v": 3
    },
@@ -122,7 +135,7 @@
    "hack2027": {
     "city": "Chennai",
     "desc": "Innovate. Build. Disrupt. 24 Hours at SIMATS.\n**HACK.2027** is the flagship **National-Level 24-Hour Hybrid Hackathon** hosted by **SIMATS Engineering (Saveetha School of Engineering), Chennai**. Designed to bring together 1,000+ student innovators, developers, and problem-solvers from across India, HACK.2027 challenges builders to turn bold ideas into working, real-world prototypes.\nWhether you are passionate about software engineering, artificial intelligence, hardware & smart systems, or interdisciplinary engineering, HACK.2027 offers a high-energy environment to collaborate, build under pressure, and showcase your technical creativity in front of industry leaders and academic experts.\n### Event Dates & Venue\n* **Finale Dates:** February 18–19, 2027 (24-Hour Offline Hackathon)\n* **Venue:** SIMATS Engineering (Saveetha School of Engineering), Chennai, Tamil Nadu\n### Hackathon Format\n* **Round 1: Online Idea & PPT Screening (Late January 2027)**\nTeams register on Devfolio and submit their project proposal / presentation (PPT) outlining the problem statement, proposed architecture, innovation, and feasibility. Submissions are evaluated on originality, technical depth, and real-worl",
-    "expires": 1798828272,
+    "expires": 1798849877,
     "fee": "",
     "fee_note": "",
     "location": "Saveetha University, Kanchipuram - Chennai Road, Chennai, Tamil Nadu, India",
@@ -148,7 +161,7 @@
    "hacknwin-4": {
     "city": "",
     "desc": "India's Largest student-led hackathon series\nHack this Winter again. Win the season, [Hack-N-Win 4.0](https://hacknwin.d4community.com).\nWelcome to the epicenter of innovation and collaboration, the D4 Community's Hackathon!\n**What We Are:**\n[D4 Community](https://d4community.com) is proud to present an exhilarating hackathon hosted at CGC University Mohali, where we bring together budding tech enthusiasts, aspiring innovators, and problem solvers under one roof. With a passion for technology and a drive for innovation, we're dedicated to fostering an environment where bright minds can thrive.\n**Who can join**\nOpen to all\n**Our Mission:**\nOur mission is simple yet profound: to challenge participants to harness their creativity, coding skills, and teamwork to solve real-world problems. We believe in the transformative power of collaboration and coding, and we aim to inspire the next generation of tech leaders.\n**What to Expect:**\nExpect an adrenaline-fueled 24 hours of non-stop coding, brainstorming, and networking. Participants will tackle exciting challenges, engage in workshops, and have the opportunity to win fantastic prizes.\n# Hackathon Themes:\n> **HealthTech Innovation:** Div",
-    "expires": 1798828274,
+    "expires": 1798849878,
     "fee": "",
     "fee_note": "",
     "location": "CGC University, Mohali, Sirhind Road, 12A, Punjab, India",
@@ -158,23 +171,10 @@
     "team_min": 2,
     "v": 3
    },
-   "hacktonix-27": {
-    "city": "Kolkata",
-    "desc": "**Hacktonix** is a 24-hour live hackathon organised by Team XplOriCa at **Phoenix**, the annual techno-management fest of Future Institute of Engineering and Management.\nFrom brainstorming and coding to intense testing and pitching, Hacktonix is where creativity meets execution, all in a race against time. With mentorship from industry experts, exciting goodies, and a highly collaborative environment, it’s more of an adventure than just a competition.\nSo techies, are you ready to take on the challenge at Hacktonix?",
-    "expires": 1798835475,
-    "fee": "",
-    "fee_note": "",
-    "location": "Kolkata, West Bengal, India",
-    "prize_inr": 0,
-    "rounds": "",
-    "team_max": 4,
-    "team_min": 2,
-    "v": 3
-   },
    "hacktu-8": {
     "city": "Patiala",
     "desc": "North India's Biggest Hackathon\nHackTU 8.0 is the flagship hackathon organized by the Creative Computing Society of Thapar Institute of Engineering and Technology, Patiala, in partnership with Major League Hacking (MLH). Scheduled to be held on 6–7 February 2027, this edition builds upon the success of its previous editions, continuing its commitment to fostering innovation, collaboration, and technical excellence among aspiring developers, innovators, and entrepreneurs.\nAs an official MLH hackathon, HackTU provides a platform for students from across the country to come together, leverage their technical skills, and develop innovative solutions to real-world challenges. Working in teams, participants conceptualize, design, and build functional prototypes addressing diverse problem statements across domains such as Artificial Intelligence, Machine Learning, Cybersecurity, Web3, Sustainability, Smart Cities, and more.\nMarking its third consecutive edition in partnership with MLH, HackTU 8.0 aims to deliver an enriching hackathon experience aligned with global hackathon standards, fostering a culture of innovation, inclusivity, learning, and collaboration. Participants will have oppo",
-    "expires": 1798828271,
+    "expires": 1798849876,
     "fee": "",
     "fee_note": "",
     "location": "Thapar Institute of Engineering & Technology, Bhadson Road, Patiala, Punjab, India",
@@ -1340,7 +1340,7 @@
     "fee": "₹300",
     "rounds": "Online Round (online)",
     "screen": true,
-    "u": "2026-12-29T12:41:50+05:30",
+    "u": "2027-01-01T23:57:59+05:30",
     "version": 3
    },
    "1845850": {
@@ -1354,13 +1354,6 @@
     "rounds": "Online Round (online)",
     "screen": false,
     "u": "2027-01-01T13:45:47+05:30",
-    "version": 3
-   },
-   "1845920": {
-    "fee": "₹400",
-    "rounds": "Online Round (online) → Grand Finale (in person)",
-    "screen": true,
-    "u": "2026-12-30T10:53:33+05:30",
     "version": 3
    },
    "1845922": {
@@ -1611,13 +1604,6 @@
     "u": "2026-12-16T17:10:53+05:30",
     "version": 3
    },
-   "1862324": {
-    "fee": "₹300",
-    "rounds": "",
-    "screen": null,
-    "u": "2026-12-31T12:44:34+05:30",
-    "version": 3
-   },
    "1862838": {
     "rounds": "",
     "screen": null,
@@ -1665,7 +1651,7 @@
    "1865347": {
     "rounds": "Idea Submission Round (On Unstop) (online)",
     "screen": true,
-    "u": "2026-12-28T22:20:11+05:30",
+    "u": "2027-01-01T23:58:18+05:30",
     "version": 3
    },
    "1865420": {
@@ -1683,7 +1669,7 @@
    "1865987": {
     "rounds": "PPT Submission (online) → Round 2 - 24 Hours Hackathon (Offline) (in person)",
     "screen": true,
-    "u": "2027-01-01T19:09:38+05:30",
+    "u": "2027-01-01T23:40:57+05:30",
     "version": 3
    },
    "1866332": {
@@ -1794,12 +1780,6 @@
     "u": "2026-12-31T23:51:52+05:30",
     "version": 3
    },
-   "1871073": {
-    "rounds": "Project Submission (online)",
-    "screen": false,
-    "u": "2026-12-19T21:33:36+05:30",
-    "version": 3
-   },
    "1871933": {
     "fee": "₹150",
     "fee_note": "Only participants qualifying for Round 1 will be required to pay the applicable ₹150 participation fee.",
@@ -1840,12 +1820,6 @@
     "rounds": "",
     "screen": null,
     "u": "2026-12-22T14:44:53+05:30",
-    "version": 3
-   },
-   "1874525": {
-    "rounds": "Submission through Unstop (online) → Online Presentation (online)",
-    "screen": true,
-    "u": "2026-12-29T21:49:58+05:30",
     "version": 3
    },
    "1874736": {
@@ -2233,12 +2207,6 @@
     "u": "2027-01-01T13:07:18+05:30",
     "version": 3
    },
-   "1889657": {
-    "rounds": "",
-    "screen": false,
-    "u": "2026-12-31T11:16:40+05:30",
-    "version": 3
-   },
    "1889873": {
     "rounds": "Project Submission (online)",
     "screen": false,
@@ -2494,12 +2462,6 @@
     "u": "2026-12-31T14:20:27+05:30",
     "version": 3
    },
-   "1905740": {
-    "rounds": "",
-    "screen": null,
-    "u": "2026-12-31T12:03:52+05:30",
-    "version": 3
-   },
    "1905771": {
     "rounds": "Round 1 - Problem Statement & Prototype (online) → Round 2 - Build the Full Solution (online)",
     "screen": true,
@@ -2515,9 +2477,9 @@
    "1906321": {
     "fee": "₹500",
     "fee_note": "Participation Fee: ₹500 (exclusive applicable taxes) per team",
-    "rounds": "Idea Submission (in person) → 24 Hours On Ground Hackthon (in person) → Grand Finale (in person)",
-    "screen": false,
-    "u": "2027-01-01T12:55:27+05:30",
+    "rounds": "Idea Submission (online) → 24 Hours On Ground Hackthon (in person) → Grand Finale (in person)",
+    "screen": true,
+    "u": "2027-01-01T23:39:24+05:30",
     "version": 3
    },
    "1906593": {
@@ -2650,7 +2612,7 @@
    "food_drink": "",
    "host": "ReactJS Bangalore",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devevents:react-meetup-111-317858357",
     "meetup:317858357"
@@ -2699,7 +2661,7 @@
    "food_drink": "",
    "host": "JavaScript Meetup",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devevents:zero-to-rust-a-practical-kickoff-for-developers-317773395",
     "meetup:317773395"
@@ -2840,8 +2802,8 @@
   "devfolio:innerve-11": {
    "alerted": false,
    "end": "2027-01-30T04:30:00+00:00",
-   "entrants": 4375,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 4377,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -2849,7 +2811,7 @@
    "food_drink": "",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devfolio:innerve-11"
    ],
@@ -2877,8 +2839,8 @@
   "devfolio:makeathon-9": {
    "alerted": false,
    "end": "2027-01-31T04:00:00+00:00",
-   "entrants": 1515,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 1516,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -2886,7 +2848,7 @@
    "food_drink": "",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devfolio:makeathon-9"
    ],
@@ -2932,7 +2894,7 @@
    "food_drink": "",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devfolio:skyvex"
    ],
@@ -3030,7 +2992,7 @@
    "food_drink": "",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devfolio:uec-buildfest"
    ],
@@ -3076,7 +3038,7 @@
    "food_drink": "",
    "host": "Hyperlattice",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:30359"
    ],
@@ -3220,8 +3182,8 @@
     "listing": "devpost:31134"
    },
    "end": "2027-03-31T23:59:00+05:30",
-   "entrants": 646,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 648,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3230,7 +3192,7 @@
    "food_drink": "",
    "host": "Paramam",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:31134"
    ],
@@ -3275,8 +3237,8 @@
     "listing": "devpost:31571"
    },
    "end": "2027-01-12T23:59:00+05:30",
-   "entrants": 7381,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 7384,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3285,7 +3247,7 @@
    "food_drink": "",
    "host": "Cloud9",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:31571"
    ],
@@ -3333,7 +3295,7 @@
    "food_drink": "",
    "host": "Innovation Hacks",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:31641"
    ],
@@ -3479,8 +3441,8 @@
     "listing": "devpost:31886"
    },
    "end": "2027-02-01T23:59:00+05:30",
-   "entrants": 2486,
-   "entrants_at": "2027-01-01T17:22:02.666563+00:00",
+   "entrants": 2488,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3489,7 +3451,7 @@
    "food_drink": "",
    "host": "XR Bootcamp",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:31886"
    ],
@@ -3535,8 +3497,8 @@
     "listing": "devpost:31893"
    },
    "end": "2027-01-25T23:59:00+05:30",
-   "entrants": 10323,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 10332,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3545,7 +3507,7 @@
    "food_drink": "",
    "host": "Twilio",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:31893"
    ],
@@ -3593,7 +3555,7 @@
    "food_drink": "",
    "host": "Teens in AI",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:31905"
    ],
@@ -3692,7 +3654,7 @@
    "food_drink": "",
    "host": "Binnovative",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:31974"
    ],
@@ -3737,8 +3699,8 @@
     "listing": "devpost:32026"
    },
    "end": "2027-01-11T23:59:00+05:30",
-   "entrants": 11478,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 11488,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3747,7 +3709,7 @@
    "food_drink": "",
    "host": "Cognizant",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32026"
    ],
@@ -3796,7 +3758,7 @@
    "food_drink": "",
    "host": "Steel City Codes",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32031"
    ],
@@ -3845,7 +3807,7 @@
    "food_drink": "",
    "host": "CodeTheCure",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32062"
    ],
@@ -3890,8 +3852,8 @@
     "listing": "devpost:32067"
    },
    "end": "2027-01-03T23:59:00+05:30",
-   "entrants": 304,
-   "entrants_at": "2027-01-01T17:01:42.212997+00:00",
+   "entrants": 308,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3900,7 +3862,7 @@
    "food_drink": "",
    "host": "HackTheCure",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32067"
    ],
@@ -3945,8 +3907,8 @@
     "listing": "devpost:32103"
    },
    "end": "2027-01-17T23:59:00+05:30",
-   "entrants": 1466,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 1467,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3955,7 +3917,7 @@
    "food_drink": "",
    "host": "Syntax Hacks Team",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32103"
    ],
@@ -4001,7 +3963,7 @@
    "food_drink": "",
    "host": "Hackspire AI",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32134"
    ],
@@ -4047,7 +4009,7 @@
    "food_drink": "",
    "host": "VidOpt LLC",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32141"
    ],
@@ -4090,8 +4052,8 @@
     "listing": "devpost:32197"
    },
    "end": "2027-03-11T23:59:00+05:30",
-   "entrants": 3668,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 3673,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -4100,7 +4062,7 @@
    "food_drink": "",
    "host": "nebius",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32197"
    ],
@@ -4139,8 +4101,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-03-01T23:59:00+05:30",
-   "entrants": 69,
-   "entrants_at": "2027-01-01T17:31:17.598498+00:00",
+   "entrants": 70,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -4149,7 +4111,7 @@
    "food_drink": "",
    "host": "JanHacks",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32209"
    ],
@@ -4288,8 +4250,8 @@
     "listing": "devpost:32230"
    },
    "end": "2027-01-21T23:59:00+05:30",
-   "entrants": 1019,
-   "entrants_at": "2027-01-01T17:01:42.212997+00:00",
+   "entrants": 1021,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -4298,7 +4260,7 @@
    "food_drink": "",
    "host": "AI SKILLS LAB KIET",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32230"
    ],
@@ -4392,8 +4354,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-07T23:59:00+05:30",
-   "entrants": 9,
-   "entrants_at": "2027-01-01T13:31:23.865945+00:00",
+   "entrants": 10,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -4402,7 +4364,7 @@
    "food_drink": "",
    "host": "shrimat koti",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32237"
    ],
@@ -4671,8 +4633,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-14T23:59:00+05:30",
-   "entrants": 367,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 368,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -4681,7 +4643,7 @@
    "food_drink": "",
    "host": "Westwood AI Club",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32296"
    ],
@@ -4969,7 +4931,7 @@
    "food_drink": "",
    "host": "NUS Fintech Society",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32340"
    ],
@@ -5017,7 +4979,7 @@
    "food_drink": "",
    "host": "Open Health AI Collective",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32343"
    ],
@@ -5292,7 +5254,7 @@
    "food_drink": "",
    "host": "Moss",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32377"
    ],
@@ -5449,7 +5411,7 @@
    "food_drink": "",
    "host": "Devpost",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32423"
    ],
@@ -5498,7 +5460,7 @@
    "food_drink": "",
    "host": "Devpost",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32430"
    ],
@@ -5581,8 +5543,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-03T23:59:00+05:30",
-   "entrants": 148,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 149,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -5591,7 +5553,7 @@
    "food_drink": "",
    "host": "GlobalInnovationLeague",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32470"
    ],
@@ -5639,7 +5601,7 @@
    "food_drink": "",
    "host": "not yet",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32483"
    ],
@@ -5689,7 +5651,7 @@
    "food_drink": "",
    "host": "Hack Club Marina Chapter",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "devpost:32506"
    ],
@@ -5782,7 +5744,7 @@
    "food_drink": "",
    "host": "FOSS Event Grants",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "fossunited:https://www.winter-of-code-6.tech/"
    ],
@@ -5828,7 +5790,7 @@
    "first_seen": "2026-12-17",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "hack2skill:agentic-architect-accelerator-in"
    ],
@@ -5911,8 +5873,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-16T10:30:00+00:00",
-   "entrants": 126,
-   "entrants_at": "2027-01-01T17:31:17.598498+00:00",
+   "entrants": 127,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -5921,7 +5883,7 @@
    "food_drink": "",
    "host": "Lex Fortis Ventures",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "hackbriven:hack-the-future-2027-cyber-security-workshop"
    ],
@@ -6013,7 +5975,7 @@
    "food_drink": "",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "hackerearth:contextcon-remember-everything"
    ],
@@ -6061,7 +6023,7 @@
    "food_drink": "",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "hackerearth:forge-2027"
    ],
@@ -6149,7 +6111,7 @@
    "first_seen": "2026-12-18",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "hackerearth:google-operations-center-codequest-front-end-developer-specialist"
    ],
@@ -6194,7 +6156,7 @@
    "first_seen": "2026-12-18",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "hackerearth:google-operations-center-codequest-full-stack-developer-specialist-2"
    ],
@@ -6243,7 +6205,7 @@
    "food_drink": "",
    "host": "",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "hackerearth:tata-innfuze-2027"
    ],
@@ -6288,7 +6250,7 @@
    "first_seen": "2026-12-13",
    "host": "fifthelephant",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "hasgeek:fifthelephant/ai-and-safety-workshop"
    ],
@@ -6332,7 +6294,7 @@
    "first_seen": "2026-12-14",
    "host": "fifthelephant",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "hasgeek:fifthelephant/the-fifth-elephant-sponsorship-deck"
    ],
@@ -6379,7 +6341,7 @@
    "first_seen": "2026-11-19",
    "host": "fifthelephant",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "hasgeek:fifthelephant/winter-2027"
    ],
@@ -6423,7 +6385,7 @@
    "first_seen": "2026-12-18",
    "host": "Rootconf",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "hasgeek:rootconf/platform-engineering-meet-up-jan-9"
    ],
@@ -6467,7 +6429,7 @@
    "first_seen": "2026-12-16",
    "host": "rustbangalore",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "hasgeek:rustbangalore/january-2027-rustacean-meetup"
    ],
@@ -6557,7 +6519,7 @@
    "food_drink": "",
    "host": "Product Reactor",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-1J5sVzP9ZLKuQ0C"
    ],
@@ -6656,7 +6618,7 @@
    "food_drink": "",
    "host": "AAIF Community Bengaluru",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-45Yw2jxzlGjAGN9"
    ],
@@ -6717,7 +6679,7 @@
    "food_drink": "both",
    "host": "Sherlock.sh",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-4vhYRoaBGllStRT"
    ],
@@ -6798,8 +6760,8 @@
    "alerted": false,
    "category": "Other events",
    "end": "2027-01-08T14:00:00+00:00",
-   "entrants": 46,
-   "entrants_at": "2027-01-01T15:01:42.982092+00:00",
+   "entrants": 47,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -6808,7 +6770,7 @@
    "food_drink": "",
    "host": "Lossfunk Event Calendar",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-6tZKEKoGmI7Uyy9"
    ],
@@ -7003,7 +6965,7 @@
    "food_drink": "both",
    "host": "Ankit Harjai",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-9qSesFzvxYI8ZAF"
    ],
@@ -7052,7 +7014,7 @@
    "food_drink": "",
    "host": "Growth Signal",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-A0hZTyGrgrVNZfy"
    ],
@@ -7097,7 +7059,7 @@
    "food_drink": "both",
    "host": "AI Dev Circle",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-BHWGVdKOFSYjwsX"
    ],
@@ -7153,6 +7115,7 @@
     "mode": "offline",
     "venue": "Adda space"
    },
+   "missing_checked": "2027-01-01T18:31:21.002277+00:00",
    "org": "Startup Founders Meetups, CEDAT, Akash Akku",
    "perks": "",
    "ppi": false,
@@ -7191,7 +7154,7 @@
    "food_drink": "drinks",
    "host": "MariaDB Foundation",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-CpUgTJAiUuVOpEl",
     "meetup:317764408"
@@ -7237,7 +7200,7 @@
    "food_drink": "",
    "host": "OpenAI Student Collective at REVA University, Bengaluru",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-ENhdmcxZVclKTO6"
    ],
@@ -7325,7 +7288,7 @@
    "food_drink": "food",
    "host": "Unsiloed Events",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-F0vJH9Vsp5qXM9e"
    ],
@@ -7372,7 +7335,7 @@
    "food_drink": "",
    "host": "m33",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-IWkLVX8halIub8K"
    ],
@@ -7417,7 +7380,7 @@
    "food_drink": "",
    "host": "Let's Talk by CEDAT",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-J11FJ64BnDipdnG"
    ],
@@ -7454,8 +7417,8 @@
    "alerted": false,
    "category": "Other events",
    "end": "2027-01-07T14:30:00+00:00",
-   "entrants": 213,
-   "entrants_at": "2027-01-01T14:02:01.326249+00:00",
+   "entrants": 215,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -7464,7 +7427,7 @@
    "food_drink": "",
    "host": "Jyoti Prabha",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-LlUBc2MBsIQi1a0"
    ],
@@ -7562,7 +7525,7 @@
    "food_drink": "both",
    "host": "Chinmaya Behera",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-MiD0HWLh9wTFmXw"
    ],
@@ -7610,7 +7573,7 @@
    "food_drink": "food",
    "host": "Collinear AI",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-NA8CtuznrVXqloG"
    ],
@@ -7656,7 +7619,7 @@
    "food_drink": "",
    "host": "eChai Ventures",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-OiApGeui3D61N9b"
    ],
@@ -7711,7 +7674,7 @@
    "food_drink": "",
    "host": "Paytm Community",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-Scffq5kHAv8WCM8"
    ],
@@ -7823,7 +7786,7 @@
    "food_drink": "both",
    "host": "IDTA",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-UlYaEI0cuZqZGrA"
    ],
@@ -7870,7 +7833,7 @@
    "food_drink": "both",
    "host": "Events",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-Vht3l6XEmyegpIE"
    ],
@@ -7917,7 +7880,7 @@
    "food_drink": "",
    "host": "Startup Ecosystem Meetups",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-VsFPLsyUREgcX8h"
    ],
@@ -7971,7 +7934,7 @@
    "food_drink": "both",
    "host": "AI Garage 🇮🇳",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-WNaCXtmZP2RjrCR"
    ],
@@ -8018,7 +7981,7 @@
    "food_drink": "",
    "host": "openhour",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-WcgdfPha4ngz88W"
    ],
@@ -8065,7 +8028,7 @@
    "food_drink": "",
    "host": "Women in Product Marketing™",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-WvKqz41eXCujIP4"
    ],
@@ -8119,7 +8082,7 @@
    "food_drink": "drinks",
    "host": "Sloosh.ai",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-XlD3FjIiAGqvfCV"
    ],
@@ -8221,7 +8184,7 @@
    "food_drink": "",
    "host": "Sam",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-Yxg3UjdTOXaAFwE"
    ],
@@ -8276,7 +8239,7 @@
    "food_drink": "",
    "host": "QUAD AI",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-aI3qcDFCCxlN4XK"
    ],
@@ -8450,7 +8413,7 @@
    "food_drink": "",
    "host": "openhour",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-c2LgoP0EMC2gLJT"
    ],
@@ -8498,7 +8461,7 @@
    "food_drink": "",
    "host": "eChai Ventures",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-cOD11SuW0sIy8wk"
    ],
@@ -8640,7 +8603,7 @@
    "food_drink": "",
    "host": "BHIVE STARTUP LABS",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-eC2QnN38JltU3Fk"
    ],
@@ -8687,7 +8650,7 @@
    "food_drink": "",
    "host": "Product Reactor",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-fDnrGuOyOM6v5pu"
    ],
@@ -8734,7 +8697,7 @@
    "food_drink": "",
    "host": "OpenAI Student Collective at Alliance University",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-fEdSIIgQNy6fqWB"
    ],
@@ -8789,7 +8752,7 @@
    "food_drink": "drinks",
    "host": "Studio NAVAKA",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-gsTVdB8K30FPHFd"
    ],
@@ -8881,7 +8844,7 @@
    "food_drink": "food",
    "host": "Postman Developer Events",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-hAAFyHHtpFPHg8B"
    ],
@@ -8932,7 +8895,7 @@
    "food_drink": "both",
    "host": "NVIDIA",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-hMFxPIMzgex30WE"
    ],
@@ -9025,7 +8988,7 @@
    "food_drink": "drinks",
    "host": "Aishwarya srinivasan",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-iDUfsWBIsJjZ93J"
    ],
@@ -9072,7 +9035,7 @@
    "food_drink": "both",
    "host": "Secure AI Futures Lab | SAFL",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-iyMibWHknFmupqw"
    ],
@@ -9119,7 +9082,7 @@
    "food_drink": "",
    "host": "The Startup Tales",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-kfYcWGIaJlpK8LH"
    ],
@@ -9173,7 +9136,7 @@
    "food_drink": "both",
    "host": "MeridianPro.ai",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-knfnuLaF7MLZ8AS"
    ],
@@ -9274,6 +9237,7 @@
     "mode": "offline",
     "venue": "Vemana Institute of Technology"
    },
+   "missing_checked": "2027-01-01T18:31:21.002277+00:00",
    "org": "Cysinfo",
    "perks": "",
    "ppi": false,
@@ -9319,7 +9283,7 @@
    "food_drink": "both",
    "host": "Aretaxia",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-mPyqnCI2217ETqu"
    ],
@@ -9372,7 +9336,7 @@
    "food_drink": "both",
    "host": "Sherlock.sh",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-mqTvxhe6rF4iYsT"
    ],
@@ -9426,7 +9390,7 @@
    "food_drink": "both",
    "host": "Modal",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-nVcQXFCt3ZO3dVT"
    ],
@@ -9524,7 +9488,7 @@
    "first_seen": "2026-12-05",
    "host": "Future AGI",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-onVWx4DzQncQE0s"
    ],
@@ -9571,7 +9535,7 @@
    "food_drink": "",
    "host": "IDTA",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-otutzks6YYtIqN7"
    ],
@@ -9618,7 +9582,7 @@
    "food_drink": "drinks",
    "host": "staaake",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-pFCCjfNoIKByx9z"
    ],
@@ -9709,7 +9673,7 @@
    "food_drink": "",
    "host": "North Bengaluru Startups Meetups",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-rizG5BkgsEdMotl"
    ],
@@ -9756,7 +9720,7 @@
    "food_drink": "",
    "host": "eChai Ventures",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-tVi0KF8Sk491Ip8"
    ],
@@ -9847,7 +9811,7 @@
    "food_drink": "",
    "host": "16VC",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-uNz78DPtI4jBBe8"
    ],
@@ -9943,7 +9907,7 @@
    "food_drink": "both",
    "host": "Bruno",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-wJPTZ2GOkqb1eez"
    ],
@@ -9998,7 +9962,7 @@
    "food_drink": "",
    "host": "Vaibhav Maheshwari",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-wLjEssETlCjpjdN"
    ],
@@ -10095,7 +10059,7 @@
    "food_drink": "both",
    "host": "OSCode",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-ynD9bj6rj5T8bpv"
    ],
@@ -10141,7 +10105,7 @@
    "food_drink": "",
    "host": "BangPypers - Bangalore Python Users Group",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "meetup:315439158"
    ],
@@ -10202,6 +10166,7 @@
     "mode": "hybrid",
     "venue": "Hewlett Packard Enterprise, IWF Campus, White Field, IWF Campus - Bengaluru Survey.No.192, Whitefield Main Rd, B Narayanapura, Mahadevapura, Bengaluru, Karnataka 560016"
    },
+   "missing_checked": "2027-01-01T18:31:21.002277+00:00",
    "office": {
     "when_label": "Sat 27 Mar · 09:00 IST",
     "where": "Hewlett Packard Enterprise, Bengaluru (hybrid)",
@@ -10331,8 +10296,8 @@
    "alerted": false,
    "category": "Big-tech & networking",
    "end": null,
-   "entrants": 336,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 337,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -10341,7 +10306,7 @@
    "food_drink": "food",
    "host": "GeekyAnts Events Meetup Group",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "luma:evt-brQeOvRjnkmTtGu",
     "meetup:317574640"
@@ -10438,7 +10403,7 @@
    "food_drink": "",
    "host": "Microsoft 365, Power Platform & Cloud Security UG- India",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "meetup:317678162"
    ],
@@ -10479,8 +10444,8 @@
    "alerted": false,
    "category": "Big-tech & networking",
    "end": null,
-   "entrants": 829,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 830,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -10489,7 +10454,7 @@
    "food_drink": "",
    "host": "TechNexus Community",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "meetup:317713039"
    ],
@@ -10723,7 +10688,7 @@
    "food_drink": "",
    "host": "Bangalore Ethical Hacking Meetup",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "meetup:317807535"
    ],
@@ -10877,7 +10842,7 @@
    "food_drink": "food",
    "host": "DevDay - Bangalore",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "meetup:317820228"
    ],
@@ -10926,7 +10891,7 @@
    "food_drink": "",
    "host": "Microsoft Reactor Bengaluru",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "meetup:317825546"
    ],
@@ -10973,7 +10938,7 @@
    "food_drink": "",
    "host": "Bangalore Startup Founder 101",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "meetup:317827946"
    ],
@@ -11021,7 +10986,7 @@
    "food_drink": "",
    "host": "Microsoft Reactor Bengaluru",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "meetup:317833222"
    ],
@@ -11446,7 +11411,7 @@
    "food_drink": "",
    "host": "AWS SBG at Ratan Tata Maharashtra State Skills U. - Nagpur",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "meetup:317916931"
    ],
@@ -11541,7 +11506,7 @@
    "food_drink": "",
    "host": "AWS SBG at East Point College of Eng and Tech",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "meetup:318005005"
    ],
@@ -11580,8 +11545,8 @@
    "alerted": false,
    "category": "Big-tech & networking",
    "end": null,
-   "entrants": 32,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 33,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -11590,7 +11555,7 @@
    "food_drink": "",
    "host": "Microsoft Ignite //localhost",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "meetup:318008789"
    ],
@@ -11687,7 +11652,7 @@
    "food_drink": "",
    "host": "Indian Data Club",
    "kind": "",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "meetup:318028974"
    ],
@@ -11737,7 +11702,7 @@
    "food_drink": "",
    "host": "Jawaharlal Nehru Technological University (JNTUH), Hyderabad",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1652247"
    ],
@@ -11788,7 +11753,7 @@
    "food_drink": "",
    "host": "UnsaidTalks Education",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1718550"
    ],
@@ -11836,7 +11801,7 @@
    "food_drink": "",
    "host": "Together We Solve",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1730263"
    ],
@@ -11887,7 +11852,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1730325"
    ],
@@ -11936,7 +11901,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1735451"
    ],
@@ -11987,7 +11952,7 @@
    "food_drink": "",
    "host": "TECHhelp4U",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1745778"
    ],
@@ -12026,7 +11991,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1745935"
    ],
@@ -12072,7 +12037,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1746142"
    ],
@@ -12120,7 +12085,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1746232"
    ],
@@ -12168,7 +12133,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1746233"
    ],
@@ -12216,7 +12181,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1746234"
    ],
@@ -12264,7 +12229,7 @@
    "food_drink": "",
    "host": "Mastermind Research Technologies",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1746846"
    ],
@@ -12323,7 +12288,7 @@
    "food_drink": "",
    "host": "Bidaya",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1759619"
    ],
@@ -12383,6 +12348,7 @@
     "mode": "online",
     "venue": ""
    },
+   "missing_checked": "2027-01-01T18:31:21.002277+00:00",
    "org": "Rabinja Squad",
    "perks": "Prizes upto 10K,  Note : International Prize Disbursement Policy  The announced prize amount will be denominated in INR. For international winners, applicable international remittance fees, intermediary bank charges and currency conversion costs may be deducted from the prize amount before disbursement.  The final amount received will depend on the applicable exchange rate and banking charges at t",
    "ppi": false,
@@ -12436,8 +12402,8 @@
   "unstop:1770707": {
    "alerted": false,
    "end": "2027-02-23T20:30:00+05:30",
-   "entrants": 1485,
-   "entrants_at": "2027-01-01T17:01:42.212997+00:00",
+   "entrants": 1486,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "₹100",
    "fee_note": "",
    "filling_alerted": false,
@@ -12445,7 +12411,7 @@
    "food_drink": "",
    "host": "Symbiosis University of Applied Sciences (SUAS), Indore, Madhya Pradesh",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1770707"
    ],
@@ -12526,7 +12492,7 @@
    "food_drink": "",
    "host": "Swastik Community",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1771992"
    ],
@@ -12554,8 +12520,8 @@
   "unstop:1772164": {
    "alerted": false,
    "end": "2027-01-16T14:00:00+05:30",
-   "entrants": 9095,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 9100,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -12563,7 +12529,7 @@
    "food_drink": "",
    "host": "Cobuild",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1772164"
    ],
@@ -12824,7 +12790,7 @@
    "food_drink": "",
    "host": "Droidecks",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1786652"
    ],
@@ -12885,7 +12851,7 @@
    "food_drink": "",
    "host": "Hoollow",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1787722"
    ],
@@ -12913,8 +12879,8 @@
   "unstop:1789849": {
    "alerted": false,
    "end": "2027-01-17T16:25:00+05:30",
-   "entrants": 15662,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 15670,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -12922,7 +12888,7 @@
    "food_drink": "",
    "host": "Goa Buildathon",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1789849"
    ],
@@ -12981,6 +12947,7 @@
     "mode": "hybrid",
     "venue": "5th km, NH - 209,Jakkasandra Post, Bengaluru - Kanakapura Rd, Bengaluru, Karnataka, 562112"
    },
+   "missing_checked": "2027-01-01T18:31:21.002277+00:00",
    "org": "Faculty of Engineering and Technology, Jain Deemed to be University",
    "perks": "",
    "ppi": false,
@@ -13020,7 +12987,7 @@
    "food_drink": "",
    "host": "THE CODE VIBES",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1794889"
    ],
@@ -13093,8 +13060,8 @@
     }
    },
    "end": "2027-02-21T09:10:00+05:30",
-   "entrants": 5733,
-   "entrants_at": "2027-01-01T17:22:02.666563+00:00",
+   "entrants": 5735,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -13102,7 +13069,7 @@
    "food_drink": "",
    "host": "Geek Room",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1799091"
    ],
@@ -13171,8 +13138,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-03-13T20:01:00+05:30",
-   "entrants": 3186,
-   "entrants_at": "2027-01-01T17:31:17.598498+00:00",
+   "entrants": 3187,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -13181,7 +13148,7 @@
    "food_drink": "",
    "host": "Army Institute of technology, Pune",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1799762"
    ],
@@ -13221,8 +13188,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-03-05T17:15:00+05:30",
-   "entrants": 928,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 929,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -13231,7 +13198,7 @@
    "food_drink": "",
    "host": "Army Institute of technology, Pune",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1799765"
    ],
@@ -13280,7 +13247,7 @@
    "food_drink": "",
    "host": "Army Institute of technology, Pune",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1799800"
    ],
@@ -13335,7 +13302,7 @@
    "food_drink": "",
    "host": "Galuxium",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1800395"
    ],
@@ -13386,7 +13353,7 @@
    "food_drink": "",
    "host": "AutoPilotMeeting.in",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1801661"
    ],
@@ -13436,7 +13403,7 @@
    "food_drink": "",
    "host": "Army Institute of Technology (AIT), Pune",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1802090"
    ],
@@ -13593,8 +13560,8 @@
     "listing": "unstop:1811016"
    },
    "end": "2027-01-23T11:01:00+05:30",
-   "entrants": 284,
-   "entrants_at": "2027-01-01T17:22:02.666563+00:00",
+   "entrants": 285,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -13603,7 +13570,8 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Bombay",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_call_sent": "2027-01-03T00:00:00+05:30",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1811016"
    ],
@@ -13643,8 +13611,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-16T23:00:00+05:30",
-   "entrants": 3312,
-   "entrants_at": "2027-01-01T17:01:42.212997+00:00",
+   "entrants": 3314,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -13653,7 +13621,7 @@
    "food_drink": "",
    "host": "Indian Institute of Information Technology (IIIT), Allahabad",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1811349"
    ],
@@ -13690,59 +13658,12 @@
    ],
    "url": "https://unstop.com/hackathons/opencode-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1811349"
   },
-  "unstop:1811493": {
-   "alerted": false,
-   "category": "Online events",
-   "end": "2026-12-25T23:59:00+05:30",
-   "fee": "",
-   "filling": false,
-   "filling_alerted": false,
-   "first_seen": "2026-11-30",
-   "food_drink": "",
-   "host": "EduLinkUp",
-   "kind": "hackathon",
-   "last_seen": "2026-12-25",
-   "listing_ids": [
-    "unstop:1811493"
-   ],
-   "location": {
-    "city": "",
-    "mode": "online",
-    "venue": ""
-   },
-   "org": "EduLinkUp",
-   "perks": "",
-   "ppi": false,
-   "prize_inr": 0,
-   "queued": true,
-   "reasons": [
-    "hackathon",
-    "solo only"
-   ],
-   "reg_deadline": "2026-12-25T23:59:00+05:30",
-   "rounds": "Idea Submission Phase: When the idea window opens, submit your idea proposal (project name, problem statement, target users, proposed solution, anticipated tech stack, solo buildability feasibility, and an explanatory video link). Idea Phase Closure, Review & Stage 1 Certification: The idea submission portal closes at 11:59 PM IST on the deadline day. The final review round is completed, and results are officially released to all participants. Stage 1 Certification: All builders whose ideas are ",
-   "score": 10.0,
-   "sold_out": false,
-   "source": "unstop",
-   "start": null,
-   "summary": "About ELUBuild ELUBuild is the flagship solo product-building challenge by EduLinkUp . Over the course of the buildathon, individual builders pitch innovative software ideas, and once approved, build, document, and ship real-world SaaS applications from the ground up. The…",
-   "team_max": 1,
-   "team_min": 1,
-   "tier": "DIGEST",
-   "title": "ELU Build",
-   "topics": [
-    "Web & Mobile",
-    "Design & Product",
-    "Startups & Founders"
-   ],
-   "url": "https://unstop.com/hackathons/elubuild-edulinkup-1811493"
-  },
   "unstop:1814354": {
    "alerted": false,
    "category": "Online events",
    "end": "2027-03-31T23:59:00+05:30",
-   "entrants": 11421,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 11446,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -13751,7 +13672,7 @@
    "food_drink": "",
    "host": "Internet and Mobile Association of India",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1814354"
    ],
@@ -14002,7 +13923,7 @@
    "food_drink": "",
    "host": "Pranveer Singh Institute of Technology (PSIT), Kanpur",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1817757"
    ],
@@ -14166,8 +14087,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-31T23:59:00+05:30",
-   "entrants": 2910,
-   "entrants_at": "2027-01-01T13:31:23.865945+00:00",
+   "entrants": 2911,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -14176,7 +14097,7 @@
    "food_drink": "",
    "host": "Rajiv Gandhi University of Knowledge Technologies (RGUKT), Nuzvid",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1820870"
    ],
@@ -14274,7 +14195,7 @@
    "food_drink": "",
    "host": "SAGE University Bhopal",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1821912"
    ],
@@ -14604,8 +14525,8 @@
     "listing": "unstop:1829531"
    },
    "end": "2027-01-24T20:00:00+05:30",
-   "entrants": 2611,
-   "entrants_at": "2027-01-01T17:01:42.212997+00:00",
+   "entrants": 2616,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -14614,7 +14535,7 @@
    "food_drink": "",
    "host": "Kairos Creative",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1829531"
    ],
@@ -14719,7 +14640,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1831381"
    ],
@@ -14767,7 +14688,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1831389"
    ],
@@ -14813,7 +14734,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1831390"
    ],
@@ -14861,7 +14782,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1831393"
    ],
@@ -14909,7 +14830,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1831394"
    ],
@@ -14945,8 +14866,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-10T00:00:00+05:30",
-   "entrants": 1165,
-   "entrants_at": "2027-01-01T17:22:02.666563+00:00",
+   "entrants": 1166,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -14955,7 +14876,7 @@
    "food_drink": "",
    "host": "GLA University (GLAU), Uttar Pradesh",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1831784"
    ],
@@ -15064,7 +14985,7 @@
    "food_drink": "",
    "host": "Cyber HX",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1832268"
    ],
@@ -15360,8 +15281,8 @@
     "listing": "unstop:1839499"
    },
    "end": "2027-01-03T23:59:00+05:30",
-   "entrants": 3981,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 3985,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -15370,7 +15291,7 @@
    "food_drink": "",
    "host": "Gradient Learnings",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1839499"
    ],
@@ -15463,8 +15384,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-12-01T00:00:00+05:30",
-   "entrants": 764,
-   "entrants_at": "2027-01-01T13:31:23.865945+00:00",
+   "entrants": 765,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -15473,7 +15394,7 @@
    "food_drink": "",
    "host": "XEROX",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1839978"
    ],
@@ -15524,7 +15445,7 @@
    "food_drink": "",
    "host": "OfPeople Foundation",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1840412"
    ],
@@ -15625,7 +15546,7 @@
    "food_drink": "",
    "host": "Code Social",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1841253"
    ],
@@ -15673,7 +15594,7 @@
    "food_drink": "",
    "host": "ExoQuest",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1841367"
    ],
@@ -15728,7 +15649,7 @@
    "food_drink": "",
    "host": "Hackathon Raptors",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1842258"
    ],
@@ -15827,8 +15748,8 @@
     "listing": "unstop:1844080"
    },
    "end": "2027-04-24T15:03:00+05:30",
-   "entrants": 3028,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 3030,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -15837,7 +15758,7 @@
    "food_drink": "",
    "host": "Beunwrapd",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1844080"
    ],
@@ -15998,7 +15919,7 @@
    "food_drink": "",
    "host": "BuildVerse Community",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1845342"
    ],
@@ -16038,9 +15959,9 @@
   "unstop:1845849": {
    "alerted": false,
    "category": "Online events",
-   "end": "2027-01-03T23:59:34+05:30",
-   "entrants": 159,
-   "entrants_at": "2027-01-01T17:01:42.212997+00:00",
+   "end": "2027-01-10T23:59:09+05:30",
+   "entrants": 160,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "₹300",
    "fee_note": "",
    "filling": false,
@@ -16049,7 +15970,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Hyderabad",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1845849"
    ],
@@ -16068,7 +15989,7 @@
     "team 1–3",
     "swag"
    ],
-   "reg_deadline": "2027-01-03T23:59:09+05:30",
+   "reg_deadline": "2027-01-10T23:59:09+05:30",
    "rounds": "Organizer Discretion: Organizers reserve the right to make final decisions regarding any rule or dispute.",
    "score": 16.0,
    "sold_out": false,
@@ -16088,8 +16009,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-10T00:00:00+05:30",
-   "entrants": 1199,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 1203,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -16098,7 +16019,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Hyderabad",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1845850"
    ],
@@ -16137,8 +16058,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-07T23:59:48+05:30",
-   "entrants": 110,
-   "entrants_at": "2027-01-01T08:31:29.123551+00:00",
+   "entrants": 111,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "₹200",
    "fee_note": "",
    "filling": false,
@@ -16147,7 +16068,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Hyderabad",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1845918"
    ],
@@ -16195,7 +16116,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Hyderabad",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1845929"
    ],
@@ -16244,7 +16165,7 @@
    "food_drink": "",
    "host": "Code-A-Nova",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1846518"
    ],
@@ -16452,7 +16373,7 @@
    "food_drink": "",
    "host": "National Institute of Technology (NIT), Tiruchirappalli",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1847928"
    ],
@@ -16543,8 +16464,8 @@
     "listing": "unstop:1849847"
    },
    "end": "2027-01-19T10:00:41+05:30",
-   "entrants": 2467,
-   "entrants_at": "2027-01-01T17:01:42.212997+00:00",
+   "entrants": 2469,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -16553,7 +16474,7 @@
    "food_drink": "",
    "host": "HackWithPune",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1849847"
    ],
@@ -16602,7 +16523,7 @@
    "food_drink": "",
    "host": "OfPeople Foundation",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1850452"
    ],
@@ -16657,7 +16578,7 @@
    "food_drink": "",
    "host": "JustCode",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1850966"
    ],
@@ -16752,7 +16673,7 @@
    "food_drink": "",
    "host": "Mishuk Labs",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1853268"
    ],
@@ -16807,7 +16728,7 @@
    "food_drink": "",
    "host": "Next Bharat Ventures",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1853486"
    ],
@@ -16856,7 +16777,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Jodhpur",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1853976"
    ],
@@ -16904,7 +16825,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Jodhpur",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1854313"
    ],
@@ -17009,7 +16930,7 @@
    "food_drink": "",
    "host": "Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1854921"
    ],
@@ -17057,7 +16978,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Jodhpur",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1855031"
    ],
@@ -17106,7 +17027,7 @@
    "food_drink": "",
    "host": "Pragati university",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1856112"
    ],
@@ -17200,7 +17121,7 @@
    "food_drink": "",
    "host": "HiDevs",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1856898"
    ],
@@ -17249,7 +17170,7 @@
    "food_drink": "",
    "host": "Pepper Build",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1856934"
    ],
@@ -17290,8 +17211,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-24T22:00:00+05:30",
-   "entrants": 38440,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 38441,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -17300,7 +17221,7 @@
    "food_drink": "",
    "host": "Devengers",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1857389"
    ],
@@ -17403,8 +17324,8 @@
     "listing": "unstop:1859609"
    },
    "end": "2027-01-03T19:22:03+05:30",
-   "entrants": 5111,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 5118,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -17413,7 +17334,7 @@
    "food_drink": "",
    "host": "DevHarbour",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1859609"
    ],
@@ -17452,8 +17373,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-02-28T11:00:00+05:30",
-   "entrants": 328,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 329,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -17462,7 +17383,7 @@
    "food_drink": "",
    "host": "Hack On-Line",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1859718"
    ],
@@ -17511,8 +17432,8 @@
     "listing": "unstop:1860418"
    },
    "end": "2027-02-28T12:00:00+05:30",
-   "entrants": 157,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 158,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "₹300",
    "fee_note": "",
    "filling": false,
@@ -17521,7 +17442,7 @@
    "food_drink": "",
    "host": "Mukesh Patel School of Technology Management & Engineering",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1860418"
    ],
@@ -17671,8 +17592,8 @@
     "listing": "unstop:1863062"
    },
    "end": "2027-02-12T21:00:00+05:30",
-   "entrants": 1493,
-   "entrants_at": "2027-01-01T17:22:02.666563+00:00",
+   "entrants": 1496,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -17682,7 +17603,7 @@
    "host": "Bharat Academix",
    "kind": "hackathon",
    "last_call_sent": "2026-12-28T00:00:00+05:30",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1863062"
    ],
@@ -17723,8 +17644,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-08T23:00:00+05:30",
-   "entrants": 1241,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 1243,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -17733,7 +17654,7 @@
    "food_drink": "",
    "host": "Indian Institute of Information Technology (IIIT), Allahabad",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1863695"
    ],
@@ -17822,8 +17743,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-11T23:59:00+05:30",
-   "entrants": 332,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 333,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -17832,7 +17753,7 @@
    "food_drink": "",
    "host": "Indian Institute of Information Technology (IIIT), Allahabad",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1865172"
    ],
@@ -18241,7 +18162,7 @@
    "food_drink": "",
    "host": "WeCodeCoders",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1868247"
    ],
@@ -18290,7 +18211,7 @@
    "food_drink": "",
    "host": "SRM Institute of Science and Technology (SRMIST), Kattankulathur, Chennai",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1868404"
    ],
@@ -18339,7 +18260,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1868505"
    ],
@@ -18385,7 +18306,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1868952"
    ],
@@ -18440,7 +18361,7 @@
    "food_drink": "",
    "host": "JustCode",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1869009"
    ],
@@ -18632,8 +18553,8 @@
     "listing": "unstop:1870113"
    },
    "end": "2027-01-27T10:21:30+05:30",
-   "entrants": 2062,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 2066,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -18642,7 +18563,7 @@
    "food_drink": "",
    "host": "BuildX",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1870113"
    ],
@@ -18699,7 +18620,7 @@
    "food_drink": "",
    "host": "ELLUSION THE TECHNICAL SOCIETY",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1870235"
    ],
@@ -18749,7 +18670,7 @@
    "food_drink": "",
    "host": "Code-A-Nova",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1870719"
    ],
@@ -18800,7 +18721,7 @@
    "food_drink": "",
    "host": "WEFARO",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1870723"
    ],
@@ -18839,8 +18760,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-05T23:35:29+05:30",
-   "entrants": 137,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 138,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -18849,7 +18770,7 @@
    "food_drink": "",
    "host": "Delhi Technological University (DTU), New Delhi",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1870928"
    ],
@@ -18953,7 +18874,7 @@
    "food_drink": "",
    "host": "JustCode",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1872189"
    ],
@@ -18998,8 +18919,8 @@
     "listing": "unstop:1874207"
    },
    "end": "2027-01-04T01:00:00+05:30",
-   "entrants": 442,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 444,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -19008,7 +18929,7 @@
    "food_drink": "",
    "host": "YSecCyber Institute",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1874207"
    ],
@@ -19055,8 +18976,8 @@
     "listing": "unstop:1874279"
    },
    "end": "2027-01-28T23:59:00+05:30",
-   "entrants": 543,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 544,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -19065,7 +18986,7 @@
    "food_drink": "",
    "host": "Hirext Intelligence Private Limited",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1874279"
    ],
@@ -19176,7 +19097,7 @@
    "food_drink": "",
    "host": "WeCodeCoders",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1874736"
    ],
@@ -19232,7 +19153,7 @@
    "food_drink": "",
    "host": "HackWithPune",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1874819"
    ],
@@ -19271,8 +19192,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-19T10:43:00+05:30",
-   "entrants": 220,
-   "entrants_at": "2027-01-01T15:01:42.982092+00:00",
+   "entrants": 223,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -19281,7 +19202,7 @@
    "food_drink": "",
    "host": "Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1874821"
    ],
@@ -19329,7 +19250,7 @@
    "food_drink": "",
    "host": "ABES Engineering College",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1875904"
    ],
@@ -19377,7 +19298,7 @@
    "food_drink": "",
    "host": "ABES Engineering College",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1875971"
    ],
@@ -19425,7 +19346,7 @@
    "food_drink": "",
    "host": "Invoqe",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1876152"
    ],
@@ -19476,7 +19397,7 @@
    "food_drink": "",
    "host": "Catalyst Crew Dev Community",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1877113"
    ],
@@ -19522,7 +19443,7 @@
    "food_drink": "",
    "host": "ABES Engineering College",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1877348"
    ],
@@ -19570,7 +19491,7 @@
    "food_drink": "",
    "host": "ABES Engineering College",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1877356"
    ],
@@ -19615,8 +19536,8 @@
     "listing": "unstop:1877958"
    },
    "end": "2027-02-17T23:59:00+05:30",
-   "entrants": 387,
-   "entrants_at": "2027-01-01T17:22:02.666563+00:00",
+   "entrants": 388,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -19625,7 +19546,7 @@
    "food_drink": "",
    "host": "Zetheta Algorithms Pvt. Ltd",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1877958"
    ],
@@ -19777,7 +19698,7 @@
    "food_drink": "",
    "host": "HackHire",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1879273"
    ],
@@ -19883,7 +19804,7 @@
    "food_drink": "",
    "host": "Dr. Ambedkar Institute of Technology (Dr. AIT), Bangalore",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1880576"
    ],
@@ -20031,7 +19952,7 @@
    "food_drink": "",
    "host": "International Institute of Information Technology (IIIT), Bhubaneswar",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1881125"
    ],
@@ -20077,8 +19998,8 @@
     "listing": "unstop:1881178"
    },
    "end": "2027-01-27T02:00:00+05:30",
-   "entrants": 497,
-   "entrants_at": "2027-01-01T16:31:17.941340+00:00",
+   "entrants": 498,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20087,7 +20008,7 @@
    "food_drink": "",
    "host": "Xyron.one",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1881178"
    ],
@@ -20145,7 +20066,7 @@
    "food_drink": "",
    "host": "BuildX",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1881636"
    ],
@@ -20195,7 +20116,7 @@
    "food_drink": "",
    "host": "Andropedia Community - SRMIST.RMP",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1882664"
    ],
@@ -20241,7 +20162,7 @@
    "food_drink": "",
    "host": "Jeppiaar Engineering College (JEC), Chennai",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1883068"
    ],
@@ -20387,8 +20308,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-24T23:59:00+05:30",
-   "entrants": 2045,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 2051,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20397,7 +20318,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Kharagpur",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1883713"
    ],
@@ -20438,8 +20359,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-21T00:00:00+05:30",
-   "entrants": 257,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 258,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20448,7 +20369,7 @@
    "food_drink": "",
    "host": "LNM Institute of Information Technology (LNMIIT), Jaipur",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1883952"
    ],
@@ -20487,8 +20408,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-15T00:00:00+05:30",
-   "entrants": 366,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 367,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20497,7 +20418,7 @@
    "food_drink": "",
    "host": "Blinkpals",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1886554"
    ],
@@ -20552,7 +20473,7 @@
    "food_drink": "",
    "host": "MatruCare AI",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1886805"
    ],
@@ -20611,7 +20532,7 @@
    "food_drink": "",
    "host": "JustCode",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1887116"
    ],
@@ -20753,8 +20674,8 @@
     "listing": "unstop:1888373"
    },
    "end": "2027-01-31T13:00:00+05:30",
-   "entrants": 489,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 491,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20763,7 +20684,7 @@
    "food_drink": "",
    "host": "Rajalakshmi Engineering College (REC), Chennai",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1888373"
    ],
@@ -20813,7 +20734,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Dharwad",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1888781"
    ],
@@ -20851,8 +20772,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-10T00:00:00+05:30",
-   "entrants": 93,
-   "entrants_at": "2027-01-01T17:01:42.212997+00:00",
+   "entrants": 94,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "₹200",
    "fee_note": "Registration Fee: ₹200 per team",
    "filling": false,
@@ -20861,7 +20782,7 @@
    "food_drink": "",
    "host": "Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1888814"
    ],
@@ -20917,7 +20838,7 @@
    "food_drink": "",
    "host": "SSOJET",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1889873"
    ],
@@ -20962,8 +20883,8 @@
     "listing": "unstop:1889876"
    },
    "end": "2027-01-17T23:59:00+05:30",
-   "entrants": 687,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 691,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20972,7 +20893,7 @@
    "food_drink": "",
    "host": "RANKUP",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1889876"
    ],
@@ -21067,8 +20988,8 @@
     "listing": "unstop:1891199"
    },
    "end": "2027-02-28T23:59:00+05:30",
-   "entrants": 642,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 643,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21077,7 +20998,7 @@
    "food_drink": "",
    "host": "DotRepo Corp.",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1891199"
    ],
@@ -21219,8 +21140,8 @@
     "listing": "unstop:1893905"
    },
    "end": "2027-02-07T23:59:00+05:30",
-   "entrants": 313,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 316,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21229,7 +21150,7 @@
    "food_drink": "",
    "host": "DevHarbour",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1893905"
    ],
@@ -21267,8 +21188,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-12T00:00:00+05:30",
-   "entrants": 44,
-   "entrants_at": "2027-01-01T17:01:42.212997+00:00",
+   "entrants": 45,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21277,7 +21198,7 @@
    "food_drink": "",
    "host": "Skill Learners",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1896177"
    ],
@@ -21330,7 +21251,7 @@
    "food_drink": "",
    "host": "Zetheta Algorithms Pvt. Ltd",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1896967"
    ],
@@ -21388,7 +21309,7 @@
    "food_drink": "",
    "host": "Zetheta Algorithms Pvt. Ltd",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1897001"
    ],
@@ -21447,7 +21368,7 @@
    "food_drink": "",
    "host": "Zetheta Algorithms Pvt. Ltd",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1897019"
    ],
@@ -21505,7 +21426,7 @@
    "food_drink": "",
    "host": "Zetheta Algorithms Pvt. Ltd",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1897033"
    ],
@@ -21551,8 +21472,8 @@
     "listing": "unstop:1897053"
    },
    "end": "2027-01-14T00:00:00+05:30",
-   "entrants": 188,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 190,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21561,7 +21482,7 @@
    "food_drink": "",
    "host": "Zetheta Algorithms Pvt. Ltd",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1897053"
    ],
@@ -21646,8 +21567,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-02-07T23:59:00+05:30",
-   "entrants": 484,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 486,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21656,7 +21577,7 @@
    "food_drink": "",
    "host": "Indian Institute of Information Technology (IIIT), Bhopal",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1898100"
    ],
@@ -21702,8 +21623,8 @@
     "listing": "unstop:1899652"
    },
    "end": "2027-01-26T21:59:00+05:30",
-   "entrants": 63,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 64,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21712,7 +21633,7 @@
    "food_drink": "",
    "host": "Knownshare",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1899652"
    ],
@@ -21812,7 +21733,7 @@
    "food_drink": "",
    "host": "ONEWHO",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1899726"
    ],
@@ -21906,8 +21827,8 @@
     "listing": "unstop:1901496"
    },
    "end": "2027-04-10T00:00:00+05:30",
-   "entrants": 298,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 300,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21916,7 +21837,7 @@
    "food_drink": "",
    "host": "Pimpri Chinchwad College of Engineering (PCCOE), Pune",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1901496"
    ],
@@ -21964,8 +21885,8 @@
     "listing": "unstop:1901533"
    },
    "end": "2027-01-03T23:59:43+05:30",
-   "entrants": 814,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 820,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21974,7 +21895,7 @@
    "food_drink": "",
    "host": "Product Space",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1901533"
    ],
@@ -22062,8 +21983,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-03T23:59:50+05:30",
-   "entrants": 259,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 261,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22072,7 +21993,7 @@
    "food_drink": "",
    "host": "Product Space",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1901539"
    ],
@@ -22119,8 +22040,8 @@
     "listing": "unstop:1902420"
    },
    "end": "2027-01-13T18:44:00+05:30",
-   "entrants": 297,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 299,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22129,7 +22050,7 @@
    "food_drink": "",
    "host": "Skillinf",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1902420"
    ],
@@ -22177,7 +22098,7 @@
    "food_drink": "",
    "host": "Career Point (CP) University, Kota",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1902873"
    ],
@@ -22227,7 +22148,7 @@
    "food_drink": "",
    "host": "IITI Drishti CPS Foundation (IIT Indore)",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1903973"
    ],
@@ -22266,8 +22187,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-02-12T23:59:00+05:30",
-   "entrants": 146,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 147,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22276,7 +22197,7 @@
    "food_drink": "",
    "host": "Campus Code",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1905771"
    ],
@@ -22331,7 +22252,7 @@
    "food_drink": "",
    "host": "MES Institute of Management & Career Courses (IMCC), Pune",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1906321"
    ],
@@ -22380,7 +22301,7 @@
    "food_drink": "",
    "host": "QuillAudits",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1907017"
    ],
@@ -22427,8 +22348,8 @@
     "listing": "unstop:1907549"
    },
    "end": "2027-01-10T23:59:00+05:30",
-   "entrants": 519,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 524,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22437,7 +22358,7 @@
    "food_drink": "",
    "host": "BuilderUnionLabs",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1907549"
    ],
@@ -22476,8 +22397,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-14T00:00:00+05:30",
-   "entrants": 51,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 52,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22486,7 +22407,7 @@
    "food_drink": "",
    "host": "Mockagent",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1908207"
    ],
@@ -22524,8 +22445,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-31T14:54:00+05:30",
-   "entrants": 120,
-   "entrants_at": "2027-01-01T18:01:30.183406+00:00",
+   "entrants": 134,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22534,7 +22455,7 @@
    "food_drink": "",
    "host": "Indian Institute of Technology (IIT), Delhi",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1909340"
    ],
@@ -22570,8 +22491,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-19T00:00:00+05:30",
-   "entrants": 33,
-   "entrants_at": "2027-01-01T17:31:17.598498+00:00",
+   "entrants": 34,
+   "entrants_at": "2027-01-01T18:31:21.002277+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22580,7 +22501,7 @@
    "food_drink": "",
    "host": "STAMPERS",
    "kind": "hackathon",
-   "last_seen": "2027-01-01",
+   "last_seen": "2027-01-02",
    "listing_ids": [
     "unstop:1909377"
    ],
@@ -22826,10 +22747,10 @@
   "ekam ai build sprint chatbot accuracy challenge|2026-12-28": "unstop:1870094",
   "ekam ai build sprint chatbot accuracy challenge|2027-01-01": "unstop:1870094",
   "ekam ai build sprint chatbot accuracy challenge|2027-01-04": "unstop:1870094",
-  "elu build|2026-12-25": "unstop:1811493",
   "enigma ctf|2027-01-03": "unstop:1845849",
   "enigma ctf|2027-01-05": "unstop:1845849",
   "enigma ctf|2027-01-09": "unstop:1845849",
+  "enigma ctf|2027-01-10": "unstop:1845849",
   "enigma ctf|2027-12-24": "unstop:1845849",
   "enterprise ai roundtable|2027-01-07": "luma:evt-F0vJH9Vsp5qXM9e",
   "espresso 100 day dsa challenge|2027-04-10": "unstop:1897756",
@@ -23170,10 +23091,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2027-01-01T18:01:30+00:00",
-  "last_usable": "2027-01-01T18:01:30+00:00",
+  "last_attempt": "2027-01-01T18:31:21+00:00",
+  "last_usable": "2027-01-01T18:31:21+00:00",
   "polls": [
-   "2026-12-24T18:01:41+00:00",
    "2026-12-24T18:31:35+00:00",
    "2026-12-24T18:43:35+00:00",
    "2026-12-24T19:01:52+00:00",
@@ -23581,87 +23501,88 @@
    "2027-01-01T17:01:42+00:00",
    "2027-01-01T17:22:02+00:00",
    "2027-01-01T17:31:17+00:00",
-   "2027-01-01T18:01:30+00:00"
+   "2027-01-01T18:01:30+00:00",
+   "2027-01-01T18:31:21+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2027-01-01T18:01:30+00:00",
+    "last_usable": "2027-01-01T18:31:21+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2027-01-01T18:01:30+00:00",
+    "last_usable": "2027-01-01T18:31:21+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2027-01-01T18:01:30+00:00",
+    "last_usable": "2027-01-01T18:31:21+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 4,
-    "last_usable": "2027-01-01T18:01:30+00:00",
+    "last_usable": "2027-01-01T18:31:21+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2027-01-01T18:01:30+00:00",
+    "last_usable": "2027-01-01T18:31:21+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 0,
-    "last_usable": "2027-01-01T18:01:30+00:00",
+    "last_usable": "2027-01-01T18:31:21+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 2,
-    "last_usable": "2027-01-01T18:01:30+00:00",
+    "last_usable": "2027-01-01T18:31:21+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2027-01-01T18:01:30+00:00",
+    "last_usable": "2027-01-01T18:31:21+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2027-01-01T18:01:30+00:00",
+    "last_usable": "2027-01-01T18:31:21+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2027-01-01T18:01:30+00:00",
+    "last_usable": "2027-01-01T18:31:21+00:00",
     "outcome": "complete"
    },
    "luma": {
     "events": 68,
-    "last_usable": "2027-01-01T18:01:30+00:00",
+    "last_usable": "2027-01-01T18:31:21+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 18,
-    "last_usable": "2027-01-01T18:01:30+00:00",
+    "last_usable": "2027-01-01T18:31:21+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2027-01-01T18:01:30+00:00",
+    "last_usable": "2027-01-01T18:31:21+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2027-01-01T18:01:30+00:00",
+    "last_usable": "2027-01-01T18:31:21+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2027-01-01T18:01:30+00:00",
+    "last_usable": "2027-01-01T18:31:21+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 280,
-    "last_usable": "2027-01-01T18:01:30+00:00",
+    "events": 274,
+    "last_usable": "2027-01-01T18:31:21+00:00",
     "outcome": "complete"
    }
   },
@@ -24394,33 +24315,6 @@
     "title": "AI Final Year Project | Your Own Topic or a Real Problem | Any Department · Remote · No Fee | OfEd",
     "url": "https://unstop.com/internships/build-ai-agents-ai-developer-intern-remote-open-worldwide-ofed-ofpeople-foundation-1833646"
    },
-   "unstop:1841220": {
-    "apply_url": "",
-    "audience": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate"
-    ],
-    "batch": [],
-    "closes": "2027-01-01T23:53:00+05:30",
-    "company": "Confluent Solutions",
-    "entrants": 6115,
-    "exp_min": null,
-    "fee": "",
-    "fee_note": "",
-    "first_seen": "2026-12-28",
-    "id": "unstop:1841220",
-    "kind": "internship",
-    "mode": "remote",
-    "paid": false,
-    "pay_max": null,
-    "pay_min": null,
-    "place": "Bengaluru",
-    "requirements": "and Qualifications: Bring your knowledge of React.js, Node.js, HTML, and CSS to help build and improve web experiences across the application stack. Use MySQL and Website troubleshooting skills to support reliable application functionality, alongside Mobile Application Development experience or knowledge. Apply Canva to support visual content needs and contribute across a range of development tasks. Job Summary: This two-month Full Stack Developer internship with Confluent Solutions is an opportunity to put your development skills into practice across web and mobile application work. Flexible hours and hybrid working offer added convenience, while a Certificate of Completion, Letter of Recommendation, Counselling Support, and the possibility of a Pre-Placement Offer make this a valuable step toward your next career opportunity.",
-    "summary": "Confluent Solutions is actively hiring for the role of Full Stack Developer Internship About the Organization: Confluent Solutions is offering an opportunity to contribute to full-stack development through a practical, two-month internship. The role brings together frontend and backend development, database work, and website troubleshooting, giving interns the opportunity to take part in varied de",
-    "title": "Full Stack Developer Internship",
-    "url": "https://unstop.com/internships/full-stack-developer-internship-confluent-solutions-1841220"
-   },
    "unstop:1843162": {
     "apply_url": "",
     "audience": [
@@ -24866,295 +24760,6 @@
     "summary": "Confluent Solutions is hiring for the role of Software Development Intern About the Organization: Confluent Solutions is offering an opportunity to contribute to software development projects through a practical internship experience. This role brings together web development, cloud architecture, and emerging technology topics, giving interns the chance to support a range of digital initiatives. T",
     "title": "Software Development Internship",
     "url": "https://unstop.com/internships/software-development-internship-confluent-solutions-1872031"
-   },
-   "unstop:1874032": {
-    "apply_url": "https://search.jobs.barclays/job/bengaluru/software-engineer/13015/91400069008",
-    "audience": [
-     "Experienced Professionals",
-     "Fresher"
-    ],
-    "batch": [],
-    "closes": "2027-01-02T00:00:00+05:30",
-    "company": "Barclays",
-    "entrants": null,
-    "exp_min": null,
-    "fee": "",
-    "fee_note": "",
-    "first_seen": "2026-12-28",
-    "id": "unstop:1874032",
-    "kind": "job",
-    "mode": "office",
-    "paid": true,
-    "pay_max": null,
-    "pay_min": null,
-    "place": "Bengaluru",
-    "requirements": "Design, develop, and maintain large-scale applications using Java, Spring boot, React.js, microservices and CI/CD pipelines. Develop unit tests to ensure high code quality and maturity metrics. Implement scalable solutions using scaled agile methodologies. Ensure seamless integration with various stakeholders' systems (business, tech, and product). AWS and experience in solving complex business issues. Automation and Infrastructure as Code (e.g CloudFormation or Terraform). Cloud Architecture and Design.",
-    "summary": "Barclays is hiring for the role of Software Engineer! Responsibilities of the Candidate: Build and maintenance of data architectures pipelines that enable the transfer and processing of durable, complete and consistent data. Design and implementation of data warehoused and data lakes that manage the appropriate data volumes and velocity and adhere to the required security measures. Development of",
-    "title": "Software Engineer",
-    "url": "https://unstop.com/jobs/software-engineer-barclays-1874032"
-   },
-   "unstop:1874045": {
-    "apply_url": "",
-    "audience": [
-     "Experienced Professionals"
-    ],
-    "batch": [],
-    "closes": "2027-01-02T00:00:00+05:30",
-    "company": "Pandasdroid",
-    "entrants": 114,
-    "exp_min": 1.0,
-    "fee": "",
-    "fee_note": "",
-    "first_seen": "2026-12-28",
-    "id": "unstop:1874045",
-    "kind": "internship",
-    "mode": "remote",
-    "paid": true,
-    "pay_max": 15000.0,
-    "pay_min": 15000.0,
-    "place": "",
-    "requirements": "1–2 years of experience in full-stack development. Working knowledge of frontend and backend development concepts, API integration, databases, testing, and version control. Ability to communicate clearly, collaborate remotely, and approach technical problems thoughtfully. Interest in learning, taking ownership of assigned work, and delivering dependable software. This is a three-month, paid remote internship with a monthly stipend of ₹15,000.",
-    "summary": "Pandasdroid is hiring a Software Engineer! About the Company: Pandasdroid is seeking a Software Engineer Intern to contribute to full-stack development in a collaborative engineering environment. The internship offers an opportunity to work across application layers, build practical product features, and strengthen engineering skills while working remotely with the team. Responsibilities: Help des",
-    "title": "Software Engineer Internship",
-    "url": "https://unstop.com/internships/software-engineer-internship-pandasdroid-1874045"
-   },
-   "unstop:1874053": {
-    "apply_url": "https://search.jobs.barclays/job/bengaluru/gen-ai-engineer/13015/96289709680",
-    "audience": [
-     "Experienced Professionals",
-     "Fresher"
-    ],
-    "batch": [],
-    "closes": "2027-01-02T00:00:00+05:30",
-    "company": "Barclays",
-    "entrants": null,
-    "exp_min": null,
-    "fee": "",
-    "fee_note": "",
-    "first_seen": "2026-12-28",
-    "id": "unstop:1874053",
-    "kind": "job",
-    "mode": "office",
-    "paid": true,
-    "pay_max": null,
-    "pay_min": null,
-    "place": "Bengaluru",
-    "requirements": "Strong proficiency in Python around Agentic, GenAI and framework such as LangChain, LangGraph, CrewAI, Langfuse etc. Hands-on experience with AWS ML ecosystem (Bedrock, SageMaker, Lambda, API Gateway). Deep understanding of AI Agents, Agentic architecture, Generative AI, LLMs, NLP, and Conversational AI. Deep understanding of Prompt engineering and Prompt management, refining and optimizing prompts to enhance the outcomes of Large Language Models (LLMs). Experience with Database technologies like SQL, NoSQL and vector databases (e.g., DynamoDB, PGVector, CromaDB, FAISS etc.)",
-    "summary": "Barclays is hiring for the role of Gen AI Engineer! Responsibilities of the Candidate: Development and delivery of high-quality software solutions by using industry aligned programming languages, frameworks, and tools. Ensuring that code is scalable, maintainable, and optimized for performance. Cross-functional collaboration with product managers, designers, and other engineers to define software",
-    "title": "Gen AI Engineer",
-    "url": "https://unstop.com/jobs/gen-ai-engineer-barclays-1874053"
-   },
-   "unstop:1874259": {
-    "apply_url": "",
-    "audience": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate",
-     "Fresher"
-    ],
-    "batch": [],
-    "closes": "2027-01-02T00:00:00+05:30",
-    "company": "Research Engine",
-    "entrants": 5537,
-    "exp_min": null,
-    "fee": "",
-    "fee_note": "",
-    "first_seen": "2026-12-28",
-    "id": "unstop:1874259",
-    "kind": "internship",
-    "mode": "remote",
-    "paid": true,
-    "pay_max": 7000.0,
-    "pay_min": 7000.0,
-    "place": "",
-    "requirements": "and Skills: Currently pursuing or recently completed B.Tech, B.E., BCA, MCA, or a degree in Computer Science, IT, or a related engineering field. Basic knowledge of HTML5, CSS3, and JavaScript. Understanding of responsive web design. Familiarity with React.js is an advantage. Knowledge of Git and GitHub is preferred. Basic understanding of website SEO and web performance. Good problem-solving and logical-thinking skills. Passion for learning new technologies and building web applications. Strong communication skills and willingness to work in a collaborative environment. This Front End Developer Internship is suitable for: B.Tech and B.E. engineering students. Computer Science and Engineering (CSE) students. Information Technology (IT) students. BCA and MCA students. Final-year engineering students. Recent graduates and freshers. Beginners interested in frontend and web development careers. What You Will Gain? Hands-on experience in frontend web development. Practical exposure to real-world projects. Experience with modern frontend frameworks. Understanding of professional development workflows. Opportunities to strengthen your technical portfolio. Industry-oriented development exp",
-    "summary": "Research Engine is hiring for Front End Developer Intern! Applications Open Internship Opportunity: Are you an engineering student or fresher passionate about web development, UI/UX design, and modern technologies? Join our Front End Developer Internship Program and gain practical experience building responsive, interactive, and user-friendly websites. This internship is an excellent opportunity f",
-    "title": "Front End Developer Internshipship",
-    "url": "https://unstop.com/internships/front-end-developer-internshipship-research-engine-1874259"
-   },
-   "unstop:1874307": {
-    "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352828/",
-    "audience": [
-     "Experienced Professionals",
-     "Fresher"
-    ],
-    "batch": [],
-    "closes": "2027-01-02T00:00:00+05:30",
-    "company": "Oracle",
-    "entrants": null,
-    "exp_min": 0.0,
-    "fee": "",
-    "fee_note": "",
-    "first_seen": "2026-12-28",
-    "id": "unstop:1874307",
-    "kind": "job",
-    "mode": "office",
-    "paid": true,
-    "pay_max": null,
-    "pay_min": null,
-    "place": "Bengaluru",
-    "requirements": "0-2 years of related experience with Oracle APEX, PL/SQL, HTML, and JavaScript. Working knowledge of Oracle Database, SQL, and PL/SQL application development. Familiarity with Python, Selenium Automation Test Framework, or RightNow Cloud Service. Strong problem-solving, debugging, documentation, and Agile collaboration skills. Ability to read, write, and speak English fluently and learn new tools aligned with best practices.",
-    "summary": "Oracle is hiring for the Role of Application Solution Developer 1! Responsibilities of the Candidate: Design, develop, test, and customize Oracle APEX web applications and software solutions under supervision. Write SQL/PL/SQL code and scripts, and debug or troubleshoot basic software issues. Provide technical assistance to users, respond to support tickets, and perform routine system maintenance.",
-    "title": "Application Solution Developer 1",
-    "url": "https://unstop.com/jobs/application-solution-developer-1-oracle-1874307"
-   },
-   "unstop:1874309": {
-    "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352946/",
-    "audience": [
-     "Experienced Professionals",
-     "Fresher"
-    ],
-    "batch": [],
-    "closes": "2027-01-02T00:00:00+05:30",
-    "company": "Oracle",
-    "entrants": null,
-    "exp_min": 0.0,
-    "fee": "",
-    "fee_note": "",
-    "first_seen": "2026-12-28",
-    "id": "unstop:1874309",
-    "kind": "job",
-    "mode": "office",
-    "paid": true,
-    "pay_max": null,
-    "pay_min": null,
-    "place": "Bengaluru",
-    "requirements": "0-2 years of software engineering experience working with distributed systems. Foundational understanding of scalability, fault tolerance, replication, and telemetry concepts. Ability to write, debug, and optimize code with automation and Infrastructure as Code (IaC) tools. Awareness of cloud security practices including encryption, access controls, and change management. Strong problem-solving, collaboration, and communication skills in English.",
-    "summary": "Oracle is hiring for the Role of Software Developer Engineer! Responsibilities of the Candidate: Implement and optimize components within existing distributed systems supporting horizontal and vertical scaling. Configure and test resiliency features including retries, circuit breakers, and timeouts under guidance. Build dashboards, telemetry systems, alerts, and runbook-driven recovery procedures.",
-    "title": "Software Developer Engineer",
-    "url": "https://unstop.com/jobs/software-developer-engineer-oracle-1874309"
-   },
-   "unstop:1874470": {
-    "apply_url": "",
-    "audience": [
-     "Fresher"
-    ],
-    "batch": [],
-    "closes": "2027-01-02T00:00:00+05:30",
-    "company": "Rezifi",
-    "entrants": 4619,
-    "exp_min": null,
-    "fee": "",
-    "fee_note": "",
-    "first_seen": "2026-12-28",
-    "id": "unstop:1874470",
-    "kind": "job",
-    "mode": "remote",
-    "paid": true,
-    "pay_max": 83333.33,
-    "pay_min": 66666.67,
-    "place": "",
-    "requirements": "One project of your own in JavaScript or TypeScript. React basics: components, state and a form that works. Some SQL, or the will to learn it fast. Care for the person using it, and plain, clear writing. A plus: Real users on something you built Node or any backend framework Open-source contributions Daily use of AI coding tools Stack: TypeScript, React, Tailwind CSS, Node, Hono, Postgres Pay: ₹8L to ₹10L a year",
-    "summary": "Rezifi is hiring for Full Stack Developer Fresher! A remote entry-level full stack job: ship features in the React app, Node API and Postgres database that job seekers use on Rezifi every day. Rezifi is a job search product: people use it to fit their own resume to a job, see how an ATS would read it, find openings worth applying to and get the forms filled in. This entry-level role covers all of",
-    "title": "Full Stack Developer Fresher",
-    "url": "https://unstop.com/jobs/fresher-software-developer-rezifi-1874470"
-   },
-   "unstop:1874474": {
-    "apply_url": "",
-    "audience": [
-     "Fresher"
-    ],
-    "batch": [],
-    "closes": "2027-01-02T00:00:00+05:30",
-    "company": "Rezifi",
-    "entrants": 2980,
-    "exp_min": null,
-    "fee": "",
-    "fee_note": "",
-    "first_seen": "2026-12-28",
-    "id": "unstop:1874474",
-    "kind": "job",
-    "mode": "remote",
-    "paid": true,
-    "pay_max": 83333.33,
-    "pay_min": 66666.67,
-    "place": "",
-    "requirements": "One project of your own in Node or another backend language. Some SQL, or the will to learn it fast. How a web request works, from the status code to the error. The urge to find out why something failed, and clear writing. A plus: Real users on something you built Redis or any queue Docker and Linux basics Daily use of AI coding tools Stack: Node, TypeScript, Hono, Postgres, Redis, Docker, Linux Pay: ₹8L to ₹10L a year",
-    "summary": "Rezifi is hiring for Backend Developer Fresher! A remote entry-level backend job: build Rezifi's Node.js API, work on the crawler that finds open jobs, and write the Postgres queries behind it all. When someone tailors a resume, opens their jobs feed or fills a form on Rezifi, a server does the work. This entry-level role is for someone who wants to build that side. There are three main parts: the",
-    "title": "Backend Developer Fresher",
-    "url": "https://unstop.com/jobs/back-end-developer-rezifi-1874474"
-   },
-   "unstop:1874596": {
-    "apply_url": "",
-    "audience": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate",
-     "Fresher",
-     "Management",
-     "Arts, Commerce, Sciences & Others"
-    ],
-    "batch": [],
-    "closes": "2027-01-02T00:00:00+05:30",
-    "company": "TalentCV",
-    "entrants": 13193,
-    "exp_min": null,
-    "fee": "",
-    "fee_note": "",
-    "first_seen": "2026-12-28",
-    "id": "unstop:1874596",
-    "kind": "internship",
-    "mode": "remote",
-    "paid": true,
-    "pay_max": 15000.0,
-    "pay_min": 8000.0,
-    "place": "",
-    "requirements": "and Requirements: Educational Qualification Currently pursuing or recently completed a Bachelor's degree in Computer Science, Information Technology, Mathematics, Statistics, Economics, or a related field. Students, fresh graduates, and entry-level candidates are welcome to apply. Basic to intermediate knowledge of Microsoft Excel and Google Sheets. Understanding of SQL and database fundamentals. Basic knowledge of Python programming. Familiarity with Pandas and NumPy is an advantage. Understanding of data cleaning and data preprocessing. Knowledge of PDF data extraction and document analysis. Familiarity with Power BI or Tableau. Basic understanding of statistics and data visualization. Ability to work with Excel, CSV, PDF, and other data formats. Additional Skills: Strong analytical and problem-solving abilities. Good attention to detail and accuracy. Logical thinking and data interpretation skills. Good communication and teamwork. Willingness to learn new tools and technologies. What You Will Learn? During the Data Analyst Internship, you will gain practical knowledge and experience in: Real-world data collection and data management. Excel-based data analysis and reporting. PDF",
-    "summary": "About the Internship: We are looking for motivated and detail-oriented candidates for our Data Analyst Internship. This internship is designed for students, fresh graduates, and aspiring data analysts who want to gain practical experience in data collection, data cleaning, data processing, data analysis, and reporting. As a Data Analyst Intern, you will work with different types of data, including",
-    "title": "Data Analyst Internship",
-    "url": "https://unstop.com/internships/data-analyst-internship-talentcv-1874596"
-   },
-   "unstop:1874910": {
-    "apply_url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/350203/",
-    "audience": [
-     "Experienced Professionals"
-    ],
-    "batch": [],
-    "closes": "2027-01-02T00:00:00+05:30",
-    "company": "Oracle",
-    "entrants": null,
-    "exp_min": 3.0,
-    "fee": "",
-    "fee_note": "",
-    "first_seen": "2026-12-28",
-    "id": "unstop:1874910",
-    "kind": "job",
-    "mode": "office",
-    "paid": true,
-    "pay_max": null,
-    "pay_min": null,
-    "place": "Bengaluru",
-    "requirements": "Minimum 3 years of experience in a technology-related field or cloud support environment. In-depth understanding of IaaS/PaaS concepts including Identity, Compute, and Networking. Strong knowledge of SSO, SAML, OAuth, Identity Fusion integration, MFA, REST APIs, and Identity Providers. Familiarity with industry compliance and security standards such as HIPAA and ITIL. BS degree in Computer Science, Mathematics, or equivalent experience; OCI certification preferred.",
-    "summary": "Oracle is hiring for the Role of Cloud Support Engineer! Responsibilities of the Candidate: Provide exceptional customer service, technical assistance, and training to internal and external OCI customers. Respond promptly and accurately to customer questions across chat, ticketing tools, and technical forums. Apply troubleshooting techniques to resolve complex cloud infrastructure issues and updat",
-    "title": "Cloud Support Engineer",
-    "url": "https://unstop.com/jobs/cloud-support-engineer-oracle-1874910"
-   },
-   "unstop:1875038": {
-    "apply_url": "",
-    "audience": [
-     "Engineering Students",
-     "Postgraduate",
-     "Undergraduate"
-    ],
-    "batch": [],
-    "closes": "2027-01-02T00:00:00+05:30",
-    "company": "AkshiX",
-    "entrants": 1050,
-    "exp_min": 0.0,
-    "fee": "",
-    "fee_note": "",
-    "first_seen": "2026-12-28",
-    "id": "unstop:1875038",
-    "kind": "internship",
-    "mode": "remote",
-    "paid": true,
-    "pay_max": 10000.0,
-    "pay_min": 3000.0,
-    "place": "",
-    "requirements": "Interest in ERP solutions, business process automation and practical technology projects. Basic understanding of Python and XML, with familiarity with Odoo or willingness to learn. Some awareness of website builders or low-code development, along with problem-solving skills. Open to candidates with 0 years of experience; curiosity, care in testing and willingness to learn are valued. This is a remote, project-based internship lasting three months. The monthly stipend ranges from ₹3,000 to ₹10,000, with project remuneration shaped by requirements, work quality and deliverables.",
-    "summary": "AkshiX is hiring for Odoo ERP Developer Intern About the Company AkshiX works across business, automation and technology, helping organizations configure practical digital systems for their operations. This project-based internship offers hands-on exposure to Odoo ERP implementation and low-code development through live project work. Responsibilities Configure Odoo ERP applications and support imp",
-    "title": "Odoo ERP Developer Internship",
-    "url": "https://unstop.com/internships/odoo-erp-developer-internship-akshix-1875038"
    },
    "unstop:1875512": {
     "apply_url": "https://careers.wipro.com/job/Full-Stack-AI-First-Engineer/219125-en_US/",
@@ -27956,6 +27561,9 @@
    }
   },
   "missing": {
+   "unstop:1875512": "2027-01-01T18:31:25.375865+00:00",
+   "unstop:1875532": "2027-01-01T18:31:25.375865+00:00",
+   "unstop:1876079": "2027-01-01T18:31:25.375865+00:00",
    "unstop:1904161": "2027-01-01T16:31:21.922960+00:00"
   },
   "pending": [
@@ -28187,13 +27795,379 @@
     "version": "2027-01-01T22:34:12+05:30"
    },
    {
+    "elsewhere": true,
     "feed": "unstop:jobs",
-    "page": 25
+    "id": "unstop:1876771",
+    "terms": {
+     "apply_url": "",
+     "closes": "2027-01-03T00:00:00+05:30",
+     "exp_min": null,
+     "fee": "",
+     "fee_note": ""
+    },
+    "version": "2027-01-01T23:17:02+05:30"
+   },
+   {
+    "elsewhere": true,
+    "feed": "unstop:jobs",
+    "id": "unstop:1876772",
+    "terms": {
+     "apply_url": "",
+     "closes": "2027-01-03T00:00:00+05:30",
+     "exp_min": null,
+     "fee": "",
+     "fee_note": ""
+    },
+    "version": "2027-01-01T23:13:03+05:30"
+   },
+   {
+    "elsewhere": true,
+    "feed": "unstop:jobs",
+    "id": "unstop:1876789",
+    "terms": {
+     "apply_url": "",
+     "closes": "2027-01-03T00:00:00+05:30",
+     "exp_min": null,
+     "fee": "",
+     "fee_note": ""
+    },
+    "version": "2027-01-01T22:37:46+05:30"
+   },
+   {
+    "elsewhere": true,
+    "feed": "unstop:jobs",
+    "id": "unstop:1876787",
+    "terms": {
+     "apply_url": "",
+     "closes": "2027-01-03T00:00:00+05:30",
+     "exp_min": null,
+     "fee": "",
+     "fee_note": ""
+    },
+    "version": "2027-01-01T23:51:59+05:30"
+   },
+   {
+    "elsewhere": true,
+    "feed": "unstop:jobs",
+    "id": "unstop:1876889",
+    "terms": {
+     "apply_url": "",
+     "closes": "2027-01-03T00:19:57+05:30",
+     "exp_min": null,
+     "fee": "",
+     "fee_note": ""
+    },
+    "version": "2027-01-01T22:14:25+05:30"
    },
    {
     "deferred": true,
     "feed": "unstop:internships",
-    "page": 25
+    "page": 46
+   },
+   {
+    "feed": "greenhouse:precisionaq",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:pubmatic",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:purestorage",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:quantboxresearchpte",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:quince",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:razorpaysoftwareprivatelimited",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:rubrik",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:samsara",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:saucelabs",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:sezzle",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:sigmoid",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:singlestore",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:skildai-careers",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:smartlyio",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:smartsheet",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:sonicwall",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:starburst",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:stripe",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:sumologic",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:superapp",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:taboola",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:tide",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:toast",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:togetherai",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:towerresearchcapital",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:truveta",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:turing",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:twilio",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:veeamsoftware",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:verifone",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:verve",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:vonage",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:wppmedia",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:wrike",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:xometry",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:yext",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:yipitdata",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:yugabyte",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:zenoti",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:zetaglobal",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:zinier",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:zinnov",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:zocdoc",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:zoominfo",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:zscaler",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:zuora",
+    "page": 1
+   },
+   {
+    "feed": "lever:paytm",
+    "page": 1
+   },
+   {
+    "feed": "lever:pditechnologies",
+    "page": 1
+   },
+   {
+    "feed": "lever:perforce",
+    "page": 1
+   },
+   {
+    "feed": "lever:portagepointpartners",
+    "page": 1
+   },
+   {
+    "feed": "lever:propelsoftware",
+    "page": 1
+   },
+   {
+    "feed": "lever:reply",
+    "page": 1
+   },
+   {
+    "feed": "lever:resilinc",
+    "page": 1
+   },
+   {
+    "feed": "lever:rosaiclabs",
+    "page": 1
+   },
+   {
+    "feed": "lever:saviynt",
+    "page": 1
+   },
+   {
+    "feed": "lever:shyftlabs",
+    "page": 1
+   },
+   {
+    "feed": "lever:spreetail",
+    "page": 1
+   },
+   {
+    "feed": "lever:Sprinto",
+    "page": 1
+   },
+   {
+    "feed": "lever:tandems",
+    "page": 1
+   },
+   {
+    "feed": "lever:tryjeeves",
+    "page": 1
+   },
+   {
+    "feed": "lever:ttecdigital",
+    "page": 1
+   },
+   {
+    "feed": "lever:turvo",
+    "page": 1
+   },
+   {
+    "feed": "lever:uei",
+    "page": 1
+   },
+   {
+    "feed": "lever:upscale-ai",
+    "page": 1
+   },
+   {
+    "feed": "lever:valgenesis",
+    "page": 1
+   },
+   {
+    "feed": "lever:velaura",
+    "page": 1
+   },
+   {
+    "feed": "lever:vendavo",
+    "page": 1
+   },
+   {
+    "feed": "lever:Wayground",
+    "page": 1
+   },
+   {
+    "feed": "lever:z1tech",
+    "page": 1
+   },
+   {
+    "feed": "lever:zeta",
+    "page": 1
+   },
+   {
+    "feed": "lever:zimperium",
+    "page": 1
+   },
+   {
+    "deferred": true,
+    "feed": "lever:onit",
+    "page": 1
+   },
+   {
+    "feed": "ashby:uipath",
+    "page": 1
+   },
+   {
+    "feed": "ashby:vinci",
+    "page": 1
+   },
+   {
+    "feed": "ashby:vyn",
+    "page": 1
+   },
+   {
+    "feed": "ashby:zapier",
+    "page": 1
    }
   ],
   "provider_completed": {
@@ -28265,52 +28239,6 @@
     "unstop:1874259",
     "unstop:1872031",
     "unstop:1853968"
-   ],
-   "unstop:jobs": [
-    "unstop:1898203",
-    "unstop:1900468",
-    "unstop:1884901",
-    "unstop:1884884",
-    "unstop:1900465",
-    "unstop:1892692",
-    "unstop:1900396",
-    "unstop:1874474",
-    "unstop:1884186",
-    "unstop:1881627",
-    "unstop:1886060",
-    "unstop:1875538",
-    "unstop:1874470",
-    "unstop:1884229",
-    "unstop:1885000",
-    "unstop:1884313",
-    "unstop:1883719",
-    "unstop:1883694",
-    "unstop:1884995",
-    "unstop:1884980",
-    "unstop:1884997",
-    "unstop:1887174",
-    "unstop:1895908",
-    "unstop:1894697",
-    "unstop:1894696",
-    "unstop:1894698",
-    "unstop:1894699",
-    "unstop:1894694",
-    "unstop:1894692",
-    "unstop:1894005",
-    "unstop:1882493",
-    "unstop:1879891",
-    "unstop:1879901",
-    "unstop:1871895",
-    "unstop:1878975",
-    "unstop:1878976",
-    "unstop:1878982",
-    "unstop:1878983",
-    "unstop:1878990",
-    "unstop:1878989",
-    "unstop:1878991",
-    "unstop:1878987",
-    "unstop:1874053",
-    "unstop:1874032"
    ]
   },
   "versions": {
@@ -28333,7 +28261,6 @@
    "smartrecruiters:PhonePeLimited:1000000000007750": "2026-12-03T17:33:42.782Z",
    "smartrecruiters:PhonePeLimited:1000000000008138": "2026-12-08T09:29:40.324Z",
    "unstop:1833646": "2026-12-28T20:15:09+05:30",
-   "unstop:1841220": "2026-12-03T10:01:26+05:30",
    "unstop:1843162": "2026-12-31T22:46:25+05:30",
    "unstop:1849393": "2026-12-08T16:22:27+05:30",
    "unstop:1849404": "2026-12-08T16:13:18+05:30",
@@ -28350,17 +28277,6 @@
    "unstop:1870406": "2027-01-01T12:08:47+05:30",
    "unstop:1871895": "2027-01-01T10:57:19+05:30",
    "unstop:1872031": "2026-12-18T17:25:53+05:30",
-   "unstop:1874032": "2027-01-01T19:39:32+05:30",
-   "unstop:1874045": "2026-12-29T01:25:09+05:30",
-   "unstop:1874053": "2027-01-01T19:19:12+05:30",
-   "unstop:1874259": "2026-12-19T19:47:32+05:30",
-   "unstop:1874307": "2027-01-01T20:48:52+05:30",
-   "unstop:1874309": "2027-01-01T14:55:07+05:30",
-   "unstop:1874470": "2026-12-29T16:18:17+05:30",
-   "unstop:1874474": "2026-12-29T16:17:50+05:30",
-   "unstop:1874596": "2026-12-31T22:18:25+05:30",
-   "unstop:1874910": "2026-12-31T19:50:41+05:30",
-   "unstop:1875038": "2027-01-01T18:56:43+05:30",
    "unstop:1875512": "2027-01-01T19:36:40+05:30",
    "unstop:1875532": "2027-01-01T20:03:46+05:30",
    "unstop:1875538": "2026-12-21T00:05:50+05:30",
@@ -39119,6 +39035,48 @@
     "Startups & Founders"
    ],
    "url": "https://unstop.com/hackathons/codered26-bms-insitute-of-technology-and-management-1810268"
+  },
+  "unstop:1811493": {
+   "category": "Online events",
+   "end": "2026-12-25T23:59:00+05:30",
+   "fee": "",
+   "first_seen": "2026-11-30",
+   "food_drink": "",
+   "host": "EduLinkUp",
+   "kind": "hackathon",
+   "last_seen": "2026-12-25",
+   "listing_ids": [
+    "unstop:1811493"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "EduLinkUp",
+   "perks": "",
+   "ppi": false,
+   "prize_inr": 0,
+   "reasons": [
+    "hackathon",
+    "solo only"
+   ],
+   "reg_deadline": "2026-12-25T23:59:00+05:30",
+   "rounds": "Idea Submission Phase: When the idea window opens, submit your idea proposal (project name, problem statement, target users, proposed solution, anticipated tech stack, solo buildability feasibility, and an explanatory video link). Idea Phase Closure, Review & Stage 1 Certification: The idea submission portal closes at 11:59 PM IST on the deadline day. The final review round is completed, and results are officially released to all participants. Stage 1 Certification: All builders whose ideas are ",
+   "score": 10.0,
+   "source": "unstop",
+   "start": null,
+   "summary": "About ELUBuild ELUBuild is the flagship solo product-building challenge by EduLinkUp . Over the course of the buildathon, individual builders pitch innovative software ideas, and once approved, build, document, and ship real-world SaaS applications from the ground up. The…",
+   "team_max": 1,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "ELU Build",
+   "topics": [
+    "Web & Mobile",
+    "Design & Product",
+    "Startups & Founders"
+   ],
+   "url": "https://unstop.com/hackathons/elubuild-edulinkup-1811493"
   },
   "unstop:1811526": {
    "category": "Hackathons",
