@@ -1,6 +1,6 @@
 # Bangalore Event Radar status
 
-Latest poll on **2 Jan 2027, 11:31 IST**. Last usable poll on **2 Jan 2027, 11:31 IST**.
+Latest poll on **2 Jan 2027, 11:35 IST**. Last usable poll on **2 Jan 2027, 11:35 IST**.
 
 Coverage and freshness below are measured at the latest poll. Open the downloaded dashboard to see current freshness, including while workflows are idle.
 
@@ -12,22 +12,22 @@ Coverage and freshness below are measured at the latest poll. Open the downloade
 
 | Source | Latest attempt | Listings | Last usable check (IST) | Freshness at poll |
 | --- | --- | ---: | --- | --- |
-| devevents | complete | 2 | 2 Jan 2027, 11:31 | Fresh |
-| devfolio | complete | 24 | 2 Jan 2027, 11:31 | Fresh |
-| devpost | complete | 28 | 2 Jan 2027, 11:31 | Fresh |
-| fossunited | complete | 4 | 2 Jan 2027, 11:31 | Fresh |
-| gdg | complete | 0 | 2 Jan 2027, 11:31 | Fresh |
-| googlealerts | complete | 1 | 2 Jan 2027, 11:31 | Fresh |
-| hack2skill | complete | 3 | 2 Jan 2027, 11:31 | Fresh |
-| hackbriven | complete | 4 | 2 Jan 2027, 11:31 | Fresh |
-| hackerearth | complete | 5 | 2 Jan 2027, 11:31 | Fresh |
-| hasgeek | complete | 8 | 2 Jan 2027, 11:31 | Fresh |
-| luma | complete | 69 | 2 Jan 2027, 11:31 | Fresh |
-| meetup | complete | 18 | 2 Jan 2027, 11:31 | Fresh |
-| mlh | complete | 4 | 2 Jan 2027, 11:31 | Fresh |
-| reliefweb | complete | 0 | 2 Jan 2027, 11:31 | Fresh |
-| reskilll | complete | 2 | 2 Jan 2027, 11:31 | Fresh |
-| unstop | complete | 275 | 2 Jan 2027, 11:31 | Fresh |
+| devevents | complete | 2 | 2 Jan 2027, 11:35 | Fresh |
+| devfolio | complete | 24 | 2 Jan 2027, 11:35 | Fresh |
+| devpost | complete | 28 | 2 Jan 2027, 11:35 | Fresh |
+| fossunited | complete | 4 | 2 Jan 2027, 11:35 | Fresh |
+| gdg | complete | 0 | 2 Jan 2027, 11:35 | Fresh |
+| googlealerts | complete | 1 | 2 Jan 2027, 11:35 | Fresh |
+| hack2skill | complete | 3 | 2 Jan 2027, 11:35 | Fresh |
+| hackbriven | complete | 4 | 2 Jan 2027, 11:35 | Fresh |
+| hackerearth | complete | 5 | 2 Jan 2027, 11:35 | Fresh |
+| hasgeek | complete | 8 | 2 Jan 2027, 11:35 | Fresh |
+| luma | complete | 69 | 2 Jan 2027, 11:35 | Fresh |
+| meetup | complete | 18 | 2 Jan 2027, 11:35 | Fresh |
+| mlh | complete | 4 | 2 Jan 2027, 11:35 | Fresh |
+| reliefweb | complete | 0 | 2 Jan 2027, 11:35 | Fresh |
+| reskilll | complete | 2 | 2 Jan 2027, 11:35 | Fresh |
+| unstop | complete | 275 | 2 Jan 2027, 11:35 | Fresh |
 
 A feed is stale after 60 minutes. A partial result includes the listings from the pages that loaded.
 
