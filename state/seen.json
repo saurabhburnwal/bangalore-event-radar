@@ -93,19 +93,6 @@
     "team_min": 2,
     "v": 3
    },
-   "educathon": {
-    "city": "Kolkata",
-    "desc": "Learn. Build. Innovate.\n**EDUC-A-THON ’27 | 3rd Edition**\nWhere ideas meet innovation.\nFollowing two successful editions, EDUC-A-THON returns with its third edition, bringing together passionate developers, designers, innovators, and aspiring entrepreneurs from across the country for an immersive offline hackathon in Kolkata.\nEDUC-A-THON ’27 is a platform for curious minds to collaborate, explore emerging technologies, tackle real-world challenges, and transform ambitious ideas into impactful solutions.\nWhether you're an experienced developer, a first-time hacker, a designer, or someone passionate about solving problems, EDUC-A-THON welcomes you to learn, experiment, and build alongside a vibrant community of innovators.\nParticipants will have the opportunity to work on innovative projects, receive guidance from experienced mentors, connect with industry professionals, showcase their solutions to an expert judging panel, and compete for exciting rewards.\nCome with an idea. Leave with an impact.\n**Learn. Build. Innovate.**",
-    "expires": 1798912887,
-    "fee": "",
-    "fee_note": "",
-    "location": "Offbeat CCU | TopCat CCU, Topsia Road, Panchanna Pally, Topsia, Kolkata, West Bengal, India",
-    "prize_inr": 0,
-    "rounds": "",
-    "team_max": 4,
-    "team_min": 2,
-    "v": 3
-   },
    "electrothon-9": {
     "city": "Hamirpur",
     "desc": "Kintsugi of Paragons\nBeyond the torii gates, the mist lifts over a mountain road lit by lanterns. Somewhere below, a blacksmith's hammer rings out in the dark, and the first sparks of a new Electrothon fly. This is the Kintsugi of Paragons.\nThe ronin are gathering. Coders with nothing but a laptop and a stubborn idea, hardware hackers with soldering irons drawn like katanas, designers who paint in pixels the way old masters painted in ink. Every one of them is walking toward the same gate, and every one will be tested by sleepless nights, broken builds, and bosses that don't go down on the first strike.\nAs spring returns to the hills, the cherry blossoms open and so do the gates of North India's largest hackathon, grander in scale and wilder in spirit than before. Whether you build, break, design, or dream, there is a place for you beneath these petals. Bloom loudly, and leave something behind that others will remember.",
@@ -165,6 +152,19 @@
     "fee": "",
     "fee_note": "",
     "location": "CGC University, Mohali, Sirhind Road, 12A, Punjab, India",
+    "prize_inr": 0,
+    "rounds": "",
+    "team_max": 4,
+    "team_min": 2,
+    "v": 3
+   },
+   "hacktonix-27": {
+    "city": "Kolkata",
+    "desc": "**Hacktonix** is a 24-hour live hackathon organised by Team XplOriCa at **Phoenix**, the annual techno-management fest of Future Institute of Engineering and Management.\nFrom brainstorming and coding to intense testing and pitching, Hacktonix is where creativity meets execution, all in a race against time. With mentorship from industry experts, exciting goodies, and a highly collaborative environment, it’s more of an adventure than just a competition.\nSo techies, are you ready to take on the challenge at Hacktonix?",
+    "expires": 1798918273,
+    "fee": "",
+    "fee_note": "",
+    "location": "Kolkata, West Bengal, India",
     "prize_inr": 0,
     "rounds": "",
     "team_max": 4,
@@ -413,13 +413,6 @@
     "text": "Bangalore's marketers, all in one room for one evening.\nWhether you run performance campaigns, shape brand stories, build communities, or lead a growth team, this mixer is for you.\nMeet peers from startups, agencies, and established brands across the city, and swap ideas, wins, and lessons learned.\nThere are no long keynotes or sales pitches.\nIt's just a relaxed evening of real conversations with people who understand your work.\nWhat to expect:\nCasual networking with marketing professionals from across Bangalore\nA short, informal round of \"one thing that worked this year\" stories from attendees",
     "v": 1
    },
-   "evt-AzgwtXhfJGH8nFh": {
-    "expires": 1798907263,
-    "ppi": false,
-    "prize_inr": 0,
-    "text": "A guided vision board workshop to reflect, reset and intentionally design the year ahead.\nTake a little time away from the everyday to visualise what you want your 2027 to look like, get creative and connect with like-minded people.\nWhat's included?\nA board\nUnlimited art supplies including scissors, washi tapes, stickers, glue and more\nCurated inspiration prints (feel free to bring your own images too)\nRefreshments, sweet treats and good conversations\nGuided exercises to turn your aspirations into a vision\nWho should attend?\nYou want more clarity on your goals for 2027\nYou want to be more intentional about the life you're building",
-    "v": 1
-   },
    "evt-BHWGVdKOFSYjwsX": {
     "expires": 1798983180,
     "ppi": false,
@@ -652,7 +645,7 @@
     "v": 1
    },
    "evt-iDUfsWBIsJjZ93J": {
-    "expires": 1798895067,
+    "expires": 1798983235,
     "ppi": false,
     "prize_inr": 0,
     "text": "TGA AI Builder Summit\nUse Code: EARLYBIRD\nMain Stage Pass\nMain stage ideas and conversations, followed by an evening of food and new connections.\nAll main stage events, including keynotes and fireside chats\nSundowner event, high tea, and networking\nAll Access Pass\nAdd hands-on building to your day, with access to every workshop.\nAll main stage events, including keynotes and fireside chats\nAll hands-on workshops\nSundowner event, high tea, and networking\nThe Gen Academy certification as part of the workshops, built with support from OpenAI and other summit partners\nMore information: https://ai-builder-summit.thegenacademy.com/",
@@ -757,7 +750,7 @@
     "v": 1
    },
    "evt-tVi0KF8Sk491Ip8": {
-    "expires": 1798895127,
+    "expires": 1798988729,
     "ppi": false,
     "prize_inr": 0,
     "text": "Join us for eChai's Startup Open House in Bengaluru.\nAn easy, informal gathering with founders and startup folks from across the city.\nWalk in, meet people building interesting things, and join the conversations.\nWhether you are starting up, scaling, or simply curious about the ecosystem, you will fit right in.\nCome say hello and share what you are working on.\nMore details: https://echai.ventures/events/echai-s-startup-open-house-in-bengaluru-jan-03-2027",
@@ -2117,7 +2110,7 @@
    "1883952": {
     "rounds": "",
     "screen": null,
-    "u": "2026-12-29T17:39:48+05:30",
+    "u": "2027-01-02T18:45:38+05:30",
     "version": 3
    },
    "1884563": {
@@ -2576,6 +2569,12 @@
     "u": "2027-01-01T15:53:11+05:30",
     "version": 3
    },
+   "1909602": {
+    "rounds": "Round 1: Build and Submit (online) → Round 2: Competition (in person)",
+    "screen": true,
+    "u": "2027-01-02T18:36:37+05:30",
+    "version": 3
+   },
    "1910706": {
     "rounds": "",
     "screen": null,
@@ -2648,8 +2647,8 @@
    "alerted": false,
    "category": "Big-tech & networking",
    "end": null,
-   "entrants": 103,
-   "entrants_at": "2027-01-02T08:31:24.262904+00:00",
+   "entrants": 104,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -2848,8 +2847,8 @@
   "devfolio:innerve-11": {
    "alerted": false,
    "end": "2027-01-30T04:30:00+00:00",
-   "entrants": 4485,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 4493,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -2885,8 +2884,8 @@
   "devfolio:makeathon-9": {
    "alerted": false,
    "end": "2027-01-31T04:00:00+00:00",
-   "entrants": 1555,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 1556,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -2930,8 +2929,8 @@
     "listing": "devfolio:skyvex"
    },
    "end": "2027-01-09T18:30:00+00:00",
-   "entrants": 334,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 337,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3074,8 +3073,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-03T23:59:00+05:30",
-   "entrants": 280,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 281,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3283,8 +3282,8 @@
     "listing": "devpost:31571"
    },
    "end": "2027-01-12T23:59:00+05:30",
-   "entrants": 7497,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 7501,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3487,8 +3486,8 @@
     "listing": "devpost:31886"
    },
    "end": "2027-02-01T23:59:00+05:30",
-   "entrants": 2535,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 2539,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3543,8 +3542,8 @@
     "listing": "devpost:31893"
    },
    "end": "2027-01-25T23:59:00+05:30",
-   "entrants": 10539,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 10554,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3745,8 +3744,8 @@
     "listing": "devpost:32026"
    },
    "end": "2027-01-11T23:59:00+05:30",
-   "entrants": 11708,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 11722,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -3953,8 +3952,8 @@
     "listing": "devpost:32103"
    },
    "end": "2027-01-17T23:59:00+05:30",
-   "entrants": 1505,
-   "entrants_at": "2027-01-02T11:31:27.966680+00:00",
+   "entrants": 1507,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -4098,8 +4097,8 @@
     "listing": "devpost:32197"
    },
    "end": "2027-03-11T23:59:00+05:30",
-   "entrants": 3845,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 3850,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -4296,8 +4295,8 @@
     "listing": "devpost:32230"
    },
    "end": "2027-01-21T23:59:00+05:30",
-   "entrants": 1042,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 1043,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -4679,8 +4678,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-14T23:59:00+05:30",
-   "entrants": 389,
-   "entrants_at": "2027-01-02T12:01:37.501938+00:00",
+   "entrants": 391,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -4967,8 +4966,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-12T23:59:00+05:30",
-   "entrants": 309,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 311,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -5735,8 +5734,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-02-01T23:59:00+05:30",
-   "entrants": 9,
-   "entrants_at": "2027-01-02T12:31:14.489105+00:00",
+   "entrants": 10,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -6899,8 +6898,8 @@
    "alerted": false,
    "category": "Other events",
    "end": "2027-01-08T14:00:00+00:00",
-   "entrants": 52,
-   "entrants_at": "2027-01-02T07:31:50.770742+00:00",
+   "entrants": 54,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -7202,7 +7201,7 @@
     "mode": "offline",
     "venue": "Adda space"
    },
-   "missing_checked": "2027-01-02T07:01:53.169771+00:00",
+   "missing_checked": "2027-01-02T13:31:28.960360+00:00",
    "org": "Startup Founders Meetups, CEDAT, Akash Akku",
    "perks": "",
    "ppi": false,
@@ -7551,8 +7550,8 @@
    "alerted": false,
    "category": "Other events",
    "end": "2027-01-07T14:30:00+00:00",
-   "entrants": 232,
-   "entrants_at": "2027-01-02T12:01:37.501938+00:00",
+   "entrants": 233,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -7649,8 +7648,8 @@
     }
    },
    "end": "2027-01-02T15:00:00+00:00",
-   "entrants": 37,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 36,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -8105,8 +8104,8 @@
    "alerted": false,
    "category": "Other events",
    "end": "2027-01-09T14:30:00+00:00",
-   "entrants": 15,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 16,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -8584,8 +8583,8 @@
    "alerted": false,
    "category": "Big-tech & networking",
    "end": "2027-01-08T14:30:00+00:00",
-   "entrants": 34,
-   "entrants_at": "2027-01-02T09:01:32.966359+00:00",
+   "entrants": 35,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -9374,7 +9373,7 @@
     "mode": "offline",
     "venue": "Vemana Institute of Technology"
    },
-   "missing_checked": "2027-01-02T07:01:53.169771+00:00",
+   "missing_checked": "2027-01-02T13:31:28.960360+00:00",
    "org": "Cysinfo",
    "perks": "",
    "ppi": false,
@@ -9892,8 +9891,8 @@
    "alerted": false,
    "category": "Other events",
    "end": "2027-01-03T07:30:00+00:00",
-   "entrants": 119,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 121,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -10478,8 +10477,8 @@
    "alerted": false,
    "category": "Big-tech & networking",
    "end": null,
-   "entrants": 348,
-   "entrants_at": "2027-01-02T11:31:27.966680+00:00",
+   "entrants": 349,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -10575,8 +10574,8 @@
    "alerted": false,
    "category": "Online events",
    "end": null,
-   "entrants": 82,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 83,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -10626,8 +10625,8 @@
    "alerted": false,
    "category": "Big-tech & networking",
    "end": null,
-   "entrants": 863,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 864,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -11541,8 +11540,8 @@
    "alerted": false,
    "category": "Online events",
    "end": null,
-   "entrants": 93,
-   "entrants_at": "2027-01-02T12:31:14.489105+00:00",
+   "entrants": 94,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -11829,8 +11828,8 @@
    "alerted": false,
    "category": "Big-tech & networking",
    "end": null,
-   "entrants": 61,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 62,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -12734,8 +12733,8 @@
   "unstop:1770707": {
    "alerted": false,
    "end": "2027-02-23T20:30:00+05:30",
-   "entrants": 1494,
-   "entrants_at": "2027-01-02T11:31:27.966680+00:00",
+   "entrants": 1497,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "₹100",
    "fee_note": "",
    "filling_alerted": false,
@@ -12852,8 +12851,8 @@
   "unstop:1772164": {
    "alerted": false,
    "end": "2027-01-16T14:00:00+05:30",
-   "entrants": 9284,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 9290,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -13093,7 +13092,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2027-01-02T06:31:23.461079+00:00",
+   "missing_checked": "2027-01-02T13:31:28.960360+00:00",
    "queued": true,
    "reg_deadline": "2026-12-02T20:00:00+05:30",
    "source": "unstop",
@@ -13211,8 +13210,8 @@
   "unstop:1789849": {
    "alerted": false,
    "end": "2027-01-17T16:25:00+05:30",
-   "entrants": 15723,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 15725,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -13392,8 +13391,8 @@
     }
    },
    "end": "2027-02-21T09:10:00+05:30",
-   "entrants": 5772,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 5776,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling_alerted": false,
@@ -13470,8 +13469,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-03-13T20:01:00+05:30",
-   "entrants": 3214,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 3215,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -13624,8 +13623,8 @@
     "listing": "unstop:1800395"
    },
    "end": "2027-07-31T00:00:00+05:30",
-   "entrants": 1848,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 1850,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -13675,8 +13674,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-13T16:01:06+05:30",
-   "entrants": 43,
-   "entrants_at": "2027-01-02T12:31:14.489105+00:00",
+   "entrants": 44,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -13725,8 +13724,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-03-01T17:00:00+05:30",
-   "entrants": 2022,
-   "entrants_at": "2027-01-02T12:31:14.489105+00:00",
+   "entrants": 2023,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -13943,8 +13942,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-16T23:00:00+05:30",
-   "entrants": 3338,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 3339,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -13994,8 +13993,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-03-31T23:59:00+05:30",
-   "entrants": 12025,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 12052,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -14861,8 +14860,8 @@
     "listing": "unstop:1829531"
    },
    "end": "2027-01-24T20:00:00+05:30",
-   "entrants": 2676,
-   "entrants_at": "2027-01-02T12:31:14.489105+00:00",
+   "entrants": 2677,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -15619,8 +15618,8 @@
     "listing": "unstop:1839499"
    },
    "end": "2027-01-03T23:59:00+05:30",
-   "entrants": 4077,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 4082,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -15773,8 +15772,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-27T23:00:00+05:30",
-   "entrants": 314,
-   "entrants_at": "2027-01-02T11:31:27.966680+00:00",
+   "entrants": 315,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -15922,8 +15921,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-02T23:59:00+05:30",
-   "entrants": 655,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 656,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -16086,8 +16085,8 @@
     "listing": "unstop:1844080"
    },
    "end": "2027-04-24T15:03:00+05:30",
-   "entrants": 3083,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 3086,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -16248,8 +16247,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-10T23:59:00+05:30",
-   "entrants": 277,
-   "entrants_at": "2027-01-02T11:31:27.966680+00:00",
+   "entrants": 278,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "$297",
    "fee_note": "- Subscription value: $297 per member (up to $594 per team).",
    "filling": false,
@@ -16299,8 +16298,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-16T23:59:34+05:30",
-   "entrants": 171,
-   "entrants_at": "2027-01-02T12:31:14.489105+00:00",
+   "entrants": 172,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "₹300",
    "fee_note": "",
    "filling": false,
@@ -16803,8 +16802,8 @@
     "listing": "unstop:1849847"
    },
    "end": "2027-01-19T10:00:41+05:30",
-   "entrants": 2550,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 2552,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -16907,8 +16906,8 @@
     "listing": "unstop:1850966"
    },
    "end": "2027-01-13T12:01:00+05:30",
-   "entrants": 1474,
-   "entrants_at": "2027-01-02T11:01:31.142755+00:00",
+   "entrants": 1475,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -17307,8 +17306,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-02-25T23:59:00+05:30",
-   "entrants": 721,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 722,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -17550,8 +17549,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-24T22:00:00+05:30",
-   "entrants": 38496,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 38499,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -17663,8 +17662,8 @@
     "listing": "unstop:1859609"
    },
    "end": "2027-01-03T19:22:03+05:30",
-   "entrants": 5280,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 5285,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -17771,8 +17770,8 @@
     "listing": "unstop:1860418"
    },
    "end": "2027-02-28T12:00:00+05:30",
-   "entrants": 167,
-   "entrants_at": "2027-01-02T11:01:31.142755+00:00",
+   "entrants": 168,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "₹300",
    "fee_note": "",
    "filling": false,
@@ -17931,8 +17930,8 @@
     "listing": "unstop:1863062"
    },
    "end": "2027-02-12T21:00:00+05:30",
-   "entrants": 1535,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 1536,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -17983,8 +17982,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-08T23:00:00+05:30",
-   "entrants": 1276,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 1277,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -18491,8 +18490,8 @@
     "listing": "unstop:1868247"
    },
    "end": "2027-01-28T09:38:28+05:30",
-   "entrants": 1423,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 1429,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -18589,8 +18588,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-02-06T16:00:05+05:30",
-   "entrants": 147,
-   "entrants_at": "2027-01-02T09:31:13.704160+00:00",
+   "entrants": 148,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "₹149",
    "fee_note": "",
    "filling": false,
@@ -18690,8 +18689,8 @@
     "listing": "unstop:1869009"
    },
    "end": "2027-01-23T12:02:28+05:30",
-   "entrants": 718,
-   "entrants_at": "2027-01-02T11:31:27.966680+00:00",
+   "entrants": 720,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -18853,7 +18852,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2027-01-02T06:31:23.461079+00:00",
+   "missing_checked": "2027-01-02T13:31:28.960360+00:00",
    "org": "EkamApps",
    "perks": "",
    "ppi": false,
@@ -18892,8 +18891,8 @@
     "listing": "unstop:1870113"
    },
    "end": "2027-01-27T10:21:30+05:30",
-   "entrants": 2146,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 2152,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -18999,8 +18998,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-02-15T20:15:00+05:30",
-   "entrants": 661,
-   "entrants_at": "2027-01-02T12:01:37.501938+00:00",
+   "entrants": 663,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -19203,8 +19202,8 @@
     "listing": "unstop:1872189"
    },
    "end": "2027-01-20T12:00:50+05:30",
-   "entrants": 728,
-   "entrants_at": "2027-01-02T11:01:31.142755+00:00",
+   "entrants": 731,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -19258,8 +19257,8 @@
     "listing": "unstop:1874207"
    },
    "end": "2027-01-04T01:00:00+05:30",
-   "entrants": 688,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 695,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -19426,8 +19425,8 @@
     "listing": "unstop:1874736"
    },
    "end": "2027-02-01T10:02:13+05:30",
-   "entrants": 969,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 971,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -19482,8 +19481,8 @@
     "listing": "unstop:1874819"
    },
    "end": "2027-01-22T16:14:07+05:30",
-   "entrants": 877,
-   "entrants_at": "2027-01-02T12:01:37.501938+00:00",
+   "entrants": 879,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -19531,8 +19530,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-19T10:43:00+05:30",
-   "entrants": 236,
-   "entrants_at": "2027-01-02T12:31:14.489105+00:00",
+   "entrants": 238,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -19627,8 +19626,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-03T00:00:00+05:30",
-   "entrants": 517,
-   "entrants_at": "2027-01-02T11:01:31.142755+00:00",
+   "entrants": 518,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -19726,8 +19725,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-02-07T10:00:00+05:30",
-   "entrants": 211,
-   "entrants_at": "2027-01-02T12:31:14.489105+00:00",
+   "entrants": 213,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "₹49",
    "fee_note": "Each shortlisted participant must pay a mandatory participation fee of ₹49 per person to confirm their team's entry into Round 2.",
    "filling": false,
@@ -19875,8 +19874,8 @@
     "listing": "unstop:1877958"
    },
    "end": "2027-02-17T23:59:00+05:30",
-   "entrants": 417,
-   "entrants_at": "2027-01-02T11:31:27.966680+00:00",
+   "entrants": 421,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20133,8 +20132,8 @@
     }
    },
    "end": "2027-03-25T12:00:00+05:30",
-   "entrants": 68,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 70,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20337,8 +20336,8 @@
     "listing": "unstop:1881178"
    },
    "end": "2027-01-27T02:00:00+05:30",
-   "entrants": 536,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 540,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20395,8 +20394,8 @@
     "listing": "unstop:1881636"
    },
    "end": "2027-01-30T10:01:24+05:30",
-   "entrants": 911,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 915,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20698,8 +20697,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-21T00:00:00+05:30",
-   "entrants": 283,
-   "entrants_at": "2027-01-02T12:01:37.501938+00:00",
+   "entrants": 284,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20747,8 +20746,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-15T00:00:00+05:30",
-   "entrants": 398,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 402,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20861,8 +20860,8 @@
     "listing": "unstop:1887116"
    },
    "end": "2027-01-30T10:00:05+05:30",
-   "entrants": 400,
-   "entrants_at": "2027-01-02T12:01:37.501938+00:00",
+   "entrants": 402,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -20978,7 +20977,7 @@
     "mode": "online",
     "venue": ""
    },
-   "missing_checked": "2027-01-02T06:31:23.461079+00:00",
+   "missing_checked": "2027-01-02T13:31:28.960360+00:00",
    "org": "Indian Institute of Management (IIM), Sambalpur",
    "perks": "",
    "ppi": false,
@@ -21111,8 +21110,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-10T00:00:00+05:30",
-   "entrants": 113,
-   "entrants_at": "2027-01-02T11:31:27.966680+00:00",
+   "entrants": 114,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "₹200",
    "fee_note": "Registration Fee: ₹200 per team",
    "filling": false,
@@ -21167,8 +21166,8 @@
     "listing": "unstop:1889873"
    },
    "end": "2027-02-28T23:59:00+05:30",
-   "entrants": 353,
-   "entrants_at": "2027-01-02T11:31:27.966680+00:00",
+   "entrants": 354,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21222,8 +21221,8 @@
     "listing": "unstop:1889876"
    },
    "end": "2027-01-17T23:59:00+05:30",
-   "entrants": 720,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 722,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21328,8 +21327,8 @@
     "listing": "unstop:1891199"
    },
    "end": "2027-02-28T23:59:00+05:30",
-   "entrants": 696,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 697,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21480,8 +21479,8 @@
     "listing": "unstop:1893905"
    },
    "end": "2027-02-07T23:59:00+05:30",
-   "entrants": 374,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 377,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21756,8 +21755,8 @@
     "listing": "unstop:1897033"
    },
    "end": "2027-01-14T00:00:00+05:30",
-   "entrants": 285,
-   "entrants_at": "2027-01-02T10:31:38.795340+00:00",
+   "entrants": 291,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -21907,8 +21906,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-02-07T23:59:00+05:30",
-   "entrants": 538,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 540,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22063,8 +22062,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-20T23:50:00+05:30",
-   "entrants": 186,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 187,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22167,8 +22166,8 @@
     "listing": "unstop:1901496"
    },
    "end": "2027-04-10T00:00:00+05:30",
-   "entrants": 364,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 370,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22225,8 +22224,8 @@
     "listing": "unstop:1901533"
    },
    "end": "2027-01-03T23:59:43+05:30",
-   "entrants": 942,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 945,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22323,8 +22322,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-03T23:59:50+05:30",
-   "entrants": 305,
-   "entrants_at": "2027-01-02T12:31:14.489105+00:00",
+   "entrants": 307,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22380,8 +22379,8 @@
     "listing": "unstop:1902420"
    },
    "end": "2027-01-13T18:44:00+05:30",
-   "entrants": 338,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 340,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22527,8 +22526,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-02-12T23:59:00+05:30",
-   "entrants": 251,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 257,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22688,8 +22687,8 @@
     "listing": "unstop:1907549"
    },
    "end": "2027-01-10T23:59:00+05:30",
-   "entrants": 717,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 733,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22737,8 +22736,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-14T00:00:00+05:30",
-   "entrants": 89,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 92,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22785,8 +22784,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-31T14:54:00+05:30",
-   "entrants": 312,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 314,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22831,8 +22830,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-19T00:00:00+05:30",
-   "entrants": 73,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 77,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22872,6 +22871,57 @@
    "title": "DAWN 2027",
    "topics": [],
    "url": "https://unstop.com/hackathons/dawn-2027-httpschatwhatsappcomgamvf2eggsy0omplhfnw0esclpaiam2-stampers-1909377"
+  },
+  "unstop:1909602": {
+   "alerted": false,
+   "category": "Online events",
+   "end": "2027-02-07T23:59:00+05:30",
+   "entrants": 2,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
+   "fee": "",
+   "fee_note": "",
+   "filling": false,
+   "filling_alerted": false,
+   "first_seen": "2027-01-02",
+   "food_drink": "",
+   "host": "Studio Hexraei",
+   "kind": "hackathon",
+   "last_seen": "2027-01-02",
+   "listing_ids": [
+    "unstop:1909602"
+   ],
+   "location": {
+    "city": "",
+    "mode": "online",
+    "venue": ""
+   },
+   "org": "Studio Hexraei",
+   "perks": "Plus in-kind from ArgosX: a Human-Reviewed scan, worth $249. Winner Certificate. Cash paid by UPI to the team leader within 30 days of results. / Plus in-kind from ArgosX: 5 Pro scans, worth $145. Winner Certificate. Cash paid by UPI to the team leader within 30 days of results. / Winner Certificate. Paid by UPI to the team leader within 30 days of results. / Top 10 Finalist Certificate for the to",
+   "ppi": false,
+   "prize_inr": 70000,
+   "queued": true,
+   "reasons": [
+    "hackathon, ₹70,000 prizes",
+    "team 1–5"
+   ],
+   "reg_deadline": "2027-01-28T23:59:00+05:30",
+   "rounds": "Dates: Round 1, build and submit: 1 to 31 January 2027 Registration closes: 28 January, 11:59 pm Round 1 submission deadline: 31 January, 11:59 pm Shortlist: by 3 February Round 2, the competition: 6 and 7 February Results: 10 February How to take part: The team leader registers on Unstop Build your agent with your team Submit on the AgentSprint website by 31 January, listing your teammates Shortlisted teams compete in Round 2 on 6 and 7 February What to submit: Project name and track The proble",
+   "score": 13.5,
+   "sold_out": false,
+   "source": "unstop",
+   "start": null,
+   "summary": "Join the participant group (everyone needs to join): Official Whatsapp Group About: AgentSprint India 2027 is an online hackathon where you build an AI agent that gets a real job done. Choose a problem you have seen yourself and show your agent solving it from start to finish.…",
+   "team_max": 5,
+   "team_min": 1,
+   "tier": "DIGEST",
+   "title": "AgentSprint India 2027: AI Agent Hackathon",
+   "topics": [
+    "AI & Agents",
+    "Cybersecurity",
+    "Fintech",
+    "Data & Analytics"
+   ],
+   "url": "https://unstop.com/hackathons/agentsprint-india-2027-ai-agent-hackathon-studio-hexraei-1909602"
   },
   "unstop:1910706": {
    "alerted": false,
@@ -22926,8 +22976,8 @@
    "alerted": false,
    "category": "Online events",
    "end": "2027-01-20T15:18:00+05:30",
-   "entrants": 9,
-   "entrants_at": "2027-01-02T13:01:35.426490+00:00",
+   "entrants": 13,
+   "entrants_at": "2027-01-02T13:31:28.960360+00:00",
    "fee": "",
    "fee_note": "",
    "filling": false,
@@ -22986,6 +23036,7 @@
   "agentic product hackathon|2026-12-27": "unstop:1867451",
   "agentra 2k26|2026-12-04": "devpost:31641",
   "agents apis hackathon postman claude|2027-03-13": "luma:evt-hAAFyHHtpFPHg8B",
+  "agentsprint india 2027 ai agent hackathon|2027-02-07": "unstop:1909602",
   "ai agent hackathon 2026|2026-12-27": "unstop:1852831",
   "ai agent sprint hackathon|2026-12-27": "unstop:1867476",
   "ai agentathon|2026-12-16": "devpost:32407",
@@ -23537,10 +23588,9 @@
  },
  "gigs": {},
  "health": {
-  "last_attempt": "2027-01-02T13:01:35+00:00",
-  "last_usable": "2027-01-02T13:01:35+00:00",
+  "last_attempt": "2027-01-02T13:31:28+00:00",
+  "last_usable": "2027-01-02T13:31:28+00:00",
   "polls": [
-   "2026-12-25T13:01:41+00:00",
    "2026-12-25T13:31:34+00:00",
    "2026-12-25T14:01:53+00:00",
    "2026-12-25T14:31:31+00:00",
@@ -23947,87 +23997,88 @@
    "2027-01-02T11:31:27+00:00",
    "2027-01-02T12:01:37+00:00",
    "2027-01-02T12:31:14+00:00",
-   "2027-01-02T13:01:35+00:00"
+   "2027-01-02T13:01:35+00:00",
+   "2027-01-02T13:31:28+00:00"
   ],
   "sources": {
    "devevents": {
     "events": 2,
-    "last_usable": "2027-01-02T13:01:35+00:00",
+    "last_usable": "2027-01-02T13:31:28+00:00",
     "outcome": "complete"
    },
    "devfolio": {
     "events": 24,
-    "last_usable": "2027-01-02T13:01:35+00:00",
+    "last_usable": "2027-01-02T13:31:28+00:00",
     "outcome": "complete"
    },
    "devpost": {
     "events": 28,
-    "last_usable": "2027-01-02T13:01:35+00:00",
+    "last_usable": "2027-01-02T13:31:28+00:00",
     "outcome": "complete"
    },
    "fossunited": {
     "events": 4,
-    "last_usable": "2027-01-02T13:01:35+00:00",
+    "last_usable": "2027-01-02T13:31:28+00:00",
     "outcome": "complete"
    },
    "gdg": {
     "events": 0,
-    "last_usable": "2027-01-02T13:01:35+00:00",
+    "last_usable": "2027-01-02T13:31:28+00:00",
     "outcome": "complete"
    },
    "googlealerts": {
     "events": 1,
-    "last_usable": "2027-01-02T13:01:35+00:00",
+    "last_usable": "2027-01-02T13:31:28+00:00",
     "outcome": "complete"
    },
    "hack2skill": {
     "events": 3,
-    "last_usable": "2027-01-02T13:01:35+00:00",
+    "last_usable": "2027-01-02T13:31:28+00:00",
     "outcome": "complete"
    },
    "hackbriven": {
     "events": 4,
-    "last_usable": "2027-01-02T13:01:35+00:00",
+    "last_usable": "2027-01-02T13:31:28+00:00",
     "outcome": "complete"
    },
    "hackerearth": {
     "events": 5,
-    "last_usable": "2027-01-02T13:01:35+00:00",
+    "last_usable": "2027-01-02T13:31:28+00:00",
     "outcome": "complete"
    },
    "hasgeek": {
     "events": 8,
-    "last_usable": "2027-01-02T13:01:35+00:00",
+    "last_usable": "2027-01-02T13:31:28+00:00",
     "outcome": "complete"
    },
    "luma": {
-    "events": 68,
-    "last_usable": "2027-01-02T13:01:35+00:00",
+    "events": 67,
+    "last_usable": "2027-01-02T13:31:28+00:00",
     "outcome": "complete"
    },
    "meetup": {
     "events": 20,
-    "last_usable": "2027-01-02T13:01:35+00:00",
+    "last_usable": "2027-01-02T13:31:28+00:00",
     "outcome": "complete"
    },
    "mlh": {
     "events": 4,
-    "last_usable": "2027-01-02T13:01:35+00:00",
+    "last_usable": "2027-01-02T13:31:28+00:00",
     "outcome": "complete"
    },
    "reliefweb": {
     "events": 0,
-    "last_usable": "2027-01-02T13:01:35+00:00",
+    "last_usable": "2027-01-02T13:31:28+00:00",
     "outcome": "complete"
    },
    "reskilll": {
     "events": 2,
-    "last_usable": "2027-01-02T13:01:35+00:00",
+    "last_usable": "2027-01-02T13:31:28+00:00",
     "outcome": "complete"
    },
    "unstop": {
-    "events": 281,
-    "last_usable": "2027-01-02T13:01:35+00:00",
+    "events": 282,
+    "last_usable": "2027-01-02T13:31:28+00:00",
     "outcome": "complete"
    }
   },
@@ -28326,103 +28377,210 @@
   },
   "pending": [
    {
-    "feed": "lever:portagepointpartners",
+    "feed": "greenhouse:precisionaq",
     "page": 1
    },
    {
-    "feed": "lever:propelsoftware",
+    "feed": "greenhouse:pubmatic",
     "page": 1
    },
    {
-    "feed": "lever:reply",
+    "feed": "greenhouse:purestorage",
     "page": 1
    },
    {
-    "feed": "lever:resilinc",
+    "feed": "greenhouse:quantboxresearchpte",
     "page": 1
    },
    {
-    "feed": "lever:rosaiclabs",
+    "feed": "greenhouse:quince",
     "page": 1
    },
    {
-    "feed": "lever:saviynt",
+    "feed": "greenhouse:razorpaysoftwareprivatelimited",
     "page": 1
    },
    {
-    "feed": "lever:shyftlabs",
+    "feed": "greenhouse:rubrik",
     "page": 1
    },
    {
-    "feed": "lever:spreetail",
+    "feed": "greenhouse:samsara",
     "page": 1
    },
    {
-    "feed": "lever:Sprinto",
+    "feed": "greenhouse:saucelabs",
     "page": 1
    },
    {
-    "feed": "lever:tandems",
+    "feed": "greenhouse:sezzle",
     "page": 1
    },
    {
-    "feed": "lever:tryjeeves",
+    "feed": "greenhouse:sigmoid",
     "page": 1
    },
    {
-    "feed": "lever:ttecdigital",
+    "feed": "greenhouse:singlestore",
     "page": 1
    },
    {
-    "feed": "lever:turvo",
+    "feed": "greenhouse:skildai-careers",
     "page": 1
    },
    {
-    "feed": "lever:uei",
+    "feed": "greenhouse:smartlyio",
     "page": 1
    },
    {
-    "feed": "lever:upscale-ai",
+    "feed": "greenhouse:smartsheet",
     "page": 1
    },
    {
-    "feed": "lever:valgenesis",
+    "feed": "greenhouse:sonicwall",
     "page": 1
    },
    {
-    "feed": "lever:velaura",
+    "feed": "greenhouse:starburst",
     "page": 1
    },
    {
-    "feed": "lever:vendavo",
+    "feed": "greenhouse:stripe",
     "page": 1
    },
    {
-    "feed": "lever:Wayground",
+    "feed": "greenhouse:sumologic",
     "page": 1
    },
    {
-    "feed": "lever:z1tech",
+    "feed": "greenhouse:superapp",
     "page": 1
    },
    {
-    "feed": "lever:zeta",
+    "feed": "greenhouse:taboola",
     "page": 1
    },
    {
-    "feed": "lever:zimperium",
+    "feed": "greenhouse:tide",
     "page": 1
    },
    {
-    "deferred": true,
-    "feed": "lever:perforce",
+    "feed": "greenhouse:toast",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:togetherai",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:towerresearchcapital",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:truveta",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:turing",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:twilio",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:veeamsoftware",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:verifone",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:verve",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:vonage",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:wppmedia",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:wrike",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:xometry",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:yext",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:yipitdata",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:yugabyte",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:zenoti",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:zetaglobal",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:zinier",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:zinnov",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:zocdoc",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:zoominfo",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:zscaler",
+    "page": 1
+   },
+   {
+    "feed": "greenhouse:zuora",
+    "page": 1
+   },
+   {
+    "feed": "ashby:uipath",
+    "page": 1
+   },
+   {
+    "feed": "ashby:vinci",
+    "page": 1
+   },
+   {
+    "feed": "ashby:vyn",
+    "page": 1
+   },
+   {
+    "feed": "ashby:zapier",
     "page": 1
    }
   ],
   "provider_completed": {
    "ashby": "2027-01-02T12:31:21.909478+00:00",
    "greenhouse": "2027-01-02T12:31:21.909478+00:00",
-   "lever": "2027-01-02T11:31:29.678932+00:00",
+   "lever": "2027-01-02T13:31:33.259139+00:00",
    "smartrecruiters": "2027-01-02T13:01:40.261570+00:00",
    "unstop": "2027-01-02T13:01:40.261570+00:00"
   },
